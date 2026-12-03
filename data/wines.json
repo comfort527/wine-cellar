@@ -5556,8 +5556,8 @@
    "revision": 2
   },
   "W172": {
-   "wineName": "Saint-Estèphe (Grand Cru Classé)",
-   "wineryRegion": "Château Montrose玫瑰山堡★",
+   "wineName": "Château Montrose",
+   "wineryRegion": "Château Montrose玫瑰山堡★/Saint-Estèphe (Grand Cru Classé)",
    "vintage": "2009",
    "entryDate": "",
    "drinkWindow": "",
@@ -5580,9 +5580,9 @@
    "status": "active",
    "createdAt": "2026-12-03T14:22:41.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-03T14:22:41.000Z",
-   "updatedBy": "Claude",
-   "revision": 1
+   "updatedAt": "2026-12-03T14:44:26.710Z",
+   "updatedBy": "芝琦",
+   "revision": 2
   },
   "W173": {
    "wineName": "Château La Mission Haut-Brion",
@@ -5614,8 +5614,8 @@
    "revision": 2
   }
  },
- "rev": 339,
- "updatedAt": "2026-12-03T14:42:52.882Z",
+ "rev": 340,
+ "updatedAt": "2026-12-03T14:44:26.710Z",
  "pending": [],
  "capacity": {
   "8樓右LB櫃": {
