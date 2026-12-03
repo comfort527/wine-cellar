@@ -2859,7 +2859,7 @@
    "vintage": "2023",
    "entryDate": "",
    "drinkWindow": "",
-   "grapeNotes": "",
+   "grapeNotes": "2026.10美國購",
    "origin": "Italy",
    "volume": "750ml",
    "source": "購",
@@ -2883,9 +2883,9 @@
    "status": "active",
    "createdAt": "2026-12-03T13:30:47.425Z",
    "createdBy": "芝琦",
-   "updatedAt": "2026-12-03T13:31:11.899Z",
+   "updatedAt": "2026-12-03T13:34:19.101Z",
    "updatedBy": "芝琦",
-   "revision": 3
+   "revision": 4
   },
   "W081": {
    "wineName": "INSIGNIA",
@@ -2922,8 +2922,8 @@
    "revision": 3
   }
  },
- "rev": 324,
- "updatedAt": "2026-12-03T13:34:04.632Z",
+ "rev": 325,
+ "updatedAt": "2026-12-03T13:34:19.101Z",
  "pending": [],
  "capacity": {
   "8樓右LB櫃": {
