@@ -2886,10 +2886,44 @@
    "updatedAt": "2026-12-03T13:31:11.899Z",
    "updatedBy": "芝琦",
    "revision": 3
+  },
+  "W081": {
+   "wineName": "INSIGNIA",
+   "wineryRegion": "JOSEPH PHELPS/Napa valley",
+   "vintage": "2012",
+   "entryDate": "",
+   "drinkWindow": "",
+   "grapeNotes": "",
+   "origin": "Italy",
+   "volume": "750ml",
+   "source": "購",
+   "color": "red",
+   "referencePrice": 11370,
+   "locations": [
+    {
+     "cabinet": "7樓SUB",
+     "shelf": "第1層",
+     "quantity": 1
+    }
+   ],
+   "photo": "images/W067-1795329525498.jpg",
+   "thumb": "images/W067-1795329525498-t.jpg",
+   "photos": [
+    {
+     "photo": "images/W067-1795329525498.jpg",
+     "thumb": "images/W067-1795329525498-t.jpg"
+    }
+   ],
+   "status": "active",
+   "createdAt": "2026-12-03T13:32:18.541Z",
+   "createdBy": "芝琦",
+   "updatedAt": "2026-12-03T13:32:18.541Z",
+   "updatedBy": "芝琦",
+   "revision": 1
   }
  },
- "rev": 320,
- "updatedAt": "2026-12-03T13:31:11.899Z",
+ "rev": 321,
+ "updatedAt": "2026-12-03T13:32:18.541Z",
  "pending": [],
  "capacity": {
   "8樓右LB櫃": {
