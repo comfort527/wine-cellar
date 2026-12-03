@@ -4629,7 +4629,7 @@
     {
      "cabinet": "7樓SUB",
      "shelf": "第11層",
-     "quantity": 2
+     "quantity": 1
     }
    ],
    "photo": "",
@@ -4638,9 +4638,9 @@
    "status": "active",
    "createdAt": "2026-12-03T14:22:41.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-03T14:22:41.000Z",
-   "updatedBy": "Claude",
-   "revision": 1
+   "updatedAt": "2026-12-03T14:34:21.919Z",
+   "updatedBy": "芝琦",
+   "revision": 2
   },
   "W141": {
    "wineName": "Hermitage Rouge",
@@ -5600,8 +5600,8 @@
    "revision": 1
   }
  },
- "rev": 330,
- "updatedAt": "2026-12-03T13:35:07.312Z",
+ "rev": 331,
+ "updatedAt": "2026-12-03T14:34:21.920Z",
  "pending": [],
  "capacity": {
   "8樓右LB櫃": {
