@@ -2920,9 +2920,2687 @@
    "updatedAt": "2026-12-03T13:32:39.090Z",
    "updatedBy": "芝琦",
    "revision": 3
+  },
+  "W082": {
+   "wineName": "Corton Grand Cru",
+   "wineryRegion": "Louis Jadot",
+   "vintage": "2018",
+   "entryDate": "",
+   "drinkWindow": "2028-2045",
+   "grapeNotes": "",
+   "origin": "France",
+   "volume": "750ml",
+   "source": "",
+   "color": "red",
+   "referencePrice": 6651,
+   "locations": [
+    {
+     "cabinet": "7樓SUB",
+     "shelf": "第4層",
+     "quantity": 2
+    }
+   ],
+   "photo": "",
+   "thumb": "",
+   "photos": [],
+   "status": "active",
+   "createdAt": "2026-12-03T14:22:41.000Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-03T14:22:41.000Z",
+   "updatedBy": "Claude",
+   "revision": 1
+  },
+  "W083": {
+   "wineName": "*Bernard Dugat-Py",
+   "wineryRegion": "Vieilles Vignes Vosne-Romanée",
+   "vintage": "2003",
+   "entryDate": "",
+   "drinkWindow": "正甜美飽滿，2029前",
+   "grapeNotes": "",
+   "origin": "France",
+   "volume": "750ml",
+   "source": "",
+   "color": "red",
+   "referencePrice": 6344,
+   "locations": [
+    {
+     "cabinet": "7樓SUB",
+     "shelf": "第4層",
+     "quantity": 1
+    }
+   ],
+   "photo": "",
+   "thumb": "",
+   "photos": [],
+   "status": "active",
+   "createdAt": "2026-12-03T14:22:41.000Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-03T14:22:41.000Z",
+   "updatedBy": "Claude",
+   "revision": 1
+  },
+  "W084": {
+   "wineName": "Gevrey-Chambertin Premier Cru",
+   "wineryRegion": "Domaine Jacques",
+   "vintage": "2022",
+   "entryDate": "",
+   "drinkWindow": "2029-2032",
+   "grapeNotes": "2026.6查價",
+   "origin": "France",
+   "volume": "750ml",
+   "source": "",
+   "color": "red",
+   "referencePrice": 12000,
+   "locations": [
+    {
+     "cabinet": "7樓SUB",
+     "shelf": "第4層",
+     "quantity": 1
+    }
+   ],
+   "photo": "",
+   "thumb": "",
+   "photos": [],
+   "status": "active",
+   "createdAt": "2026-12-03T14:22:41.000Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-03T14:22:41.000Z",
+   "updatedBy": "Claude",
+   "revision": 1
+  },
+  "W085": {
+   "wineName": "**Volnay Premier Cru Cuvée Blondeau",
+   "wineryRegion": "Hospices de Beaune",
+   "vintage": "2004",
+   "entryDate": "",
+   "drinkWindow": "現在-2028",
+   "grapeNotes": "",
+   "origin": "France",
+   "volume": "750ml",
+   "source": "",
+   "color": "red",
+   "referencePrice": 3600,
+   "locations": [
+    {
+     "cabinet": "7樓SUB",
+     "shelf": "第4層",
+     "quantity": 1
+    }
+   ],
+   "photo": "",
+   "thumb": "",
+   "photos": [],
+   "status": "active",
+   "createdAt": "2026-12-03T14:22:41.000Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-03T14:22:41.000Z",
+   "updatedBy": "Claude",
+   "revision": 1
+  },
+  "W086": {
+   "wineName": "Bonnes-Mares Grand Cru",
+   "wineryRegion": "Domaine G. Roumier★",
+   "vintage": "2004",
+   "entryDate": "",
+   "drinkWindow": "現在-2036",
+   "grapeNotes": "",
+   "origin": "France",
+   "volume": "750ml",
+   "source": "",
+   "color": "red",
+   "referencePrice": 62800,
+   "locations": [
+    {
+     "cabinet": "7樓SUB",
+     "shelf": "第4層",
+     "quantity": 1
+    }
+   ],
+   "photo": "",
+   "thumb": "",
+   "photos": [],
+   "status": "active",
+   "createdAt": "2026-12-03T14:22:41.000Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-03T14:22:41.000Z",
+   "updatedBy": "Claude",
+   "revision": 1
+  },
+  "W087": {
+   "wineName": "*Gevrey-Chambertin 1st Cru - Le Fonteny",
+   "wineryRegion": "Serafin Père & Fils",
+   "vintage": "2003",
+   "entryDate": "",
+   "drinkWindow": "勃艮第酷熱乾燥（丹寧成熟酸度地果味濃，現在-2029",
+   "grapeNotes": "",
+   "origin": "France",
+   "volume": "750ml",
+   "source": "",
+   "color": "red",
+   "referencePrice": 3180,
+   "locations": [
+    {
+     "cabinet": "7樓SUB",
+     "shelf": "第5層",
+     "quantity": 1
+    }
+   ],
+   "photo": "",
+   "thumb": "",
+   "photos": [],
+   "status": "active",
+   "createdAt": "2026-12-03T14:22:41.000Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-03T14:22:41.000Z",
+   "updatedBy": "Claude",
+   "revision": 1
+  },
+  "W088": {
+   "wineName": "Hermitage Rouge",
+   "wineryRegion": "Maison les Alexandrins",
+   "vintage": "2021",
+   "entryDate": "",
+   "drinkWindow": "2028-2045",
+   "grapeNotes": "",
+   "origin": "France",
+   "volume": "750ml",
+   "source": "",
+   "color": "red",
+   "referencePrice": 2003,
+   "locations": [
+    {
+     "cabinet": "7樓SUB",
+     "shelf": "第5層",
+     "quantity": 1
+    }
+   ],
+   "photo": "",
+   "thumb": "",
+   "photos": [],
+   "status": "active",
+   "createdAt": "2026-12-03T14:22:41.000Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-03T14:22:41.000Z",
+   "updatedBy": "Claude",
+   "revision": 1
+  },
+  "W089": {
+   "wineName": "Proem No. 5 Chardonnay",
+   "wineryRegion": "JOSEPH PHELPS",
+   "vintage": "2022",
+   "entryDate": "",
+   "drinkWindow": "",
+   "grapeNotes": "",
+   "origin": "United States",
+   "volume": "750ml",
+   "source": "購",
+   "color": "white",
+   "referencePrice": 4880,
+   "locations": [
+    {
+     "cabinet": "7樓SUB",
+     "shelf": "第5層",
+     "quantity": 1
+    }
+   ],
+   "photo": "",
+   "thumb": "",
+   "photos": [],
+   "status": "active",
+   "createdAt": "2026-12-03T14:22:41.000Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-03T14:22:41.000Z",
+   "updatedBy": "Claude",
+   "revision": 1
+  },
+  "W090": {
+   "wineName": "**Morey-St-Denis 1er Cru 'Les Chaffots'",
+   "wineryRegion": "Hubert Lignier",
+   "vintage": "2004",
+   "entryDate": "",
+   "drinkWindow": "現在-2028",
+   "grapeNotes": "誠品",
+   "origin": "France",
+   "volume": "750ml",
+   "source": "購",
+   "color": "red",
+   "referencePrice": 3390,
+   "locations": [
+    {
+     "cabinet": "7樓SUB",
+     "shelf": "第5層",
+     "quantity": 1
+    }
+   ],
+   "photo": "",
+   "thumb": "",
+   "photos": [],
+   "status": "active",
+   "createdAt": "2026-12-03T14:22:41.000Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-03T14:22:41.000Z",
+   "updatedBy": "Claude",
+   "revision": 1
+  },
+  "W091": {
+   "wineName": "**Angler Grands Savarins Moulin-à-Vent Gamay Noir",
+   "wineryRegion": "Château du Moulin-à-Vent",
+   "vintage": "2014",
+   "entryDate": "",
+   "drinkWindow": "現在-2028",
+   "grapeNotes": "",
+   "origin": "France",
+   "volume": "750ml",
+   "source": "贈",
+   "color": "red",
+   "referencePrice": 949,
+   "locations": [
+    {
+     "cabinet": "7樓SUB",
+     "shelf": "第5層",
+     "quantity": 1
+    }
+   ],
+   "photo": "",
+   "thumb": "",
+   "photos": [],
+   "status": "active",
+   "createdAt": "2026-12-03T14:22:41.000Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-03T14:22:41.000Z",
+   "updatedBy": "Claude",
+   "revision": 1
+  },
+  "W092": {
+   "wineName": "Marsannay 'Les Longeroies'",
+   "wineryRegion": "Domaine Bruno Clair",
+   "vintage": "2005",
+   "entryDate": "",
+   "drinkWindow": "現極佳-2031",
+   "grapeNotes": "",
+   "origin": "France",
+   "volume": "750ml",
+   "source": "",
+   "color": "red",
+   "referencePrice": 2850,
+   "locations": [
+    {
+     "cabinet": "7樓SUB",
+     "shelf": "第5層",
+     "quantity": 1
+    }
+   ],
+   "photo": "",
+   "thumb": "",
+   "photos": [],
+   "status": "active",
+   "createdAt": "2026-12-03T14:22:41.000Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-03T14:22:41.000Z",
+   "updatedBy": "Claude",
+   "revision": 1
+  },
+  "W093": {
+   "wineName": "Nuits-Saint-Georges",
+   "wineryRegion": "Pascal Lachaux / Robert Arnoux",
+   "vintage": "2000",
+   "entryDate": "",
+   "drinkWindow": "現在-2027",
+   "grapeNotes": "",
+   "origin": "France",
+   "volume": "750ml",
+   "source": "",
+   "color": "red",
+   "referencePrice": 2550,
+   "locations": [
+    {
+     "cabinet": "7樓SUB",
+     "shelf": "第5層",
+     "quantity": 1
+    }
+   ],
+   "photo": "",
+   "thumb": "",
+   "photos": [],
+   "status": "active",
+   "createdAt": "2026-12-03T14:22:41.000Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-03T14:22:41.000Z",
+   "updatedBy": "Claude",
+   "revision": 1
+  },
+  "W094": {
+   "wineName": "Échézeaux Grand Cru",
+   "wineryRegion": "Mark Haisma",
+   "vintage": "2017",
+   "entryDate": "",
+   "drinkWindow": "現在-2035",
+   "grapeNotes": "",
+   "origin": "France",
+   "volume": "750ml",
+   "source": "",
+   "color": "red",
+   "referencePrice": 9900,
+   "locations": [
+    {
+     "cabinet": "7樓SUB",
+     "shelf": "第5層",
+     "quantity": 1
+    }
+   ],
+   "photo": "",
+   "thumb": "",
+   "photos": [],
+   "status": "active",
+   "createdAt": "2026-12-03T14:22:41.000Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-03T14:22:41.000Z",
+   "updatedBy": "Claude",
+   "revision": 1
+  },
+  "W095": {
+   "wineName": "Henri Bonneau Châteauneuf-du-Pape",
+   "wineryRegion": "Henri Bonneau & Fils",
+   "vintage": "2007",
+   "entryDate": "",
+   "drinkWindow": "現在-2030+南隆河頂級年份,桶陳時長,醒酒1-2h舒展",
+   "grapeNotes": "李大維2025.9",
+   "origin": "France",
+   "volume": "750ml",
+   "source": "贈",
+   "color": "red",
+   "referencePrice": 10000,
+   "locations": [
+    {
+     "cabinet": "7樓SUB",
+     "shelf": "第5層",
+     "quantity": 1
+    }
+   ],
+   "photo": "",
+   "thumb": "",
+   "photos": [],
+   "status": "active",
+   "createdAt": "2026-12-03T14:22:41.000Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-03T14:22:41.000Z",
+   "updatedBy": "Claude",
+   "revision": 1
+  },
+  "W096": {
+   "wineName": "Lunaria Merodo Classico Brut",
+   "wineryRegion": "Bosco del Sasso",
+   "vintage": "NV",
+   "entryDate": "",
+   "drinkWindow": "",
+   "grapeNotes": "",
+   "origin": "Italy",
+   "volume": "750ml",
+   "source": "",
+   "color": "white",
+   "referencePrice": 1300,
+   "locations": [
+    {
+     "cabinet": "7樓SUB",
+     "shelf": "第6層",
+     "quantity": 1
+    }
+   ],
+   "photo": "",
+   "thumb": "",
+   "photos": [],
+   "status": "active",
+   "createdAt": "2026-12-03T14:22:41.000Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-03T14:22:41.000Z",
+   "updatedBy": "Claude",
+   "revision": 1
+  },
+  "W097": {
+   "wineName": "KRUG/Champagne (BRUT)",
+   "wineryRegion": "KRUG",
+   "vintage": "2000",
+   "entryDate": "",
+   "drinkWindow": "現在-2040現正香氣肉質感氣泡巔峰完美",
+   "grapeNotes": "香檳2026.6查價",
+   "origin": "France",
+   "volume": "750ml",
+   "source": "",
+   "color": "white",
+   "referencePrice": 21800,
+   "locations": [
+    {
+     "cabinet": "7樓SUB",
+     "shelf": "第6層",
+     "quantity": 1
+    }
+   ],
+   "photo": "",
+   "thumb": "",
+   "photos": [],
+   "status": "active",
+   "createdAt": "2026-12-03T14:22:41.000Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-03T14:22:41.000Z",
+   "updatedBy": "Claude",
+   "revision": 1
+  },
+  "W098": {
+   "wineName": "Côteaux Bourguignons Rouge",
+   "wineryRegion": "Domaine Prieuré Roch",
+   "vintage": "2019",
+   "entryDate": "",
+   "drinkWindow": "",
+   "grapeNotes": "",
+   "origin": "France",
+   "volume": "750ml",
+   "source": "",
+   "color": "red",
+   "referencePrice": 12800,
+   "locations": [
+    {
+     "cabinet": "7樓SUB",
+     "shelf": "第6層",
+     "quantity": 1
+    }
+   ],
+   "photo": "",
+   "thumb": "",
+   "photos": [],
+   "status": "active",
+   "createdAt": "2026-12-03T14:22:41.000Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-03T14:22:41.000Z",
+   "updatedBy": "Claude",
+   "revision": 1
+  },
+  "W099": {
+   "wineName": "Château Haut-Brion Blanc",
+   "wineryRegion": "Château Haut-Brion",
+   "vintage": "2012",
+   "entryDate": "",
+   "drinkWindow": "黃教漳，2026.10",
+   "grapeNotes": "",
+   "origin": "France",
+   "volume": "750ml",
+   "source": "贈",
+   "color": "white",
+   "referencePrice": 48920,
+   "locations": [
+    {
+     "cabinet": "7樓SUB",
+     "shelf": "第6層",
+     "quantity": 1
+    }
+   ],
+   "photo": "",
+   "thumb": "",
+   "photos": [],
+   "status": "active",
+   "createdAt": "2026-12-03T14:22:41.000Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-03T14:22:41.000Z",
+   "updatedBy": "Claude",
+   "revision": 1
+  },
+  "W100": {
+   "wineName": "***Saint-Émilion Grand Cru",
+   "wineryRegion": "Château Monbousquet",
+   "vintage": "1996",
+   "entryDate": "",
+   "drinkWindow": "現極佳，杯醒",
+   "grapeNotes": "",
+   "origin": "France",
+   "volume": "750ml",
+   "source": "",
+   "color": "red",
+   "referencePrice": 2550,
+   "locations": [
+    {
+     "cabinet": "7樓SUB",
+     "shelf": "第6層",
+     "quantity": 1
+    }
+   ],
+   "photo": "",
+   "thumb": "",
+   "photos": [],
+   "status": "active",
+   "createdAt": "2026-12-03T14:22:41.000Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-03T14:22:41.000Z",
+   "updatedBy": "Claude",
+   "revision": 1
+  },
+  "W101": {
+   "wineName": "***Saint-Émilion Grand Cru (Premier Grand Cru Classé)",
+   "wineryRegion": "Château Beau-Sejour Becot",
+   "vintage": "1970",
+   "entryDate": "",
+   "drinkWindow": "現在，直立去渣，杯醒",
+   "grapeNotes": "",
+   "origin": "France",
+   "volume": "750ml",
+   "source": "",
+   "color": "red",
+   "referencePrice": 5461,
+   "locations": [
+    {
+     "cabinet": "7樓SUB",
+     "shelf": "第6層",
+     "quantity": 1
+    }
+   ],
+   "photo": "",
+   "thumb": "",
+   "photos": [],
+   "status": "active",
+   "createdAt": "2026-12-03T14:22:41.000Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-03T14:22:41.000Z",
+   "updatedBy": "Claude",
+   "revision": 1
+  },
+  "W102": {
+   "wineName": "Darius II Cabernet Sauvignon（大流士）",
+   "wineryRegion": "Darioush★",
+   "vintage": "2021",
+   "entryDate": "",
+   "drinkWindow": "現在-2045+黃金適飲2028-2040現喝要醒2h以上",
+   "grapeNotes": "2026.6估算價",
+   "origin": "United States",
+   "volume": "1500ml",
+   "source": "",
+   "color": "red",
+   "referencePrice": 30000,
+   "locations": [
+    {
+     "cabinet": "7樓SUB",
+     "shelf": "第6層",
+     "quantity": 1
+    }
+   ],
+   "photo": "",
+   "thumb": "",
+   "photos": [],
+   "status": "active",
+   "createdAt": "2026-12-03T14:22:41.000Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-03T14:22:41.000Z",
+   "updatedBy": "Claude",
+   "revision": 1
+  },
+  "W103": {
+   "wineName": "Pauillac (Grand Cru Classé)",
+   "wineryRegion": "Château Pichon Longueville Comtesse de Lalande",
+   "vintage": "2011",
+   "entryDate": "",
+   "drinkWindow": "",
+   "grapeNotes": "張高祥",
+   "origin": "France",
+   "volume": "750ml",
+   "source": "贈",
+   "color": "red",
+   "referencePrice": 7158,
+   "locations": [
+    {
+     "cabinet": "7樓SUB",
+     "shelf": "第7層",
+     "quantity": 1
+    }
+   ],
+   "photo": "",
+   "thumb": "",
+   "photos": [],
+   "status": "active",
+   "createdAt": "2026-12-03T14:22:41.000Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-03T14:22:41.000Z",
+   "updatedBy": "Claude",
+   "revision": 1
+  },
+  "W104": {
+   "wineName": "Pauillac (Premier Grand Cru Classé)",
+   "wineryRegion": "Château Mouton Rothschild木桐堡★",
+   "vintage": "2003",
+   "entryDate": "",
+   "drinkWindow": "現在-2038醒1-1.5h",
+   "grapeNotes": "",
+   "origin": "France",
+   "volume": "750ml",
+   "source": "",
+   "color": "red",
+   "referencePrice": 18230,
+   "locations": [
+    {
+     "cabinet": "7樓SUB",
+     "shelf": "第7層",
+     "quantity": 1
+    }
+   ],
+   "photo": "",
+   "thumb": "",
+   "photos": [],
+   "status": "active",
+   "createdAt": "2026-12-03T14:22:41.000Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-03T14:22:41.000Z",
+   "updatedBy": "Claude",
+   "revision": 1
+  },
+  "W105": {
+   "wineName": "Mas de Daumas Gassac",
+   "wineryRegion": "Mas de Daumas Gassac",
+   "vintage": "2021",
+   "entryDate": "",
+   "drinkWindow": "現在-2045，剛進適飲.再放5年以上佳",
+   "grapeNotes": "2026.6估算價",
+   "origin": "France",
+   "volume": "750ml",
+   "source": "",
+   "color": "red",
+   "referencePrice": 2500,
+   "locations": [
+    {
+     "cabinet": "7樓SUB",
+     "shelf": "第7層",
+     "quantity": 1
+    }
+   ],
+   "photo": "",
+   "thumb": "",
+   "photos": [],
+   "status": "active",
+   "createdAt": "2026-12-03T14:22:41.000Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-03T14:22:41.000Z",
+   "updatedBy": "Claude",
+   "revision": 1
+  },
+  "W106": {
+   "wineName": "Le Petit Mouton de Mouton Rothschild Pauillac",
+   "wineryRegion": "Château Mouton Rothschild小木桐",
+   "vintage": "1999",
+   "entryDate": "",
+   "drinkWindow": "現在-2030.近年飲用佳.單寧已柔.果香轉為蜜餞與橡木香氣",
+   "grapeNotes": "木桐堡二軍/小木桐",
+   "origin": "France",
+   "volume": "750ml",
+   "source": "",
+   "color": "red",
+   "referencePrice": 8240,
+   "locations": [
+    {
+     "cabinet": "7樓SUB",
+     "shelf": "第7層",
+     "quantity": 1
+    }
+   ],
+   "photo": "",
+   "thumb": "",
+   "photos": [],
+   "status": "active",
+   "createdAt": "2026-12-03T14:22:41.000Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-03T14:22:41.000Z",
+   "updatedBy": "Claude",
+   "revision": 1
+  },
+  "W107": {
+   "wineName": "Pauillac (Premier Grand Cru Classé)",
+   "wineryRegion": "Château Mouton Rothschild木桐堡★",
+   "vintage": "1982",
+   "entryDate": "",
+   "drinkWindow": "現在-2050木桐堡穩坐一級代表作RP滿分.現喝巔峰儘早雙重醒酒",
+   "grapeNotes": "木桐堡一軍",
+   "origin": "France",
+   "volume": "750ml",
+   "source": "",
+   "color": "red",
+   "referencePrice": 44635,
+   "locations": [
+    {
+     "cabinet": "7樓SUB",
+     "shelf": "第7層",
+     "quantity": 2
+    }
+   ],
+   "photo": "",
+   "thumb": "",
+   "photos": [],
+   "status": "active",
+   "createdAt": "2026-12-03T14:22:41.000Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-03T14:22:41.000Z",
+   "updatedBy": "Claude",
+   "revision": 1
+  },
+  "W108": {
+   "wineName": "Haut-Médoc (Grand Cru Classé)",
+   "wineryRegion": "Château La Lagune",
+   "vintage": "2009",
+   "entryDate": "",
+   "drinkWindow": "",
+   "grapeNotes": "",
+   "origin": "France",
+   "volume": "750ml",
+   "source": "",
+   "color": "red",
+   "referencePrice": 2771,
+   "locations": [
+    {
+     "cabinet": "7樓SUB",
+     "shelf": "第7層",
+     "quantity": 1
+    }
+   ],
+   "photo": "",
+   "thumb": "",
+   "photos": [],
+   "status": "active",
+   "createdAt": "2026-12-03T14:22:41.000Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-03T14:22:41.000Z",
+   "updatedBy": "Claude",
+   "revision": 1
+  },
+  "W109": {
+   "wineName": "Pauillac (Premier Grand Cru Classé)",
+   "wineryRegion": "Château Mouton Rothschild木桐堡★",
+   "vintage": "1990",
+   "entryDate": "",
+   "drinkWindow": "現在-2035現完熟黃金",
+   "grapeNotes": "木桐堡一軍",
+   "origin": "France",
+   "volume": "750ml",
+   "source": "",
+   "color": "red",
+   "referencePrice": 16988,
+   "locations": [
+    {
+     "cabinet": "7樓SUB",
+     "shelf": "第7層",
+     "quantity": 2
+    }
+   ],
+   "photo": "",
+   "thumb": "",
+   "photos": [],
+   "status": "active",
+   "createdAt": "2026-12-03T14:22:41.000Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-03T14:22:41.000Z",
+   "updatedBy": "Claude",
+   "revision": 1
+  },
+  "W110": {
+   "wineName": "Pauillac (Premier Grand Cru Classé)",
+   "wineryRegion": "Château Mouton Rothschild木桐堡★",
+   "vintage": "2011",
+   "entryDate": "",
+   "drinkWindow": "現在-2040剛進適飲.現喝醒2h以上",
+   "grapeNotes": "",
+   "origin": "France",
+   "volume": "750ml",
+   "source": "",
+   "color": "red",
+   "referencePrice": 17507,
+   "locations": [
+    {
+     "cabinet": "7樓SUB",
+     "shelf": "第7層",
+     "quantity": 1
+    }
+   ],
+   "photo": "",
+   "thumb": "",
+   "photos": [],
+   "status": "active",
+   "createdAt": "2026-12-03T14:22:41.000Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-03T14:22:41.000Z",
+   "updatedBy": "Claude",
+   "revision": 1
+  },
+  "W111": {
+   "wineName": "Château L’Église-Clinet",
+   "wineryRegion": "Château L’Église-Clinet",
+   "vintage": "2011",
+   "entryDate": "",
+   "drinkWindow": "現在-2034",
+   "grapeNotes": "誠品，2016.5；2026.5誠品75折購7",
+   "origin": "France",
+   "volume": "750ml",
+   "source": "購",
+   "color": "red",
+   "referencePrice": 6375,
+   "locations": [
+    {
+     "cabinet": "7樓SUB",
+     "shelf": "第8層",
+     "quantity": 1
+    },
+    {
+     "cabinet": "7樓SUB",
+     "shelf": "第14層",
+     "quantity": 2
+    }
+   ],
+   "photo": "",
+   "thumb": "",
+   "photos": [],
+   "status": "active",
+   "createdAt": "2026-12-03T14:22:41.000Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-03T14:22:41.000Z",
+   "updatedBy": "Claude",
+   "revision": 1
+  },
+  "W112": {
+   "wineName": "Pommard Les Pézerolles",
+   "wineryRegion": "Bouchard Père & Fils",
+   "vintage": "2003",
+   "entryDate": "",
+   "drinkWindow": "現在，直立去渣，醒15-30分",
+   "grapeNotes": "",
+   "origin": "France",
+   "volume": "750ml",
+   "source": "",
+   "color": "red",
+   "referencePrice": 1740,
+   "locations": [
+    {
+     "cabinet": "7樓SUB",
+     "shelf": "第8層",
+     "quantity": 1
+    }
+   ],
+   "photo": "",
+   "thumb": "",
+   "photos": [],
+   "status": "active",
+   "createdAt": "2026-12-03T14:22:41.000Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-03T14:22:41.000Z",
+   "updatedBy": "Claude",
+   "revision": 1
+  },
+  "W113": {
+   "wineName": "Château Pontet-Canet",
+   "wineryRegion": "Château Pontet-Canet",
+   "vintage": "1994",
+   "entryDate": "",
+   "drinkWindow": "Neal Martin 在 2024 年給出的飲用窗為 2024–2036；較早的 Parker 建議則是 2005–2025。以這瓶酒齡和不同評論的區間來看，不建議為了等「更好喝」而久放",
+   "grapeNotes": "誠品，2016.5；2026.5誠品75折購9",
+   "origin": "France",
+   "volume": "750ml",
+   "source": "購",
+   "color": "red",
+   "referencePrice": 6375,
+   "locations": [
+    {
+     "cabinet": "7樓SUB",
+     "shelf": "第8層",
+     "quantity": 3
+    },
+    {
+     "cabinet": "7樓SUB",
+     "shelf": "第14層",
+     "quantity": 2
+    }
+   ],
+   "photo": "",
+   "thumb": "",
+   "photos": [],
+   "status": "active",
+   "createdAt": "2026-12-03T14:22:41.000Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-03T14:22:41.000Z",
+   "updatedBy": "Claude",
+   "revision": 1
+  },
+  "W114": {
+   "wineName": "Margaux (Premier Grand Cru Classé)",
+   "wineryRegion": "Château Margaux瑪歌堡★",
+   "vintage": "2012",
+   "entryDate": "",
+   "drinkWindow": "現在-2045+適飲初期,需提早醒酒,單寧圓",
+   "grapeNotes": "張忠謀",
+   "origin": "France",
+   "volume": "750ml",
+   "source": "贈",
+   "color": "red",
+   "referencePrice": 19342,
+   "locations": [
+    {
+     "cabinet": "7樓SUB",
+     "shelf": "第8層",
+     "quantity": 1
+    }
+   ],
+   "photo": "",
+   "thumb": "",
+   "photos": [],
+   "status": "active",
+   "createdAt": "2026-12-03T14:22:41.000Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-03T14:22:41.000Z",
+   "updatedBy": "Claude",
+   "revision": 1
+  },
+  "W115": {
+   "wineName": "Margaux (Premier Grand Cru Classé)",
+   "wineryRegion": "Château Margaux瑪歌堡★",
+   "vintage": "2002",
+   "entryDate": "",
+   "drinkWindow": "現在-2045+高酸骨架清瘦",
+   "grapeNotes": "2026.6查價",
+   "origin": "France",
+   "volume": "750ml",
+   "source": "",
+   "color": "red",
+   "referencePrice": 26420,
+   "locations": [
+    {
+     "cabinet": "7樓SUB",
+     "shelf": "第8層",
+     "quantity": 1
+    }
+   ],
+   "photo": "",
+   "thumb": "",
+   "photos": [],
+   "status": "active",
+   "createdAt": "2026-12-03T14:22:41.000Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-03T14:22:41.000Z",
+   "updatedBy": "Claude",
+   "revision": 1
+  },
+  "W116": {
+   "wineName": "Margaux (Premier Grand Cru Classé)",
+   "wineryRegion": "Château Margaux瑪歌堡★",
+   "vintage": "2004",
+   "entryDate": "",
+   "drinkWindow": "現在-2035+平衡細緻",
+   "grapeNotes": "林信義",
+   "origin": "France",
+   "volume": "750ml",
+   "source": "贈",
+   "color": "red",
+   "referencePrice": 25326,
+   "locations": [
+    {
+     "cabinet": "7樓SUB",
+     "shelf": "第8層",
+     "quantity": 1
+    }
+   ],
+   "photo": "",
+   "thumb": "",
+   "photos": [],
+   "status": "active",
+   "createdAt": "2026-12-03T14:22:41.000Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-03T14:22:41.000Z",
+   "updatedBy": "Claude",
+   "revision": 1
+  },
+  "W117": {
+   "wineName": "Margaux (Premier Grand Cru Classé)",
+   "wineryRegion": "Château Margaux瑪歌堡★",
+   "vintage": "1996",
+   "entryDate": "",
+   "drinkWindow": "現在-2050+再戰數十年表現較2002更深邃",
+   "grapeNotes": "",
+   "origin": "France",
+   "volume": "750ml",
+   "source": "",
+   "color": "red",
+   "referencePrice": 31012,
+   "locations": [
+    {
+     "cabinet": "7樓SUB",
+     "shelf": "第8層",
+     "quantity": 1
+    }
+   ],
+   "photo": "",
+   "thumb": "",
+   "photos": [],
+   "status": "active",
+   "createdAt": "2026-12-03T14:22:41.000Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-03T14:22:41.000Z",
+   "updatedBy": "Claude",
+   "revision": 1
+  },
+  "W118": {
+   "wineName": "Margaux (Premier Grand Cru Classé)",
+   "wineryRegion": "Château Margaux瑪歌堡★",
+   "vintage": "1990",
+   "entryDate": "",
+   "drinkWindow": "現在-2045+傳奇滿分年份,杯醒續航力佳",
+   "grapeNotes": "宋文洲",
+   "origin": "France",
+   "volume": "750ml",
+   "source": "贈",
+   "color": "red",
+   "referencePrice": 56681,
+   "locations": [
+    {
+     "cabinet": "7樓SUB",
+     "shelf": "第8層",
+     "quantity": 1
+    }
+   ],
+   "photo": "",
+   "thumb": "",
+   "photos": [],
+   "status": "active",
+   "createdAt": "2026-12-03T14:22:41.000Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-03T14:22:41.000Z",
+   "updatedBy": "Claude",
+   "revision": 1
+  },
+  "W119": {
+   "wineName": "Château Pavie",
+   "wineryRegion": "Château Pavie",
+   "vintage": "2001",
+   "entryDate": "",
+   "drinkWindow": "現在-2045",
+   "grapeNotes": "2026.11查價",
+   "origin": "France",
+   "volume": "750ml",
+   "source": "",
+   "color": "red",
+   "referencePrice": 17768,
+   "locations": [
+    {
+     "cabinet": "7樓SUB",
+     "shelf": "第9層",
+     "quantity": 1
+    }
+   ],
+   "photo": "",
+   "thumb": "",
+   "photos": [],
+   "status": "active",
+   "createdAt": "2026-12-03T14:22:41.000Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-03T14:22:41.000Z",
+   "updatedBy": "Claude",
+   "revision": 1
+  },
+  "W120": {
+   "wineName": "Pauillac (Premier Grand Cru Classé)",
+   "wineryRegion": "Château Lafite Rothschild拉菲堡★",
+   "vintage": "1985",
+   "entryDate": "",
+   "drinkWindow": "2035-2045，視保存狀況現可喝",
+   "grapeNotes": "2026.11查價",
+   "origin": "France",
+   "volume": "750ml",
+   "source": "",
+   "color": "red",
+   "referencePrice": 51150,
+   "locations": [
+    {
+     "cabinet": "7樓SUB",
+     "shelf": "第9層",
+     "quantity": 1
+    }
+   ],
+   "photo": "",
+   "thumb": "",
+   "photos": [],
+   "status": "active",
+   "createdAt": "2026-12-03T14:22:41.000Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-03T14:22:41.000Z",
+   "updatedBy": "Claude",
+   "revision": 1
+  },
+  "W121": {
+   "wineName": "Pauillac (Premier Grand Cru Classé)",
+   "wineryRegion": "Château Lafite Rothschild拉菲堡★",
+   "vintage": "1995",
+   "entryDate": "",
+   "drinkWindow": "2030-2035，視保存狀況現可喝",
+   "grapeNotes": "2026.6查價",
+   "origin": "France",
+   "volume": "750ml",
+   "source": "",
+   "color": "red",
+   "referencePrice": 49790,
+   "locations": [
+    {
+     "cabinet": "7樓SUB",
+     "shelf": "第9層",
+     "quantity": 1
+    }
+   ],
+   "photo": "",
+   "thumb": "",
+   "photos": [],
+   "status": "active",
+   "createdAt": "2026-12-03T14:22:41.000Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-03T14:22:41.000Z",
+   "updatedBy": "Claude",
+   "revision": 1
+  },
+  "W122": {
+   "wineName": "Grand Vin de Léoville du Marquis de Las Cases",
+   "wineryRegion": "Château Léoville Las Cases",
+   "vintage": "1982",
+   "entryDate": "",
+   "drinkWindow": "現在-2045，直立去渣，短暫醒酒/邊喝邊觀察",
+   "grapeNotes": "2026.11查價",
+   "origin": "France",
+   "volume": "750ml",
+   "source": "",
+   "color": "red",
+   "referencePrice": 31200,
+   "locations": [
+    {
+     "cabinet": "7樓SUB",
+     "shelf": "第9層",
+     "quantity": 1
+    }
+   ],
+   "photo": "",
+   "thumb": "",
+   "photos": [],
+   "status": "active",
+   "createdAt": "2026-12-03T14:22:41.000Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-03T14:22:41.000Z",
+   "updatedBy": "Claude",
+   "revision": 1
+  },
+  "W123": {
+   "wineName": "Saint-Julien (Grand Cru Classé)",
+   "wineryRegion": "Château Léoville Las Cases★",
+   "vintage": "1988",
+   "entryDate": "",
+   "drinkWindow": "",
+   "grapeNotes": "",
+   "origin": "France",
+   "volume": "750ml",
+   "source": "",
+   "color": "red",
+   "referencePrice": 15901,
+   "locations": [
+    {
+     "cabinet": "7樓SUB",
+     "shelf": "第9層",
+     "quantity": 2
+    }
+   ],
+   "photo": "",
+   "thumb": "",
+   "photos": [],
+   "status": "active",
+   "createdAt": "2026-12-03T14:22:41.000Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-03T14:22:41.000Z",
+   "updatedBy": "Claude",
+   "revision": 1
+  },
+  "W124": {
+   "wineName": "Carruades de Lafite Pauillac",
+   "wineryRegion": "Château Lafite Rothschild拉菲堡-珍寶二軍★",
+   "vintage": "1995",
+   "entryDate": "",
+   "drinkWindow": "",
+   "grapeNotes": "",
+   "origin": "France",
+   "volume": "750ml",
+   "source": "",
+   "color": "red",
+   "referencePrice": 13920,
+   "locations": [
+    {
+     "cabinet": "7樓SUB",
+     "shelf": "第9層",
+     "quantity": 2
+    }
+   ],
+   "photo": "",
+   "thumb": "",
+   "photos": [],
+   "status": "active",
+   "createdAt": "2026-12-03T14:22:41.000Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-03T14:22:41.000Z",
+   "updatedBy": "Claude",
+   "revision": 1
+  },
+  "W125": {
+   "wineName": "Remírez de Ganuza Rioja Reserva",
+   "wineryRegion": "Bodegas Remírez de Ganuza",
+   "vintage": "2004",
+   "entryDate": "",
+   "drinkWindow": "現在-2032",
+   "grapeNotes": "海外售價",
+   "origin": "Spain",
+   "volume": "750ml",
+   "source": "",
+   "color": "red",
+   "referencePrice": 4000,
+   "locations": [
+    {
+     "cabinet": "7樓SUB",
+     "shelf": "第9層",
+     "quantity": 1
+    }
+   ],
+   "photo": "",
+   "thumb": "",
+   "photos": [],
+   "status": "active",
+   "createdAt": "2026-12-03T14:22:41.000Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-03T14:22:41.000Z",
+   "updatedBy": "Claude",
+   "revision": 1
+  },
+  "W126": {
+   "wineName": "Remírez de Ganuza Gran Reserva★",
+   "wineryRegion": "Bodegas Remírez de Ganuza",
+   "vintage": "2001",
+   "entryDate": "",
+   "drinkWindow": "現在-2032",
+   "grapeNotes": "海外售價",
+   "origin": "Spain",
+   "volume": "750ml",
+   "source": "",
+   "color": "red",
+   "referencePrice": 19032,
+   "locations": [
+    {
+     "cabinet": "7樓SUB",
+     "shelf": "第9層",
+     "quantity": 1
+    }
+   ],
+   "photo": "",
+   "thumb": "",
+   "photos": [],
+   "status": "active",
+   "createdAt": "2026-12-03T14:22:41.000Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-03T14:22:41.000Z",
+   "updatedBy": "Claude",
+   "revision": 1
+  },
+  "W127": {
+   "wineName": "Chateau Pindefleurs",
+   "wineryRegion": "Saint-Émilion Grand Cru (Grand Cru)",
+   "vintage": "2020",
+   "entryDate": "",
+   "drinkWindow": "",
+   "grapeNotes": "2026.6估算價",
+   "origin": "France",
+   "volume": "750ml",
+   "source": "",
+   "color": "red",
+   "referencePrice": 2000,
+   "locations": [
+    {
+     "cabinet": "7樓SUB",
+     "shelf": "第10層",
+     "quantity": 2
+    }
+   ],
+   "photo": "",
+   "thumb": "",
+   "photos": [],
+   "status": "active",
+   "createdAt": "2026-12-03T14:22:41.000Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-03T14:22:41.000Z",
+   "updatedBy": "Claude",
+   "revision": 1
+  },
+  "W128": {
+   "wineName": "Dominus (Christian Moueix)",
+   "wineryRegion": "Dominus",
+   "vintage": "2006",
+   "entryDate": "",
+   "drinkWindow": "Napa Valley",
+   "grapeNotes": "",
+   "origin": "United States",
+   "volume": "750ml",
+   "source": "",
+   "color": "red",
+   "referencePrice": 9115,
+   "locations": [
+    {
+     "cabinet": "7樓SUB",
+     "shelf": "第10層",
+     "quantity": 1
+    }
+   ],
+   "photo": "",
+   "thumb": "",
+   "photos": [],
+   "status": "active",
+   "createdAt": "2026-12-03T14:22:41.000Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-03T14:22:41.000Z",
+   "updatedBy": "Claude",
+   "revision": 1
+  },
+  "W129": {
+   "wineName": "Dominus (Christian Moueix)",
+   "wineryRegion": "Dominus",
+   "vintage": "2009",
+   "entryDate": "",
+   "drinkWindow": "",
+   "grapeNotes": "",
+   "origin": "United States",
+   "volume": "750ml",
+   "source": "",
+   "color": "red",
+   "referencePrice": 9930,
+   "locations": [
+    {
+     "cabinet": "7樓SUB",
+     "shelf": "第10層",
+     "quantity": 1
+    }
+   ],
+   "photo": "",
+   "thumb": "",
+   "photos": [],
+   "status": "active",
+   "createdAt": "2026-12-03T14:22:41.000Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-03T14:22:41.000Z",
+   "updatedBy": "Claude",
+   "revision": 1
+  },
+  "W130": {
+   "wineName": "Vosne-Romanée",
+   "wineryRegion": "Emmanuel Rouget★",
+   "vintage": "2003",
+   "entryDate": "",
+   "drinkWindow": "現在-2028，目前巔峰狀態。傳奇酒神HenriJayer的繼承人，果香濃郁豐滿，現在喝單寧甜美圓潤。但2003年是炎熱年，讓這款村莊級的酸度極低。CellarTracker最新實飲指出它帶有明顯的梅子乾、波特酒感，果味已顯疲態，單寧徹底融化。不要再放了。",
+   "grapeNotes": "",
+   "origin": "France",
+   "volume": "750ml",
+   "source": "",
+   "color": "red",
+   "referencePrice": 17220,
+   "locations": [
+    {
+     "cabinet": "7樓SUB",
+     "shelf": "第10層",
+     "quantity": 1
+    }
+   ],
+   "photo": "",
+   "thumb": "",
+   "photos": [],
+   "status": "active",
+   "createdAt": "2026-12-03T14:22:41.000Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-03T14:22:41.000Z",
+   "updatedBy": "Claude",
+   "revision": 1
+  },
+  "W131": {
+   "wineName": "Old Master",
+   "wineryRegion": "Hudson",
+   "vintage": "2012",
+   "entryDate": "",
+   "drinkWindow": "現在-2030.近年飲用佳.單寧已柔.果香轉為蜜餞與橡木香氣",
+   "grapeNotes": "",
+   "origin": "United States",
+   "volume": "750ml",
+   "source": "",
+   "color": "red",
+   "referencePrice": 5220,
+   "locations": [
+    {
+     "cabinet": "7樓SUB",
+     "shelf": "第10層",
+     "quantity": 1
+    }
+   ],
+   "photo": "",
+   "thumb": "",
+   "photos": [],
+   "status": "active",
+   "createdAt": "2026-12-03T14:22:41.000Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-03T14:22:41.000Z",
+   "updatedBy": "Claude",
+   "revision": 1
+  },
+  "W132": {
+   "wineName": "Saint-Émilion Grand Cru (Premier Grand Cru Classé)",
+   "wineryRegion": "Château Pavie Macquin",
+   "vintage": "1998",
+   "entryDate": "",
+   "drinkWindow": "現在-2030",
+   "grapeNotes": "",
+   "origin": "France",
+   "volume": "750ml",
+   "source": "",
+   "color": "red",
+   "referencePrice": 3400,
+   "locations": [
+    {
+     "cabinet": "7樓SUB",
+     "shelf": "第10層",
+     "quantity": 1
+    }
+   ],
+   "photo": "",
+   "thumb": "",
+   "photos": [],
+   "status": "active",
+   "createdAt": "2026-12-03T14:22:41.000Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-03T14:22:41.000Z",
+   "updatedBy": "Claude",
+   "revision": 1
+  },
+  "W133": {
+   "wineName": "***Long Haul",
+   "wineryRegion": "Mark Ryan Winery",
+   "vintage": "2010",
+   "entryDate": "",
+   "drinkWindow": "2010-2018",
+   "grapeNotes": "",
+   "origin": "United States",
+   "volume": "750ml",
+   "source": "",
+   "color": "red",
+   "referencePrice": 1560,
+   "locations": [
+    {
+     "cabinet": "7樓SUB",
+     "shelf": "第10層",
+     "quantity": 1
+    }
+   ],
+   "photo": "",
+   "thumb": "",
+   "photos": [],
+   "status": "active",
+   "createdAt": "2026-12-03T14:22:41.000Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-03T14:22:41.000Z",
+   "updatedBy": "Claude",
+   "revision": 1
+  },
+  "W134": {
+   "wineName": "IX Estate Red",
+   "wineryRegion": "Colgin★",
+   "vintage": "2016",
+   "entryDate": "",
+   "drinkWindow": "現在-2040，醒1.5-2小。相比2014年果味更深，單寧更緊，更有活力、層次更豐富、香氣更奔放",
+   "grapeNotes": "",
+   "origin": "United States",
+   "volume": "750ml",
+   "source": "",
+   "color": "red",
+   "referencePrice": 18952,
+   "locations": [
+    {
+     "cabinet": "7樓SUB",
+     "shelf": "第10層",
+     "quantity": 1
+    }
+   ],
+   "photo": "",
+   "thumb": "",
+   "photos": [],
+   "status": "active",
+   "createdAt": "2026-12-03T14:22:41.000Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-03T14:22:41.000Z",
+   "updatedBy": "Claude",
+   "revision": 1
+  },
+  "W135": {
+   "wineName": "IX Estate Red",
+   "wineryRegion": "Colgin★",
+   "vintage": "2014",
+   "entryDate": "",
+   "drinkWindow": "現在-2046。除年份外，與2016年混釀比例及成熟度不同，口感圓滑、優雅，力量收得較細緻。",
+   "grapeNotes": "2026.11查價",
+   "origin": "United States",
+   "volume": "750ml",
+   "source": "",
+   "color": "red",
+   "referencePrice": 18500,
+   "locations": [
+    {
+     "cabinet": "7樓SUB",
+     "shelf": "第10層",
+     "quantity": 1
+    }
+   ],
+   "photo": "",
+   "thumb": "",
+   "photos": [],
+   "status": "active",
+   "createdAt": "2026-12-03T14:22:41.000Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-03T14:22:41.000Z",
+   "updatedBy": "Claude",
+   "revision": 1
+  },
+  "W136": {
+   "wineName": "**Blanc de Blancs Brut Champagne Grand Cru",
+   "wineryRegion": "Jacquesson&Fils",
+   "vintage": "1995",
+   "entryDate": "",
+   "drinkWindow": "現在-2030。2026.11查價約＄6500",
+   "grapeNotes": "誠品/香檳",
+   "origin": "France",
+   "volume": "750ml",
+   "source": "購",
+   "color": "white",
+   "referencePrice": 1410,
+   "locations": [
+    {
+     "cabinet": "7樓SUB",
+     "shelf": "第11層",
+     "quantity": 1
+    }
+   ],
+   "photo": "",
+   "thumb": "",
+   "photos": [],
+   "status": "active",
+   "createdAt": "2026-12-03T14:22:41.000Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-03T14:22:41.000Z",
+   "updatedBy": "Claude",
+   "revision": 1
+  },
+  "W137": {
+   "wineName": "Thomas Fogarty Santa Cruz Mountains Pinot Noir",
+   "wineryRegion": "Thomas Fogarty Winery",
+   "vintage": "2023",
+   "entryDate": "",
+   "drinkWindow": "2027-2032",
+   "grapeNotes": "2026.11估算價",
+   "origin": "United States",
+   "volume": "750ml",
+   "source": "",
+   "color": "red",
+   "referencePrice": 1155,
+   "locations": [
+    {
+     "cabinet": "7樓SUB",
+     "shelf": "第11層",
+     "quantity": 1
+    }
+   ],
+   "photo": "",
+   "thumb": "",
+   "photos": [],
+   "status": "active",
+   "createdAt": "2026-12-03T14:22:41.000Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-03T14:22:41.000Z",
+   "updatedBy": "Claude",
+   "revision": 1
+  },
+  "W138": {
+   "wineName": "Moulin de Duhart",
+   "wineryRegion": "Château Duhart-Milon二軍",
+   "vintage": "2020",
+   "entryDate": "",
+   "drinkWindow": "2027-2040",
+   "grapeNotes": "Connie法國購，2026.11查價",
+   "origin": "France",
+   "volume": "750ml",
+   "source": "購",
+   "color": "red",
+   "referencePrice": 1800,
+   "locations": [
+    {
+     "cabinet": "7樓SUB",
+     "shelf": "第11層",
+     "quantity": 2
+    }
+   ],
+   "photo": "",
+   "thumb": "",
+   "photos": [],
+   "status": "active",
+   "createdAt": "2026-12-03T14:22:41.000Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-03T14:22:41.000Z",
+   "updatedBy": "Claude",
+   "revision": 1
+  },
+  "W139": {
+   "wineName": "**Gabriel de Galhaud Margaux",
+   "wineryRegion": "Maison Galhaud",
+   "vintage": "2016",
+   "entryDate": "",
+   "drinkWindow": "現在(醒45-60分)-2028",
+   "grapeNotes": "",
+   "origin": "France,Bdx",
+   "volume": "750ml",
+   "source": "",
+   "color": "red",
+   "referencePrice": 1600,
+   "locations": [
+    {
+     "cabinet": "7樓SUB",
+     "shelf": "第11層",
+     "quantity": 1
+    }
+   ],
+   "photo": "",
+   "thumb": "",
+   "photos": [],
+   "status": "active",
+   "createdAt": "2026-12-03T14:22:41.000Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-03T14:22:41.000Z",
+   "updatedBy": "Claude",
+   "revision": 1
+  },
+  "W140": {
+   "wineName": "Pommard Premier Cru Cuvée Dames de La Charité",
+   "wineryRegion": "Hospices de Beaune",
+   "vintage": "2020",
+   "entryDate": "",
+   "drinkWindow": "",
+   "grapeNotes": "連律師/伯恩濟貧院拍賣",
+   "origin": "France",
+   "volume": "750ml",
+   "source": "贈",
+   "color": "red",
+   "referencePrice": 5955,
+   "locations": [
+    {
+     "cabinet": "7樓SUB",
+     "shelf": "第11層",
+     "quantity": 2
+    }
+   ],
+   "photo": "",
+   "thumb": "",
+   "photos": [],
+   "status": "active",
+   "createdAt": "2026-12-03T14:22:41.000Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-03T14:22:41.000Z",
+   "updatedBy": "Claude",
+   "revision": 1
+  },
+  "W141": {
+   "wineName": "Hermitage Rouge",
+   "wineryRegion": "Laurus",
+   "vintage": "2015",
+   "entryDate": "",
+   "drinkWindow": "現在-2030醒1.5-2h",
+   "grapeNotes": "",
+   "origin": "France,NR",
+   "volume": "750ml",
+   "source": "贈",
+   "color": "red",
+   "referencePrice": 1620,
+   "locations": [
+    {
+     "cabinet": "7樓SUB",
+     "shelf": "第11層",
+     "quantity": 1
+    }
+   ],
+   "photo": "",
+   "thumb": "",
+   "photos": [],
+   "status": "active",
+   "createdAt": "2026-12-03T14:22:41.000Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-03T14:22:41.000Z",
+   "updatedBy": "Claude",
+   "revision": 1
+  },
+  "W142": {
+   "wineName": "Corton-Charlemagne Grand Cru",
+   "wineryRegion": "Bonneau du Martray★",
+   "vintage": "2006",
+   "entryDate": "",
+   "drinkWindow": "",
+   "grapeNotes": "白酒",
+   "origin": "France",
+   "volume": "750ml",
+   "source": "",
+   "color": "white",
+   "referencePrice": 12568,
+   "locations": [
+    {
+     "cabinet": "7樓SUB",
+     "shelf": "第11層",
+     "quantity": 1
+    }
+   ],
+   "photo": "",
+   "thumb": "",
+   "photos": [],
+   "status": "active",
+   "createdAt": "2026-12-03T14:22:41.000Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-03T14:22:41.000Z",
+   "updatedBy": "Claude",
+   "revision": 1
+  },
+  "W143": {
+   "wineName": "Margaux",
+   "wineryRegion": "Château Rauzan-Gassies",
+   "vintage": "2006",
+   "entryDate": "",
+   "drinkWindow": "現在-2035現完熟黃金期.D2h落瓶",
+   "grapeNotes": "",
+   "origin": "France",
+   "volume": "750ml",
+   "source": "",
+   "color": "red",
+   "referencePrice": 2040,
+   "locations": [
+    {
+     "cabinet": "7樓SUB",
+     "shelf": "第11層",
+     "quantity": 1
+    }
+   ],
+   "photo": "",
+   "thumb": "",
+   "photos": [],
+   "status": "active",
+   "createdAt": "2026-12-03T14:22:41.000Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-03T14:22:41.000Z",
+   "updatedBy": "Claude",
+   "revision": 1
+  },
+  "W144": {
+   "wineName": "Danny Old Monkey",
+   "wineryRegion": "Va Piano",
+   "vintage": "2006",
+   "entryDate": "",
+   "drinkWindow": "盡快。查到一則 2013 年品飲紀錄，當時酒莊釋出的 2006 年份已被描述為果味所剩不多；以現在的年份推估，應已過適飲高峰。開瓶前先直立一天，開後先試一小口；若狀態還好就直接喝，醒酒控制在 15–20 分鐘，不要長時間通氣。",
+   "grapeNotes": "餐廳品牌酒標2026.11估算價",
+   "origin": "United States",
+   "volume": "750ml",
+   "source": "",
+   "color": "red",
+   "referencePrice": 1300,
+   "locations": [
+    {
+     "cabinet": "7樓SUB",
+     "shelf": "第11層",
+     "quantity": 1
+    }
+   ],
+   "photo": "",
+   "thumb": "",
+   "photos": [],
+   "status": "active",
+   "createdAt": "2026-12-03T14:22:41.000Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-03T14:22:41.000Z",
+   "updatedBy": "Claude",
+   "revision": 1
+  },
+  "W145": {
+   "wineName": "Valpolicella Superiore「Monte Lodoletta」2018",
+   "wineryRegion": "Dal Forno Romano",
+   "vintage": "2018",
+   "entryDate": "",
+   "drinkWindow": "現在-2038醒1-1.5h",
+   "grapeNotes": "2026.6義大利購",
+   "origin": "Italy",
+   "volume": "750ml",
+   "source": "購",
+   "color": "red",
+   "referencePrice": 4950,
+   "locations": [
+    {
+     "cabinet": "7樓SUB",
+     "shelf": "第12層",
+     "quantity": 1
+    }
+   ],
+   "photo": "",
+   "thumb": "",
+   "photos": [],
+   "status": "active",
+   "createdAt": "2026-12-03T14:22:41.000Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-03T14:22:41.000Z",
+   "updatedBy": "Claude",
+   "revision": 1
+  },
+  "W146": {
+   "wineName": "60 Sessantanni Old Vines Primitivo di Manduria",
+   "wineryRegion": "San Marzano",
+   "vintage": "2015",
+   "entryDate": "",
+   "drinkWindow": "現在-2027",
+   "grapeNotes": "宋光夫2021.2",
+   "origin": "Italy",
+   "volume": "750ml",
+   "source": "贈",
+   "color": "red",
+   "referencePrice": 1371,
+   "locations": [
+    {
+     "cabinet": "7樓SUB",
+     "shelf": "第12層",
+     "quantity": 1
+    }
+   ],
+   "photo": "",
+   "thumb": "",
+   "photos": [],
+   "status": "active",
+   "createdAt": "2026-12-03T14:22:41.000Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-03T14:22:41.000Z",
+   "updatedBy": "Claude",
+   "revision": 1
+  },
+  "W147": {
+   "wineName": "Amarone della Valpolicella Classico",
+   "wineryRegion": "Marco Conati",
+   "vintage": "2017",
+   "entryDate": "",
+   "drinkWindow": "2027-2037",
+   "grapeNotes": "2026.6義大利購",
+   "origin": "Italy",
+   "volume": "750ml",
+   "source": "購",
+   "color": "red",
+   "referencePrice": 2900,
+   "locations": [
+    {
+     "cabinet": "7樓SUB",
+     "shelf": "第12層",
+     "quantity": 1
+    }
+   ],
+   "photo": "",
+   "thumb": "",
+   "photos": [],
+   "status": "active",
+   "createdAt": "2026-12-03T14:22:41.000Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-03T14:22:41.000Z",
+   "updatedBy": "Claude",
+   "revision": 1
+  },
+  "W148": {
+   "wineName": "Cepparello",
+   "wineryRegion": "Isole e Olena",
+   "vintage": "2004",
+   "entryDate": "",
+   "drinkWindow": "現在-2034",
+   "grapeNotes": "2026.6義大利購",
+   "origin": "Italy",
+   "volume": "750ml",
+   "source": "購",
+   "color": "red",
+   "referencePrice": 3300,
+   "locations": [
+    {
+     "cabinet": "7樓SUB",
+     "shelf": "第12層",
+     "quantity": 1
+    }
+   ],
+   "photo": "",
+   "thumb": "",
+   "photos": [],
+   "status": "active",
+   "createdAt": "2026-12-03T14:22:41.000Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-03T14:22:41.000Z",
+   "updatedBy": "Claude",
+   "revision": 1
+  },
+  "W149": {
+   "wineName": "Philip",
+   "wineryRegion": "Mazzei",
+   "vintage": "2012",
+   "entryDate": "",
+   "drinkWindow": "現在-2027",
+   "grapeNotes": "",
+   "origin": "Italy",
+   "volume": "750ml",
+   "source": "",
+   "color": "red",
+   "referencePrice": 1700,
+   "locations": [
+    {
+     "cabinet": "7樓SUB",
+     "shelf": "第12層",
+     "quantity": 1
+    }
+   ],
+   "photo": "",
+   "thumb": "",
+   "photos": [],
+   "status": "active",
+   "createdAt": "2026-12-03T14:22:41.000Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-03T14:22:41.000Z",
+   "updatedBy": "Claude",
+   "revision": 1
+  },
+  "W150": {
+   "wineName": "Amarone della Valpolicella Classico",
+   "wineryRegion": "Quintarelli Giuseppe",
+   "vintage": "2017",
+   "entryDate": "",
+   "drinkWindow": "現在-2045",
+   "grapeNotes": "2026.6義大利購。台灣酒商售約$17100",
+   "origin": "Italy",
+   "volume": "750ml",
+   "source": "購",
+   "color": "red",
+   "referencePrice": 12000,
+   "locations": [
+    {
+     "cabinet": "7樓SUB",
+     "shelf": "第12層",
+     "quantity": 1
+    }
+   ],
+   "photo": "",
+   "thumb": "",
+   "photos": [],
+   "status": "active",
+   "createdAt": "2026-12-03T14:22:41.000Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-03T14:22:41.000Z",
+   "updatedBy": "Claude",
+   "revision": 1
+  },
+  "W151": {
+   "wineName": "Brunello di Montalcino",
+   "wineryRegion": "Poggio di Sotto",
+   "vintage": "2018",
+   "entryDate": "",
+   "drinkWindow": "現在-2045",
+   "grapeNotes": "2026.6義大利購台灣酒商售約$6000",
+   "origin": "Italy",
+   "volume": "750ml",
+   "source": "購",
+   "color": "red",
+   "referencePrice": 6000,
+   "locations": [
+    {
+     "cabinet": "7樓SUB",
+     "shelf": "第12層",
+     "quantity": 1
+    }
+   ],
+   "photo": "",
+   "thumb": "",
+   "photos": [],
+   "status": "active",
+   "createdAt": "2026-12-03T14:22:41.000Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-03T14:22:41.000Z",
+   "updatedBy": "Claude",
+   "revision": 1
+  },
+  "W152": {
+   "wineName": "Brunello di Montalcino",
+   "wineryRegion": "Biondi-Santi",
+   "vintage": "2007",
+   "entryDate": "",
+   "drinkWindow": "",
+   "grapeNotes": "原有＆2026.6義大利購",
+   "origin": "Italy",
+   "volume": "750ml",
+   "source": "購",
+   "color": "red",
+   "referencePrice": 7027,
+   "locations": [
+    {
+     "cabinet": "7樓SUB",
+     "shelf": "第12層",
+     "quantity": 2
+    }
+   ],
+   "photo": "",
+   "thumb": "",
+   "photos": [],
+   "status": "active",
+   "createdAt": "2026-12-03T14:22:41.000Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-03T14:22:41.000Z",
+   "updatedBy": "Claude",
+   "revision": 1
+  },
+  "W153": {
+   "wineName": "***Vieilles Vignes Bordeaux Supérieur",
+   "wineryRegion": "Château Sainte-Marie",
+   "vintage": "2012",
+   "entryDate": "",
+   "drinkWindow": "上市後3年內",
+   "grapeNotes": "白酒",
+   "origin": "France",
+   "volume": "750ml",
+   "source": "",
+   "color": "white",
+   "referencePrice": 1290,
+   "locations": [
+    {
+     "cabinet": "7樓SUB",
+     "shelf": "第13層",
+     "quantity": 1
+    }
+   ],
+   "photo": "",
+   "thumb": "",
+   "photos": [],
+   "status": "active",
+   "createdAt": "2026-12-03T14:22:41.000Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-03T14:22:41.000Z",
+   "updatedBy": "Claude",
+   "revision": 1
+  },
+  "W154": {
+   "wineName": "Bordeaux",
+   "wineryRegion": "Jean Marc Maugey",
+   "vintage": "2004",
+   "entryDate": "",
+   "drinkWindow": "現在。參考2003年份的酒評資料給出的適飲期約到2014-2017。",
+   "grapeNotes": "",
+   "origin": "France",
+   "volume": "750ml",
+   "source": "",
+   "color": "red",
+   "referencePrice": 1440,
+   "locations": [
+    {
+     "cabinet": "7樓SUB",
+     "shelf": "第13層",
+     "quantity": 1
+    }
+   ],
+   "photo": "",
+   "thumb": "",
+   "photos": [],
+   "status": "active",
+   "createdAt": "2026-12-03T14:22:41.000Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-03T14:22:41.000Z",
+   "updatedBy": "Claude",
+   "revision": 1
+  },
+  "W155": {
+   "wineName": "Pauillac (Grand Cru Classé)",
+   "wineryRegion": "Château Pichon Baron",
+   "vintage": "2004",
+   "entryDate": "",
+   "drinkWindow": "2030-2032,現已巔峰,醒酒1h",
+   "grapeNotes": "2026.7估算$5500-7500",
+   "origin": "France",
+   "volume": "750ml",
+   "source": "",
+   "color": "red",
+   "referencePrice": 7000,
+   "locations": [
+    {
+     "cabinet": "7樓SUB",
+     "shelf": "第13層",
+     "quantity": 1
+    }
+   ],
+   "photo": "",
+   "thumb": "",
+   "photos": [],
+   "status": "active",
+   "createdAt": "2026-12-03T14:22:41.000Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-03T14:22:41.000Z",
+   "updatedBy": "Claude",
+   "revision": 1
+  },
+  "W156": {
+   "wineName": "Pauillac (Grand Cru Classé)",
+   "wineryRegion": "Château Pichon Baron",
+   "vintage": "1988",
+   "entryDate": "",
+   "drinkWindow": "RB舊評建議約1994-2010，2024年Neal Martin品飲後，推估可放至2028年（大瓶裝才可再久些）",
+   "grapeNotes": "其中之一瓶塞略有氧化",
+   "origin": "France",
+   "volume": "750ml",
+   "source": "",
+   "color": "red",
+   "referencePrice": 6987,
+   "locations": [
+    {
+     "cabinet": "7樓SUB",
+     "shelf": "第13層",
+     "quantity": 2
+    }
+   ],
+   "photo": "",
+   "thumb": "",
+   "photos": [],
+   "status": "active",
+   "createdAt": "2026-12-03T14:22:41.000Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-03T14:22:41.000Z",
+   "updatedBy": "Claude",
+   "revision": 1
+  },
+  "W157": {
+   "wineName": "Grand Vin Pauillac (Premier Grand Cru Classé)",
+   "wineryRegion": "Château Latour拉圖堡★",
+   "vintage": "1987",
+   "entryDate": "",
+   "drinkWindow": "",
+   "grapeNotes": "拉圖堡一軍",
+   "origin": "France",
+   "volume": "750ml",
+   "source": "",
+   "color": "red",
+   "referencePrice": 21733,
+   "locations": [
+    {
+     "cabinet": "7樓SUB",
+     "shelf": "第13層",
+     "quantity": 1
+    }
+   ],
+   "photo": "",
+   "thumb": "",
+   "photos": [],
+   "status": "active",
+   "createdAt": "2026-12-03T14:22:41.000Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-03T14:22:41.000Z",
+   "updatedBy": "Claude",
+   "revision": 1
+  },
+  "W158": {
+   "wineName": "Grand Vin Pauillac (Premier Grand Cru Classé)",
+   "wineryRegion": "Château Latour拉圖堡★",
+   "vintage": "1986",
+   "entryDate": "",
+   "drinkWindow": "",
+   "grapeNotes": "拉圖堡一軍",
+   "origin": "France",
+   "volume": "750ml",
+   "source": "",
+   "color": "red",
+   "referencePrice": 23107,
+   "locations": [
+    {
+     "cabinet": "7樓SUB",
+     "shelf": "第13層",
+     "quantity": 1
+    }
+   ],
+   "photo": "",
+   "thumb": "",
+   "photos": [],
+   "status": "active",
+   "createdAt": "2026-12-03T14:22:41.000Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-03T14:22:41.000Z",
+   "updatedBy": "Claude",
+   "revision": 1
+  },
+  "W159": {
+   "wineName": "Grand Vin Pauillac (Premier Grand Cru Classé)",
+   "wineryRegion": "Château Latour拉圖堡★",
+   "vintage": "2013",
+   "entryDate": "",
+   "drinkWindow": "",
+   "grapeNotes": "拉圖堡一軍",
+   "origin": "France",
+   "volume": "750ml",
+   "source": "",
+   "color": "red",
+   "referencePrice": 22541,
+   "locations": [
+    {
+     "cabinet": "7樓SUB",
+     "shelf": "第13層",
+     "quantity": 1
+    }
+   ],
+   "photo": "",
+   "thumb": "",
+   "photos": [],
+   "status": "active",
+   "createdAt": "2026-12-03T14:22:41.000Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-03T14:22:41.000Z",
+   "updatedBy": "Claude",
+   "revision": 1
+  },
+  "W160": {
+   "wineName": "Grand Vin Pauillac (Premier Grand Cru Classé)",
+   "wineryRegion": "Château Latour拉圖堡★",
+   "vintage": "1995",
+   "entryDate": "",
+   "drinkWindow": "",
+   "grapeNotes": "拉圖堡一軍",
+   "origin": "France",
+   "volume": "750ml",
+   "source": "",
+   "color": "red",
+   "referencePrice": 33367,
+   "locations": [
+    {
+     "cabinet": "7樓SUB",
+     "shelf": "第13層",
+     "quantity": 1
+    }
+   ],
+   "photo": "",
+   "thumb": "",
+   "photos": [],
+   "status": "active",
+   "createdAt": "2026-12-03T14:22:41.000Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-03T14:22:41.000Z",
+   "updatedBy": "Claude",
+   "revision": 1
+  },
+  "W161": {
+   "wineName": "Grand Vin Pauillac (Premier Grand Cru Classé)",
+   "wineryRegion": "Château Latour拉圖堡★",
+   "vintage": "1983",
+   "entryDate": "",
+   "drinkWindow": "",
+   "grapeNotes": "拉圖堡一軍",
+   "origin": "France",
+   "volume": "750ml",
+   "source": "",
+   "color": "red",
+   "referencePrice": 20804,
+   "locations": [
+    {
+     "cabinet": "7樓SUB",
+     "shelf": "第13層",
+     "quantity": 1
+    }
+   ],
+   "photo": "",
+   "thumb": "",
+   "photos": [],
+   "status": "active",
+   "createdAt": "2026-12-03T14:22:41.000Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-03T14:22:41.000Z",
+   "updatedBy": "Claude",
+   "revision": 1
+  },
+  "W162": {
+   "wineName": "Pessac-Léognan",
+   "wineryRegion": "Château pape Clément",
+   "vintage": "2000",
+   "entryDate": "",
+   "drinkWindow": "",
+   "grapeNotes": "2026.5誠品75折購4",
+   "origin": "France",
+   "volume": "750ml",
+   "source": "購",
+   "color": "red",
+   "referencePrice": 11250,
+   "locations": [
+    {
+     "cabinet": "7樓SUB",
+     "shelf": "第14層",
+     "quantity": 2
+    }
+   ],
+   "photo": "",
+   "thumb": "",
+   "photos": [],
+   "status": "active",
+   "createdAt": "2026-12-03T14:22:41.000Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-03T14:22:41.000Z",
+   "updatedBy": "Claude",
+   "revision": 1
+  },
+  "W163": {
+   "wineName": "Château d'Armaihac Grand Cru Classé",
+   "wineryRegion": "Château d'Armaihac",
+   "vintage": "1989",
+   "entryDate": "",
+   "drinkWindow": "",
+   "grapeNotes": "2026.5誠品75折購3",
+   "origin": "France",
+   "volume": "750ml",
+   "source": "購",
+   "color": "red",
+   "referencePrice": 8250,
+   "locations": [
+    {
+     "cabinet": "7樓SUB",
+     "shelf": "第14層",
+     "quantity": 2
+    }
+   ],
+   "photo": "",
+   "thumb": "",
+   "photos": [],
+   "status": "active",
+   "createdAt": "2026-12-03T14:22:41.000Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-03T14:22:41.000Z",
+   "updatedBy": "Claude",
+   "revision": 1
+  },
+  "W164": {
+   "wineName": "Château Haut-Bailly GRAND CRU CLLASSÉ",
+   "wineryRegion": "Château Haut-Bailly",
+   "vintage": "2008",
+   "entryDate": "",
+   "drinkWindow": "現在-2035",
+   "grapeNotes": "",
+   "origin": "France",
+   "volume": "750ml",
+   "source": "購",
+   "color": "red",
+   "referencePrice": 5000,
+   "locations": [
+    {
+     "cabinet": "7樓SUB",
+     "shelf": "第14層",
+     "quantity": 1
+    }
+   ],
+   "photo": "",
+   "thumb": "",
+   "photos": [],
+   "status": "active",
+   "createdAt": "2026-12-03T14:22:41.000Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-03T14:22:41.000Z",
+   "updatedBy": "Claude",
+   "revision": 1
+  },
+  "W165": {
+   "wineName": "Château Haut-Bailly PASSAC-LÉOGNAN",
+   "wineryRegion": "Château Haut-Bailly",
+   "vintage": "1998",
+   "entryDate": "",
+   "drinkWindow": "現在-2035",
+   "grapeNotes": "2026.5誠品75折購3",
+   "origin": "France",
+   "volume": "750ml",
+   "source": "購",
+   "color": "red",
+   "referencePrice": 7125,
+   "locations": [
+    {
+     "cabinet": "7樓SUB",
+     "shelf": "第14層",
+     "quantity": 1
+    }
+   ],
+   "photo": "",
+   "thumb": "",
+   "photos": [],
+   "status": "active",
+   "createdAt": "2026-12-03T14:22:41.000Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-03T14:22:41.000Z",
+   "updatedBy": "Claude",
+   "revision": 1
+  },
+  "W166": {
+   "wineName": "Saint-Émilion Grand Cru (Premier Grand Cru Classé)",
+   "wineryRegion": "Château La Gaffelière",
+   "vintage": "2008",
+   "entryDate": "",
+   "drinkWindow": "",
+   "grapeNotes": "",
+   "origin": "France",
+   "volume": "750ml",
+   "source": "",
+   "color": "red",
+   "referencePrice": 2580,
+   "locations": [
+    {
+     "cabinet": "7樓SUB",
+     "shelf": "第15層",
+     "quantity": 2
+    }
+   ],
+   "photo": "",
+   "thumb": "",
+   "photos": [],
+   "status": "active",
+   "createdAt": "2026-12-03T14:22:41.000Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-03T14:22:41.000Z",
+   "updatedBy": "Claude",
+   "revision": 1
+  },
+  "W167": {
+   "wineName": "Pessac-Léognan (Premier Grand Cru Classé)",
+   "wineryRegion": "Château Haut-Brion歐布里雍堡★",
+   "vintage": "2000",
+   "entryDate": "",
+   "drinkWindow": "現在-2050現巔峰,世紀年份,醒2h",
+   "grapeNotes": "2026.7估算",
+   "origin": "France",
+   "volume": "750ml",
+   "source": "",
+   "color": "red",
+   "referencePrice": 32000,
+   "locations": [
+    {
+     "cabinet": "7樓SUB",
+     "shelf": "第15層",
+     "quantity": 1
+    }
+   ],
+   "photo": "",
+   "thumb": "",
+   "photos": [],
+   "status": "active",
+   "createdAt": "2026-12-03T14:22:41.000Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-03T14:22:41.000Z",
+   "updatedBy": "Claude",
+   "revision": 1
+  },
+  "W168": {
+   "wineName": "Pessac-Léognan (Premier Grand Cru Classé)",
+   "wineryRegion": "Château Haut-Brion歐布里雍堡★",
+   "vintage": "2009",
+   "entryDate": "",
+   "drinkWindow": "現在-2060+現迷人,世紀年份滿分超越2000,醒2-3h",
+   "grapeNotes": "",
+   "origin": "France",
+   "volume": "750ml",
+   "source": "",
+   "color": "red",
+   "referencePrice": 35781,
+   "locations": [
+    {
+     "cabinet": "7樓SUB",
+     "shelf": "第15層",
+     "quantity": 1
+    }
+   ],
+   "photo": "",
+   "thumb": "",
+   "photos": [],
+   "status": "active",
+   "createdAt": "2026-12-03T14:22:41.000Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-03T14:22:41.000Z",
+   "updatedBy": "Claude",
+   "revision": 1
+  },
+  "W169": {
+   "wineName": "Le Clarence de Haut Brion Pessac-Léognan",
+   "wineryRegion": "Bahans Haut-Brion歐布里雍堡二軍",
+   "vintage": "1998",
+   "entryDate": "",
+   "drinkWindow": "現在-2030前,左岸好年份,近年開瓶佳",
+   "grapeNotes": "現約兩倍價(二軍酒於2007年改名Le Clarence de Haut Brion",
+   "origin": "France",
+   "volume": "750ml",
+   "source": "",
+   "color": "red",
+   "referencePrice": 4096,
+   "locations": [
+    {
+     "cabinet": "7樓SUB",
+     "shelf": "第15層",
+     "quantity": 2
+    }
+   ],
+   "photo": "",
+   "thumb": "",
+   "photos": [],
+   "status": "active",
+   "createdAt": "2026-12-03T14:22:41.000Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-03T14:22:41.000Z",
+   "updatedBy": "Claude",
+   "revision": 1
+  },
+  "W170": {
+   "wineName": "Château Rauzan-Ségla",
+   "wineryRegion": "Château Rauzan-Ségla",
+   "vintage": "2018",
+   "entryDate": "",
+   "drinkWindow": "2028-2045",
+   "grapeNotes": "2026.11估算",
+   "origin": "France",
+   "volume": "750ml",
+   "source": "",
+   "color": "red",
+   "referencePrice": 4800,
+   "locations": [
+    {
+     "cabinet": "7樓SUB",
+     "shelf": "第15層",
+     "quantity": 1
+    }
+   ],
+   "photo": "",
+   "thumb": "",
+   "photos": [],
+   "status": "active",
+   "createdAt": "2026-12-03T14:22:41.000Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-03T14:22:41.000Z",
+   "updatedBy": "Claude",
+   "revision": 1
+  },
+  "W171": {
+   "wineName": "Pessac-Léognan (Grand Cru Classé de Graves)",
+   "wineryRegion": "Château La Mission Haut-Brion歐布里雍教會堡★",
+   "vintage": "2001",
+   "entryDate": "",
+   "drinkWindow": "現在-2040,內斂圓潤丹寧細緻現喝醒1-1.5h",
+   "grapeNotes": "",
+   "origin": "France",
+   "volume": "750ml",
+   "source": "",
+   "color": "red",
+   "referencePrice": 10199,
+   "locations": [
+    {
+     "cabinet": "7樓SUB",
+     "shelf": "第15層",
+     "quantity": 1
+    }
+   ],
+   "photo": "",
+   "thumb": "",
+   "photos": [],
+   "status": "active",
+   "createdAt": "2026-12-03T14:22:41.000Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-03T14:22:41.000Z",
+   "updatedBy": "Claude",
+   "revision": 1
+  },
+  "W172": {
+   "wineName": "Saint-Estèphe (Grand Cru Classé)",
+   "wineryRegion": "Château Montrose玫瑰山堡★",
+   "vintage": "2009",
+   "entryDate": "",
+   "drinkWindow": "",
+   "grapeNotes": "",
+   "origin": "France",
+   "volume": "750ml",
+   "source": "",
+   "color": "red",
+   "referencePrice": 17290,
+   "locations": [
+    {
+     "cabinet": "7樓SUB",
+     "shelf": "第15層",
+     "quantity": 2
+    }
+   ],
+   "photo": "",
+   "thumb": "",
+   "photos": [],
+   "status": "active",
+   "createdAt": "2026-12-03T14:22:41.000Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-03T14:22:41.000Z",
+   "updatedBy": "Claude",
+   "revision": 1
+  },
+  "W173": {
+   "wineName": "Pessac-Léognan (Grand Cru Classé de Graves)",
+   "wineryRegion": "Château La Mission Haut-Brion歐布里雍教會堡★",
+   "vintage": "2015",
+   "entryDate": "",
+   "drinkWindow": "現在-2055+傳奇年份近滿分,現喝要醒2-3h",
+   "grapeNotes": "吳志中",
+   "origin": "France",
+   "volume": "750ml",
+   "source": "贈",
+   "color": "red",
+   "referencePrice": 14937,
+   "locations": [
+    {
+     "cabinet": "7樓SUB",
+     "shelf": "第15層",
+     "quantity": 1
+    }
+   ],
+   "photo": "",
+   "thumb": "",
+   "photos": [],
+   "status": "active",
+   "createdAt": "2026-12-03T14:22:41.000Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-03T14:22:41.000Z",
+   "updatedBy": "Claude",
+   "revision": 1
   }
  },
- "rev": 328,
+ "rev": 329,
  "updatedAt": "2026-12-03T13:35:07.312Z",
  "pending": [],
  "capacity": {
