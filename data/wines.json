@@ -1193,10 +1193,10 @@
    "origin": "United States",
    "photo": "images/W033-1794230418696.jpg",
    "referencePrice": 1950,
-   "revision": 3,
+   "revision": 4,
    "source": "贈",
    "status": "active",
-   "updatedAt": "2026-12-03T14:56:46.228Z",
+   "updatedAt": "2026-12-03T14:56:49.489Z",
    "updatedBy": "廖炎鴻",
    "vintage": "2018",
    "volume": "750ml",
@@ -1208,7 +1208,7 @@
     "verdict": "hold",
     "source": "Claude Opus",
     "by": "廖炎鴻",
-    "at": "2026-12-03T14:56:46.228Z"
+    "at": "2026-12-03T14:56:49.489Z"
    }
   },
   "W034": {
@@ -5621,8 +5621,8 @@
    "revision": 3
   }
  },
- "rev": 345,
- "updatedAt": "2026-12-03T14:56:46.228Z",
+ "rev": 346,
+ "updatedAt": "2026-12-03T14:56:49.489Z",
  "pending": [],
  "capacity": {
   "8樓右LB櫃": {
