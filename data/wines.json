@@ -3419,8 +3419,8 @@
    "wineryRegion": "Château Haut-Brion",
    "vintage": "2012",
    "entryDate": "",
-   "drinkWindow": "黃教漳，2026.10",
-   "grapeNotes": "",
+   "drinkWindow": "",
+   "grapeNotes": "黃教漳，2026.10",
    "origin": "France",
    "volume": "750ml",
    "source": "贈",
@@ -3439,9 +3439,9 @@
    "status": "active",
    "createdAt": "2026-12-03T14:22:41.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-03T14:22:41.000Z",
+   "updatedAt": "2026-12-03T14:26:57.000Z",
    "updatedBy": "Claude",
-   "revision": 1
+   "revision": 2
   },
   "W100": {
    "wineName": "***Saint-Émilion Grand Cru",
@@ -4270,8 +4270,8 @@
    "wineryRegion": "Dominus",
    "vintage": "2006",
    "entryDate": "",
-   "drinkWindow": "Napa Valley",
-   "grapeNotes": "",
+   "drinkWindow": "",
+   "grapeNotes": "Napa Valley",
    "origin": "United States",
    "volume": "750ml",
    "source": "",
@@ -4290,9 +4290,9 @@
    "status": "active",
    "createdAt": "2026-12-03T14:22:41.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-03T14:22:41.000Z",
+   "updatedAt": "2026-12-03T14:26:57.000Z",
    "updatedBy": "Claude",
-   "revision": 1
+   "revision": 2
   },
   "W129": {
    "wineName": "Dominus (Christian Moueix)",
@@ -5600,7 +5600,7 @@
    "revision": 1
   }
  },
- "rev": 329,
+ "rev": 330,
  "updatedAt": "2026-12-03T13:35:07.312Z",
  "pending": [],
  "capacity": {
