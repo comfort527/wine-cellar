@@ -5585,8 +5585,8 @@
    "revision": 1
   },
   "W173": {
-   "wineName": "Pessac-Léognan (Grand Cru Classé de Graves)",
-   "wineryRegion": "Château La Mission Haut-Brion歐布里雍教會堡★",
+   "wineName": "Château La Mission Haut-Brion",
+   "wineryRegion": "歐布里雍教會堡★/Pessac-Léognan (Grand Cru Classé de Graves)",
    "vintage": "2015",
    "entryDate": "",
    "drinkWindow": "現在-2055+傳奇年份近滿分,現喝要醒2-3h",
@@ -5609,13 +5609,13 @@
    "status": "active",
    "createdAt": "2026-12-03T14:22:41.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-03T14:22:41.000Z",
-   "updatedBy": "Claude",
-   "revision": 1
+   "updatedAt": "2026-12-03T14:42:52.882Z",
+   "updatedBy": "芝琦",
+   "revision": 2
   }
  },
- "rev": 338,
- "updatedAt": "2026-12-03T14:42:20.082Z",
+ "rev": 339,
+ "updatedAt": "2026-12-03T14:42:52.882Z",
  "pending": [],
  "capacity": {
   "8樓右LB櫃": {
