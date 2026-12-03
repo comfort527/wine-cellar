@@ -5484,7 +5484,7 @@
     {
      "cabinet": "7樓SUB",
      "shelf": "第15層",
-     "quantity": 2
+     "quantity": 1
     }
    ],
    "photo": "",
@@ -5493,9 +5493,9 @@
    "status": "active",
    "createdAt": "2026-12-03T14:22:41.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-03T14:22:41.000Z",
-   "updatedBy": "Claude",
-   "revision": 1
+   "updatedAt": "2026-12-03T14:47:10.025Z",
+   "updatedBy": "芝琦",
+   "revision": 2
   },
   "W170": {
    "wineName": "Château Rauzan-Ségla",
@@ -5614,8 +5614,8 @@
    "revision": 3
   }
  },
- "rev": 342,
- "updatedAt": "2026-12-03T14:45:23.104Z",
+ "rev": 343,
+ "updatedAt": "2026-12-03T14:47:10.026Z",
  "pending": [],
  "capacity": {
   "8樓右LB櫃": {
