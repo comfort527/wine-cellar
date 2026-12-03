@@ -5469,8 +5469,8 @@
    "revision": 2
   },
   "W169": {
-   "wineName": "Le Clarence de Haut Brion Pessac-Léognan",
-   "wineryRegion": "Bahans Haut-Brion歐布里雍堡二軍",
+   "wineName": "Château Bahans Haut-Brion",
+   "wineryRegion": "Château Haut-Brion歐布里雍堡二軍",
    "vintage": "1998",
    "entryDate": "",
    "drinkWindow": "現在-2030前,左岸好年份,近年開瓶佳",
@@ -5493,9 +5493,9 @@
    "status": "active",
    "createdAt": "2026-12-03T14:22:41.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-03T14:47:10.025Z",
+   "updatedAt": "2026-12-03T14:49:42.950Z",
    "updatedBy": "芝琦",
-   "revision": 2
+   "revision": 3
   },
   "W170": {
    "wineName": "Château Rauzan-Ségla",
@@ -5614,8 +5614,8 @@
    "revision": 3
   }
  },
- "rev": 343,
- "updatedAt": "2026-12-03T14:47:10.026Z",
+ "rev": 344,
+ "updatedAt": "2026-12-03T14:49:42.950Z",
  "pending": [],
  "capacity": {
   "8樓右LB櫃": {
