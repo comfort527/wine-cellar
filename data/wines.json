@@ -5433,8 +5433,8 @@
    "revision": 2
   },
   "W168": {
-   "wineName": "Pessac-Léognan (Premier Grand Cru Classé)",
-   "wineryRegion": "Château Haut-Brion歐布里雍堡★",
+   "wineName": "Château Haut-Brion",
+   "wineryRegion": "Château Haut-Brion歐布里雍堡★/Pessac-Léognan (Premier Grand Cru Classé)",
    "vintage": "2009",
    "entryDate": "",
    "drinkWindow": "現在-2060+現迷人,世紀年份滿分超越2000,醒2-3h",
@@ -5457,9 +5457,9 @@
    "status": "active",
    "createdAt": "2026-12-03T14:22:41.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-03T14:22:41.000Z",
-   "updatedBy": "Claude",
-   "revision": 1
+   "updatedAt": "2026-12-03T14:40:18.943Z",
+   "updatedBy": "芝琦",
+   "revision": 2
   },
   "W169": {
    "wineName": "Le Clarence de Haut Brion Pessac-Léognan",
@@ -5607,8 +5607,8 @@
    "revision": 1
   }
  },
- "rev": 335,
- "updatedAt": "2026-12-03T14:38:26.064Z",
+ "rev": 336,
+ "updatedAt": "2026-12-03T14:40:18.943Z",
  "pending": [],
  "capacity": {
   "8樓右LB櫃": {
