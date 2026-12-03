@@ -5368,8 +5368,8 @@
    "revision": 1
   },
   "W166": {
-   "wineName": "Saint-Émilion Grand Cru (Premier Grand Cru Classé)",
-   "wineryRegion": "Château La Gaffelière",
+   "wineName": "Château La Gaffelière",
+   "wineryRegion": "Château La Gaffelière/Saint-Émilion Grand Cru (Premier Grand Cru Classé)",
    "vintage": "2008",
    "entryDate": "",
    "drinkWindow": "",
@@ -5392,9 +5392,9 @@
    "status": "active",
    "createdAt": "2026-12-03T14:22:41.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-03T14:22:41.000Z",
-   "updatedBy": "Claude",
-   "revision": 1
+   "updatedAt": "2026-12-03T14:37:24.240Z",
+   "updatedBy": "芝琦",
+   "revision": 2
   },
   "W167": {
    "wineName": "Pessac-Léognan (Premier Grand Cru Classé)",
@@ -5600,8 +5600,8 @@
    "revision": 1
   }
  },
- "rev": 331,
- "updatedAt": "2026-12-03T14:34:21.920Z",
+ "rev": 332,
+ "updatedAt": "2026-12-03T14:37:24.241Z",
  "pending": [],
  "capacity": {
   "8樓右LB櫃": {
