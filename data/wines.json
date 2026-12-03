@@ -5528,7 +5528,7 @@
   },
   "W171": {
    "wineName": "Château La Mission Haut-Brion",
-   "wineryRegion": "歐布里雍教會堡★/Pessac-Léognan (Grand Cru Classé de Graves)",
+   "wineryRegion": "Château La Mission Haut-Brion歐布里雍教會堡★/Pessac-Léognan (Grand Cru Classé de Graves)",
    "vintage": "2001",
    "entryDate": "",
    "drinkWindow": "現在-2040,內斂圓潤丹寧細緻現喝醒1-1.5h",
@@ -5551,9 +5551,9 @@
    "status": "active",
    "createdAt": "2026-12-03T14:22:41.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-03T14:42:20.082Z",
+   "updatedAt": "2026-12-03T14:45:02.674Z",
    "updatedBy": "芝琦",
-   "revision": 2
+   "revision": 3
   },
   "W172": {
    "wineName": "Château Montrose",
@@ -5614,8 +5614,8 @@
    "revision": 2
   }
  },
- "rev": 340,
- "updatedAt": "2026-12-03T14:44:26.710Z",
+ "rev": 341,
+ "updatedAt": "2026-12-03T14:45:02.674Z",
  "pending": [],
  "capacity": {
   "8樓右LB櫃": {
