@@ -5677,7 +5677,8 @@
    "createdBy": "Claude",
    "updatedAt": "2026-12-04T13:09:37.852Z",
    "updatedBy": "芝琦",
-   "revision": 2
+   "revision": 2,
+   "priority": 4
   },
   "W154": {
    "wineName": "Bordeaux",
@@ -6260,7 +6261,7 @@
    "revision": 3
   }
  },
- "rev": 503,
+ "rev": 504,
  "updatedAt": "2026-12-04T13:09:37.852Z",
  "pending": [],
  "capacity": {
