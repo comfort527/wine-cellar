@@ -5182,8 +5182,8 @@
    "revision": 4
   },
   "W140": {
-   "wineName": "Pommard Premier Cru Cuvée Dames de La Charité",
-   "wineryRegion": "Hospices de Beaune",
+   "wineName": "Hospices de Beaune Pommard 1er Cru Cuvée Dames de la Charité",
+   "wineryRegion": "Domaine des Hospices de Beaune；Albert Bichot/Pommard",
    "vintage": "2020",
    "entryDate": "",
    "drinkWindow": "",
@@ -5206,9 +5206,9 @@
    "status": "active",
    "createdAt": "2026-12-03T14:22:41.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-03T14:34:21.919Z",
+   "updatedAt": "2026-12-04T12:14:14.548Z",
    "updatedBy": "芝琦",
-   "revision": 2
+   "revision": 3
   },
   "W141": {
    "wineName": "Hermitage Rouge",
@@ -6168,8 +6168,8 @@
    "revision": 3
   }
  },
- "rev": 471,
- "updatedAt": "2026-12-04T12:07:41.822Z",
+ "rev": 472,
+ "updatedAt": "2026-12-04T12:14:14.549Z",
  "pending": [],
  "capacity": {
   "8樓右LB櫃": {
