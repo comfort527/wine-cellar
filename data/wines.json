@@ -3448,15 +3448,20 @@
      "quantity": 1
     }
    ],
-   "photo": "",
-   "thumb": "",
-   "photos": [],
+   "photo": "images/W096-1796347471060.jpg",
+   "thumb": "images/W096-1796347471060-t.jpg",
+   "photos": [
+    {
+     "photo": "images/W096-1796347471060.jpg",
+     "thumb": "images/W096-1796347471060-t.jpg"
+    }
+   ],
    "status": "active",
    "createdAt": "2026-12-03T14:22:41.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-03T14:22:41.000Z",
-   "updatedBy": "Claude",
-   "revision": 1
+   "updatedAt": "2026-12-04T01:24:33.672Z",
+   "updatedBy": "浩銓",
+   "revision": 2
   },
   "W097": {
    "wineName": "KRUG/Champagne (BRUT)",
@@ -5739,8 +5744,8 @@
    "revision": 3
   }
  },
- "rev": 371,
- "updatedAt": "2026-12-04T01:24:05.862Z",
+ "rev": 372,
+ "updatedAt": "2026-12-04T01:24:33.672Z",
  "pending": [],
  "capacity": {
   "8樓右LB櫃": {
