@@ -4169,7 +4169,8 @@
     "source": "Claude Opus",
     "by": "Claude",
     "at": "2026-12-04T04:20:00.000Z"
-   }
+   },
+   "priority": 4
   },
   "W113": {
    "wineName": "Château Pontet-Canet",
@@ -6398,7 +6399,7 @@
    "revision": 5
   }
  },
- "rev": 559,
+ "rev": 560,
  "updatedAt": "2026-12-04T13:40:29.932Z",
  "pending": [],
  "capacity": {
