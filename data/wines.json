@@ -3391,7 +3391,8 @@
    "createdBy": "Claude",
    "updatedAt": "2026-12-04T01:14:11.956Z",
    "updatedBy": "浩銓",
-   "revision": 2
+   "revision": 2,
+   "priority": 3
   },
   "W094": {
    "wineName": "Échézeaux Grand Cru",
@@ -6395,7 +6396,7 @@
    "revision": 5
   }
  },
- "rev": 556,
+ "rev": 557,
  "updatedAt": "2026-12-04T13:40:29.932Z",
  "pending": [],
  "capacity": {
