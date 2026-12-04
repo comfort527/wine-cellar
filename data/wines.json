@@ -6396,10 +6396,44 @@
    "updatedAt": "2026-12-04T13:36:59.907Z",
    "updatedBy": "芝琦",
    "revision": 5
+  },
+  "W174": {
+   "wineName": "Edizione CINQUE AUTOCTONI(混血王子)",
+   "wineryRegion": "Fantini",
+   "vintage": "NV",
+   "entryDate": "",
+   "drinkWindow": "",
+   "grapeNotes": "富奕酒藏購入",
+   "origin": "Italy",
+   "volume": "750ml",
+   "source": "購",
+   "color": "red",
+   "referencePrice": 1750,
+   "locations": [
+    {
+     "cabinet": "7樓CAF",
+     "shelf": "整櫃",
+     "quantity": 2
+    }
+   ],
+   "photo": "images/W029-1794287528467.jpg",
+   "thumb": "images/W029-1794287528467-t.jpg",
+   "photos": [
+    {
+     "photo": "images/W029-1794287528467.jpg",
+     "thumb": "images/W029-1794287528467-t.jpg"
+    }
+   ],
+   "status": "active",
+   "createdAt": "2026-12-04T14:27:45.203Z",
+   "createdBy": "芝琦",
+   "updatedAt": "2026-12-04T14:27:45.203Z",
+   "updatedBy": "芝琦",
+   "revision": 1
   }
  },
- "rev": 567,
- "updatedAt": "2026-12-04T14:26:21.739Z",
+ "rev": 568,
+ "updatedAt": "2026-12-04T14:27:45.203Z",
  "pending": [],
  "capacity": {
   "8樓右LB櫃": {
