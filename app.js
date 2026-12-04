@@ -159,7 +159,7 @@ const PHL_MQ = '(orientation:landscape) and (max-height:500px) and (max-width:10
 const PHONE_MQ = '(max-width:760px) and (orientation:portrait), (max-width:760px) and (min-height:501px)'; // 手機直式
 const SPLIT_MQ = '(min-width:761px) and (max-width:1180px) and (min-height:600px) and (orientation:landscape), (min-width:761px) and (max-width:1400px) and (min-height:600px) and (pointer:coarse) and (orientation:landscape)';
 /* 版本檢查：手機或瀏覽器可能留著舊的 style.css，新程式配舊樣式會讓酒櫃畫不出來。不一致就重新載入樣式。 */
-const APP_VER = '20261204e';
+const APP_VER = '20261204f';
 (function ensureCss() {
   const cur = getComputedStyle(document.documentElement).getPropertyValue('--ver').replace(/["'\s]/g, '');
   if (cur === APP_VER) return;
@@ -1718,6 +1718,7 @@ async function mergeRebuy(target, r, who) {
    存在 w.assess = {text, verdict: past|now|hold, source, by, at}；「適飲期」短欄位照舊由管理員在編輯表單填 */
 // 結論三種，照急迫程度排：past＝優先飲用（超過適飲期或尾段）、now＝盡快飲用（正值高峰，可喝可放）、hold＝再放更好（還可放或必須放）
 const AS_VERDICT = {past: '優先飲用', now: '盡快飲用', hold: '再放更好'};
+const AS_SUB = {past: '超過適飲期或尾段', now: '正值高峰，可喝可放', hold: '還可放或必須放'};   // 結論下面的小字（評估表單的選項、詳細資料的標籤後面）
 const AS_MODEL = 'claude-opus-5-5';
 // 把評估全文排版：段落標題、條列（「醒酒：…」或「- …」）、表格（Tab 或 | 分隔）、資料來源連結
 function assessFormat(text) {
@@ -1772,7 +1773,7 @@ function assessBody(text) {
 }
 const assessSummary = text => { const t = String(text || '').trim().split(/\n\s*\n/)[0].replace(/^結論[：:]\s*/, '').replace(/\*\*/g, ''); return t.length > 160 ? t.slice(0, 160) + '…' : t; };
 function assessCard(a, {preview = false} = {}) {
-  const v = AS_VERDICT[a.verdict] ? a.verdict : '', badge = v ? `<span class="as-v ${v}">${AS_VERDICT[v]}</span>` : '';
+  const v = AS_VERDICT[a.verdict] ? a.verdict : '', badge = v ? `<span class="as-vw"><span class="as-v ${v}">${AS_VERDICT[v]}</span><small class="as-vs">${AS_SUB[v]}</small></span>` : '';
   if (preview) return `<section class="as-card open"><div class="as-h"><b>📝 適飲評估</b>${badge}</div><div class="as-full">${assessBody(a.text)}</div></section>`;
   // 預設收合，只顯示「適飲評估」標題列；點一下展開全文
   return `<section class="as-card"><button type="button" class="as-h as-toggle" data-asmore aria-expanded="false"><b>📝 適飲評估</b><span class="as-hr">${badge}<span class="as-chev" aria-hidden="true">›</span></span></button>
