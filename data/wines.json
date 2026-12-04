@@ -3631,7 +3631,8 @@
    "createdBy": "Claude",
    "updatedAt": "2026-12-04T01:22:16.386Z",
    "updatedBy": "浩銓",
-   "revision": 2
+   "revision": 2,
+   "priority": 4
   },
   "W102": {
    "wineName": "Darius II Cabernet Sauvignon（大流士）",
@@ -5824,7 +5825,7 @@
    "revision": 3
   }
  },
- "rev": 391,
+ "rev": 392,
  "updatedAt": "2026-12-04T01:44:24.446Z",
  "pending": [],
  "capacity": {
