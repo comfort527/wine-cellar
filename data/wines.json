@@ -3960,7 +3960,7 @@
    "vintage": "2011",
    "entryDate": "",
    "drinkWindow": "現在-2034",
-   "grapeNotes": "誠品，2016.5；2026.5誠品75折購7",
+   "grapeNotes": "2026.5誠品75折購7",
    "origin": "France",
    "volume": "750ml",
    "source": "購",
@@ -3989,9 +3989,9 @@
    "status": "active",
    "createdAt": "2026-12-03T14:22:41.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-04T01:44:24.446Z",
-   "updatedBy": "浩銓",
-   "revision": 2
+   "updatedAt": "2026-12-04T02:01:29.295Z",
+   "updatedBy": "芝琦",
+   "revision": 3
   },
   "W112": {
    "wineName": "Pommard Les Pézerolles",
@@ -5832,8 +5832,8 @@
    "revision": 3
   }
  },
- "rev": 399,
- "updatedAt": "2026-12-04T01:52:45.201Z",
+ "rev": 400,
+ "updatedAt": "2026-12-04T02:01:29.295Z",
  "pending": [],
  "capacity": {
   "8樓右LB櫃": {
