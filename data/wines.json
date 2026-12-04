@@ -3184,7 +3184,8 @@
    "createdBy": "Claude",
    "updatedAt": "2026-12-04T01:09:55.682Z",
    "updatedBy": "浩銓",
-   "revision": 2
+   "revision": 2,
+   "priority": 2
   },
   "W088": {
    "wineName": "Hermitage Rouge",
@@ -6392,7 +6393,7 @@
    "revision": 5
   }
  },
- "rev": 553,
+ "rev": 554,
  "updatedAt": "2026-12-04T13:40:29.932Z",
  "pending": [],
  "capacity": {
