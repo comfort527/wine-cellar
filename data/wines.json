@@ -5349,7 +5349,8 @@
    "createdBy": "Claude",
    "updatedAt": "2026-12-04T12:57:56.508Z",
    "updatedBy": "芝琦",
-   "revision": 2
+   "revision": 2,
+   "priority": 4
   },
   "W145": {
    "wineName": "Valpolicella Superiore「Monte Lodoletta」2018",
@@ -6193,7 +6194,7 @@
    "revision": 3
   }
  },
- "rev": 481,
+ "rev": 482,
  "updatedAt": "2026-12-04T12:57:56.508Z",
  "pending": [],
  "capacity": {
