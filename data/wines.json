@@ -3407,15 +3407,20 @@
      "quantity": 1
     }
    ],
-   "photo": "",
-   "thumb": "",
-   "photos": [],
+   "photo": "images/W095-1796347060370.jpg",
+   "thumb": "images/W095-1796347060370-t.jpg",
+   "photos": [
+    {
+     "photo": "images/W095-1796347060370.jpg",
+     "thumb": "images/W095-1796347060370-t.jpg"
+    }
+   ],
    "status": "active",
    "createdAt": "2026-12-03T14:22:41.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-03T14:22:41.000Z",
-   "updatedBy": "Claude",
-   "revision": 1
+   "updatedAt": "2026-12-04T01:17:43.420Z",
+   "updatedBy": "浩銓",
+   "revision": 2
   },
   "W096": {
    "wineName": "Lunaria Merodo Classico Brut",
@@ -5690,8 +5695,8 @@
    "revision": 3
   }
  },
- "rev": 361,
- "updatedAt": "2026-12-04T01:17:08.556Z",
+ "rev": 362,
+ "updatedAt": "2026-12-04T01:17:43.420Z",
  "pending": [],
  "capacity": {
   "8樓右LB櫃": {
