@@ -5515,15 +5515,20 @@
      "quantity": 1
     }
    ],
-   "photo": "",
-   "thumb": "",
-   "photos": [],
+   "photo": "images/W149-1796389391099.jpg",
+   "thumb": "images/W149-1796389391099-t.jpg",
+   "photos": [
+    {
+     "photo": "images/W149-1796389391099.jpg",
+     "thumb": "images/W149-1796389391099-t.jpg"
+    }
+   ],
    "status": "active",
    "createdAt": "2026-12-03T14:22:41.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-03T14:22:41.000Z",
-   "updatedBy": "Claude",
-   "revision": 1
+   "updatedAt": "2026-12-04T13:03:13.262Z",
+   "updatedBy": "芝琦",
+   "revision": 2
   },
   "W150": {
    "wineName": "Amarone della Valpolicella Classico",
@@ -6222,8 +6227,8 @@
    "revision": 3
   }
  },
- "rev": 491,
- "updatedAt": "2026-12-04T13:02:53.566Z",
+ "rev": 492,
+ "updatedAt": "2026-12-04T13:03:13.262Z",
  "pending": [],
  "capacity": {
   "8樓右LB櫃": {
