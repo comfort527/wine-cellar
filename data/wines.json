@@ -3880,8 +3880,8 @@
    "revision": 2
   },
   "W109": {
-   "wineName": "Pauillac (Premier Grand Cru Classé)",
-   "wineryRegion": "Château Mouton Rothschild木桐堡★",
+   "wineName": "Château Mouton Rothschild木桐堡",
+   "wineryRegion": "Château Mouton Rothschild木桐堡★/Pauillac (Premier Grand Cru Classé)",
    "vintage": "1990",
    "entryDate": "",
    "drinkWindow": "現在-2035現完熟黃金",
@@ -3909,9 +3909,9 @@
    "status": "active",
    "createdAt": "2026-12-03T14:22:41.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-04T01:33:39.406Z",
-   "updatedBy": "浩銓",
-   "revision": 2
+   "updatedAt": "2026-12-04T01:52:00.567Z",
+   "updatedBy": "芝琦",
+   "revision": 3
   },
   "W110": {
    "wineName": "Pauillac (Premier Grand Cru Classé)",
@@ -5825,8 +5825,8 @@
    "revision": 3
   }
  },
- "rev": 396,
- "updatedAt": "2026-12-04T01:51:04.898Z",
+ "rev": 397,
+ "updatedAt": "2026-12-04T01:52:00.567Z",
  "pending": [],
  "capacity": {
   "8樓右LB櫃": {
