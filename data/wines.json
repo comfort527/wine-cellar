@@ -6159,15 +6159,20 @@
      "quantity": 1
     }
    ],
-   "photo": "",
-   "thumb": "",
-   "photos": [],
+   "photo": "images/W167-1796391291589.jpg",
+   "thumb": "images/W167-1796391291589-t.jpg",
+   "photos": [
+    {
+     "photo": "images/W167-1796391291589.jpg",
+     "thumb": "images/W167-1796391291589-t.jpg"
+    }
+   ],
    "status": "active",
    "createdAt": "2026-12-03T14:22:41.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-03T14:38:26.064Z",
+   "updatedAt": "2026-12-04T13:34:53.022Z",
    "updatedBy": "芝琦",
-   "revision": 2
+   "revision": 3
   },
   "W168": {
    "wineName": "Château Haut-Brion",
@@ -6344,8 +6349,8 @@
    "revision": 3
   }
  },
- "rev": 539,
- "updatedAt": "2026-12-04T13:34:23.891Z",
+ "rev": 540,
+ "updatedAt": "2026-12-04T13:34:53.022Z",
  "pending": [],
  "capacity": {
   "8樓右LB櫃": {
