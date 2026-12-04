@@ -159,7 +159,7 @@ const PHL_MQ = '(orientation:landscape) and (max-height:500px) and (max-width:10
 const PHONE_MQ = '(max-width:760px) and (orientation:portrait), (max-width:760px) and (min-height:501px)'; // 手機直式
 const SPLIT_MQ = '(min-width:761px) and (max-width:1180px) and (min-height:600px) and (orientation:landscape), (min-width:761px) and (max-width:1400px) and (min-height:600px) and (pointer:coarse) and (orientation:landscape)';
 /* 版本檢查：手機或瀏覽器可能留著舊的 style.css，新程式配舊樣式會讓酒櫃畫不出來。不一致就重新載入樣式。 */
-const APP_VER = '20261204c';
+const APP_VER = '20261204d';
 (function ensureCss() {
   const cur = getComputedStyle(document.documentElement).getPropertyValue('--ver').replace(/["'\s]/g, '');
   if (cur === APP_VER) return;
@@ -1696,8 +1696,9 @@ async function mergeRebuy(target, r, who) {
 }
 
 /* ---------- 適飲評估：工程人員用 Claude（Opus，讀酒標照片、可上網查資料）產生或貼上一篇評估；其他人只能看 ----------
-   存在 w.assess = {text, verdict: hold|now|past, source, by, at}；「適飲期」短欄位照舊由管理員在編輯表單填 */
-const AS_VERDICT = {hold: '可以再放', now: '現在就該喝', past: '已過高峰'};
+   存在 w.assess = {text, verdict: past|now|hold, source, by, at}；「適飲期」短欄位照舊由管理員在編輯表單填 */
+// 結論三種，照急迫程度排：past＝優先飲用（超過適飲期或尾段）、now＝盡快飲用（正值高峰，可喝可放）、hold＝再放更好（還可放或必須放）
+const AS_VERDICT = {past: '優先飲用', now: '盡快飲用', hold: '再放更好'};
 const AS_MODEL = 'claude-opus-5-5';
 // 把評估全文排版：段落標題、條列（「醒酒：…」或「- …」）、表格（Tab 或 | 分隔）、資料來源連結
 function assessFormat(text) {
@@ -1764,7 +1765,7 @@ const assessHtml = w => w.assess ? assessCard(w.assess) : isEng() ? '<button typ
 function assessGuess(text) {
   const t = String(text || ''), m = t.match(/VERDICT[:：]\s*(hold|now|past)/i);
   let verdict = m ? m[1].toLowerCase() : '';
-  if (!verdict) { const head = (t.match(/結論[：:][^\n]*/) || [t.slice(0, 120)])[0]; verdict = /已過|過了高峰|衰退|盡快/.test(head) ? (/現在|就該喝/.test(head) && !/已過高峰/.test(head) ? 'now' : 'past') : /現在|就該喝|適飲|可以喝/.test(head) ? 'now' : /再放|陳年|還早|保存/.test(head) ? 'hold' : ''; }
+  if (!verdict) { const head = (t.match(/結論[：:][^\n]*/) || [t.slice(0, 120)])[0]; verdict = /已過|過了高峰|高峰已經過|過了最好|衰退|走下坡|尾段|最後階段|成熟後期|盡快|不要再放/.test(head) ? 'past' : /還太年輕|還在年輕|還沒到|建議再放|再放更好|還早/.test(head) ? 'hold' : /高峰|正好|現在|就該喝|適飲|可以喝/.test(head) ? 'now' : /再放|陳年|保存/.test(head) ? 'hold' : ''; }
   const p = t.match(/PEAK[:：]\s*(\d{4})\s*[–-]\s*(\d{4})/i) || t.match(/高峰[期]?[^\d\n]{0,8}(\d{4})\s*[–-]\s*(\d{4})/) || t.match(/最佳適飲期[^\d\n]{0,8}(\d{4})\s*[–-]\s*(\d{4})/);
   return {verdict, peak: p ? `${p[1]}–${p[2]}` : ''};
 }
@@ -1804,7 +1805,7 @@ ${facts}
 ${imgs.length ? `附上 ${imgs.length} 張酒標照片，請先從照片確認酒莊、酒名與年份。` : '沒有照片。'}
 
 請用台灣慣用的繁體中文、一般人看得懂的說法，依照下面的格式寫（純文字，不要用 # 或 ** 等 Markdown 符號）：
-第一行：「結論：」開頭，一兩句話說現在該喝、可以再放，還是已過高峰。
+第一行：「結論：」開頭，一兩句話說這支酒該優先飲用、盡快飲用，還是再放更好。
 接著依序寫這些段落，每個段落標題獨立一行：
 年份背景（這個年份在這個產區的狀況；查得到的話，也寫這個年份這支酒的混調比例與釀造方式）
 專業酒評（這個年份這支酒的專業酒評分數與評語，每位酒評一行，格式「酒評名稱：分數，評語重點」；查不到就寫查不到，不要編造）
@@ -1814,7 +1815,7 @@ ${imgs.length ? `附上 ${imgs.length} 張酒標照片，請先從照片確認�
 開瓶前先檢查（每項一行，格式「項目：說明」，例如液面、軟木塞、酒色）
 需要時可以上網查資料；引用的來源請在該段落後另起一行寫成 [網站名稱](網址)。查不到這支酒的專業品飲紀錄時要說明是推估，不要編造分數或評語。
 最後另外加兩行給程式讀：
-VERDICT: hold 或 now 或 past（hold＝可以再放，now＝現在就該喝，past＝已過高峰）
+VERDICT: past 或 now 或 hold（past＝優先飲用：已超過適飲期，或在平穩期尾段、走下坡；now＝盡快飲用：正值高峰，可喝可放；hold＝再放更好：還沒到高峰，可以放或必須再放）
 PEAK: 高峰期的起訖年份，例如 2005–2015；無法判斷就寫 PEAK: -`;
     const client = await claudeClient(c.key);
     const messages = [{role: 'user', content: [...imgs.map(i => ({type: 'image', source: {type: 'base64', media_type: i.type, data: i.b64}})), {type: 'text', text: prompt}]}];
@@ -1844,7 +1845,7 @@ async function saveAssess() {
   const id = S.assessId, text = assessClean($('asText').value), source = $('asSource').value.trim(), verdict = S.asVerdict, g = assessGuess($('asText').value);
   const fill = !$('asFillBox').hidden && $('asFill').checked ? g.peak : '';
   if (!text) return showErr('asErr', '請先產生或貼上評估內容。');
-  if (!AS_VERDICT[verdict]) return showErr('asErr', '請選擇結論：可以再放、現在就該喝或已過高峰。');
+  if (!AS_VERDICT[verdict]) return showErr('asErr', '請選擇結論：優先飲用、盡快飲用或再放更好。');
   try {
     await mutate(d => { const cur = wineOf(d, id); cur.assess = {text, verdict, source, by: S.session.label, at: now()}; if (fill) cur.drinkWindow = fill; touch(cur, S.session.label); },
       `適飲評估 ${id} ${byId(id)?.wineName || ''}：${AS_VERDICT[verdict]}${fill ? `\n\n適飲期改為 ${fill}` : ''}`);
@@ -1864,13 +1865,16 @@ function renderAssessList() {
   const all = active().filter(w => total(w) > 0), done = all.filter(w => w.assess).length;
   const list = all.filter(w => g === 'all' || (g === 'done' ? w.assess : !w.assess));
   const firstLoc = w => (w.locations || []).find(l => l.quantity > 0) || {};
-  list.sort((a, b) => (firstLoc(a).cabinet || '').localeCompare(firstLoc(b).cabinet || '') || shelfNo(firstLoc(a).shelf) - shelfNo(firstLoc(b).shelf) || (a.wineName || '').localeCompare(b.wineName || '', 'en'));
+  const byV = g === 'done', UR = {past: 0, now: 1, hold: 2};   // 已有評估：照急迫程度分組，最急的在前面
+  list.sort((a, b) => (byV ? (UR[a.assess?.verdict] ?? 3) - (UR[b.assess?.verdict] ?? 3) : 0) || (firstLoc(a).cabinet || '').localeCompare(firstLoc(b).cabinet || '') || shelfNo(firstLoc(a).shelf) - shelfNo(firstLoc(b).shelf) || (a.wineName || '').localeCompare(b.wineName || '', 'en'));
   $('asl_sum').innerHTML = `目前酒窖 ${all.length} 款：已有評估 <b>${done}</b> 款、還沒有 <b>${all.length - done}</b> 款`;
+  const nv = v => all.filter(w => w.assess?.verdict === v).length;
+  if (done) $('asl_sum').innerHTML += `<span class="asl-cnt">${Object.keys(AS_VERDICT).map(v => `<span class="as-v ${v}">${AS_VERDICT[v]} ${nv(v)}</span>`).join('')}</span>`;
   let cab = '';
   $('asl_list').innerHTML = list.map(w => {
-    const l = firstLoc(w), head = l.cabinet !== cab ? `<h4 class="asl-cab">${esc((cab = l.cabinet) || '未放位置')}</h4>` : '';
+    const l = firstLoc(w), key = byV ? (AS_VERDICT[w.assess?.verdict] || '其他') : (l.cabinet || '未放位置'), head = key !== cab ? `<h4 class="asl-cab">${esc(cab = key)}</h4>` : '';
     const ph = thumbUrl(w) ? `<img src="${esc(thumbUrl(w))}" alt="" loading="lazy">` : `<span class="ph">${esc(w.vintage || 'NV')}</span>`;
-    const where = (w.locations || []).filter(x => x.quantity > 0).map(x => `${x.shelf} ${x.quantity}瓶`).join('、');
+    const where = (w.locations || []).filter(x => x.quantity > 0).map(x => `${byV ? x.cabinet + ' ' : ''}${x.shelf} ${x.quantity}瓶`).join('、');
     const tag = w.assess ? `<span class="as-v ${w.assess.verdict}">${AS_VERDICT[w.assess.verdict] || '已評估'}</span>` : '<span class="asl-none">＋ 評估</span>';
     return `${head}<button type="button" class="asl-row" data-aslopen="${esc(w.wineId)}">${ph}<span><b>${esc(w.wineName)}</b><small>${esc([w.vintage || 'NV', w.wineryRegion].filter(Boolean).join('・'))}</small><small>${esc(where)}</small></span>${tag}</button>`;
   }).join('') || `<p class="hint">${g === 'none' ? '目前酒窖裡的酒都有評估了。' : '還沒有評估過的酒。'}</p>`;

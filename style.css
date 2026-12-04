@@ -494,7 +494,9 @@ div.card:focus-visible{outline:2px solid var(--wine);outline-offset:2px}
 .asl-row .asl-none{font-size:13px;color:var(--wine);font-weight:700;white-space:nowrap}
 .as-add{background:none;border:0;padding:6px 0;min-height:0;color:var(--wine);font-weight:700;font-size:16px;opacity:.85}
 .as-ic{margin-left:6px;font-size:15px;cursor:pointer}
-.as-chips{display:flex;gap:8px;flex-wrap:wrap}.as-chips button{border-radius:999px;padding:8px 14px}
+.as-chips{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.as-chips button{border-radius:14px;padding:10px 6px;display:flex;flex-direction:column;align-items:center;gap:3px;line-height:1.2}.as-chips button b{font-size:17px}.as-chips button small{font-size:12px;font-weight:400;opacity:.75;text-align:center;text-wrap:balance}.as-chips button.on small{opacity:.95}
+.as-chips button[data-v=past] b{color:#b3263c}.as-chips button[data-v=now] b{color:#c46f18}.as-chips button[data-v=hold] b{color:#2f7a45}.as-chips button.on b{color:#fff}
+.asl-cnt{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}.asl-cnt .as-v{font-size:13px;padding:3px 10px}
 .as-chips button.on[data-v=hold]{background:#2f7a45;border-color:#2f7a45;color:#fff}.as-chips button.on[data-v=now]{background:#d9822b;border-color:#d9822b;color:#fff}.as-chips button.on[data-v=past]{background:#b3263c;border-color:#b3263c;color:#fff}
 .as-guess{font-size:12px;color:#2f7a45;margin-left:6px;font-weight:400}
 #asText{width:100%;min-height:180px;font-size:14px;line-height:1.55}
@@ -565,7 +567,7 @@ div.card:focus-visible{outline:2px solid var(--wine);outline-offset:2px}
 .pend-add .hint{margin:0}
 
 /* 紅酒紅色框、白酒綠色框 */
-:root{--ver:"20261204c";
+:root{--ver:"20261204d";
   --bg:#eef0ec; --surface:#ffffff; --surface-2:#f6f7f4; --sunk:#e4e8e3;
   --ink:#18201c; --muted:#5f6a64; --faint:#8c968f; --line:#dbe0da;
   --wine:#7a1f33; --wine-2:#5c1626; --on-wine:#ffffff; --wine-soft:#f3e4e7;
