@@ -3710,8 +3710,8 @@
    "revision": 2
   },
   "W104": {
-   "wineName": "Pauillac (Premier Grand Cru Classé)",
-   "wineryRegion": "Château Mouton Rothschild木桐堡★",
+   "wineName": "Château Mouton Rothschild",
+   "wineryRegion": "Château Mouton Rothschild木桐堡★/Pauillac (Premier Grand Cru Classé)",
    "vintage": "2003",
    "entryDate": "",
    "drinkWindow": "現在-2038醒1-1.5h",
@@ -3739,9 +3739,9 @@
    "status": "active",
    "createdAt": "2026-12-03T14:22:41.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-04T01:35:46.670Z",
-   "updatedBy": "浩銓",
-   "revision": 2
+   "updatedAt": "2026-12-04T01:49:17.064Z",
+   "updatedBy": "芝琦",
+   "revision": 3
   },
   "W105": {
    "wineName": "Mas de Daumas Gassac",
@@ -5825,8 +5825,8 @@
    "revision": 3
   }
  },
- "rev": 392,
- "updatedAt": "2026-12-04T01:44:24.446Z",
+ "rev": 393,
+ "updatedAt": "2026-12-04T01:49:17.064Z",
  "pending": [],
  "capacity": {
   "8樓右LB櫃": {
