@@ -3863,15 +3863,20 @@
      "quantity": 1
     }
    ],
-   "photo": "",
-   "thumb": "",
-   "photos": [],
+   "photo": "images/W108-1796348189421.jpg",
+   "thumb": "images/W108-1796348189421-t.jpg",
+   "photos": [
+    {
+     "photo": "images/W108-1796348189421.jpg",
+     "thumb": "images/W108-1796348189421-t.jpg"
+    }
+   ],
    "status": "active",
    "createdAt": "2026-12-03T14:22:41.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-03T14:22:41.000Z",
-   "updatedBy": "Claude",
-   "revision": 1
+   "updatedAt": "2026-12-04T01:36:33.031Z",
+   "updatedBy": "浩銓",
+   "revision": 2
   },
   "W109": {
    "wineName": "Pauillac (Premier Grand Cru Classé)",
@@ -5774,8 +5779,8 @@
    "revision": 3
   }
  },
- "rev": 380,
- "updatedAt": "2026-12-04T01:35:46.671Z",
+ "rev": 381,
+ "updatedAt": "2026-12-04T01:36:33.031Z",
  "pending": [],
  "capacity": {
   "8樓右LB櫃": {
