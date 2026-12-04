@@ -1080,16 +1080,16 @@
     {
      "cabinet": "7樓CAF",
      "shelf": "整櫃",
-     "quantity": 0
+     "quantity": 2
     }
    ],
    "origin": "United States",
    "photo": "images/W030-1794142303511.jpg",
    "referencePrice": 1000,
-   "revision": 7,
+   "revision": 8,
    "source": "贈",
-   "status": "archived",
-   "updatedAt": "2026-12-04T14:26:08.263Z",
+   "status": "active",
+   "updatedAt": "2026-12-04T14:26:21.739Z",
    "updatedBy": "芝琦",
    "vintage": "2023",
    "volume": "750ml",
@@ -1108,9 +1108,7 @@
      "by": "芝琦",
      "at": "2026-11-24T11:22:31.393Z"
     }
-   ],
-   "archivedAt": "2026-11-24T11:22:31.393Z",
-   "archivedBy": "芝琦"
+   ]
   },
   "W031": {
    "createdAt": "",
@@ -6400,8 +6398,8 @@
    "revision": 5
   }
  },
- "rev": 566,
- "updatedAt": "2026-12-04T14:26:08.263Z",
+ "rev": 567,
+ "updatedAt": "2026-12-04T14:26:21.739Z",
  "pending": [],
  "capacity": {
   "8樓右LB櫃": {
