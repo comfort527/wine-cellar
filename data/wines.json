@@ -5284,8 +5284,8 @@
    "revision": 2
   },
   "W143": {
-   "wineName": "Margaux",
-   "wineryRegion": "Château Rauzan-Gassies",
+   "wineName": "Château Rauzan-Gassies",
+   "wineryRegion": "Château Rauzan-Gassies/Margaux",
    "vintage": "2006",
    "entryDate": "",
    "drinkWindow": "現在-2035現完熟黃金期.D2h落瓶",
@@ -5313,9 +5313,9 @@
    "status": "active",
    "createdAt": "2026-12-03T14:22:41.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-04T12:19:08.551Z",
+   "updatedAt": "2026-12-04T12:22:53.634Z",
    "updatedBy": "芝琦",
-   "revision": 2
+   "revision": 3
   },
   "W144": {
    "wineName": "Danny Old Monkey",
@@ -6188,8 +6188,8 @@
    "revision": 3
   }
  },
- "rev": 478,
- "updatedAt": "2026-12-04T12:19:08.551Z",
+ "rev": 479,
+ "updatedAt": "2026-12-04T12:22:53.634Z",
  "pending": [],
  "capacity": {
   "8樓右LB櫃": {
