@@ -3287,7 +3287,8 @@
    "createdBy": "Claude",
    "updatedAt": "2026-12-04T01:16:13.123Z",
    "updatedBy": "浩銓",
-   "revision": 2
+   "revision": 2,
+   "priority": 2
   },
   "W091": {
    "wineName": "**Angler Grands Savarins Moulin-à-Vent Gamay Noir",
@@ -6393,7 +6394,7 @@
    "revision": 5
   }
  },
- "rev": 554,
+ "rev": 555,
  "updatedAt": "2026-12-04T13:40:29.932Z",
  "pending": [],
  "capacity": {
