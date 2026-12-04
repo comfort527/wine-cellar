@@ -1123,16 +1123,16 @@
     {
      "cabinet": "7樓CAF",
      "shelf": "整櫃",
-     "quantity": 2
+     "quantity": 1
     }
    ],
    "origin": "United States",
    "photo": "images/W030-1794142303511.jpg",
    "referencePrice": 1000,
-   "revision": 10,
+   "revision": 11,
    "source": "贈",
    "status": "active",
-   "updatedAt": "2026-12-04T15:08:14.247Z",
+   "updatedAt": "2026-12-04T15:08:38.207Z",
    "updatedBy": "芝琦",
    "vintage": "2023",
    "volume": "750ml",
@@ -1150,6 +1150,16 @@
      "shelf": "第1層",
      "by": "芝琦",
      "at": "2026-11-24T11:22:31.393Z"
+    },
+    {
+     "date": "2026-12-04",
+     "type": "送禮",
+     "reason": "林右昌",
+     "qty": 1,
+     "cabinet": "7樓CAF",
+     "shelf": "整櫃",
+     "by": "芝琦",
+     "at": "2026-12-04T15:08:38.207Z"
     }
    ],
    "ins": [
@@ -6569,8 +6579,8 @@
    "revision": 5
   }
  },
- "rev": 583,
- "updatedAt": "2026-12-04T15:08:14.247Z",
+ "rev": 584,
+ "updatedAt": "2026-12-04T15:08:38.207Z",
  "pending": [],
  "capacity": {
   "8樓右LB櫃": {
@@ -6611,7 +6621,8 @@
   "5cdf0df5-0a5d-4701-923f-a04fab9f698a",
   "ec57c674-8c02-4455-923f-015d6721a34b",
   "61a779ac-11f6-4528-87f4-e8a13e4d93ce",
-  "143ee3b0-4e9f-4c15-bda4-251e23e685f4"
+  "143ee3b0-4e9f-4c15-bda4-251e23e685f4",
+  "f0261fe5-6263-4827-bb09-d82d9983ecf4"
  ],
  "auditHidden": [
   "51d87ec0bde7de23989673806c3ed9a26164ec0b",
