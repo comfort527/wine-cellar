@@ -5632,14 +5632,18 @@
     {
      "photo": "images/W152-1796389617477.jpg",
      "thumb": "images/W152-1796389617477-t.jpg"
+    },
+    {
+     "photo": "images/W152-1796389644412.jpg",
+     "thumb": "images/W152-1796389644412-t.jpg"
     }
    ],
    "status": "active",
    "createdAt": "2026-12-03T14:22:41.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-04T13:07:21.208Z",
+   "updatedAt": "2026-12-04T13:07:48.371Z",
    "updatedBy": "芝琦",
-   "revision": 2
+   "revision": 3
   },
   "W153": {
    "wineName": "***Vieilles Vignes Bordeaux Supérieur",
@@ -6251,8 +6255,8 @@
    "revision": 3
   }
  },
- "rev": 498,
- "updatedAt": "2026-12-04T13:07:21.208Z",
+ "rev": 499,
+ "updatedAt": "2026-12-04T13:07:48.371Z",
  "pending": [],
  "capacity": {
   "8樓右LB櫃": {
