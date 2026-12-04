@@ -5681,8 +5681,8 @@
    "priority": 4
   },
   "W154": {
-   "wineName": "Bordeaux",
-   "wineryRegion": "Jean Marc Maugey",
+   "wineName": "Jean Marc Maugey",
+   "wineryRegion": "Jean Marc Maugey/Bordeaux",
    "vintage": "2004",
    "entryDate": "",
    "drinkWindow": "現在。參考2003年份的酒評資料給出的適飲期約到2014-2017。",
@@ -5705,9 +5705,9 @@
    "status": "active",
    "createdAt": "2026-12-03T14:22:41.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-03T14:22:41.000Z",
-   "updatedBy": "Claude",
-   "revision": 1
+   "updatedAt": "2026-12-04T13:10:16.282Z",
+   "updatedBy": "芝琦",
+   "revision": 2
   },
   "W155": {
    "wineName": "Château Pichon Baron碧尚男爵",
@@ -6261,8 +6261,8 @@
    "revision": 3
   }
  },
- "rev": 504,
- "updatedAt": "2026-12-04T13:09:37.852Z",
+ "rev": 505,
+ "updatedAt": "2026-12-04T13:10:16.283Z",
  "pending": [],
  "capacity": {
   "8樓右LB櫃": {
