@@ -1119,16 +1119,21 @@
      "cabinet": "8樓右LB櫃",
      "shelf": "第1層",
      "quantity": 0
+    },
+    {
+     "cabinet": "7樓CAF",
+     "shelf": "整櫃",
+     "quantity": 2
     }
    ],
    "origin": "United States",
    "photo": "images/W030-1794142303511.jpg",
    "referencePrice": 1000,
-   "revision": 9,
+   "revision": 10,
    "source": "贈",
-   "status": "archived",
-   "updatedAt": "2026-12-04T14:43:22.000Z",
-   "updatedBy": "Claude",
+   "status": "active",
+   "updatedAt": "2026-12-04T15:08:14.247Z",
+   "updatedBy": "芝琦",
    "vintage": "2023",
    "volume": "750ml",
    "wineName": "Diamond Collection Black Label Claret",
@@ -1147,8 +1152,23 @@
      "at": "2026-11-24T11:22:31.393Z"
     }
    ],
-   "archivedAt": "2026-11-24T11:22:31.393Z",
-   "archivedBy": "芝琦"
+   "ins": [
+    {
+     "date": "2026-11-24",
+     "qty": 2,
+     "cabinet": "7樓CAF",
+     "shelf": "整櫃",
+     "note": "入庫",
+     "by": "芝琦",
+     "at": "2026-12-04T15:08:14.247Z"
+    }
+   ],
+   "photos": [
+    {
+     "photo": "images/W030-1794142303511.jpg",
+     "thumb": "images/W030-1794142303511-q60-t.jpg"
+    }
+   ]
   },
   "W031": {
    "createdAt": "",
@@ -6549,8 +6569,8 @@
    "revision": 5
   }
  },
- "rev": 582,
- "updatedAt": "2026-12-04T15:07:11.647Z",
+ "rev": 583,
+ "updatedAt": "2026-12-04T15:08:14.247Z",
  "pending": [],
  "capacity": {
   "8樓右LB櫃": {
