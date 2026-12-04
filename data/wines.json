@@ -6498,10 +6498,44 @@
    "updatedAt": "2026-12-04T14:29:15.624Z",
    "updatedBy": "芝琦",
    "revision": 1
+  },
+  "W177": {
+   "wineName": "Ser Lapo",
+   "wineryRegion": "Mazzei/Chianti Classico Riserva DOCG",
+   "vintage": "2019",
+   "entryDate": "",
+   "drinkWindow": "",
+   "grapeNotes": "",
+   "origin": "Italy",
+   "volume": "750ml",
+   "source": "購",
+   "color": "red",
+   "referencePrice": 1217,
+   "locations": [
+    {
+     "cabinet": "7樓CAF",
+     "shelf": "整櫃",
+     "quantity": 2
+    }
+   ],
+   "photo": "images/W040-1794708463809.jpg",
+   "thumb": "images/W040-1794708463809-t.jpg",
+   "photos": [
+    {
+     "photo": "images/W040-1794708463809.jpg",
+     "thumb": "images/W040-1794708463809-t.jpg"
+    }
+   ],
+   "status": "active",
+   "createdAt": "2026-12-04T14:30:00.167Z",
+   "createdBy": "芝琦",
+   "updatedAt": "2026-12-04T14:30:00.167Z",
+   "updatedBy": "芝琦",
+   "revision": 1
   }
  },
- "rev": 570,
- "updatedAt": "2026-12-04T14:29:15.624Z",
+ "rev": 571,
+ "updatedAt": "2026-12-04T14:30:00.167Z",
  "pending": [],
  "capacity": {
   "8樓右LB櫃": {
