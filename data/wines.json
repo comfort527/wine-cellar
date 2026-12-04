@@ -5664,15 +5664,20 @@
      "quantity": 1
     }
    ],
-   "photo": "",
-   "thumb": "",
-   "photos": [],
+   "photo": "images/W153-1796389775238.jpg",
+   "thumb": "images/W153-1796389775238-t.jpg",
+   "photos": [
+    {
+     "photo": "images/W153-1796389775238.jpg",
+     "thumb": "images/W153-1796389775238-t.jpg"
+    }
+   ],
    "status": "active",
    "createdAt": "2026-12-03T14:22:41.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-03T14:22:41.000Z",
-   "updatedBy": "Claude",
-   "revision": 1
+   "updatedAt": "2026-12-04T13:09:37.852Z",
+   "updatedBy": "芝琦",
+   "revision": 2
   },
   "W154": {
    "wineName": "Bordeaux",
@@ -6255,8 +6260,8 @@
    "revision": 3
   }
  },
- "rev": 502,
- "updatedAt": "2026-12-04T13:08:53.432Z",
+ "rev": 503,
+ "updatedAt": "2026-12-04T13:09:37.852Z",
  "pending": [],
  "capacity": {
   "8樓右LB櫃": {
