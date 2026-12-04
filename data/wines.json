@@ -5166,15 +5166,20 @@
      "quantity": 1
     }
    ],
-   "photo": "",
-   "thumb": "",
-   "photos": [],
+   "photo": "images/W139-1796385869832.jpg",
+   "thumb": "images/W139-1796385869832-t.jpg",
+   "photos": [
+    {
+     "photo": "images/W139-1796385869832.jpg",
+     "thumb": "images/W139-1796385869832-t.jpg"
+    }
+   ],
    "status": "active",
    "createdAt": "2026-12-03T14:22:41.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-03T14:22:41.000Z",
-   "updatedBy": "Claude",
-   "revision": 1
+   "updatedAt": "2026-12-04T12:04:31.633Z",
+   "updatedBy": "芝琦",
+   "revision": 2
   },
   "W140": {
    "wineName": "Pommard Premier Cru Cuvée Dames de La Charité",
@@ -6163,8 +6168,8 @@
    "revision": 3
   }
  },
- "rev": 468,
- "updatedAt": "2026-12-04T12:04:07.201Z",
+ "rev": 469,
+ "updatedAt": "2026-12-04T12:04:31.633Z",
  "pending": [],
  "capacity": {
   "8樓右LB櫃": {
