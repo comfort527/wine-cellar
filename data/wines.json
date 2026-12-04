@@ -3271,15 +3271,20 @@
      "quantity": 1
     }
    ],
-   "photo": "",
-   "thumb": "",
-   "photos": [],
+   "photo": "images/W091-1796346998973.jpg",
+   "thumb": "images/W091-1796346998973-t.jpg",
+   "photos": [
+    {
+     "photo": "images/W091-1796346998973.jpg",
+     "thumb": "images/W091-1796346998973-t.jpg"
+    }
+   ],
    "status": "active",
    "createdAt": "2026-12-03T14:22:41.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-03T14:22:41.000Z",
-   "updatedBy": "Claude",
-   "revision": 1
+   "updatedAt": "2026-12-04T01:16:42.527Z",
+   "updatedBy": "浩銓",
+   "revision": 2
   },
   "W092": {
    "wineName": "Marsannay 'Les Longeroies'",
@@ -5680,8 +5685,8 @@
    "revision": 3
   }
  },
- "rev": 359,
- "updatedAt": "2026-12-04T01:16:13.123Z",
+ "rev": 360,
+ "updatedAt": "2026-12-04T01:16:42.527Z",
  "pending": [],
  "capacity": {
   "8樓右LB櫃": {
