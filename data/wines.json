@@ -4871,7 +4871,8 @@
    "createdBy": "Claude",
    "updatedAt": "2026-12-04T04:57:28.388Z",
    "updatedBy": "芝琦",
-   "revision": 2
+   "revision": 2,
+   "priority": 2
   },
   "W131": {
    "wineName": "Old Master",
@@ -6121,7 +6122,7 @@
    "revision": 3
   }
  },
- "rev": 446,
+ "rev": 447,
  "updatedAt": "2026-12-04T04:57:28.388Z",
  "pending": [],
  "capacity": {
