@@ -5377,14 +5377,18 @@
     {
      "photo": "images/W145-1796389238607.jpg",
      "thumb": "images/W145-1796389238607-t.jpg"
+    },
+    {
+     "photo": "images/W145-1796389243646.jpg",
+     "thumb": "images/W145-1796389243646-t.jpg"
     }
    ],
    "status": "active",
    "createdAt": "2026-12-03T14:22:41.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-04T13:00:41.087Z",
+   "updatedAt": "2026-12-04T13:00:46.484Z",
    "updatedBy": "芝琦",
-   "revision": 2
+   "revision": 3
   },
   "W146": {
    "wineName": "60 Sessantanni Old Vines Primitivo di Manduria",
@@ -6199,8 +6203,8 @@
    "revision": 3
   }
  },
- "rev": 484,
- "updatedAt": "2026-12-04T13:00:41.087Z",
+ "rev": 485,
+ "updatedAt": "2026-12-04T13:00:46.484Z",
  "pending": [],
  "capacity": {
   "8樓右LB櫃": {
