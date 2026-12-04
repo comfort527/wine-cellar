@@ -3135,15 +3135,20 @@
      "quantity": 1
     }
    ],
-   "photo": "",
-   "thumb": "",
-   "photos": [],
+   "photo": "images/W087-1796346591685.jpg",
+   "thumb": "images/W087-1796346591685-t.jpg",
+   "photos": [
+    {
+     "photo": "images/W087-1796346591685.jpg",
+     "thumb": "images/W087-1796346591685-t.jpg"
+    }
+   ],
    "status": "active",
    "createdAt": "2026-12-03T14:22:41.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-03T14:22:41.000Z",
-   "updatedBy": "Claude",
-   "revision": 1
+   "updatedAt": "2026-12-04T01:09:55.682Z",
+   "updatedBy": "浩銓",
+   "revision": 2
   },
   "W088": {
    "wineName": "Hermitage Rouge",
@@ -5650,8 +5655,8 @@
    "revision": 3
   }
  },
- "rev": 353,
- "updatedAt": "2026-12-04T01:08:16.832Z",
+ "rev": 354,
+ "updatedAt": "2026-12-04T01:09:55.682Z",
  "pending": [],
  "capacity": {
   "8樓右LB櫃": {
