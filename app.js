@@ -159,7 +159,7 @@ const PHL_MQ = '(orientation:landscape) and (max-height:500px) and (max-width:10
 const PHONE_MQ = '(max-width:760px) and (orientation:portrait), (max-width:760px) and (min-height:501px)'; // 手機直式
 const SPLIT_MQ = '(min-width:761px) and (max-width:1180px) and (min-height:600px) and (orientation:landscape), (min-width:761px) and (max-width:1400px) and (min-height:600px) and (pointer:coarse) and (orientation:landscape)';
 /* 版本檢查：手機或瀏覽器可能留著舊的 style.css，新程式配舊樣式會讓酒櫃畫不出來。不一致就重新載入樣式。 */
-const APP_VER = '20261204a';
+const APP_VER = '20261204b';
 (function ensureCss() {
   const cur = getComputedStyle(document.documentElement).getPropertyValue('--ver').replace(/["'\s]/g, '');
   if (cur === APP_VER) return;
@@ -1701,7 +1701,7 @@ function assessFormat(text) {
   flush(); return out.join('');
 }
 // 依固定順序重排評估內容（顯示時套用，所以已經存好的評估也會照新順序顯示）：
-// 結論 → 專業酒評 → 年份背景 → 適飲階段表格 → 酒莊定位 → 開瓶建議 → 開瓶前先檢查 → 其他（例如資料來源）
+// 結論 → 年份背景 → 專業酒評 → 適飲階段表格 → 酒莊定位 → 開瓶建議 → 開瓶前先檢查 → 其他（例如資料來源）
 const AS_ORDER = [['year', /年份/], ['review', /酒評|評分/], ['stage', /階段/], ['estate', /酒莊/], ['serve', /開瓶建議|建議|侍酒/], ['check', /檢查/]];
 const asIsTable = t => t.includes('\t') || /^\|.*\|$/.test(t) || /^\|?\s*:?-{2,}/.test(t);
 const asIsHead = t => { t = t.replace(/[：:]$/, ''); return /^#{1,6}\s/.test(t) || (!!t && t.length <= 12 && !/[。，、；！？.!?：:]/.test(t) && !/^\[/.test(t) && !asIsTable(t)); };   // 「酒莊定位：」這種結尾帶冒號的也算標題
@@ -1726,7 +1726,7 @@ function assessReorder(text) {
   const tableHead = table.length || stageNote ? ['適飲階段', table.join('\n'), stageNote].filter(Boolean).join('\n') : '';
   // 其他段落（例如酒標確認）放在「開瓶前先檢查」前面，讓檢查保持在最後；資料來源則放在最後面
   const src = other.filter(b => /來源|參考/.test(b.head)), rest = other.filter(b => !src.includes(b));
-  return [lead, part(keyed.review), part(keyed.year), tableHead, part(keyed.estate), part(keyed.serve), ...rest.map(part), part(keyed.check), ...src.map(part)].filter(x => x.trim()).join('\n\n');
+  return [lead, part(keyed.year), part(keyed.review), tableHead, part(keyed.estate), part(keyed.serve), ...rest.map(part), part(keyed.check), ...src.map(part)].filter(x => x.trim()).join('\n\n');
 }
 // 顯示：結論（字大一點）＋其餘內容
 function assessBody(text) {
@@ -1789,8 +1789,8 @@ ${imgs.length ? `附上 ${imgs.length} 張酒標照片，請先從照片確認�
 請用台灣慣用的繁體中文、一般人看得懂的說法，依照下面的格式寫（純文字，不要用 # 或 ** 等 Markdown 符號）：
 第一行：「結論：」開頭，一兩句話說現在該喝、可以再放，還是已過高峰。
 接著依序寫這些段落，每個段落標題獨立一行：
-專業酒評（這個年份這支酒的專業酒評分數與評語，每位酒評一行，格式「酒評名稱：分數，評語重點」；查不到就寫查不到，不要編造）
 年份背景（這個年份在這個產區的狀況；查得到的話，也寫這個年份這支酒的混調比例與釀造方式）
+專業酒評（這個年份這支酒的專業酒評分數與評語，每位酒評一行，格式「酒評名稱：分數，評語重點」；查不到就寫查不到，不要編造）
 適飲階段：一個「階段」與「估計時間」的表格，每列用 Tab 分隔兩欄，第一列是「階段<Tab>估計時間」；這個時間表怎麼推估出來的說明，寫在表格下面
 酒莊定位（酒莊的等級、風格、是否適合長期陳年；只寫酒莊本身，這個年份的比例寫在年份背景、分數寫在專業酒評）
 開瓶建議（每項一行，格式「項目：說明」，例如醒酒、溫度、搭配）
