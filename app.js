@@ -160,7 +160,7 @@ const PHL_MQ = '(orientation:landscape) and (max-height:500px) and (max-width:10
 const PHONE_MQ = '(max-width:760px) and (orientation:portrait), (max-width:760px) and (min-height:501px)'; // 手機直式
 const SPLIT_MQ = '(min-width:761px) and (max-width:1180px) and (min-height:600px) and (orientation:landscape), (min-width:761px) and (max-width:1400px) and (min-height:600px) and (pointer:coarse) and (orientation:landscape)';
 /* 版本檢查：手機或瀏覽器可能留著舊的 style.css，新程式配舊樣式會讓酒櫃畫不出來。不一致就重新載入樣式。 */
-const APP_VER = '20261204i';
+const APP_VER = '20261204j';
 (function ensureCss() {
   const cur = getComputedStyle(document.documentElement).getPropertyValue('--ver').replace(/["'\s]/g, '');
   if (cur === APP_VER) return;
@@ -1716,7 +1716,7 @@ function renderDupNote() {
     ${after > before ? `<div class="dup-after">加完後：${esc(where(locs))}，共 <b>${after}</b> 瓶（原本 ${before} 瓶）</div>` : ''}
     ${x.tags.length ? `<div class="dup-extra">${x.note ? `備註「${esc(x.note)}」會接在原本備註後面，也記在入庫紀錄。` : ''}${x.labels.length ? `這次的${x.labels.join('、')}會記在入庫紀錄，原本的${x.labels.join('、')}不改。` : ''}</div>` : ''}
     ${same.filter(w => w.status !== 'archived').length > 1 ? `<div class="dup-extra warn">這款酒有重複的資料（${esc(same.map(w => w.wineId).join('、'))}），請通知工程人員整理。</div>` : ''}
-    <div class="acts"><button type="button" class="primary" data-dup="merge">加到原本那筆</button></div>
+    <div class="dup-go">選好下面的櫃位和瓶數後，按最下方的「加到原本那筆」。</div>
     <small class="dup-hint">如果其實是不同的酒，請在酒名加上區別（例如裝瓶版本）；年份或容量不同會自動新增一筆。</small>`;
 }
 // 加到原本那筆：位置與瓶數加上去、記一筆入庫、照片補進去（最多 4 張）；從待入櫃來的會一併移除那筆待入櫃
