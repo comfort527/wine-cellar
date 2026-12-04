@@ -3727,15 +3727,20 @@
      "quantity": 1
     }
    ],
-   "photo": "",
-   "thumb": "",
-   "photos": [],
+   "photo": "images/W104-1796348143034.jpg",
+   "thumb": "images/W104-1796348143034-t.jpg",
+   "photos": [
+    {
+     "photo": "images/W104-1796348143034.jpg",
+     "thumb": "images/W104-1796348143034-t.jpg"
+    }
+   ],
    "status": "active",
    "createdAt": "2026-12-03T14:22:41.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-03T14:22:41.000Z",
-   "updatedBy": "Claude",
-   "revision": 1
+   "updatedAt": "2026-12-04T01:35:46.670Z",
+   "updatedBy": "浩銓",
+   "revision": 2
   },
   "W105": {
    "wineName": "Mas de Daumas Gassac",
@@ -5769,8 +5774,8 @@
    "revision": 3
   }
  },
- "rev": 379,
- "updatedAt": "2026-12-04T01:34:34.902Z",
+ "rev": 380,
+ "updatedAt": "2026-12-04T01:35:46.671Z",
  "pending": [],
  "capacity": {
   "8樓右LB櫃": {
