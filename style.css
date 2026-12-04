@@ -567,7 +567,7 @@ div.card:focus-visible{outline:2px solid var(--wine);outline-offset:2px}
 .pend-add .hint{margin:0}
 
 /* 紅酒紅色框、白酒綠色框 */
-:root{--ver:"20261204d";
+:root{--ver:"20261204e";
   --bg:#eef0ec; --surface:#ffffff; --surface-2:#f6f7f4; --sunk:#e4e8e3;
   --ink:#18201c; --muted:#5f6a64; --faint:#8c968f; --line:#dbe0da;
   --wine:#7a1f33; --wine-2:#5c1626; --on-wine:#ffffff; --wine-soft:#f3e4e7;
@@ -1218,3 +1218,14 @@ div.card.ext{border:2px solid var(--line)}
 .keep-hint{display:block;margin-top:4px;color:#c0182f;font-size:15px}
 .keep-hint[hidden]{display:none}
 
+/* 取出待放（箱子）與移動視窗的「移到哪裡」 */
+.mv-mode{display:grid;grid-template-columns:1fr 1fr;gap:8px}.mv-mode button{border-radius:14px;padding:12px 6px;display:flex;flex-direction:column;align-items:center;gap:3px;line-height:1.2}.mv-mode button b{font-size:16px}.mv-mode button small{font-size:12px;opacity:.7;font-weight:400}.mv-mode button.on{background:#7a1f33;border-color:#7a1f33;color:#fff}.mv-mode button:disabled{opacity:.4}
+.mc.bx{background:linear-gradient(#5b3d22,#3e2914);border:2px dashed #c9955a;color:#f6e7d2}.mc.bx .mc-led{color:#ffd48a}.mc.bx.late{border-color:#ff9a3c;box-shadow:0 0 0 3px rgba(255,154,60,.35)}
+.bx-list{display:flex;flex-direction:column;gap:4px;margin:2px 0 6px}.mc .bx-row{display:grid;grid-template-columns:1fr auto;gap:0 8px;padding:6px 8px;border-radius:8px;background:rgba(0,0,0,.25);font:600 13px var(--body)}.bx-row .bx-nm{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.bx-row .bx-nm small{opacity:.7;font-weight:400}.bx-row .bx-q{color:#ffd48a}.bx-row .bx-meta{grid-column:1/-1;font-weight:400;font-size:12px;opacity:.75}.bx-row .bx-meta.late{color:#ffb070;opacity:1}
+.bx-f{font-size:12px;color:#e8cfa8;padding:2px 2px 4px}.mc.bx.late .bx-f{color:#ffb070;font-weight:700}
+#map:not(.mini-mode) .mc.bx{margin-bottom:14px}
+.dw-loc.bx-loc small{display:block;margin-top:2px}.dw-loc.bx-loc{background:#fbf1e3;border:1px dashed #c9955a;border-radius:10px;padding:8px 10px;margin:4px 6px}
+:root[data-theme="dark"] .dw-loc.bx-loc{background:#2a2117}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .dw-loc.bx-loc{background:#2a2117}}
+
+#map.mini-mode .mc.bx{grid-column:1/-1}

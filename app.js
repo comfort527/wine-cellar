@@ -159,7 +159,7 @@ const PHL_MQ = '(orientation:landscape) and (max-height:500px) and (max-width:10
 const PHONE_MQ = '(max-width:760px) and (orientation:portrait), (max-width:760px) and (min-height:501px)'; // 手機直式
 const SPLIT_MQ = '(min-width:761px) and (max-width:1180px) and (min-height:600px) and (orientation:landscape), (min-width:761px) and (max-width:1400px) and (min-height:600px) and (pointer:coarse) and (orientation:landscape)';
 /* 版本檢查：手機或瀏覽器可能留著舊的 style.css，新程式配舊樣式會讓酒櫃畫不出來。不一致就重新載入樣式。 */
-const APP_VER = '20261204d';
+const APP_VER = '20261204e';
 (function ensureCss() {
   const cur = getComputedStyle(document.documentElement).getPropertyValue('--ver').replace(/["'\s]/g, '');
   if (cur === APP_VER) return;
@@ -260,6 +260,7 @@ function takeOut(d, id, {cabinet, shelf, qty, out}, who, hint) {
   if (!l || l.quantity <= 0) fail(`這個位置已沒有庫存，${hint}`);
   if (l.quantity < qty) fail(`此位置只剩 ${l.quantity} 瓶，${hint}`);
   const old = l.quantity; l.quantity -= qty;
+  if (l.cabinet === BOX && !l.quantity) cur.locations = cur.locations.filter(x => x !== l);   // 箱子空了就不留
   const t = touch(cur, who);
   cur.outs = [...(cur.outs || []), {...out, qty, cabinet, shelf, by: who, at: t}];
   const archived = cur.locations.every(x => !x.quantity);
@@ -614,6 +615,7 @@ function renderMap(list) {
   const cabs = new Map();
   for (const c of S.data?.catalog?.cabinets || []) cabs.set(c, new Map());
   for (const w of list) for (const l of w.locations || []) {
+    if (l.cabinet === BOX) continue;   // 取出待放的酒另外畫成箱子
     if (!cabs.has(l.cabinet)) cabs.set(l.cabinet, new Map());
     const sh = cabs.get(l.cabinet), cur = sh.get(l.shelf) || {...emptyCount(), wines: 0};
     if (l.quantity > 0) { cur[kindOf(w)] += l.quantity; cur.wines++; }
@@ -629,7 +631,7 @@ function renderMap(list) {
   if (!overview || !all.some(([c]) => c === S.cabOpen)) S.cabOpen = overview ? null : S.cabOpen;
   if (overview && !S.cabOpen) {
     $('map').classList.add('mini-mode');
-    $('map').innerHTML = all.map(([cab, sh]) => miniCabHtml(cab, sh)).join('');
+    $('map').innerHTML = boxCardHtml(list) + all.map(([cab, sh]) => miniCabHtml(cab, sh)).join('');
     renderLegend(all);
     return;
   }
@@ -646,9 +648,22 @@ function renderMap(list) {
     const frees = [...sh].map(([nm, x]) => freeAt(cab, nm, countSum(x))).filter(f => f !== null), freeSum = frees.reduce((a, f) => a + f, 0);
     return `<div class="fridge ${on && !S.filter.shelf ? 'on' : ''}"><button class="fr-top" data-cab="${esc(cab)}" aria-pressed="${on && !S.filter.shelf}" aria-label="${esc(cab)}：${sum} 瓶，${sh.size} 層${frees.length ? `，空位 ${freeSum}` : ''}"><span class="fr-name">${esc(cab)}</span><span class="fr-led">${sum}</span><span class="fr-sub">${frees.length ? `<span class="cap-top ${freeSum ? '' : 'full'}">${freeSum ? `空位 <b>${freeSum}</b>` : '已滿'}</span>` : `${sh.size} 層`}</span></button><div class="fr-door"><div class="fr-in">${shelves}</div></div><span class="fr-feet"></span></div>`;
   }).join('');
-  $('map').innerHTML = html ? html + '' : '<p class="hint">還沒有存放位置。</p>';
+  const box = boxCardHtml(list, S.filter?.cabinet === BOX);
+  $('map').innerHTML = S.filter?.cabinet === BOX && box ? box : html || box ? box + html : '<p class="hint">還沒有存放位置。</p>';
   fillBottles(true);
   if (html) renderLegend(all);
+}
+/* 取出待放（箱子）：從櫃子拿出來、還沒決定放哪的酒。位置記成 {cabinet: '取出待放', shelf: '原 <櫃位> <層位>', quantity, boxAt: 取出日期, boxBy: 誰}；
+   箱子裡沒酒時首頁不顯示，不列進櫃位選單與 catalog。決定位置後照平常按「移動」放進櫃子 */
+const BOX = '取出待放', BOX_LATE = 7;
+const boxDays = l => l.boxAt ? Math.max(0, Math.round((Date.parse(today()) - Date.parse(l.boxAt.slice(0, 10))) / 864e5)) : 0;
+function boxCardHtml(list, open) {
+  const items = []; for (const w of list) for (const l of w.locations || []) if (l.cabinet === BOX && l.quantity > 0) items.push({w, l});
+  if (!items.length) return '';
+  items.sort((a, b) => boxDays(b.l) - boxDays(a.l));
+  const n = items.reduce((s, x) => s + x.l.quantity, 0), late = items.some(x => boxDays(x.l) >= BOX_LATE);
+  const rows = items.map(({w, l}) => { const d = boxDays(l); return `<button type="button" class="bx-row" data-boxopen="${esc(w.wineId)}"><span class="bx-nm"><b>${esc(w.wineName)}</b> <small>${esc(w.vintage || 'NV')}</small></span><span class="bx-q">×${l.quantity}</span><small class="bx-meta ${d >= BOX_LATE ? 'late' : ''}">${[l.boxBy && nameOf(l.boxBy), (d ? d + ' 天前' : '今天') + '取出', l.shelf].filter(Boolean).map(esc).join('・')}</small></button>`; }).join('');
+  return `<div class="mc bx ${late ? 'late' : ''} ${open ? 'open' : ''}"><button type="button" class="mc-h" data-cab="${BOX}" data-shelf="" aria-pressed="${!!open}" aria-label="取出待放：${n} 瓶，點一下只看箱子裡的酒"><span class="mc-n">📦 取出待放</span><span class="mc-led">${n}</span></button><div class="bx-list">${rows}</div><div class="bx-f">${late ? `⚠ 有酒放超過 ${BOX_LATE} 天還沒歸位` : `${items.length} 款・決定位置後按「移動」`}</div></div>`;
 }
 // 酒櫃下方的圖例：紅酒、白酒／香檳一定列；甜酒／貴腐、清酒有放在酒櫃裡才列
 function renderLegend(all) {
@@ -868,7 +883,7 @@ function renderDrawer() {
   const ed = canEdit(), use = canUse(), t = total(w), archived = w.status === 'archived';
   const facts = `<div><dt>酒種</dt><dd>${colorName(w)}</dd></div>` + [['wineryRegion', '酒莊／產區'], ['origin', '產地'], ['volume', '容量'], ['source', '來源'], ['referencePrice', '參考價格'], ['entryDate', '入庫日期'], ['drinkWindow', '適飲期']]
     .map(([k, l]) => `<div><dt>${l}</dt><dd>${k === 'referencePrice' ? fmtPrice(w[k]) : esc(w[k] || '—')}${k === 'drinkWindow' && w.assess ? '<span class="as-ic" data-asgo role="button" title="看適飲評估">📝</span>' : ''}</dd></div>`).join('');
-  const locs = (w.locations || []).map(l => `<div class="dw-loc ${S.filter?.cabinet === l.cabinet && (!S.filter.shelf || S.filter.shelf === l.shelf) ? 'here' : ''}"><span class="where">${esc(l.cabinet)} <small>· ${esc(l.shelf)}</small></span><span class="n">${l.quantity}</span></div>`).join('');
+  const locs = (w.locations || []).map(l => l.cabinet === BOX ? `<div class="dw-loc bx-loc"><span class="where">📦 取出待放 <small>${esc([[l.boxAt ? fmtDate(l.boxAt.slice(0, 10)) : '', l.boxBy && nameOf(l.boxBy), '取出'].filter(Boolean).join(' '), l.shelf].join('・'))}</small></span><span class="n">${l.quantity}</span></div>` : `<div class="dw-loc ${S.filter?.cabinet === l.cabinet && (!S.filter.shelf || S.filter.shelf === l.shelf) ? 'here' : ''}"><span class="where">${esc(l.cabinet)} <small>· ${esc(l.shelf)}</small></span><span class="n">${l.quantity}</span></div>`).join('');
   const prevSl = $('drawerBody').querySelector('.slides'), keep = S.drawerShown === S.drawer && prevSl ? prevSl.scrollLeft : 0;
   S.drawerShown = S.drawer;
   $('drawerBody').innerHTML = `
@@ -1109,6 +1124,7 @@ function wire() {
   $('map').addEventListener('click', e => {
     const op = e.target.closest('[data-cabopen]');
     if (op) { S.cabOpen = op.dataset.cabopen; S.filter = {cabinet: S.cabOpen, shelf: ''}; render(); return; }
+    const bo = e.target.closest('[data-boxopen]'); if (bo) { openDrawer(bo.dataset.boxopen); return; }
     if (e.target.closest('[data-cabback]')) { S.cabOpen = null; if (S.filter?.cabinet) S.filter = null; render(); return; }
     const b = e.target.closest('[data-cab]'); if (!b) return;
     const next = {cabinet: b.dataset.cab, shelf: b.dataset.shelf || ''};
@@ -1218,6 +1234,8 @@ function wire() {
   onSubmit('wineForm', 'wineErr', saveWine);
   onSubmit('stockForm', 'stockErr', saveStock);
   onSubmit('moveForm', 'moveErr', saveMove);
+  $('mvMode').addEventListener('click', e => { const b = e.target.closest('[data-mm]'); if (b && !b.disabled) setMoveMode(b.dataset.mm); });
+  $('m_from').addEventListener('change', () => setMoveMode(S.moveMode));
   document.querySelectorAll('input[name=s_type]').forEach(r => r.addEventListener('change', () => { $('s_reasonLbl').textContent = r.value === '其他' ? '說明 *' : '說明（選填）'; }));
   onSubmit('locForm', 'locErr', saveCatalog);
   onSubmit('capForm', 'capErr', saveCapacity);
@@ -1452,7 +1470,7 @@ async function changeToken() {
 const isRemoved = (cab, sh) => (S.data?.catalog?.removed || []).some(r => r.cabinet === cab && (!r.shelf || r.shelf === sh));
 const hasBottles = (cab, sh) => active().some(w => (w.locations || []).some(l => l.cabinet === cab && (!sh || l.shelf === sh) && l.quantity > 0));
 function locOptions(kind) {
-  const names = new Set(S.data?.catalog?.[kind] || []); for (const w of wines()) for (const l of w.locations || []) names.add(kind === 'cabinets' ? l.cabinet : l.shelf);
+  const names = new Set(S.data?.catalog?.[kind] || []); for (const w of wines()) for (const l of w.locations || []) if (l.cabinet !== BOX) names.add(kind === 'cabinets' ? l.cabinet : l.shelf);
   return [...names].filter(n => n && (kind !== 'cabinets' || !isRemoved(n, '') || hasBottles(n, ''))).sort();
 }
 /* 櫃位／層位一律用下拉選單：選項來自「管理 → 櫃位／層位」與目前資料裡用過的名稱 */
@@ -1586,6 +1604,7 @@ async function saveWine() {
     await mutate(d => {
       const cur = d.wines[id]; if (!cur) fail('這款酒已不存在，請重新整理。');
       if ((cur.revision || 0) !== rev) fail('資料已被其他人更新。請關閉視窗重新查看，再套用你的修改。');
+      for (const l of r.locations) { const o = (cur.locations || []).find(x => x.cabinet === l.cabinet && x.shelf === l.shelf); if (o?.boxAt) { l.boxAt = o.boxAt; l.boxBy = o.boxBy; } }
       const t = now(), next = {...cur, ...r, updatedAt: t, updatedBy: who, revision: rev + 1};
       if (total(r) > 0) { next.status = 'active'; delete next.archivedAt; delete next.archivedBy; }
       else if (cur.status !== 'archived') { next.status = 'archived'; next.archivedAt = t; next.archivedBy = who; }
@@ -2082,12 +2101,22 @@ function openMove(id, cab, shelf) {
   $('moveWine').textContent = [w.wineName, w.vintage].filter(Boolean).join('　');
   locPicker($('m_from'), 'm_fromr', '從哪裡移出', w, cab, shelf);
   fillLocPair($('m_cab'), $('m_shelf')); $('m_qty').value = '1'; $('m_note').value = '';
+  setMoveMode(pickedLoc('m_fromr', w)?.cabinet === BOX ? 'loc' : 'box');
   $('m_date').value = today(); $('m_date').max = today();
   showDialog('moveModal');
 }
+// 移到哪裡：「📦 先取出」不用選櫃位，放進取出待放；「🗄 放到指定櫃位」照舊選櫃位和層位。從箱子移出時只能選櫃位
+function setMoveMode(m) {
+  const fromBox = pickedLoc('m_fromr', S.move)?.cabinet === BOX; if (fromBox) m = 'loc';
+  S.moveMode = m;
+  document.querySelectorAll('#mvMode [data-mm]').forEach(b => { const on = b.dataset.mm === m; b.classList.toggle('on', on); b.setAttribute('aria-pressed', on); });
+  $('mvMode').querySelector('[data-mm=box]').disabled = fromBox;
+  $('mvLoc').hidden = m === 'box';
+}
 async function saveMove() {
   const id = S.move.wineId, from = pickedLoc('m_fromr', S.move);
-  const to = {cabinet: $('m_cab').value.trim(), shelf: $('m_shelf').value.trim()};
+  if (from && S.moveMode === 'box' && from.cabinet === BOX) fail('這瓶已經在取出待放，請選「放到指定櫃位」。');
+  const to = S.moveMode === 'box' && from ? {cabinet: BOX, shelf: `原 ${from.cabinet} ${from.shelf}`} : {cabinet: $('m_cab').value.trim(), shelf: $('m_shelf').value.trim()};
   const qty = Number($('m_qty').value), date = $('m_date').value, note = $('m_note').value.trim(), who = S.session.label;
   if (!from) fail('請選擇要從哪個位置移出。');
   if (!to.cabinet || !to.shelf) fail('請選擇要移到的櫃位和層位。');
@@ -2097,6 +2126,7 @@ async function saveMove() {
   const res = await runOp('move', {id, from: {cabinet: from.cabinet, shelf: from.shelf}, to, qty, date, note, who},
     x => `移動 ${id} ${x.name}：${from.cabinet}/${from.shelf} → ${to.cabinet}/${to.shelf}（×${qty}）\n\n日期：${date}${note ? '\n備註：' + note : ''}`);
   $('moveModal').close();
+  if (to.cabinet === BOX) return toast(res.brief ? `已取出 ${qty} 瓶到「📦 取出待放」${res.note}` : `已取出 ${qty} 瓶，放在首頁的「📦 取出待放」。決定位置後再按「移動」。`);
   toast(res.brief ? `已移動 ${qty} 瓶到 ${to.cabinet} / ${to.shelf}${res.note}` : `已移動 ${qty} 瓶到 ${to.cabinet} / ${to.shelf}（那裡現有 ${res.now} 瓶）。`);
 }
 function moveIn(d, {id, from, to, qty, date, note, who}) {
@@ -2108,10 +2138,12 @@ function moveIn(d, {id, from, to, qty, date, note, who}) {
     src.quantity -= qty;
     let dst = locs.find(x => x.cabinet === to.cabinet && x.shelf === to.shelf);
     if (dst) dst.quantity += qty; else { dst = {cabinet: to.cabinet, shelf: to.shelf, quantity: qty}; locs.push(dst); }
+    if (to.cabinet === BOX) { dst.boxAt = date; dst.boxBy = who; }   // 同一個原位置再取出：日期、人改成最近這次
     cur.locations = locs.filter(x => x.quantity > 0 || x === dst);
     const t = touch(cur, who);
     cur.moves = [...(cur.moves || []), {date, qty, from: {cabinet: from.cabinet, shelf: from.shelf}, to, note, by: who, at: t}];
     d.catalog = d.catalog || {cabinets: [], shelves: []};
+    if (to.cabinet === BOX) return {name: cur.wineName, now: dst.quantity};
     if (!d.catalog.cabinets.includes(to.cabinet)) d.catalog.cabinets.push(to.cabinet);
     if (!d.catalog.shelves.includes(to.shelf)) d.catalog.shelves.push(to.shelf);
     return {name: cur.wineName, now: dst.quantity};
