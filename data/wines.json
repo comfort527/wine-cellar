@@ -5102,7 +5102,8 @@
     "source": "Claude Opus",
     "by": "Claude",
     "at": "2026-12-04T04:32:48.000Z"
-   }
+   },
+   "priority": 2
   },
   "W125": {
    "wineName": "Remírez de Ganuza Rioja Reserva",
@@ -7161,7 +7162,7 @@
    }
   }
  },
- "rev": 600,
+ "rev": 601,
  "updatedAt": "2026-12-04T15:45:57.548Z",
  "pending": [],
  "capacity": {
