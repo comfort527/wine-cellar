@@ -5288,8 +5288,8 @@
    "revision": 1
   },
   "W155": {
-   "wineName": "Pauillac (Grand Cru Classé)",
-   "wineryRegion": "Château Pichon Baron",
+   "wineName": "Château Pichon Baron碧尚男爵",
+   "wineryRegion": "Château Pichon Baron碧尚男爵堡/Pauillac (Grand Cru Classé)",
    "vintage": "2004",
    "entryDate": "",
    "drinkWindow": "2030-2032,現已巔峰,醒酒1h",
@@ -5312,9 +5312,9 @@
    "status": "active",
    "createdAt": "2026-12-03T14:22:41.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-03T14:22:41.000Z",
-   "updatedBy": "Claude",
-   "revision": 1
+   "updatedAt": "2026-12-04T02:13:04.564Z",
+   "updatedBy": "芝琦",
+   "revision": 2
   },
   "W156": {
    "wineName": "Pauillac (Grand Cru Classé)",
@@ -5839,8 +5839,8 @@
    "revision": 3
   }
  },
- "rev": 406,
- "updatedAt": "2026-12-04T02:08:28.364Z",
+ "rev": 407,
+ "updatedAt": "2026-12-04T02:13:04.564Z",
  "pending": [],
  "capacity": {
   "8樓右LB櫃": {
