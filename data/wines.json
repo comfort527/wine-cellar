@@ -3914,8 +3914,8 @@
    "revision": 3
   },
   "W110": {
-   "wineName": "Pauillac (Premier Grand Cru Classé)",
-   "wineryRegion": "Château Mouton Rothschild木桐堡★",
+   "wineName": "Château Mouton Rothschild木桐堡",
+   "wineryRegion": "Château Mouton Rothschild木桐堡★/Pauillac (Premier Grand Cru Classé)",
    "vintage": "2011",
    "entryDate": "",
    "drinkWindow": "現在-2040剛進適飲.現喝醒2h以上",
@@ -3943,9 +3943,9 @@
    "status": "active",
    "createdAt": "2026-12-03T14:22:41.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-04T01:37:02.072Z",
-   "updatedBy": "浩銓",
-   "revision": 2
+   "updatedAt": "2026-12-04T01:52:45.201Z",
+   "updatedBy": "芝琦",
+   "revision": 3
   },
   "W111": {
    "wineName": "Château L’Église-Clinet",
@@ -5825,8 +5825,8 @@
    "revision": 3
   }
  },
- "rev": 397,
- "updatedAt": "2026-12-04T01:52:00.567Z",
+ "rev": 398,
+ "updatedAt": "2026-12-04T01:52:45.201Z",
  "pending": [],
  "capacity": {
   "8樓右LB櫃": {
