@@ -5817,14 +5817,18 @@
     {
      "photo": "images/W157-1796390702624.jpg",
      "thumb": "images/W157-1796390702624-t.jpg"
+    },
+    {
+     "photo": "images/W157-1796390723566.jpg",
+     "thumb": "images/W157-1796390723566-t.jpg"
     }
    ],
    "status": "active",
    "createdAt": "2026-12-03T14:22:41.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-04T13:25:03.965Z",
+   "updatedAt": "2026-12-04T13:25:24.866Z",
    "updatedBy": "芝琦",
-   "revision": 4
+   "revision": 5
   },
   "W158": {
    "wineName": "Grand Vin Pauillac (Premier Grand Cru Classé)",
@@ -6291,8 +6295,8 @@
    "revision": 3
   }
  },
- "rev": 514,
- "updatedAt": "2026-12-04T13:25:03.965Z",
+ "rev": 515,
+ "updatedAt": "2026-12-04T13:25:24.866Z",
  "pending": [],
  "capacity": {
   "8樓右LB櫃": {
