@@ -4948,10 +4948,10 @@
    "vintage": "2010",
    "entryDate": "",
    "drinkWindow": "2010-2018",
-   "grapeNotes": "",
+   "grapeNotes": "Ping Kiang平江贈",
    "origin": "United States",
    "volume": "750ml",
-   "source": "",
+   "source": "贈",
    "color": "red",
    "referencePrice": 1560,
    "locations": [
@@ -4972,9 +4972,9 @@
    "status": "active",
    "createdAt": "2026-12-03T14:22:41.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-04T11:34:02.091Z",
+   "updatedAt": "2026-12-04T11:35:44.096Z",
    "updatedBy": "芝琦",
-   "revision": 2,
+   "revision": 3,
    "priority": 4
   },
   "W134": {
@@ -6138,8 +6138,8 @@
    "revision": 3
   }
  },
- "rev": 452,
- "updatedAt": "2026-12-04T11:34:02.091Z",
+ "rev": 453,
+ "updatedAt": "2026-12-04T11:35:44.096Z",
  "pending": [],
  "capacity": {
   "8樓右LB櫃": {
