@@ -6366,19 +6366,24 @@
      "quantity": 1
     }
    ],
-   "photo": "",
-   "thumb": "",
-   "photos": [],
+   "photo": "images/W173-1796391412941.jpg",
+   "thumb": "images/W173-1796391412941-t.jpg",
+   "photos": [
+    {
+     "photo": "images/W173-1796391412941.jpg",
+     "thumb": "images/W173-1796391412941-t.jpg"
+    }
+   ],
    "status": "active",
    "createdAt": "2026-12-03T14:22:41.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-03T14:45:23.104Z",
+   "updatedAt": "2026-12-04T13:36:54.722Z",
    "updatedBy": "芝琦",
-   "revision": 3
+   "revision": 4
   }
  },
- "rev": 546,
- "updatedAt": "2026-12-04T13:36:33.243Z",
+ "rev": 547,
+ "updatedAt": "2026-12-04T13:36:54.722Z",
  "pending": [],
  "capacity": {
   "8樓右LB櫃": {
