@@ -160,7 +160,7 @@ const PHL_MQ = '(orientation:landscape) and (max-height:500px) and (max-width:10
 const PHONE_MQ = '(max-width:760px) and (orientation:portrait), (max-width:760px) and (min-height:501px)'; // 手機直式
 const SPLIT_MQ = '(min-width:761px) and (max-width:1180px) and (min-height:600px) and (orientation:landscape), (min-width:761px) and (max-width:1400px) and (min-height:600px) and (pointer:coarse) and (orientation:landscape)';
 /* 版本檢查：手機或瀏覽器可能留著舊的 style.css，新程式配舊樣式會讓酒櫃畫不出來。不一致就重新載入樣式。 */
-const APP_VER = '20261204h';
+const APP_VER = '20261204i';
 (function ensureCss() {
   const cur = getComputedStyle(document.documentElement).getPropertyValue('--ver').replace(/["'\s]/g, '');
   if (cur === APP_VER) return;
@@ -1067,8 +1067,9 @@ function wire() {
     const rb = e.target.closest('[data-rebuy]'); if (rb) return rebuy(rb.dataset.rebuy);
     const op = e.target.closest('[data-memopen]'); if (op) { $('memModal').close(); openDrawer(op.dataset.memopen); }
   });
-  for (const id of ['f_vintage', 'f_wineName', 'f_wineryRegion']) $(id).addEventListener('input', () => { renderRebuyNote(); renderDupNote(); });
-  $('dupNote').addEventListener('click', e => { const b = e.target.closest('[data-dup]'); if (!b) return; if (b.dataset.dup === 'merge') submit('wineForm', 'wineErr', () => mergeDup(S.dupTarget)); else { S.dupOk = true; renderDupNote(); } });
+  for (const id of ['f_vintage', 'f_wineName', 'f_wineryRegion', 'f_volumeChoice', 'f_volumeOther']) for (const ev of ['input', 'change']) $(id).addEventListener(ev, () => { renderRebuyNote(); renderDupNote(); });
+  for (const ev of ['input', 'change']) $('locInputs').addEventListener(ev, () => { if (!$('dupNote').hidden) renderDupNote(); });
+  $('dupNote').addEventListener('click', e => { if (e.target.closest('[data-dup=merge]')) submit('wineForm', 'wineErr', () => mergeDup(S.dupTarget)); });
   $('kindList').addEventListener('click', e => {
     const b = e.target.closest('[data-kind]'); if (!b) return;
     exitSearch(false);
@@ -1584,7 +1585,7 @@ function openWineForm(w, pend, rb) {
     $('f_vintage').classList.add('rb-check'); document.querySelectorAll('#locInputs select, #locInputs [data-k=quantity]').forEach(el => el.classList.add('rb-check'));
     renderNewStrip();
   }
-  renderRebuyNote(); S.dupOk = false; S.dupTarget = null; renderDupNote();
+  renderRebuyNote(); S.dupTarget = null; renderDupNote();
   $('wineModal').dataset.mode = w ? 'edit' : 'new'; $('copyWineBtn').hidden = !w;
   $('wineModal').dispatchEvent(new Event('keepcheck'));
   showDialog('wineModal');
@@ -1633,7 +1634,7 @@ async function saveWine() {
   } else {
     const target = S.rebuy ? rebuyTarget() : null;
     if (target) return mergeRebuy(target, r, who);
-    if (!S.dupOk && findDup()) { renderDupNote(); $('dupNote').scrollIntoView({block: 'center', behavior: 'smooth'}); fail('已經有同一款酒，請在上方選擇「加到原本那筆」或「還是新增一筆」。'); }
+    const dup = findDup(); if (dup) return mergeDup(dup);   // 酒名、酒莊、年份、容量都一樣＝同一款酒，一律加到原本那筆
     const src = S.fromPend, photos = S.pendKeep.slice();
     for (const ph of S.newPhotos) photos.push(await uploadPhoto(ph, 'new'));
     const photo = photos[0]?.photo || '', thumb = photos[0]?.thumb || '';
@@ -1649,39 +1650,74 @@ async function saveWine() {
   }
 }
 
-/* 編輯中按「複製」：用表單上目前的內容開一筆新酒款，除了櫃位與數量以外全部帶過去（照片沿用同一個檔案，不重複上傳） */
+/* 編輯中按「複製」：用表單上目前的內容開一筆新酒款，除了櫃位、數量與照片以外全部帶過去。
+   只改櫃位／瓶數＝同一款酒多幾瓶，存檔時自動加到原本那筆；改了年份或容量（或酒名、酒莊）就是另一款酒，新增一筆，照片要重拍 */
 function copyWine() {
   const src = S.editing; if (!src || !canEdit()) return;
   const f = $('wineForm'), snap = [...f.querySelectorAll('input:not([type=file]):not([type=radio]), select, textarea')].filter(el => el.id && !el.closest('#locInputs')).map(el => [el.id, el.value]);
-  const col = document.querySelector('input[name=f_color]:checked')?.value || kindOf(src), photos = photosOf(src).slice();
+  const col = document.querySelector('input[name=f_color]:checked')?.value || kindOf(src);
   dlgClose.call($('wineModal'));
   openWineForm(null);
   for (const [id, v] of snap) { const el = $(id); if (el) el.value = v; }
   for (const [c, o] of [['f_originChoice', 'f_originOther'], ['f_volumeChoice', 'f_volumeOther'], ['f_sourceChoice', 'f_sourceOther']]) $(o).hidden = $(c).value !== '__other__';
   document.querySelectorAll('input[name=f_color]').forEach(r => r.checked = r.value === col);
   $('f_entryDate').value = today();   // 入庫日期改填今天
-  S.pendKeep = photos; renderNewStrip();
+  S.pendKeep = []; renderNewStrip();
   $('wineTitle').textContent = '複製酒款';
   document.querySelectorAll('#locInputs select, #locInputs [data-k=quantity]').forEach(el => el.classList.add('rb-check'));
   $('wineModal').dispatchEvent(new Event('keepcheck'));
   renderDupNote();
-  toast('已複製，請選擇櫃位與數量後儲存。');
+  toast('已複製。只改櫃位就會加到原本那筆；改了年份或容量會新增一筆（照片請重拍）。');
 }
-/* 新增酒款時的防呆：已經有同名、同年份（酒莊有填就要相同）的酒，提醒加到原本那筆，避免同一款酒登錄成兩筆 */
-function findDup() {
-  if (S.editing || S.rebuy) return null;
+/* 新增酒款時的防呆：酒名、年份、容量都一樣（酒莊有填就要相同）就是同一款酒，存檔時一律加到原本那筆，不再另建一筆。
+   容量沒填當作 750ml；比對忽略大小寫與空白 */
+const volKey = v => normKey(v || '750ml');
+function dupMatches() {
+  if (S.editing || S.rebuy) return [];
   const n = normKey($('f_wineName').value), v = normKey($('f_vintage').value), r = normKey($('f_wineryRegion').value);
-  if (!n) return null;
-  const same = wines().filter(w => normKey(w.wineName) === n && normKey(w.vintage) === v && (!r || !normKey(w.wineryRegion) || normKey(w.wineryRegion) === r));
-  return same.find(w => w.status !== 'archived') || same[0] || null;
+  const vol = volKey(($('f_volumeChoice').value === '__other__' ? $('f_volumeOther').value : $('f_volumeChoice').value).trim());
+  if (!n) return [];
+  return wines().filter(w => normKey(w.wineName) === n && normKey(w.vintage) === v && volKey(w.volume) === vol && (!r || !normKey(w.wineryRegion) || normKey(w.wineryRegion) === r));
+}
+function findDup() { const same = dupMatches(); return same.find(w => w.status !== 'archived') || same[0] || null; }
+// 表單上填的位置與瓶數（還沒存）
+function formLocs() {
+  const out = [];
+  for (const row of $('locInputs').children) {
+    const g = k => row.querySelector(`[data-k="${k}"]`)?.value.trim() || '', cabinet = g('cabinet'), shelf = g('shelf'), quantity = Number(g('quantity')) || 0;
+    if (cabinet && shelf && quantity > 0) out.push({cabinet, shelf, quantity});
+  }
+  return out;
+}
+// 這次和原本那筆不一樣的備註、來源、價格：備註接在原本後面（加日期），來源、價格記在入庫紀錄；原本的資料不改
+function mergeExtras(cur, r, date) {
+  const on = String(cur.grapeNotes || '').trim(), nn = String(r.grapeNotes || '').trim();
+  let note = nn && nn !== on ? (on && nn.startsWith(on) ? nn.slice(on.length).replace(/^[\s；;,，、。]+/, '') : nn) : '';
+  if (note && on.includes(note)) note = '';
+  const tags = [], labels = [];
+  if (note) tags.push(note);
+  if (r.source && r.source !== (cur.source || '')) { tags.push('來源：' + r.source); labels.push('來源'); }
+  if (r.referencePrice != null && r.referencePrice !== '' && Number(r.referencePrice) !== Number(cur.referencePrice)) { tags.push('參考價 ' + r.referencePrice); labels.push('價格'); }
+  return {note, tags, labels, notes: note ? (on ? on + '；' : '') + fmtDate(date) + ' ' + note : on};
 }
 function renderDupNote() {
-  const el = $('dupNote'), t = findDup(); S.dupTarget = t;
-  if (!t || S.dupOk) { el.hidden = true; return; }
-  const where = (t.locations || []).filter(l => l.quantity > 0).map(l => `${l.cabinet}・${l.shelf} ${l.quantity} 瓶`).join('、');
+  const el = $('dupNote'), same = dupMatches(), t = same.find(w => w.status !== 'archived') || same[0] || null; S.dupTarget = t;
+  const sb = $('wineForm').querySelector('.dact button[type=submit]');
+  if (sb) sb.textContent = t ? '加到原本那筆' : '儲存資料';
+  if (!t) { el.hidden = true; return; }
+  const locs = (t.locations || []).filter(l => l.quantity > 0).map(l => ({...l})), before = locs.reduce((a, l) => a + l.quantity, 0);
+  for (const l of formLocs()) { const ex = locs.find(x => x.cabinet === l.cabinet && x.shelf === l.shelf); if (ex) ex.quantity += l.quantity; else locs.push({...l}); }
+  const after = locs.reduce((a, l) => a + l.quantity, 0), where = ls => ls.map(l => `${l.cabinet}・${l.shelf} ${l.quantity} 瓶`).join('、');
+  const now0 = (t.locations || []).filter(l => l.quantity > 0);
+  const r = {grapeNotes: $('f_grapeNotes').value, source: ($('f_sourceChoice').value === '__other__' ? $('f_sourceOther').value : $('f_sourceChoice').value).trim(), referencePrice: $('f_referencePrice').value.trim() === '' ? null : Number($('f_referencePrice').value)};
+  const x = mergeExtras(t, r, $('f_entryDate').value || today());
   el.hidden = false;
-  el.innerHTML = `⚠️ 已經有這款酒：<b>${esc([t.wineName, t.vintage].filter(Boolean).join(' '))}</b>（${t.status === 'archived' ? '已喝完' : esc(where || '沒有庫存')}${t.assess ? '・有適飲評估' : ''}）。同一款酒建議登錄成一筆，位置和瓶數加在一起，適飲評估、出庫紀錄才會共用。
-    <div class="acts"><button type="button" class="primary" data-dup="merge">加到原本那筆</button><button type="button" data-dup="new">還是新增一筆</button></div>`;
+  el.innerHTML = `⚠️ 已經有這款酒：<b>${esc([t.wineName, t.vintage, t.volume && t.volume !== '750ml' ? t.volume : ''].filter(Boolean).join(' '))}</b>（${t.status === 'archived' ? '已喝完' : esc(where(now0) || '沒有庫存')}${t.assess ? '・有適飲評估' : ''}）。同一款酒會登錄成一筆，位置和瓶數加在一起，適飲評估、出庫紀錄才會共用。
+    ${after > before ? `<div class="dup-after">加完後：${esc(where(locs))}，共 <b>${after}</b> 瓶（原本 ${before} 瓶）</div>` : ''}
+    ${x.tags.length ? `<div class="dup-extra">${x.note ? `備註「${esc(x.note)}」會接在原本備註後面，也記在入庫紀錄。` : ''}${x.labels.length ? `這次的${x.labels.join('、')}會記在入庫紀錄，原本的${x.labels.join('、')}不改。` : ''}</div>` : ''}
+    ${same.filter(w => w.status !== 'archived').length > 1 ? `<div class="dup-extra warn">這款酒有重複的資料（${esc(same.map(w => w.wineId).join('、'))}），請通知工程人員整理。</div>` : ''}
+    <div class="acts"><button type="button" class="primary" data-dup="merge">加到原本那筆</button></div>
+    <small class="dup-hint">如果其實是不同的酒，請在酒名加上區別（例如裝瓶版本）；年份或容量不同會自動新增一筆。</small>`;
 }
 // 加到原本那筆：位置與瓶數加上去、記一筆入庫、照片補進去（最多 4 張）；從待入櫃來的會一併移除那筆待入櫃
 async function mergeDup(target) {
@@ -1697,12 +1733,14 @@ async function mergeDup(target) {
     const before = (cur.locations || []).reduce((a, l) => a + (l.quantity || 0), 0), t = now();
     cur.locations = cur.locations || [];
     for (const l of add) { const ex = cur.locations.find(x => x.cabinet === l.cabinet && x.shelf === l.shelf); if (ex) ex.quantity += l.quantity; else cur.locations.push({...l}); }
-    cur.ins = [...(cur.ins || []), ...add.map(l => ({date, qty: l.quantity, cabinet: l.cabinet, shelf: l.shelf, note: src ? '由待入櫃加入' : '入庫', by: who, at: t}))];
+    const x = mergeExtras(cur, r, date); if (x.note) cur.grapeNotes = x.notes;
+    const inNote = [src ? '由待入櫃加入' : '', ...x.tags].filter(Boolean).join('・') || '入庫';
+    cur.ins = [...(cur.ins || []), ...add.map(l => ({date, qty: l.quantity, cabinet: l.cabinet, shelf: l.shelf, note: inNote, by: who, at: t}))];
     if (fresh.length) { const list = photosOf(cur).slice(); for (const p of fresh) if (list.length < MAX_PHOTOS && !list.some(x => x.photo === p.photo)) list.push(p); setPhotos(cur, list); }
     cur.status = 'active'; delete cur.archivedAt; delete cur.archivedBy;
     touch(cur, who, t);
-    return {before, after: before + n};
-  }, x => `入庫 ${id} ${target.wineName}${target.vintage ? ' ' + target.vintage : ''}：+${n} 瓶（庫存 ${x.before} → ${x.after}）${src ? '（由待入櫃加入）' : ''}\n\n位置：${add.map(l => `${l.cabinet}/${l.shelf}+${l.quantity}`).join('、')}`);
+    return {before, after: before + n, inNote};
+  }, x => `入庫 ${id} ${target.wineName}${target.vintage ? ' ' + target.vintage : ''}：+${n} 瓶（庫存 ${x.before} → ${x.after}）${src ? '（由待入櫃加入）' : ''}${x.inNote && x.inNote !== '入庫' ? '\n\n備註：' + x.inNote : ''}\n\n位置：${add.map(l => `${l.cabinet}/${l.shelf}+${l.quantity}`).join('、')}`);
   S.fromPend = null; S.pendKeep = []; S.rebuy = null;
   $('wineModal').close(); openDrawer(id); toast(`已加到原本的「${target.wineName}${target.vintage ? ' ' + target.vintage : ''}」，庫存 ${res.before} → ${res.after} 瓶。`);
 }
