@@ -6045,15 +6045,20 @@
      "quantity": 1
     }
    ],
-   "photo": "",
-   "thumb": "",
-   "photos": [],
+   "photo": "images/W164-1796391046290.jpg",
+   "thumb": "images/W164-1796391046290-t.jpg",
+   "photos": [
+    {
+     "photo": "images/W164-1796391046290.jpg",
+     "thumb": "images/W164-1796391046290-t.jpg"
+    }
+   ],
    "status": "active",
    "createdAt": "2026-12-03T14:22:41.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-03T14:22:41.000Z",
-   "updatedBy": "Claude",
-   "revision": 1
+   "updatedAt": "2026-12-04T13:30:48.230Z",
+   "updatedBy": "芝琦",
+   "revision": 2
   },
   "W165": {
    "wineName": "Château Haut-Bailly PASSAC-LÉOGNAN",
@@ -6317,8 +6322,8 @@
    "revision": 3
   }
  },
- "rev": 528,
- "updatedAt": "2026-12-04T13:30:14.971Z",
+ "rev": 529,
+ "updatedAt": "2026-12-04T13:30:48.230Z",
  "pending": [],
  "capacity": {
   "8樓右LB櫃": {
