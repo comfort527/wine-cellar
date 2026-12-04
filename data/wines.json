@@ -5481,13 +5481,9 @@
      "quantity": 1
     }
    ],
-   "photo": "images/W148-1796389343100.jpg",
-   "thumb": "images/W148-1796389343100-t.jpg",
+   "photo": "images/W148-1796389366180.jpg",
+   "thumb": "images/W148-1796389366180-t.jpg",
    "photos": [
-    {
-     "photo": "images/W148-1796389343100.jpg",
-     "thumb": "images/W148-1796389343100-t.jpg"
-    },
     {
      "photo": "images/W148-1796389366180.jpg",
      "thumb": "images/W148-1796389366180-t.jpg"
@@ -5496,9 +5492,9 @@
    "status": "active",
    "createdAt": "2026-12-03T14:22:41.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-04T13:02:48.085Z",
+   "updatedAt": "2026-12-04T13:02:53.566Z",
    "updatedBy": "芝琦",
-   "revision": 3
+   "revision": 4
   },
   "W149": {
    "wineName": "Philip",
@@ -6226,8 +6222,8 @@
    "revision": 3
   }
  },
- "rev": 490,
- "updatedAt": "2026-12-04T13:02:48.085Z",
+ "rev": 491,
+ "updatedAt": "2026-12-04T13:02:53.566Z",
  "pending": [],
  "capacity": {
   "8樓右LB櫃": {
