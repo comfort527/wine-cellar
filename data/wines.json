@@ -5046,8 +5046,8 @@
    "revision": 2
   },
   "W136": {
-   "wineName": "**Blanc de Blancs Brut Champagne Grand Cru",
-   "wineryRegion": "Jacquesson&Fils",
+   "wineName": "** Avize Grand Cru Blanc de Blancs Brut",
+   "wineryRegion": "Jacquesson&Fils/Champagne Grand Cru",
    "vintage": "1995",
    "entryDate": "",
    "drinkWindow": "現在-2030。2026.11查價約＄6500",
@@ -5070,9 +5070,9 @@
    "status": "active",
    "createdAt": "2026-12-03T14:22:41.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-03T14:22:41.000Z",
-   "updatedBy": "Claude",
-   "revision": 1
+   "updatedAt": "2026-12-04T11:56:08.145Z",
+   "updatedBy": "芝琦",
+   "revision": 2
   },
   "W137": {
    "wineName": "Thomas Fogarty Santa Cruz Mountains Pinot Noir",
@@ -6148,8 +6148,8 @@
    "revision": 3
   }
  },
- "rev": 459,
- "updatedAt": "2026-12-04T11:38:06.886Z",
+ "rev": 460,
+ "updatedAt": "2026-12-04T11:56:08.146Z",
  "pending": [],
  "capacity": {
   "8樓右LB櫃": {
