@@ -5186,7 +5186,7 @@
    "wineryRegion": "Domaine des Hospices de Beaune；Albert Bichot/Pommard",
    "vintage": "2020",
    "entryDate": "",
-   "drinkWindow": "",
+   "drinkWindow": "2028-2037",
    "grapeNotes": "連律師/伯恩濟貧院拍賣",
    "origin": "France",
    "volume": "750ml",
@@ -5206,9 +5206,9 @@
    "status": "active",
    "createdAt": "2026-12-03T14:22:41.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-04T12:14:14.548Z",
+   "updatedAt": "2026-12-04T12:15:11.876Z",
    "updatedBy": "芝琦",
-   "revision": 3
+   "revision": 4
   },
   "W141": {
    "wineName": "Hermitage Rouge",
@@ -6168,8 +6168,8 @@
    "revision": 3
   }
  },
- "rev": 472,
- "updatedAt": "2026-12-04T12:14:14.549Z",
+ "rev": 473,
+ "updatedAt": "2026-12-04T12:15:11.877Z",
  "pending": [],
  "capacity": {
   "8樓右LB櫃": {
