@@ -4220,8 +4220,7 @@
     "source": "Claude Opus",
     "by": "Claude",
     "at": "2026-12-04T04:20:00.000Z"
-   },
-   "priority": 2
+   }
   },
   "W114": {
    "wineName": "Margaux (Premier Grand Cru Classé)",
@@ -6400,7 +6399,7 @@
    "revision": 5
   }
  },
- "rev": 561,
+ "rev": 562,
  "updatedAt": "2026-12-04T13:40:29.932Z",
  "pending": [],
  "capacity": {
