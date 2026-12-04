@@ -3931,15 +3931,20 @@
      "quantity": 1
     }
    ],
-   "photo": "",
-   "thumb": "",
-   "photos": [],
+   "photo": "images/W110-1796348219453.jpg",
+   "thumb": "images/W110-1796348219453-t.jpg",
+   "photos": [
+    {
+     "photo": "images/W110-1796348219453.jpg",
+     "thumb": "images/W110-1796348219453-t.jpg"
+    }
+   ],
    "status": "active",
    "createdAt": "2026-12-03T14:22:41.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-03T14:22:41.000Z",
-   "updatedBy": "Claude",
-   "revision": 1
+   "updatedAt": "2026-12-04T01:37:02.072Z",
+   "updatedBy": "浩銓",
+   "revision": 2
   },
   "W111": {
    "wineName": "Château L’Église-Clinet",
@@ -5779,8 +5784,8 @@
    "revision": 3
   }
  },
- "rev": 381,
- "updatedAt": "2026-12-04T01:36:33.031Z",
+ "rev": 382,
+ "updatedAt": "2026-12-04T01:37:02.072Z",
  "pending": [],
  "capacity": {
   "8樓右LB櫃": {
