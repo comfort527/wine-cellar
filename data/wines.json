@@ -3666,7 +3666,8 @@
     "source": "Claude Opus",
     "by": "Claude",
     "at": "2026-12-04T02:08:06.000Z"
-   }
+   },
+   "priority": 3
   },
   "W101": {
    "wineName": "***Saint-Émilion Grand Cru (Premier Grand Cru Classé)",
@@ -6397,7 +6398,7 @@
    "revision": 5
   }
  },
- "rev": 558,
+ "rev": 559,
  "updatedAt": "2026-12-04T13:40:29.932Z",
  "pending": [],
  "capacity": {
