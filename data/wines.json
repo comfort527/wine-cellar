@@ -5699,15 +5699,20 @@
      "quantity": 1
     }
    ],
-   "photo": "",
-   "thumb": "",
-   "photos": [],
+   "photo": "images/W154-1796389882277.jpg",
+   "thumb": "images/W154-1796389882277-t.jpg",
+   "photos": [
+    {
+     "photo": "images/W154-1796389882277.jpg",
+     "thumb": "images/W154-1796389882277-t.jpg"
+    }
+   ],
    "status": "active",
    "createdAt": "2026-12-03T14:22:41.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-04T13:10:16.282Z",
+   "updatedAt": "2026-12-04T13:11:25.395Z",
    "updatedBy": "芝琦",
-   "revision": 2
+   "revision": 3
   },
   "W155": {
    "wineName": "Château Pichon Baron碧尚男爵",
@@ -6261,8 +6266,8 @@
    "revision": 3
   }
  },
- "rev": 505,
- "updatedAt": "2026-12-04T13:10:16.283Z",
+ "rev": 506,
+ "updatedAt": "2026-12-04T13:11:25.395Z",
  "pending": [],
  "capacity": {
   "8樓右LB櫃": {
