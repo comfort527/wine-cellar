@@ -6464,10 +6464,44 @@
    "updatedAt": "2026-12-04T14:28:35.070Z",
    "updatedBy": "芝琦",
    "revision": 1
+  },
+  "W176": {
+   "wineName": "Pam de Nas",
+   "wineryRegion": "Trossos del Priorat",
+   "vintage": "2016",
+   "entryDate": "",
+   "drinkWindow": "",
+   "grapeNotes": "簡社長",
+   "origin": "Spain",
+   "volume": "750ml",
+   "source": "贈",
+   "color": "red",
+   "referencePrice": 1704,
+   "locations": [
+    {
+     "cabinet": "7樓CAF",
+     "shelf": "整櫃",
+     "quantity": 2
+    }
+   ],
+   "photo": "images/W056-1794535168974.jpg",
+   "thumb": "images/W056-1794535168974-t.jpg",
+   "photos": [
+    {
+     "photo": "images/W056-1794535168974.jpg",
+     "thumb": "images/W056-1794535168974-t.jpg"
+    }
+   ],
+   "status": "active",
+   "createdAt": "2026-12-04T14:29:15.624Z",
+   "createdBy": "芝琦",
+   "updatedAt": "2026-12-04T14:29:15.624Z",
+   "updatedBy": "芝琦",
+   "revision": 1
   }
  },
- "rev": 569,
- "updatedAt": "2026-12-04T14:28:35.070Z",
+ "rev": 570,
+ "updatedAt": "2026-12-04T14:29:15.624Z",
  "pending": [],
  "capacity": {
   "8樓右LB櫃": {
