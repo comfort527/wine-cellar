@@ -4652,13 +4652,9 @@
      "quantity": 1
     }
    ],
-   "photo": "images/W125-1796359760452.jpg",
-   "thumb": "images/W125-1796359760452-t.jpg",
+   "photo": "images/W125-1796359845951.jpg",
+   "thumb": "images/W125-1796359845951-t.jpg",
    "photos": [
-    {
-     "photo": "images/W125-1796359760452.jpg",
-     "thumb": "images/W125-1796359760452-t.jpg"
-    },
     {
      "photo": "images/W125-1796359845951.jpg",
      "thumb": "images/W125-1796359845951-t.jpg"
@@ -4667,9 +4663,9 @@
    "status": "active",
    "createdAt": "2026-12-03T14:22:41.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-04T04:50:47.935Z",
+   "updatedAt": "2026-12-04T04:50:52.882Z",
    "updatedBy": "芝琦",
-   "revision": 3
+   "revision": 4
   },
   "W126": {
    "wineName": "Remírez de Ganuza Gran Reserva★",
@@ -6069,8 +6065,8 @@
    "revision": 3
   }
  },
- "rev": 432,
- "updatedAt": "2026-12-04T04:50:47.935Z",
+ "rev": 433,
+ "updatedAt": "2026-12-04T04:50:52.882Z",
  "pending": [],
  "capacity": {
   "8樓右LB櫃": {
