@@ -5959,8 +5959,8 @@
    "revision": 3
   },
   "W162": {
-   "wineName": "Pessac-Léognan",
-   "wineryRegion": "Château pape Clément",
+   "wineName": "Château pape Clément",
+   "wineryRegion": "Château pape Clément/Pessac-Léognan",
    "vintage": "2000",
    "entryDate": "",
    "drinkWindow": "",
@@ -5983,9 +5983,9 @@
    "status": "active",
    "createdAt": "2026-12-03T14:22:41.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-03T14:22:41.000Z",
-   "updatedBy": "Claude",
-   "revision": 1
+   "updatedAt": "2026-12-04T13:29:31.476Z",
+   "updatedBy": "芝琦",
+   "revision": 2
   },
   "W163": {
    "wineName": "Château d'Armaihac Grand Cru Classé",
@@ -6307,8 +6307,8 @@
    "revision": 3
   }
  },
- "rev": 525,
- "updatedAt": "2026-12-04T13:28:54.520Z",
+ "rev": 526,
+ "updatedAt": "2026-12-04T13:29:31.476Z",
  "pending": [],
  "capacity": {
   "8樓右LB櫃": {
