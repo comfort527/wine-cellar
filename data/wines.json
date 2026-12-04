@@ -3101,15 +3101,20 @@
      "quantity": 1
     }
    ],
-   "photo": "",
-   "thumb": "",
-   "photos": [],
+   "photo": "images/W086-1796346492123.jpg",
+   "thumb": "images/W086-1796346492123-t.jpg",
+   "photos": [
+    {
+     "photo": "images/W086-1796346492123.jpg",
+     "thumb": "images/W086-1796346492123-t.jpg"
+    }
+   ],
    "status": "active",
    "createdAt": "2026-12-03T14:22:41.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-03T14:22:41.000Z",
-   "updatedBy": "Claude",
-   "revision": 1
+   "updatedAt": "2026-12-04T01:08:16.831Z",
+   "updatedBy": "浩銓",
+   "revision": 2
   },
   "W087": {
    "wineName": "*Gevrey-Chambertin 1st Cru - Le Fonteny",
@@ -5645,8 +5650,8 @@
    "revision": 3
   }
  },
- "rev": 352,
- "updatedAt": "2026-12-04T01:07:08.410Z",
+ "rev": 353,
+ "updatedAt": "2026-12-04T01:08:16.832Z",
  "pending": [],
  "capacity": {
   "8樓右LB櫃": {
