@@ -3677,7 +3677,7 @@
   },
   "W103": {
    "wineName": "Château Mouton Rothschild",
-   "wineryRegion": "Pauillac (Premier Grand Cru Classé)",
+   "wineryRegion": "Château Mouton Rothschild木桐堡 /Pauillac (Premier Grand Cru Classé)",
    "vintage": "2011",
    "entryDate": "",
    "drinkWindow": "",
@@ -3705,9 +3705,9 @@
    "status": "active",
    "createdAt": "2026-12-03T14:22:41.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-04T01:50:36.491Z",
+   "updatedAt": "2026-12-04T01:51:04.898Z",
    "updatedBy": "芝琦",
-   "revision": 4
+   "revision": 5
   },
   "W104": {
    "wineName": "Château Mouton Rothschild",
@@ -5825,8 +5825,8 @@
    "revision": 3
   }
  },
- "rev": 395,
- "updatedAt": "2026-12-04T01:50:36.491Z",
+ "rev": 396,
+ "updatedAt": "2026-12-04T01:51:04.898Z",
  "pending": [],
  "capacity": {
   "8樓右LB櫃": {
