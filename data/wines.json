@@ -5336,15 +5336,20 @@
      "quantity": 1
     }
    ],
-   "photo": "",
-   "thumb": "",
-   "photos": [],
+   "photo": "images/W144-1796389073345.jpg",
+   "thumb": "images/W144-1796389073345-t.jpg",
+   "photos": [
+    {
+     "photo": "images/W144-1796389073345.jpg",
+     "thumb": "images/W144-1796389073345-t.jpg"
+    }
+   ],
    "status": "active",
    "createdAt": "2026-12-03T14:22:41.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-03T14:22:41.000Z",
-   "updatedBy": "Claude",
-   "revision": 1
+   "updatedAt": "2026-12-04T12:57:56.508Z",
+   "updatedBy": "芝琦",
+   "revision": 2
   },
   "W145": {
    "wineName": "Valpolicella Superiore「Monte Lodoletta」2018",
@@ -6188,8 +6193,8 @@
    "revision": 3
   }
  },
- "rev": 480,
- "updatedAt": "2026-12-04T12:57:33.556Z",
+ "rev": 481,
+ "updatedAt": "2026-12-04T12:57:56.508Z",
  "pending": [],
  "capacity": {
   "8樓右LB櫃": {
