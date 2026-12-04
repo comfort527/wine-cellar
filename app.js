@@ -18,7 +18,7 @@ const FIELDS = [['wineName','酒名'],['wineryRegion','酒莊／產區'],['vinta
 
 const S = {
   data: null, etag: null, keys: null, keysSha: null, session: null,
-  filter: null, search: '', view: 'list', 
+  filter: null, vf: '', search: '', view: 'list', 
   editing: null, stock: null, photo: null, localPhotos: new Map(),
   sort: 'loc', drawer: null, outbox: [], base: null, ob: {db: null, mem: false}, newPhotos: [], pendKeep: [], pendNew: [], jt: 'cal', js: {q: '', type: '', when: 'all', hi: false}, jm: {q: '', group: 'recent'},
   busy: 0, lastPoll: 0, syncedAt: null, rawFallback: false, auditPage: 1, auditWine: '', audit: []
@@ -26,6 +26,7 @@ const S = {
 S.view = 'grid';
 try { S.mapView = localStorage.getItem('cellarMapView') || ''; } catch {}
 try { S.view = localStorage.getItem('cellarView') === 'list' ? 'list' : 'grid'; S.sort = localStorage.getItem('cellarSort') || 'loc'; } catch {}
+if (!['loc', 'vintage', 'vintage-desc', 'prio', 'qty'].includes(S.sort)) S.sort = 'loc';   // 「依酒名」「依登錄先後」已拿掉，舊設定改回依位置
 
 /* ---------- 小工具 ---------- */
 let toastTimer;
@@ -159,7 +160,7 @@ const PHL_MQ = '(orientation:landscape) and (max-height:500px) and (max-width:10
 const PHONE_MQ = '(max-width:760px) and (orientation:portrait), (max-width:760px) and (min-height:501px)'; // 手機直式
 const SPLIT_MQ = '(min-width:761px) and (max-width:1180px) and (min-height:600px) and (orientation:landscape), (min-width:761px) and (max-width:1400px) and (min-height:600px) and (pointer:coarse) and (orientation:landscape)';
 /* 版本檢查：手機或瀏覽器可能留著舊的 style.css，新程式配舊樣式會讓酒櫃畫不出來。不一致就重新載入樣式。 */
-const APP_VER = '20261204f';
+const APP_VER = '20261204g';
 (function ensureCss() {
   const cur = getComputedStyle(document.documentElement).getPropertyValue('--ver').replace(/["'\s]/g, '');
   if (cur === APP_VER) return;
@@ -744,7 +745,6 @@ function sortWines(rows) {
     if (k === 'vintage-desc') { const va = Number(a.vintage) || 0, vb = Number(b.vintage) || 0; return vb - va || a.wineId.localeCompare(b.wineId); }
     if (k === 'vintage') return oldestFirst(a, b);
     if (k === 'qty') return total(b) - total(a) || a.wineId.localeCompare(b.wineId);
-    if (k === 'name') return a.wineName.localeCompare(b.wineName, 'en');
     if (k === 'loc') { const [ca, sa] = firstLoc(a), [cb, sb] = firstLoc(b); return ca.localeCompare(cb) || sa - sb || a.wineId.localeCompare(b.wineId); }
     return a.wineId.localeCompare(b.wineId);
   });
@@ -753,23 +753,25 @@ function renderList(list, stagger) {
   $('filterBar').hidden = !S.filter;
   if (S.filter) $('filterText').textContent = S.filter.kind ? `只顯示${kindName(S.filter.kind)}` : S.filter.origin ? `只顯示產地：${S.filter.origin}` : `只顯示 ${S.filter.cabinet}${S.filter.shelf ? ' · ' + S.filter.shelf : ''}`;
   const q = S.search.trim().toLowerCase();
-  const rows = sortWines(list.filter(w => {
+  const base = list.filter(w => {
     if (S.filter?.kind && kindOf(w) !== S.filter.kind) return false;
     if (S.filter?.origin && countryOf(w) !== S.filter.origin) return false;
     if (S.filter?.cabinet && !(w.locations || []).some(l => l.quantity > 0 && l.cabinet === S.filter.cabinet && (!S.filter.shelf || l.shelf === S.filter.shelf))) return false;
     if (!q) return true;
     return [w.wineId, ...FIELDS.map(f => w[f[0]]), ...(w.locations || []).map(l => l.cabinet + ' ' + l.shelf)].join(' ').toLowerCase().includes(q);
-  }));
+  });
+  renderVf(base);
+  const rows = sortWines(S.vf ? base.filter(w => vfOf(w) === S.vf) : base);
   // 有輸入搜尋字時，也找所有登錄過的酒：已喝完的酒款、非酒窖的飲用紀錄（不篩選某櫃／某層時才列）
-  const extra = q && S.data && !S.filter?.cabinet ? pastMatches(q) : [];
+  const extra = q && S.data && !S.filter?.cabinet && !S.vf ? pastMatches(q) : [];
   S.searchHits = rows.length + extra.length;
   $('countText').textContent = !S.data ? '' : extra.length ? `${rows.length} / ${list.length} 款・另有 ${extra.length} 款已喝完／非酒窖` : rows.length === list.length ? `共 ${list.length} 款` : `${rows.length} / ${list.length} 款`;
   const el = $('list');
   el.className = 'rows' + (S.view === 'grid' ? ' grid' : '');
-  // 依酒名、年份排序時混在一起排；其他排序（位置、瓶數、飲用優先）時排在後面
+  // 依年份排序時混在一起排；其他排序（位置、瓶數、飲用優先）時排在後面
   const all = rows.map(w => ({w}));
   if (extra.length) {
-    if (['name', 'vintage', 'vintage-desc'].includes(S.sort)) {
+    if (['vintage', 'vintage-desc'].includes(S.sort)) {
       const keyed = [...all, ...extra.map(x => ({x, w: x.w || {wineId: 'zz' + x.key, wineName: x.name, vintage: x.vintage}}))];
       const order = sortWines(keyed.map(k => k.w)); all.length = 0; all.push(...order.map(w => keyed.find(k => k.w === w)));
     } else all.push(...extra.map(x => ({x})));
@@ -783,6 +785,17 @@ function renderList(list, stagger) {
   if (!S.data) empty.innerHTML = '<h3>讀取中</h3><p>連上 GitHub 後，這裡會列出每一款酒。</p>';
   else if (!list.length) empty.innerHTML = canEdit() ? '<h3>酒窖還是空的</h3><p>按「＋ 新增酒款」登記第一瓶。</p>' : '<h3>酒窖還是空的</h3>';
   else empty.innerHTML = '<h3>沒有符合的酒款</h3><p>換個關鍵字，或按「顯示全部」。</p>';
+}
+/* 適飲評估篩選（排序選單下面那排按鈕）：點一下只看那一類，再點一次或點「全部」恢復；可以和排序、某櫃某層、搜尋一起用。
+   不記在裝置上，重新開網頁回到全部。款數是目前其他條件下各類有幾款 */
+const vfOf = w => AS_VERDICT[w.assess?.verdict] ? w.assess.verdict : 'none';
+function renderVf(base) {
+  const bar = $('vfBar'), c = {past: 0, now: 0, hold: 0, none: 0}; for (const w of base) c[vfOf(w)]++;
+  bar.hidden = !S.data || !active().some(w => w.assess);
+  if (bar.hidden) return;
+  const btn = (v, inner, cls = '') => `<button type="button" data-vf="${v}" class="${cls} ${S.vf === v ? 'on' : ''}" aria-pressed="${S.vf === v}">${inner}</button>`;
+  const html = `<div class="vf-top"><span>適飲評估</span>${btn('', `全部 ${base.length}`)}${btn('none', `還沒評估 ${c.none}`)}</div><div class="vf-g">${Object.keys(AS_VERDICT).map(v => btn(v, `<b>${AS_VERDICT[v]}<em>${c[v]}</em></b><small>${AS_SUB[v]}</small>`)).join('')}</div>`;
+  if (bar.innerHTML !== html) bar.innerHTML = html;
 }
 /* 搜尋時一起列出的「已喝完／非酒窖」：已出清的酒款（點開看詳細資料），與非酒窖的飲用紀錄（點開看喝過幾次、再買一次） */
 function pastMatches(q) {
@@ -1032,6 +1045,7 @@ function wire() {
   matchMedia(PHONE_MQ + ', ' + TABLET_MQ).addEventListener('change', e => { if (!e.matches) exitSearch(false); });
   $('clearSearch').addEventListener('click', () => { S.search = ''; $('search').value = ''; render(); });
   $('clearFilter').addEventListener('click', () => { S.filter = null; render(); });
+  $('vfBar').addEventListener('click', e => { const b = e.target.closest('[data-vf]'); if (!b) return; const v = b.dataset.vf; S.vf = S.vf === v ? '' : v; render(); });
   $('factWines').addEventListener('click', openKinds);
   $('factOrigins').addEventListener('click', openOrigins);
   $('factJournal').addEventListener('click', () => { showDialog('journalView'); renderHistory(); });
@@ -1072,7 +1086,7 @@ function wire() {
   wireMotion();
   $('viewList').addEventListener('click', () => setView('list'));
   $('viewGrid').addEventListener('click', () => setView('grid'));
-  $('homeLink').addEventListener('click', e => { e.preventDefault(); exitSearch(false); S.filter = null; S.search = ''; $('search').value = ''; closeDrawer(); scrollTo({top: 0, behavior: 'smooth'}); render(); });
+  $('homeLink').addEventListener('click', e => { e.preventDefault(); exitSearch(false); S.filter = null; S.vf = ''; S.search = ''; $('search').value = ''; closeDrawer(); scrollTo({top: 0, behavior: 'smooth'}); render(); });
   $('loginBtn').addEventListener('click', async () => {
     try { await loadKeys(); } catch (e) { return toast(msgOf(e)); }
     render();
@@ -1097,7 +1111,7 @@ function wire() {
       if (n === 'home') document.querySelectorAll('dialog[open]').forEach(d => d.close());
       else { if (!Object.values(NAV_DLG).includes(n)) navOut(); S.swapFrom = cur; }
     }
-    if (n === 'home') { S.filter = null; S.cabOpen = null; S.search = ''; if ($('search')) $('search').value = ''; render(); window.scrollTo({top: 0, behavior: 'smooth'}); }
+    if (n === 'home') { S.filter = null; S.vf = ''; S.cabOpen = null; S.search = ''; if ($('search')) $('search').value = ''; render(); window.scrollTo({top: 0, behavior: 'smooth'}); }
     else if (n === 'journal') { if (S.session) $('factJournal').click(); }
     else if (n === 'add') { if (canEdit()) openWineForm(null); }
     else if (n === 'pend') $('factPend').click();

@@ -13,10 +13,10 @@
 <meta name="theme-color" content="#eef0ec" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0f1412" media="(prefers-color-scheme: dark)">
 <title>酒窖</title>
-<link rel="icon" href="icons/favicon.svg?v=20261204f" type="image/svg+xml">
-<link rel="icon" href="icons/favicon-96.png?v=20261204f" sizes="96x96" type="image/png">
-<link rel="apple-touch-icon" href="icons/apple-touch-icon.png?v=20261204f">
-<link rel="manifest" href="manifest.webmanifest?v=20261204f">
+<link rel="icon" href="icons/favicon.svg?v=20261204g" type="image/svg+xml">
+<link rel="icon" href="icons/favicon-96.png?v=20261204g" sizes="96x96" type="image/png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png?v=20261204g">
+<link rel="manifest" href="manifest.webmanifest?v=20261204g">
 <meta name="apple-mobile-web-app-title" content="酒窖">
 <meta name="application-name" content="酒窖">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -24,13 +24,13 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Noto+Serif+TC:wght@600;700&family=Noto+Sans+TC:wght@400;500;700&display=swap">
-<link rel="stylesheet" href="style.css?v=20261204f" id="mainCss">
+<link rel="stylesheet" href="style.css?v=20261204g" id="mainCss">
 </head>
 <body class="loading">
 <header class="bar">
  <div class="bar-in">
   <a class="mark" href="#" id="homeLink" aria-label="回到全部酒款">
-   <img class="mark-ic" src="icons/logo.svg?v=20261204f" alt="" width="36" height="40">
+   <img class="mark-ic" src="icons/logo.svg?v=20261204g" alt="" width="36" height="40">
    <span class="mark-t">酒窖</span>
   </a>
   <span class="sync" id="sync"><span class="dot"></span><span id="syncText">讀取中</span></span>
@@ -73,10 +73,11 @@
   <div class="sec-h"><h2 id="ledgerTitle">酒款</h2><span class="hint" id="countText"></span></div>
   <div class="tools">
    <label class="search" data-input="search" data-ph="搜尋酒名、酒莊、年份、產地、備註" data-label="搜尋" data-clear="clearSearch" data-clear-label="清除搜尋"></label>
-   <select id="sortSel" aria-label="排序"><option value="loc">依位置</option><option value="id">依登錄先後</option><option value="vintage">年份：舊到新</option><option value="vintage-desc">年份：新到舊</option><option value="prio">飲用優先</option><option value="qty">瓶數：多到少</option><option value="name">依酒名</option></select>
+   <select id="sortSel" aria-label="排序"><option value="loc">依位置</option><option value="vintage">年份：舊到新</option><option value="vintage-desc">年份：新到舊</option><option value="prio">飲用優先</option><option value="qty">瓶數：多到少</option></select>
    <div class="seg" role="group" aria-label="顯示方式"><button id="viewList" aria-pressed="false">清單</button><button id="viewGrid" class="on" aria-pressed="true">照片</button></div>
    <button class="primary" id="addBtn" hidden>＋ 新增酒款</button>
   </div>
+  <div class="vf" id="vfBar" hidden></div>
   <div class="filterbar" id="filterBar" hidden><span id="filterText"></span><button class="small" id="clearFilter">顯示全部</button></div>
   <div class="skel" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
   <div class="rows" id="list"></div>
@@ -415,7 +416,7 @@
 
 <div class="toast" id="toast" role="status" hidden></div>
 
-<script src="config.js?v=20261204f"></script>
-<script src="app.js?v=20261204f"></script>
+<script src="config.js?v=20261204g"></script>
+<script src="app.js?v=20261204g"></script>
 </body>
 </html>

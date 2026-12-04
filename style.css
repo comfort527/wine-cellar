@@ -568,7 +568,7 @@ div.card:focus-visible{outline:2px solid var(--wine);outline-offset:2px}
 .pend-add .hint{margin:0}
 
 /* 紅酒紅色框、白酒綠色框 */
-:root{--ver:"20261204f";
+:root{--ver:"20261204g";
   --bg:#eef0ec; --surface:#ffffff; --surface-2:#f6f7f4; --sunk:#e4e8e3;
   --ink:#18201c; --muted:#5f6a64; --faint:#8c968f; --line:#dbe0da;
   --wine:#7a1f33; --wine-2:#5c1626; --on-wine:#ffffff; --wine-soft:#f3e4e7;
@@ -1231,3 +1231,20 @@ div.card.ext{border:2px solid var(--line)}
 
 #map.mini-mode .mc.bx{grid-column:1/-1}
 @media (max-width:520px){.as-vw{flex-direction:column;align-items:flex-end}}
+
+/* 適飲評估篩選（排序選單下面那排按鈕）：顏色和小字跟評估表單一樣 */
+.vf{margin:-2px 0 12px}
+.vf-top{display:flex;align-items:center;gap:12px;font-size:13px;color:var(--muted);margin-bottom:6px}
+.vf-top button{border:0;background:none;box-shadow:none;padding:2px 0;min-height:0;font:inherit;color:var(--wine);text-decoration:underline;text-underline-offset:3px}
+.vf-top button.on{font-weight:700;text-decoration:none;color:var(--ink)}
+.vf-g{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;max-width:640px}
+.vf-g button{border-radius:14px;padding:9px 4px;display:flex;flex-direction:column;align-items:center;gap:2px;line-height:1.2}
+.vf-g b{font-size:16px}.vf-g b em{font-style:normal;font-weight:400;font-size:12px;opacity:.75;margin-left:3px}
+.vf-g small{font-size:11.5px;font-weight:400;opacity:.75;text-align:center;text-wrap:balance}
+.vf-g [data-vf=past] b{color:#b3263c}.vf-g [data-vf=now] b{color:#c46f18}.vf-g [data-vf=hold] b{color:#2f7a45}
+.vf-g button.on b,.vf-g button.on small{color:#fff;opacity:1}
+.vf-g button.on[data-vf=past]{background:#b3263c;border-color:#b3263c}.vf-g button.on[data-vf=now]{background:#d9822b;border-color:#d9822b}.vf-g button.on[data-vf=hold]{background:#2f7a45;border-color:#2f7a45}
+.vf[hidden]{display:none}
+:root[data-theme="dark"] .vf-g [data-vf=past] b{color:#ef6b7f}:root[data-theme="dark"] .vf-g [data-vf=now] b{color:#f0a356}:root[data-theme="dark"] .vf-g [data-vf=hold] b{color:#6cc48a}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .vf-g [data-vf=past] b{color:#ef6b7f}:root:not([data-theme="light"]) .vf-g [data-vf=now] b{color:#f0a356}:root:not([data-theme="light"]) .vf-g [data-vf=hold] b{color:#6cc48a}}
+.vf-g button.on b{color:#fff!important}
