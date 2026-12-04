@@ -6011,15 +6011,20 @@
      "quantity": 2
     }
    ],
-   "photo": "",
-   "thumb": "",
-   "photos": [],
+   "photo": "images/W163-1796391013559.jpg",
+   "thumb": "images/W163-1796391013559-t.jpg",
+   "photos": [
+    {
+     "photo": "images/W163-1796391013559.jpg",
+     "thumb": "images/W163-1796391013559-t.jpg"
+    }
+   ],
    "status": "active",
    "createdAt": "2026-12-03T14:22:41.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-03T14:22:41.000Z",
-   "updatedBy": "Claude",
-   "revision": 1
+   "updatedAt": "2026-12-04T13:30:14.971Z",
+   "updatedBy": "芝琦",
+   "revision": 2
   },
   "W164": {
    "wineName": "Château Haut-Bailly GRAND CRU CLLASSÉ",
@@ -6312,8 +6317,8 @@
    "revision": 3
   }
  },
- "rev": 527,
- "updatedAt": "2026-12-04T13:29:48.972Z",
+ "rev": 528,
+ "updatedAt": "2026-12-04T13:30:14.971Z",
  "pending": [],
  "capacity": {
   "8樓右LB櫃": {
