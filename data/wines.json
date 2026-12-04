@@ -3980,7 +3980,7 @@
    "locations": [
     {
      "cabinet": "7樓SUB",
-     "shelf": "第8層",
+     "shelf": "第7層",
      "quantity": 1
     }
    ],
@@ -3990,9 +3990,9 @@
    "status": "active",
    "createdAt": "2026-12-03T14:22:41.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-03T14:22:41.000Z",
-   "updatedBy": "Claude",
-   "revision": 1
+   "updatedAt": "2026-12-04T01:34:09.145Z",
+   "updatedBy": "浩銓",
+   "revision": 2
   },
   "W113": {
    "wineName": "Château Pontet-Canet",
@@ -5769,8 +5769,8 @@
    "revision": 3
   }
  },
- "rev": 377,
- "updatedAt": "2026-12-04T01:33:39.406Z",
+ "rev": 378,
+ "updatedAt": "2026-12-04T01:34:09.145Z",
  "pending": [],
  "capacity": {
   "8樓右LB櫃": {
