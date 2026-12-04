@@ -6079,15 +6079,20 @@
      "quantity": 1
     }
    ],
-   "photo": "",
-   "thumb": "",
-   "photos": [],
+   "photo": "images/W165-1796391060096.jpg",
+   "thumb": "images/W165-1796391060096-t.jpg",
+   "photos": [
+    {
+     "photo": "images/W165-1796391060096.jpg",
+     "thumb": "images/W165-1796391060096-t.jpg"
+    }
+   ],
    "status": "active",
    "createdAt": "2026-12-03T14:22:41.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-03T14:22:41.000Z",
-   "updatedBy": "Claude",
-   "revision": 1
+   "updatedAt": "2026-12-04T13:31:01.683Z",
+   "updatedBy": "芝琦",
+   "revision": 2
   },
   "W166": {
    "wineName": "Château La Gaffelière",
@@ -6322,8 +6327,8 @@
    "revision": 3
   }
  },
- "rev": 529,
- "updatedAt": "2026-12-04T13:30:48.230Z",
+ "rev": 530,
+ "updatedAt": "2026-12-04T13:31:01.683Z",
  "pending": [],
  "capacity": {
   "8樓右LB櫃": {
