@@ -5072,7 +5072,8 @@
    "createdBy": "Claude",
    "updatedAt": "2026-12-04T11:56:08.145Z",
    "updatedBy": "芝琦",
-   "revision": 2
+   "revision": 2,
+   "priority": 2
   },
   "W137": {
    "wineName": "Thomas Fogarty Santa Cruz Mountains Pinot Noir",
@@ -6148,7 +6149,7 @@
    "revision": 3
   }
  },
- "rev": 460,
+ "rev": 461,
  "updatedAt": "2026-12-04T11:56:08.146Z",
  "pending": [],
  "capacity": {
