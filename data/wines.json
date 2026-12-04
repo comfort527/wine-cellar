@@ -4033,15 +4033,20 @@
      "quantity": 2
     }
    ],
-   "photo": "",
-   "thumb": "",
-   "photos": [],
+   "photo": "images/W113-1796348536103.jpg",
+   "thumb": "images/W113-1796348536103-t.jpg",
+   "photos": [
+    {
+     "photo": "images/W113-1796348536103.jpg",
+     "thumb": "images/W113-1796348536103-t.jpg"
+    }
+   ],
    "status": "active",
    "createdAt": "2026-12-03T14:22:41.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-03T14:22:41.000Z",
-   "updatedBy": "Claude",
-   "revision": 1
+   "updatedAt": "2026-12-04T01:42:19.605Z",
+   "updatedBy": "浩銓",
+   "revision": 2
   },
   "W114": {
    "wineName": "Margaux (Premier Grand Cru Classé)",
@@ -5799,8 +5804,8 @@
    "revision": 3
   }
  },
- "rev": 386,
- "updatedAt": "2026-12-04T01:41:29.585Z",
+ "rev": 387,
+ "updatedAt": "2026-12-04T01:42:19.605Z",
  "pending": [],
  "capacity": {
   "8樓右LB櫃": {
