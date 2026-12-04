@@ -4762,15 +4762,20 @@
      "quantity": 1
     }
    ],
-   "photo": "",
-   "thumb": "",
-   "photos": [],
+   "photo": "images/W128-1796360031239.jpg",
+   "thumb": "images/W128-1796360031239-t.jpg",
+   "photos": [
+    {
+     "photo": "images/W128-1796360031239.jpg",
+     "thumb": "images/W128-1796360031239-t.jpg"
+    }
+   ],
    "status": "active",
    "createdAt": "2026-12-03T14:22:41.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-03T14:26:57.000Z",
-   "updatedBy": "Claude",
-   "revision": 2
+   "updatedAt": "2026-12-04T04:53:54.511Z",
+   "updatedBy": "芝琦",
+   "revision": 3
   },
   "W129": {
    "wineName": "Dominus (Christian Moueix)",
@@ -6078,8 +6083,8 @@
    "revision": 3
   }
  },
- "rev": 436,
- "updatedAt": "2026-12-04T04:53:18.540Z",
+ "rev": 437,
+ "updatedAt": "2026-12-04T04:53:54.511Z",
  "pending": [],
  "capacity": {
   "8樓右LB櫃": {
