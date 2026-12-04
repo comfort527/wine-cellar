@@ -3677,7 +3677,7 @@
   },
   "W103": {
    "wineName": "Pauillac (Grand Cru Classé)",
-   "wineryRegion": "Château Pichon Longueville Comtesse de Lalande",
+   "wineryRegion": "Château Pichon Longueville Comtesse de Lalande Pauillac (Premier Grand Cru Classé)",
    "vintage": "2011",
    "entryDate": "",
    "drinkWindow": "",
@@ -3705,9 +3705,9 @@
    "status": "active",
    "createdAt": "2026-12-03T14:22:41.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-04T01:29:46.362Z",
-   "updatedBy": "浩銓",
-   "revision": 2
+   "updatedAt": "2026-12-04T01:49:48.977Z",
+   "updatedBy": "芝琦",
+   "revision": 3
   },
   "W104": {
    "wineName": "Château Mouton Rothschild",
@@ -5825,8 +5825,8 @@
    "revision": 3
   }
  },
- "rev": 393,
- "updatedAt": "2026-12-04T01:49:17.064Z",
+ "rev": 394,
+ "updatedAt": "2026-12-04T01:49:48.977Z",
  "pending": [],
  "capacity": {
   "8樓右LB櫃": {
