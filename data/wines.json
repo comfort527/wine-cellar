@@ -1430,16 +1430,21 @@
      "cabinet": "8樓右LB櫃",
      "quantity": 10,
      "shelf": "第7層"
+    },
+    {
+     "cabinet": "7樓CAF",
+     "shelf": "整櫃",
+     "quantity": 2
     }
    ],
    "origin": "Italy",
    "photo": "images/W040-1794708463809.jpg",
    "referencePrice": 1217,
-   "revision": 4,
+   "revision": 5,
    "source": "購",
    "status": "active",
-   "updatedAt": "2026-11-24T12:18:57.021Z",
-   "updatedBy": "廖炎鴻",
+   "updatedAt": "2026-12-04T15:03:53.333Z",
+   "updatedBy": "芝琦",
    "vintage": "2019",
    "volume": "750ml",
    "wineName": "Ser Lapo",
@@ -1469,7 +1474,18 @@
     "source": "Claude Opus",
     "by": "廖炎鴻",
     "at": "2026-11-24T12:18:57.021Z"
-   }
+   },
+   "ins": [
+    {
+     "date": "2026-11-24",
+     "qty": 2,
+     "cabinet": "7樓CAF",
+     "shelf": "整櫃",
+     "note": "入庫",
+     "by": "芝琦",
+     "at": "2026-12-04T15:03:53.333Z"
+    }
+   ]
   },
   "W041": {
    "createdAt": "",
@@ -6517,8 +6533,8 @@
    "revision": 5
   }
  },
- "rev": 580,
- "updatedAt": "2026-12-04T14:54:55.767Z",
+ "rev": 581,
+ "updatedAt": "2026-12-04T15:03:53.333Z",
  "pending": [],
  "capacity": {
   "8樓右LB櫃": {
