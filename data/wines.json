@@ -1075,21 +1075,21 @@
    "createdBy": "z1990729",
    "drinkWindow": "",
    "entryDate": "",
-   "grapeNotes": "利錦祥贈(7樓*3)",
+   "grapeNotes": "利錦祥贈",
    "locations": [
     {
-     "cabinet": "8樓右LB櫃",
-     "shelf": "第1層",
+     "cabinet": "7樓CAF",
+     "shelf": "整櫃",
      "quantity": 0
     }
    ],
    "origin": "United States",
    "photo": "images/W030-1794142303511.jpg",
    "referencePrice": 1000,
-   "revision": 6,
+   "revision": 7,
    "source": "贈",
    "status": "archived",
-   "updatedAt": "2026-11-24T11:22:31.393Z",
+   "updatedAt": "2026-12-04T14:26:08.263Z",
    "updatedBy": "芝琦",
    "vintage": "2023",
    "volume": "750ml",
@@ -6400,8 +6400,8 @@
    "revision": 5
   }
  },
- "rev": 565,
- "updatedAt": "2026-12-04T14:25:29.568Z",
+ "rev": 566,
+ "updatedAt": "2026-12-04T14:26:08.263Z",
  "pending": [],
  "capacity": {
   "8樓右LB櫃": {
