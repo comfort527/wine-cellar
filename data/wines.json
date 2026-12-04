@@ -3535,15 +3535,20 @@
      "quantity": 1
     }
    ],
-   "photo": "",
-   "thumb": "",
-   "photos": [],
+   "photo": "images/W099-1796347396418.jpg",
+   "thumb": "images/W099-1796347396418-t.jpg",
+   "photos": [
+    {
+     "photo": "images/W099-1796347396418.jpg",
+     "thumb": "images/W099-1796347396418-t.jpg"
+    }
+   ],
    "status": "active",
    "createdAt": "2026-12-03T14:22:41.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-03T14:26:57.000Z",
-   "updatedBy": "Claude",
-   "revision": 2
+   "updatedAt": "2026-12-04T01:23:20.788Z",
+   "updatedBy": "浩銓",
+   "revision": 3
   },
   "W100": {
    "wineName": "***Saint-Émilion Grand Cru",
@@ -5724,8 +5729,8 @@
    "revision": 3
   }
  },
- "rev": 368,
- "updatedAt": "2026-12-04T01:22:54.756Z",
+ "rev": 369,
+ "updatedAt": "2026-12-04T01:23:20.788Z",
  "pending": [],
  "capacity": {
   "8樓右LB櫃": {
