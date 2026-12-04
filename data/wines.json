@@ -3324,15 +3324,20 @@
      "quantity": 1
     }
    ],
-   "photo": "",
-   "thumb": "",
-   "photos": [],
+   "photo": "images/W093-1796346848275.jpg",
+   "thumb": "images/W093-1796346848275-t.jpg",
+   "photos": [
+    {
+     "photo": "images/W093-1796346848275.jpg",
+     "thumb": "images/W093-1796346848275-t.jpg"
+    }
+   ],
    "status": "active",
    "createdAt": "2026-12-03T14:22:41.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-03T14:22:41.000Z",
-   "updatedBy": "Claude",
-   "revision": 1
+   "updatedAt": "2026-12-04T01:14:11.956Z",
+   "updatedBy": "浩銓",
+   "revision": 2
   },
   "W094": {
    "wineName": "Échézeaux Grand Cru",
@@ -5665,8 +5670,8 @@
    "revision": 3
   }
  },
- "rev": 356,
- "updatedAt": "2026-12-04T01:13:37.646Z",
+ "rev": 357,
+ "updatedAt": "2026-12-04T01:14:11.956Z",
  "pending": [],
  "capacity": {
   "8樓右LB櫃": {
