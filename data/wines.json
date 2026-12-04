@@ -5598,7 +5598,8 @@
     "source": "Claude Opus",
     "by": "廖炎鴻",
     "at": "2026-12-04T15:45:57.548Z"
-   }
+   },
+   "priority": 3
   },
   "W137": {
    "wineName": "Thomas Fogarty Santa Cruz Mountains Pinot Noir",
@@ -7163,7 +7164,7 @@
    }
   }
  },
- "rev": 602,
+ "rev": 603,
  "updatedAt": "2026-12-04T15:45:57.548Z",
  "pending": [],
  "capacity": {
