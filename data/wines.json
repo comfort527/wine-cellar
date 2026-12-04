@@ -5030,15 +5030,20 @@
      "quantity": 1
     }
    ],
-   "photo": "",
-   "thumb": "",
-   "photos": [],
+   "photo": "images/W135-1796384285448.jpg",
+   "thumb": "images/W135-1796384285448-t.jpg",
+   "photos": [
+    {
+     "photo": "images/W135-1796384285448.jpg",
+     "thumb": "images/W135-1796384285448-t.jpg"
+    }
+   ],
    "status": "active",
    "createdAt": "2026-12-03T14:22:41.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-03T14:22:41.000Z",
-   "updatedBy": "Claude",
-   "revision": 1
+   "updatedAt": "2026-12-04T11:38:06.886Z",
+   "updatedBy": "芝琦",
+   "revision": 2
   },
   "W136": {
    "wineName": "**Blanc de Blancs Brut Champagne Grand Cru",
@@ -6143,8 +6148,8 @@
    "revision": 3
   }
  },
- "rev": 458,
- "updatedAt": "2026-12-04T11:37:34.432Z",
+ "rev": 459,
+ "updatedAt": "2026-12-04T11:38:06.886Z",
  "pending": [],
  "capacity": {
   "8樓右LB櫃": {
