@@ -5785,7 +5785,8 @@
    "createdBy": "Claude",
    "updatedAt": "2026-12-04T13:23:43.192Z",
    "updatedBy": "芝琦",
-   "revision": 4
+   "revision": 4,
+   "priority": 4
   },
   "W157": {
    "wineName": "Grand Vin Pauillac (Premier Grand Cru Classé)",
@@ -6281,7 +6282,7 @@
    "revision": 3
   }
  },
- "rev": 510,
+ "rev": 511,
  "updatedAt": "2026-12-04T13:23:43.192Z",
  "pending": [],
  "capacity": {
