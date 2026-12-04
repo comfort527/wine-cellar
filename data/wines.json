@@ -3169,15 +3169,20 @@
      "quantity": 1
     }
    ],
-   "photo": "",
-   "thumb": "",
-   "photos": [],
+   "photo": "images/W088-1796346813473.jpg",
+   "thumb": "images/W088-1796346813473-t.jpg",
+   "photos": [
+    {
+     "photo": "images/W088-1796346813473.jpg",
+     "thumb": "images/W088-1796346813473-t.jpg"
+    }
+   ],
    "status": "active",
    "createdAt": "2026-12-03T14:22:41.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-03T14:22:41.000Z",
-   "updatedBy": "Claude",
-   "revision": 1
+   "updatedAt": "2026-12-04T01:13:37.646Z",
+   "updatedBy": "浩銓",
+   "revision": 2
   },
   "W089": {
    "wineName": "Proem No. 5 Chardonnay",
@@ -5660,8 +5665,8 @@
    "revision": 3
   }
  },
- "rev": 355,
- "updatedAt": "2026-12-04T01:12:22.675Z",
+ "rev": 356,
+ "updatedAt": "2026-12-04T01:13:37.646Z",
  "pending": [],
  "capacity": {
   "8樓右LB櫃": {
