@@ -5528,7 +5528,8 @@
    "createdBy": "Claude",
    "updatedAt": "2026-12-04T13:03:13.262Z",
    "updatedBy": "芝琦",
-   "revision": 2
+   "revision": 2,
+   "priority": 3
   },
   "W150": {
    "wineName": "Amarone della Valpolicella Classico",
@@ -6227,7 +6228,7 @@
    "revision": 3
   }
  },
- "rev": 492,
+ "rev": 493,
  "updatedAt": "2026-12-04T13:03:13.262Z",
  "pending": [],
  "capacity": {
