@@ -3929,7 +3929,7 @@
   },
   "W110": {
    "wineName": "Château Pichon Longueville Comtesse de Lalande碧尚女爵",
-   "wineryRegion": "Château Pichon Longueville Comtesse de Lalande碧尚女爵堡/Pauillac (Premier Grand Cru Classé)",
+   "wineryRegion": "Château Pichon Longueville Comtesse de Lalande碧尚女爵堡/Pauillac",
    "vintage": "2011",
    "entryDate": "",
    "drinkWindow": "現在-2040剛進適飲.現喝醒2h以上",
@@ -3957,9 +3957,9 @@
    "status": "active",
    "createdAt": "2026-12-03T14:22:41.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-04T02:07:02.301Z",
+   "updatedAt": "2026-12-04T02:08:28.364Z",
    "updatedBy": "芝琦",
-   "revision": 4
+   "revision": 5
   },
   "W111": {
    "wineName": "Château L’Église-Clinet",
@@ -5839,8 +5839,8 @@
    "revision": 3
   }
  },
- "rev": 405,
- "updatedAt": "2026-12-04T02:07:02.301Z",
+ "rev": 406,
+ "updatedAt": "2026-12-04T02:08:28.364Z",
  "pending": [],
  "capacity": {
   "8樓右LB櫃": {
