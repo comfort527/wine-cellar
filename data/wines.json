@@ -3033,15 +3033,20 @@
      "quantity": 1
     }
    ],
-   "photo": "",
-   "thumb": "",
-   "photos": [],
+   "photo": "images/W084-1796346352791.jpg",
+   "thumb": "images/W084-1796346352791-t.jpg",
+   "photos": [
+    {
+     "photo": "images/W084-1796346352791.jpg",
+     "thumb": "images/W084-1796346352791-t.jpg"
+    }
+   ],
    "status": "active",
    "createdAt": "2026-12-03T14:22:41.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-03T14:22:41.000Z",
-   "updatedBy": "Claude",
-   "revision": 1
+   "updatedAt": "2026-12-04T01:05:57.564Z",
+   "updatedBy": "浩銓",
+   "revision": 2
   },
   "W085": {
    "wineName": "**Volnay Premier Cru Cuvée Blondeau",
@@ -5635,8 +5640,8 @@
    "revision": 3
   }
  },
- "rev": 350,
- "updatedAt": "2026-12-04T01:03:34.103Z",
+ "rev": 351,
+ "updatedAt": "2026-12-04T01:05:57.564Z",
  "pending": [],
  "capacity": {
   "8樓右LB櫃": {
