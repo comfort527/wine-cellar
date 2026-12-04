@@ -3285,15 +3285,20 @@
      "quantity": 1
     }
    ],
-   "photo": "",
-   "thumb": "",
-   "photos": [],
+   "photo": "images/W092-1796346737928.jpg",
+   "thumb": "images/W092-1796346737928-t.jpg",
+   "photos": [
+    {
+     "photo": "images/W092-1796346737928.jpg",
+     "thumb": "images/W092-1796346737928-t.jpg"
+    }
+   ],
    "status": "active",
    "createdAt": "2026-12-03T14:22:41.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-03T14:22:41.000Z",
-   "updatedBy": "Claude",
-   "revision": 1
+   "updatedAt": "2026-12-04T01:12:22.675Z",
+   "updatedBy": "浩銓",
+   "revision": 2
   },
   "W093": {
    "wineName": "Nuits-Saint-Georges",
@@ -5655,8 +5660,8 @@
    "revision": 3
   }
  },
- "rev": 354,
- "updatedAt": "2026-12-04T01:09:55.682Z",
+ "rev": 355,
+ "updatedAt": "2026-12-04T01:12:22.675Z",
  "pending": [],
  "capacity": {
   "8樓右LB櫃": {
