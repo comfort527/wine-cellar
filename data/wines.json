@@ -2961,15 +2961,20 @@
      "quantity": 2
     }
    ],
-   "photo": "",
-   "thumb": "",
-   "photos": [],
+   "photo": "images/W082-1796346039023.jpg",
+   "thumb": "images/W082-1796346039023-t.jpg",
+   "photos": [
+    {
+     "photo": "images/W082-1796346039023.jpg",
+     "thumb": "images/W082-1796346039023-t.jpg"
+    }
+   ],
    "status": "active",
    "createdAt": "2026-12-03T14:22:41.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-03T14:22:41.000Z",
-   "updatedBy": "Claude",
-   "revision": 1
+   "updatedAt": "2026-12-04T01:00:42.374Z",
+   "updatedBy": "浩銓",
+   "revision": 2
   },
   "W083": {
    "wineName": "*Bernard Dugat-Py",
@@ -5621,8 +5626,8 @@
    "revision": 3
   }
  },
- "rev": 346,
- "updatedAt": "2026-12-03T14:56:49.489Z",
+ "rev": 347,
+ "updatedAt": "2026-12-04T01:00:42.374Z",
  "pending": [],
  "capacity": {
   "8樓右LB櫃": {
