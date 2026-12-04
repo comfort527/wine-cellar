@@ -5736,7 +5736,7 @@
    "wineryRegion": "Château Pichon Baron碧尚男爵堡/Pauillac (Grand Cru Classé)",
    "vintage": "2004",
    "entryDate": "",
-   "drinkWindow": "2030-2032,現已巔峰,醒酒1h",
+   "drinkWindow": "現在-2032,現已巔峰,醒酒1h",
    "grapeNotes": "2026.7估算$5500-7500",
    "origin": "France",
    "volume": "750ml",
@@ -5761,9 +5761,9 @@
    "status": "active",
    "createdAt": "2026-12-03T14:22:41.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-04T13:12:21.863Z",
+   "updatedAt": "2026-12-04T14:00:08.511Z",
    "updatedBy": "芝琦",
-   "revision": 3
+   "revision": 4
   },
   "W156": {
    "wineName": "Château Pichon Baron碧尚男爵",
@@ -6399,8 +6399,8 @@
    "revision": 5
   }
  },
- "rev": 562,
- "updatedAt": "2026-12-04T13:40:29.932Z",
+ "rev": 563,
+ "updatedAt": "2026-12-04T14:00:08.511Z",
  "pending": [],
  "capacity": {
   "8樓右LB櫃": {
