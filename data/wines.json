@@ -3853,8 +3853,8 @@
    "revision": 3
   },
   "W108": {
-   "wineName": "Haut-Médoc (Grand Cru Classé)",
-   "wineryRegion": "Château La Lagune",
+   "wineName": "Château La Lagune",
+   "wineryRegion": "Château La Lagune/Haut-Médoc (Grand Cru Classé)",
    "vintage": "2009",
    "entryDate": "",
    "drinkWindow": "",
@@ -3882,9 +3882,9 @@
    "status": "active",
    "createdAt": "2026-12-03T14:22:41.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-04T01:36:33.031Z",
-   "updatedBy": "浩銓",
-   "revision": 2
+   "updatedAt": "2026-12-04T02:02:24.290Z",
+   "updatedBy": "芝琦",
+   "revision": 3
   },
   "W109": {
    "wineName": "Château Mouton Rothschild木桐堡",
@@ -5832,8 +5832,8 @@
    "revision": 3
   }
  },
- "rev": 401,
- "updatedAt": "2026-12-04T02:02:03.864Z",
+ "rev": 402,
+ "updatedAt": "2026-12-04T02:02:24.290Z",
  "pending": [],
  "capacity": {
   "8樓右LB櫃": {
