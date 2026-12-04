@@ -4492,14 +4492,18 @@
     {
      "photo": "images/W123-1796357121945.jpg",
      "thumb": "images/W123-1796357121945-t.jpg"
+    },
+    {
+     "photo": "images/W123-1796357127505.jpg",
+     "thumb": "images/W123-1796357127505-t.jpg"
     }
    ],
    "status": "active",
    "createdAt": "2026-12-03T14:22:41.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-04T04:05:24.301Z",
+   "updatedAt": "2026-12-04T04:05:30.061Z",
    "updatedBy": "芝琦",
-   "revision": 8
+   "revision": 9
   },
   "W124": {
    "wineName": "Carruades de Lafite Pauillac",
@@ -5952,8 +5956,8 @@
    "revision": 3
   }
  },
- "rev": 423,
- "updatedAt": "2026-12-04T04:05:24.301Z",
+ "rev": 424,
+ "updatedAt": "2026-12-04T04:05:30.061Z",
  "pending": [],
  "capacity": {
   "8樓右LB櫃": {
