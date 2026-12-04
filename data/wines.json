@@ -6337,15 +6337,20 @@
      "quantity": 2
     }
    ],
-   "photo": "",
-   "thumb": "",
-   "photos": [],
+   "photo": "images/W172-1796391445385.jpg",
+   "thumb": "images/W172-1796391445385-t.jpg",
+   "photos": [
+    {
+     "photo": "images/W172-1796391445385.jpg",
+     "thumb": "images/W172-1796391445385-t.jpg"
+    }
+   ],
    "status": "active",
    "createdAt": "2026-12-03T14:22:41.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-03T14:44:26.710Z",
+   "updatedAt": "2026-12-04T13:37:27.424Z",
    "updatedBy": "芝琦",
-   "revision": 2
+   "revision": 3
   },
   "W173": {
    "wineName": "Château La Mission Haut-Brion",
@@ -6386,8 +6391,8 @@
    "revision": 5
   }
  },
- "rev": 548,
- "updatedAt": "2026-12-04T13:36:59.907Z",
+ "rev": 549,
+ "updatedAt": "2026-12-04T13:37:27.424Z",
  "pending": [],
  "capacity": {
   "8樓右LB櫃": {
