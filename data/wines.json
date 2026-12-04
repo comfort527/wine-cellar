@@ -3464,7 +3464,8 @@
     "source": "Claude Opus",
     "by": "廖炎鴻",
     "at": "2026-12-04T01:19:41.316Z"
-   }
+   },
+   "priority": 3
   },
   "W086": {
    "wineName": "Bonnes-Mares Grand Cru",
@@ -7160,7 +7161,7 @@
    }
   }
  },
- "rev": 599,
+ "rev": 600,
  "updatedAt": "2026-12-04T15:45:57.548Z",
  "pending": [],
  "capacity": {
