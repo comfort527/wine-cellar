@@ -4178,15 +4178,20 @@
      "quantity": 1
     }
    ],
-   "photo": "",
-   "thumb": "",
-   "photos": [],
+   "photo": "images/W118-1796348417056.jpg",
+   "thumb": "images/W118-1796348417056-t.jpg",
+   "photos": [
+    {
+     "photo": "images/W118-1796348417056.jpg",
+     "thumb": "images/W118-1796348417056-t.jpg"
+    }
+   ],
    "status": "active",
    "createdAt": "2026-12-03T14:22:41.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-03T14:22:41.000Z",
-   "updatedBy": "Claude",
-   "revision": 1
+   "updatedAt": "2026-12-04T01:40:20.617Z",
+   "updatedBy": "浩銓",
+   "revision": 2
   },
   "W119": {
    "wineName": "Château Pavie",
@@ -5784,8 +5789,8 @@
    "revision": 3
   }
  },
- "rev": 382,
- "updatedAt": "2026-12-04T01:37:02.072Z",
+ "rev": 383,
+ "updatedAt": "2026-12-04T01:40:20.617Z",
  "pending": [],
  "capacity": {
   "8樓右LB櫃": {
