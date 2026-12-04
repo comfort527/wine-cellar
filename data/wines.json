@@ -1028,15 +1028,20 @@
      "cabinet": "8樓右LB櫃",
      "shelf": "第2層",
      "quantity": 1
+    },
+    {
+     "cabinet": "7樓CAF",
+     "shelf": "整櫃",
+     "quantity": 1
     }
    ],
    "origin": "Italy",
    "photo": "images/W029-1794287528467.jpg",
    "referencePrice": 1750,
-   "revision": 5,
+   "revision": 6,
    "source": "購",
    "status": "active",
-   "updatedAt": "2026-11-24T12:41:59.668Z",
+   "updatedAt": "2026-12-04T14:45:23.262Z",
    "updatedBy": "芝琦",
    "vintage": "NV",
    "volume": "750ml",
@@ -1067,6 +1072,17 @@
      "shelf": "第2層",
      "by": "芝琦",
      "at": "2026-11-24T12:41:59.668Z"
+    }
+   ],
+   "ins": [
+    {
+     "date": "2026-11-24",
+     "qty": 1,
+     "cabinet": "7樓CAF",
+     "shelf": "整櫃",
+     "note": "入庫",
+     "by": "芝琦",
+     "at": "2026-12-04T14:45:23.262Z"
     }
    ]
   },
@@ -6463,8 +6479,8 @@
    "revision": 5
   }
  },
- "rev": 574,
- "updatedAt": "2026-12-04T14:43:22.000Z",
+ "rev": 575,
+ "updatedAt": "2026-12-04T14:45:23.263Z",
  "pending": [],
  "capacity": {
   "8樓右LB櫃": {
