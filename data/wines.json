@@ -4464,8 +4464,8 @@
    "revision": 2
   },
   "W123": {
-   "wineName": "Saint-Julien (Grand Cru Classé)",
-   "wineryRegion": "Château Léoville Las Cases★",
+   "wineName": "Château Léoville Las Cases",
+   "wineryRegion": "Château Léoville Las Cases★/ Saint-Julien (Grand Cru Classé)",
    "vintage": "1988",
    "entryDate": "",
    "drinkWindow": "",
@@ -4488,9 +4488,9 @@
    "status": "active",
    "createdAt": "2026-12-03T14:22:41.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-03T14:22:41.000Z",
-   "updatedBy": "Claude",
-   "revision": 1
+   "updatedAt": "2026-12-04T03:35:38.383Z",
+   "updatedBy": "芝琦",
+   "revision": 2
   },
   "W124": {
    "wineName": "Carruades de Lafite Pauillac",
@@ -5943,8 +5943,8 @@
    "revision": 3
   }
  },
- "rev": 416,
- "updatedAt": "2026-12-04T02:39:17.398Z",
+ "rev": 417,
+ "updatedAt": "2026-12-04T03:35:38.384Z",
  "pending": [],
  "capacity": {
   "8樓右LB櫃": {
