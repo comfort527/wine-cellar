@@ -159,13 +159,30 @@ const PHL_MQ = '(orientation:landscape) and (max-height:500px) and (max-width:10
 const PHONE_MQ = '(max-width:760px) and (orientation:portrait), (max-width:760px) and (min-height:501px)'; // 手機直式
 const SPLIT_MQ = '(min-width:761px) and (max-width:1180px) and (min-height:600px) and (orientation:landscape), (min-width:761px) and (max-width:1400px) and (min-height:600px) and (pointer:coarse) and (orientation:landscape)';
 /* 版本檢查：手機或瀏覽器可能留著舊的 style.css，新程式配舊樣式會讓酒櫃畫不出來。不一致就重新載入樣式。 */
-const APP_VER = '20261204b';
+const APP_VER = '20261204c';
 (function ensureCss() {
   const cur = getComputedStyle(document.documentElement).getPropertyValue('--ver').replace(/["'\s]/g, '');
   if (cur === APP_VER) return;
   const link = document.getElementById('mainCss') || document.querySelector('link[rel=stylesheet][href*="style.css"]');
   if (link) link.href = 'style.css?v=' + APP_VER + '&t=' + Date.now();
 })();
+/* 新版本自動更新：加到主畫面的 App 或沒關的分頁會一直用舊程式。回到畫面時、以及每 5 分鐘，
+   檢查網站上的版本；有新版而且沒有開著的視窗（沒在填表單）就重新載入，有開著的就等關掉再更新 */
+async function checkAppVersion() {
+  if (S.verReload || !navigator.onLine) return;
+  try {
+    const html = await (await fetch('index.html?t=' + Date.now(), {cache: 'no-store'})).text();
+    const v = (html.match(/app\.js\?v=([\w-]+)/) || [])[1];
+    if (v && v !== APP_VER) S.verReload = true;
+  } catch { return; }
+  verReloadIfIdle();
+}
+function verReloadIfIdle() {
+  if (S.verReload && !document.querySelector('dialog[open]') && !document.hidden) location.reload();
+}
+document.addEventListener('visibilitychange', () => { if (!document.hidden) checkAppVersion(); });
+setInterval(checkAppVersion, 5 * 60 * 1000);
+document.addEventListener('close', verReloadIfIdle, true);
 const isEng = () => S.session?.role === 'admin';   // 工程人員
 const canDel = () => ['admin', 'editor'].includes(S.session?.role);   // 刪除櫃位／層位、刪除已喝完紀錄：工程人員與管理員
 const wines = () => S.data ? Object.entries(S.data.wines).map(([wineId, w]) => ({...w, wineId})).sort((a, b) => a.wineId < b.wineId ? -1 : 1) : [];
@@ -1694,7 +1711,7 @@ function assessFormat(text) {
     if (/^#{1,6}\s/.test(t)) { flush(); out.push(`<h5>${inline(t.replace(/^#+\s*/, ''))}</h5>`); return; }
     if (/^[-•*]\s+/.test(t)) { ul.push(`<li>${inline(t.replace(/^[-•*]\s+/, ''))}</li>`); return; }
     const k = t.match(/^([^：:，。\s]{1,8})[：:](.+)$/);
-    if (k && i > 0) { ul.push(`<li><b>${esc(k[1])}</b>：${inline(k[2].trim())}</li>`); return; }
+    if (k && i > 0 && !/^\[/.test(t)) { ul.push(`<li><b>${esc(k[1])}</b>：${inline(k[2].trim())}</li>`); return; }
     if (i > 0 && asIsHead(t)) { flush(); out.push(`<h5>${inline(t.replace(/[：:]$/, ''))}</h5>`); return; }
     flush(); out.push(`<p>${inline(t)}</p>`);
   });
