@@ -6430,10 +6430,44 @@
    "updatedAt": "2026-12-04T14:27:45.203Z",
    "updatedBy": "芝琦",
    "revision": 1
+  },
+  "W175": {
+   "wineName": "Major",
+   "wineryRegion": "Château l'Escadre",
+   "vintage": "2019",
+   "entryDate": "",
+   "drinkWindow": "",
+   "grapeNotes": "",
+   "origin": "France",
+   "volume": "750ml",
+   "source": "購",
+   "color": "red",
+   "referencePrice": 1200,
+   "locations": [
+    {
+     "cabinet": "7樓CAF",
+     "shelf": "整櫃",
+     "quantity": 1
+    }
+   ],
+   "photo": "images/W016-1794053494809.jpg",
+   "thumb": "images/W016-1794053494809-q60-t.jpg",
+   "photos": [
+    {
+     "photo": "images/W016-1794053494809.jpg",
+     "thumb": "images/W016-1794053494809-q60-t.jpg"
+    }
+   ],
+   "status": "active",
+   "createdAt": "2026-12-04T14:28:35.070Z",
+   "createdBy": "芝琦",
+   "updatedAt": "2026-12-04T14:28:35.070Z",
+   "updatedBy": "芝琦",
+   "revision": 1
   }
  },
- "rev": 568,
- "updatedAt": "2026-12-04T14:27:45.203Z",
+ "rev": 569,
+ "updatedAt": "2026-12-04T14:28:35.070Z",
  "pending": [],
  "capacity": {
   "8樓右LB櫃": {
