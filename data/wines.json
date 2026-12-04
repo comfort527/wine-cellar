@@ -3970,15 +3970,20 @@
      "quantity": 2
     }
    ],
-   "photo": "",
-   "thumb": "",
-   "photos": [],
+   "photo": "images/W111-1796348661559.jpg",
+   "thumb": "images/W111-1796348661559-t.jpg",
+   "photos": [
+    {
+     "photo": "images/W111-1796348661559.jpg",
+     "thumb": "images/W111-1796348661559-t.jpg"
+    }
+   ],
    "status": "active",
    "createdAt": "2026-12-03T14:22:41.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-03T14:22:41.000Z",
-   "updatedBy": "Claude",
-   "revision": 1
+   "updatedAt": "2026-12-04T01:44:24.446Z",
+   "updatedBy": "浩銓",
+   "revision": 2
   },
   "W112": {
    "wineName": "Pommard Les Pézerolles",
@@ -5819,8 +5824,8 @@
    "revision": 3
   }
  },
- "rev": 390,
- "updatedAt": "2026-12-04T01:43:59.007Z",
+ "rev": 391,
+ "updatedAt": "2026-12-04T01:44:24.446Z",
  "pending": [],
  "capacity": {
   "8樓右LB櫃": {
