@@ -5722,7 +5722,8 @@
     "source": "Claude Opus",
     "by": "Claude",
     "at": "2026-12-04T15:37:31.000Z"
-   }
+   },
+   "priority": 2
   },
   "W140": {
    "wineName": "Hospices de Beaune Pommard 1er Cru Cuvée Dames de la Charité",
@@ -7164,7 +7165,7 @@
    }
   }
  },
- "rev": 604,
+ "rev": 605,
  "updatedAt": "2026-12-04T15:45:57.548Z",
  "pending": [],
  "capacity": {
