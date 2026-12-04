@@ -5216,8 +5216,8 @@
    "revision": 5
   },
   "W141": {
-   "wineName": "Hermitage Rouge",
-   "wineryRegion": "Laurus",
+   "wineName": "Laurus Hermitage",
+   "wineryRegion": "Gabriel Meffre /北隆河Hermitage",
    "vintage": "2015",
    "entryDate": "",
    "drinkWindow": "現在-2030醒1.5-2h",
@@ -5245,9 +5245,9 @@
    "status": "active",
    "createdAt": "2026-12-03T14:22:41.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-04T12:16:01.849Z",
+   "updatedAt": "2026-12-04T12:17:42.405Z",
    "updatedBy": "芝琦",
-   "revision": 2
+   "revision": 3
   },
   "W142": {
    "wineName": "Corton-Charlemagne Grand Cru",
@@ -6178,8 +6178,8 @@
    "revision": 3
   }
  },
- "rev": 475,
- "updatedAt": "2026-12-04T12:16:01.849Z",
+ "rev": 476,
+ "updatedAt": "2026-12-04T12:17:42.405Z",
  "pending": [],
  "capacity": {
   "8樓右LB櫃": {
