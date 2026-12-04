@@ -5288,7 +5288,7 @@
    "wineryRegion": "Château Rauzan-Gassies/Margaux",
    "vintage": "2006",
    "entryDate": "",
-   "drinkWindow": "現在-2035現完熟黃金期.D2h落瓶",
+   "drinkWindow": "現在-2030現完熟黃金期.D2h落瓶",
    "grapeNotes": "",
    "origin": "France",
    "volume": "750ml",
@@ -5313,9 +5313,9 @@
    "status": "active",
    "createdAt": "2026-12-03T14:22:41.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-04T12:22:53.634Z",
+   "updatedAt": "2026-12-04T12:57:33.556Z",
    "updatedBy": "芝琦",
-   "revision": 3
+   "revision": 4
   },
   "W144": {
    "wineName": "Danny Old Monkey",
@@ -6188,8 +6188,8 @@
    "revision": 3
   }
  },
- "rev": 479,
- "updatedAt": "2026-12-04T12:22:53.634Z",
+ "rev": 480,
+ "updatedAt": "2026-12-04T12:57:33.556Z",
  "pending": [],
  "capacity": {
   "8樓右LB櫃": {
