@@ -5846,7 +5846,8 @@
     "source": "Claude Opus",
     "by": "Claude",
     "at": "2026-12-04T15:39:53.000Z"
-   }
+   },
+   "priority": 2
   },
   "W143": {
    "wineName": "Château Rauzan-Gassies",
@@ -7165,7 +7166,7 @@
    }
   }
  },
- "rev": 605,
+ "rev": 606,
  "updatedAt": "2026-12-04T15:45:57.548Z",
  "pending": [],
  "capacity": {
