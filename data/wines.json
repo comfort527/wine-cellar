@@ -5132,15 +5132,20 @@
      "quantity": 2
     }
    ],
-   "photo": "",
-   "thumb": "",
-   "photos": [],
+   "photo": "images/W138-1796385844800.jpg",
+   "thumb": "images/W138-1796385844800-t.jpg",
+   "photos": [
+    {
+     "photo": "images/W138-1796385844800.jpg",
+     "thumb": "images/W138-1796385844800-t.jpg"
+    }
+   ],
    "status": "active",
    "createdAt": "2026-12-03T14:22:41.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-03T14:22:41.000Z",
-   "updatedBy": "Claude",
-   "revision": 1
+   "updatedAt": "2026-12-04T12:04:07.201Z",
+   "updatedBy": "芝琦",
+   "revision": 2
   },
   "W139": {
    "wineName": "**Gabriel de Galhaud Margaux",
@@ -6158,8 +6163,8 @@
    "revision": 3
   }
  },
- "rev": 467,
- "updatedAt": "2026-12-04T11:57:28.810Z",
+ "rev": 468,
+ "updatedAt": "2026-12-04T12:04:07.201Z",
  "pending": [],
  "capacity": {
   "8樓右LB櫃": {
