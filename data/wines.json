@@ -5002,14 +5002,18 @@
     {
      "photo": "images/W134-1796384231171.jpg",
      "thumb": "images/W134-1796384231171-t.jpg"
+    },
+    {
+     "photo": "images/W134-1796384235261.jpg",
+     "thumb": "images/W134-1796384235261-t.jpg"
     }
    ],
    "status": "active",
    "createdAt": "2026-12-03T14:22:41.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-04T11:37:12.840Z",
+   "updatedAt": "2026-12-04T11:37:17.144Z",
    "updatedBy": "芝琦",
-   "revision": 4
+   "revision": 5
   },
   "W135": {
    "wineName": "IX Estate Red",
@@ -6143,8 +6147,8 @@
    "revision": 3
   }
  },
- "rev": 456,
- "updatedAt": "2026-12-04T11:37:12.840Z",
+ "rev": 457,
+ "updatedAt": "2026-12-04T11:37:17.144Z",
  "pending": [],
  "capacity": {
   "8樓右LB櫃": {
