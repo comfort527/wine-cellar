@@ -4909,8 +4909,8 @@
    "revision": 2
   },
   "W132": {
-   "wineName": "Saint-Émilion Grand Cru (Premier Grand Cru Classé)",
-   "wineryRegion": "Château Pavie Macquin",
+   "wineName": "Château Pavie Macquin",
+   "wineryRegion": "Château Pavie Macquin/Saint-Émilion Grand Cru (Premier Grand Cru Classé)",
    "vintage": "1998",
    "entryDate": "",
    "drinkWindow": "現在-2030",
@@ -4933,9 +4933,9 @@
    "status": "active",
    "createdAt": "2026-12-03T14:22:41.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-03T14:22:41.000Z",
-   "updatedBy": "Claude",
-   "revision": 1
+   "updatedAt": "2026-12-04T11:33:08.679Z",
+   "updatedBy": "芝琦",
+   "revision": 2
   },
   "W133": {
    "wineName": "***Long Haul",
@@ -6127,8 +6127,8 @@
    "revision": 3
   }
  },
- "rev": 448,
- "updatedAt": "2026-12-04T11:32:32.044Z",
+ "rev": 449,
+ "updatedAt": "2026-12-04T11:33:08.679Z",
  "pending": [],
  "capacity": {
   "8樓右LB櫃": {
