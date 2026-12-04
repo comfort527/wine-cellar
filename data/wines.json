@@ -3203,15 +3203,20 @@
      "quantity": 1
     }
    ],
-   "photo": "",
-   "thumb": "",
-   "photos": [],
+   "photo": "images/W089-1796346942857.jpg",
+   "thumb": "images/W089-1796346942857-t.jpg",
+   "photos": [
+    {
+     "photo": "images/W089-1796346942857.jpg",
+     "thumb": "images/W089-1796346942857-t.jpg"
+    }
+   ],
    "status": "active",
    "createdAt": "2026-12-03T14:22:41.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-03T14:22:41.000Z",
-   "updatedBy": "Claude",
-   "revision": 1
+   "updatedAt": "2026-12-04T01:15:46.999Z",
+   "updatedBy": "浩銓",
+   "revision": 2
   },
   "W090": {
    "wineName": "**Morey-St-Denis 1er Cru 'Les Chaffots'",
@@ -5670,8 +5675,8 @@
    "revision": 3
   }
  },
- "rev": 357,
- "updatedAt": "2026-12-04T01:14:11.956Z",
+ "rev": 358,
+ "updatedAt": "2026-12-04T01:15:46.999Z",
  "pending": [],
  "capacity": {
   "8樓右LB櫃": {
