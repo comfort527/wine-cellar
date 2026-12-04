@@ -4686,15 +4686,20 @@
      "quantity": 1
     }
    ],
-   "photo": "",
-   "thumb": "",
-   "photos": [],
+   "photo": "images/W126-1796359818413.jpg",
+   "thumb": "images/W126-1796359818413-t.jpg",
+   "photos": [
+    {
+     "photo": "images/W126-1796359818413.jpg",
+     "thumb": "images/W126-1796359818413-t.jpg"
+    }
+   ],
    "status": "active",
    "createdAt": "2026-12-03T14:22:41.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-03T14:22:41.000Z",
-   "updatedBy": "Claude",
-   "revision": 1
+   "updatedAt": "2026-12-04T04:50:20.382Z",
+   "updatedBy": "芝琦",
+   "revision": 2
   },
   "W127": {
    "wineName": "Chateau Pindefleurs",
@@ -6060,8 +6065,8 @@
    "revision": 3
   }
  },
- "rev": 430,
- "updatedAt": "2026-12-04T04:49:22.787Z",
+ "rev": 431,
+ "updatedAt": "2026-12-04T04:50:20.382Z",
  "pending": [],
  "capacity": {
   "8樓右LB櫃": {
