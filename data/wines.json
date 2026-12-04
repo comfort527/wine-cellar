@@ -3583,7 +3583,8 @@
     "source": "Claude Opus",
     "by": "Claude",
     "at": "2026-12-04T02:13:48.000Z"
-   }
+   },
+   "priority": 3
   },
   "W099": {
    "wineName": "Château Haut-Brion Blanc",
@@ -6396,7 +6397,7 @@
    "revision": 5
   }
  },
- "rev": 557,
+ "rev": 558,
  "updatedAt": "2026-12-04T13:40:29.932Z",
  "pending": [],
  "capacity": {
