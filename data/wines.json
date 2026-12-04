@@ -5401,8 +5401,8 @@
    "revision": 2
   },
   "W156": {
-   "wineName": "Pauillac (Grand Cru Classé)",
-   "wineryRegion": "Château Pichon Baron",
+   "wineName": "Château Pichon Baron碧尚男爵",
+   "wineryRegion": "Château Pichon Baron碧尚男爵堡/Pauillac (Grand Cru Classé)",
    "vintage": "1988",
    "entryDate": "",
    "drinkWindow": "RB舊評建議約1994-2010，2024年Neal Martin品飲後，推估可放至2028年（大瓶裝才可再久些）",
@@ -5425,9 +5425,9 @@
    "status": "active",
    "createdAt": "2026-12-03T14:22:41.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-03T14:22:41.000Z",
-   "updatedBy": "Claude",
-   "revision": 1
+   "updatedAt": "2026-12-04T02:23:15.749Z",
+   "updatedBy": "芝琦",
+   "revision": 2
   },
   "W157": {
    "wineName": "Grand Vin Pauillac (Premier Grand Cru Classé)",
@@ -5923,8 +5923,8 @@
    "revision": 3
   }
  },
- "rev": 409,
- "updatedAt": "2026-12-04T02:13:04.564Z",
+ "rev": 410,
+ "updatedAt": "2026-12-04T02:23:15.749Z",
  "pending": [],
  "capacity": {
   "8樓右LB櫃": {
