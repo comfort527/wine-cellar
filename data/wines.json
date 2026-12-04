@@ -5234,15 +5234,20 @@
      "quantity": 1
     }
    ],
-   "photo": "",
-   "thumb": "",
-   "photos": [],
+   "photo": "images/W141-1796386560180.jpg",
+   "thumb": "images/W141-1796386560180-t.jpg",
+   "photos": [
+    {
+     "photo": "images/W141-1796386560180.jpg",
+     "thumb": "images/W141-1796386560180-t.jpg"
+    }
+   ],
    "status": "active",
    "createdAt": "2026-12-03T14:22:41.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-03T14:22:41.000Z",
-   "updatedBy": "Claude",
-   "revision": 1
+   "updatedAt": "2026-12-04T12:16:01.849Z",
+   "updatedBy": "芝琦",
+   "revision": 2
   },
   "W142": {
    "wineName": "Corton-Charlemagne Grand Cru",
@@ -6173,8 +6178,8 @@
    "revision": 3
   }
  },
- "rev": 474,
- "updatedAt": "2026-12-04T12:15:28.223Z",
+ "rev": 475,
+ "updatedAt": "2026-12-04T12:16:01.849Z",
  "pending": [],
  "capacity": {
   "8樓右LB櫃": {
