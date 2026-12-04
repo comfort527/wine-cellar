@@ -6227,15 +6227,20 @@
      "quantity": 1
     }
    ],
-   "photo": "",
-   "thumb": "",
-   "photos": [],
+   "photo": "images/W169-1796391339647.jpg",
+   "thumb": "images/W169-1796391339647-t.jpg",
+   "photos": [
+    {
+     "photo": "images/W169-1796391339647.jpg",
+     "thumb": "images/W169-1796391339647-t.jpg"
+    }
+   ],
    "status": "active",
    "createdAt": "2026-12-03T14:22:41.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-03T14:49:42.950Z",
+   "updatedAt": "2026-12-04T13:35:42.038Z",
    "updatedBy": "芝琦",
-   "revision": 3
+   "revision": 4
   },
   "W170": {
    "wineName": "Château Rauzan-Ségla",
@@ -6354,8 +6359,8 @@
    "revision": 3
   }
  },
- "rev": 541,
- "updatedAt": "2026-12-04T13:35:08.185Z",
+ "rev": 542,
+ "updatedAt": "2026-12-04T13:35:42.038Z",
  "pending": [],
  "capacity": {
   "8樓右LB櫃": {
