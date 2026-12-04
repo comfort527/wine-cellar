@@ -5268,15 +5268,20 @@
      "quantity": 1
     }
    ],
-   "photo": "",
-   "thumb": "",
-   "photos": [],
+   "photo": "images/W142-1796386691828.jpg",
+   "thumb": "images/W142-1796386691828-t.jpg",
+   "photos": [
+    {
+     "photo": "images/W142-1796386691828.jpg",
+     "thumb": "images/W142-1796386691828-t.jpg"
+    }
+   ],
    "status": "active",
    "createdAt": "2026-12-03T14:22:41.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-03T14:22:41.000Z",
-   "updatedBy": "Claude",
-   "revision": 1
+   "updatedAt": "2026-12-04T12:18:14.135Z",
+   "updatedBy": "芝琦",
+   "revision": 2
   },
   "W143": {
    "wineName": "Margaux",
@@ -6178,8 +6183,8 @@
    "revision": 3
   }
  },
- "rev": 476,
- "updatedAt": "2026-12-04T12:17:42.405Z",
+ "rev": 477,
+ "updatedAt": "2026-12-04T12:18:14.135Z",
  "pending": [],
  "capacity": {
   "8樓右LB櫃": {
