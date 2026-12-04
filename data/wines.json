@@ -5712,7 +5712,8 @@
    "createdBy": "Claude",
    "updatedAt": "2026-12-04T13:11:25.395Z",
    "updatedBy": "芝琦",
-   "revision": 3
+   "revision": 3,
+   "priority": 4
   },
   "W155": {
    "wineName": "Château Pichon Baron碧尚男爵",
@@ -6266,7 +6267,7 @@
    "revision": 3
   }
  },
- "rev": 506,
+ "rev": 507,
  "updatedAt": "2026-12-04T13:11:25.395Z",
  "pending": [],
  "capacity": {
