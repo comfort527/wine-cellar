@@ -3756,15 +3756,20 @@
      "quantity": 1
     }
    ],
-   "photo": "",
-   "thumb": "",
-   "photos": [],
+   "photo": "images/W105-1796347971677.jpg",
+   "thumb": "images/W105-1796347971677-t.jpg",
+   "photos": [
+    {
+     "photo": "images/W105-1796347971677.jpg",
+     "thumb": "images/W105-1796347971677-t.jpg"
+    }
+   ],
    "status": "active",
    "createdAt": "2026-12-03T14:22:41.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-03T14:22:41.000Z",
-   "updatedBy": "Claude",
-   "revision": 1
+   "updatedAt": "2026-12-04T01:32:54.524Z",
+   "updatedBy": "浩銓",
+   "revision": 2
   },
   "W106": {
    "wineName": "Le Petit Mouton de Mouton Rothschild Pauillac",
@@ -5759,8 +5764,8 @@
    "revision": 3
   }
  },
- "rev": 375,
- "updatedAt": "2026-12-04T01:32:26.826Z",
+ "rev": 376,
+ "updatedAt": "2026-12-04T01:32:54.524Z",
  "pending": [],
  "capacity": {
   "8樓右LB櫃": {
