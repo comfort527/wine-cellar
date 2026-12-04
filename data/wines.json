@@ -4502,8 +4502,8 @@
    "revision": 10
   },
   "W124": {
-   "wineName": "Carruades de Lafite Pauillac",
-   "wineryRegion": "Château Lafite Rothschild拉菲堡-珍寶二軍★",
+   "wineName": "Carruades de Lafite",
+   "wineryRegion": "Château Lafite Rothschild拉菲堡-珍寶二軍★/Pauillac",
    "vintage": "1995",
    "entryDate": "",
    "drinkWindow": "",
@@ -4531,9 +4531,9 @@
    "status": "active",
    "createdAt": "2026-12-03T14:22:41.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-04T04:07:27.457Z",
+   "updatedAt": "2026-12-04T04:07:58.972Z",
    "updatedBy": "芝琦",
-   "revision": 2
+   "revision": 3
   },
   "W125": {
    "wineName": "Remírez de Ganuza Rioja Reserva",
@@ -5957,8 +5957,8 @@
    "revision": 3
   }
  },
- "rev": 426,
- "updatedAt": "2026-12-04T04:07:27.457Z",
+ "rev": 427,
+ "updatedAt": "2026-12-04T04:07:58.972Z",
  "pending": [],
  "capacity": {
   "8樓右LB櫃": {
