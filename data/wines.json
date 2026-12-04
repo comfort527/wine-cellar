@@ -2999,15 +2999,20 @@
      "quantity": 1
     }
    ],
-   "photo": "",
-   "thumb": "",
-   "photos": [],
+   "photo": "images/W083-1796346209273.jpg",
+   "thumb": "images/W083-1796346209273-t.jpg",
+   "photos": [
+    {
+     "photo": "images/W083-1796346209273.jpg",
+     "thumb": "images/W083-1796346209273-t.jpg"
+    }
+   ],
    "status": "active",
    "createdAt": "2026-12-03T14:22:41.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-03T14:22:41.000Z",
-   "updatedBy": "Claude",
-   "revision": 1
+   "updatedAt": "2026-12-04T01:03:34.103Z",
+   "updatedBy": "浩銓",
+   "revision": 2
   },
   "W084": {
    "wineName": "Gevrey-Chambertin Premier Cru",
@@ -5630,8 +5635,8 @@
    "revision": 3
   }
  },
- "rev": 349,
- "updatedAt": "2026-12-04T01:01:35.321Z",
+ "rev": 350,
+ "updatedAt": "2026-12-04T01:03:34.103Z",
  "pending": [],
  "capacity": {
   "8樓右LB櫃": {
