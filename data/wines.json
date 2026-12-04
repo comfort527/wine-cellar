@@ -4520,15 +4520,20 @@
      "quantity": 2
     }
    ],
-   "photo": "",
-   "thumb": "",
-   "photos": [],
+   "photo": "images/W124-1796357245466.jpg",
+   "thumb": "images/W124-1796357245466-t.jpg",
+   "photos": [
+    {
+     "photo": "images/W124-1796357245466.jpg",
+     "thumb": "images/W124-1796357245466-t.jpg"
+    }
+   ],
    "status": "active",
    "createdAt": "2026-12-03T14:22:41.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-03T14:22:41.000Z",
-   "updatedBy": "Claude",
-   "revision": 1
+   "updatedAt": "2026-12-04T04:07:27.457Z",
+   "updatedBy": "芝琦",
+   "revision": 2
   },
   "W125": {
    "wineName": "Remírez de Ganuza Rioja Reserva",
@@ -5952,8 +5957,8 @@
    "revision": 3
   }
  },
- "rev": 425,
- "updatedAt": "2026-12-04T04:06:35.425Z",
+ "rev": 426,
+ "updatedAt": "2026-12-04T04:07:27.457Z",
  "pending": [],
  "capacity": {
   "8樓右LB櫃": {
