@@ -5432,7 +5432,8 @@
     "source": "Claude Opus",
     "by": "Claude",
     "at": "2026-12-04T15:30:05.000Z"
-   }
+   },
+   "priority": 2
   },
   "W133": {
    "wineName": "***Long Haul",
@@ -7162,7 +7163,7 @@
    }
   }
  },
- "rev": 601,
+ "rev": 602,
  "updatedAt": "2026-12-04T15:45:57.548Z",
  "pending": [],
  "capacity": {
