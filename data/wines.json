@@ -4796,13 +4796,9 @@
      "quantity": 1
     }
    ],
-   "photo": "images/W129-1796360082359.jpg",
-   "thumb": "images/W129-1796360082359-t.jpg",
+   "photo": "images/W129-1796360086610.jpg",
+   "thumb": "images/W129-1796360086610-t.jpg",
    "photos": [
-    {
-     "photo": "images/W129-1796360082359.jpg",
-     "thumb": "images/W129-1796360082359-t.jpg"
-    },
     {
      "photo": "images/W129-1796360086610.jpg",
      "thumb": "images/W129-1796360086610-t.jpg"
@@ -4815,9 +4811,9 @@
    "status": "active",
    "createdAt": "2026-12-03T14:22:41.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-04T04:54:52.632Z",
+   "updatedAt": "2026-12-04T04:54:56.791Z",
    "updatedBy": "芝琦",
-   "revision": 4
+   "revision": 5
   },
   "W130": {
    "wineName": "Vosne-Romanée",
@@ -6096,8 +6092,8 @@
    "revision": 3
   }
  },
- "rev": 442,
- "updatedAt": "2026-12-04T04:54:52.632Z",
+ "rev": 443,
+ "updatedAt": "2026-12-04T04:54:56.791Z",
  "pending": [],
  "capacity": {
   "8樓右LB櫃": {
