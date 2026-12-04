@@ -5977,15 +5977,20 @@
      "quantity": 2
     }
    ],
-   "photo": "",
-   "thumb": "",
-   "photos": [],
+   "photo": "images/W162-1796390987667.jpg",
+   "thumb": "images/W162-1796390987667-t.jpg",
+   "photos": [
+    {
+     "photo": "images/W162-1796390987667.jpg",
+     "thumb": "images/W162-1796390987667-t.jpg"
+    }
+   ],
    "status": "active",
    "createdAt": "2026-12-03T14:22:41.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-04T13:29:31.476Z",
+   "updatedAt": "2026-12-04T13:29:48.972Z",
    "updatedBy": "芝琦",
-   "revision": 2
+   "revision": 3
   },
   "W163": {
    "wineName": "Château d'Armaihac Grand Cru Classé",
@@ -6307,8 +6312,8 @@
    "revision": 3
   }
  },
- "rev": 526,
- "updatedAt": "2026-12-04T13:29:31.476Z",
+ "rev": 527,
+ "updatedAt": "2026-12-04T13:29:48.972Z",
  "pending": [],
  "capacity": {
   "8樓右LB櫃": {
