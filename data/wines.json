@@ -5943,15 +5943,20 @@
      "quantity": 1
     }
    ],
-   "photo": "",
-   "thumb": "",
-   "photos": [],
+   "photo": "images/W161-1796390932223.jpg",
+   "thumb": "images/W161-1796390932223-t.jpg",
+   "photos": [
+    {
+     "photo": "images/W161-1796390932223.jpg",
+     "thumb": "images/W161-1796390932223-t.jpg"
+    }
+   ],
    "status": "active",
    "createdAt": "2026-12-03T14:22:41.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-04T13:28:42.474Z",
+   "updatedAt": "2026-12-04T13:28:54.520Z",
    "updatedBy": "芝琦",
-   "revision": 2
+   "revision": 3
   },
   "W162": {
    "wineName": "Pessac-Léognan",
@@ -6302,8 +6307,8 @@
    "revision": 3
   }
  },
- "rev": 524,
- "updatedAt": "2026-12-04T13:28:42.475Z",
+ "rev": 525,
+ "updatedAt": "2026-12-04T13:28:54.520Z",
  "pending": [],
  "capacity": {
   "8樓右LB櫃": {
