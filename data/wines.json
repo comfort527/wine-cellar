@@ -5443,15 +5443,20 @@
      "quantity": 1
     }
    ],
-   "photo": "",
-   "thumb": "",
-   "photos": [],
+   "photo": "images/W147-1796389291642.jpg",
+   "thumb": "images/W147-1796389291642-t.jpg",
+   "photos": [
+    {
+     "photo": "images/W147-1796389291642.jpg",
+     "thumb": "images/W147-1796389291642-t.jpg"
+    }
+   ],
    "status": "active",
    "createdAt": "2026-12-03T14:22:41.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-03T14:22:41.000Z",
-   "updatedBy": "Claude",
-   "revision": 1
+   "updatedAt": "2026-12-04T13:01:33.887Z",
+   "updatedBy": "芝琦",
+   "revision": 2
   },
   "W148": {
    "wineName": "Cepparello",
@@ -6208,8 +6213,8 @@
    "revision": 3
   }
  },
- "rev": 486,
- "updatedAt": "2026-12-04T13:01:07.673Z",
+ "rev": 487,
+ "updatedAt": "2026-12-04T13:01:33.887Z",
  "pending": [],
  "capacity": {
   "8樓右LB櫃": {
