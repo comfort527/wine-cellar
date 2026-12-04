@@ -5925,8 +5925,8 @@
    "revision": 3
   },
   "W161": {
-   "wineName": "Grand Vin Pauillac (Premier Grand Cru Classé)",
-   "wineryRegion": "Château Latour拉圖堡★",
+   "wineName": "Château Latour",
+   "wineryRegion": "Château Latour拉圖堡★/Grand Vin Pauillac (Premier Grand Cru Classé)",
    "vintage": "1983",
    "entryDate": "",
    "drinkWindow": "",
@@ -5949,9 +5949,9 @@
    "status": "active",
    "createdAt": "2026-12-03T14:22:41.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-03T14:22:41.000Z",
-   "updatedBy": "Claude",
-   "revision": 1
+   "updatedAt": "2026-12-04T13:28:42.474Z",
+   "updatedBy": "芝琦",
+   "revision": 2
   },
   "W162": {
    "wineName": "Pessac-Léognan",
@@ -6302,8 +6302,8 @@
    "revision": 3
   }
  },
- "rev": 523,
- "updatedAt": "2026-12-04T13:28:15.114Z",
+ "rev": 524,
+ "updatedAt": "2026-12-04T13:28:42.475Z",
  "pending": [],
  "capacity": {
   "8樓右LB櫃": {
