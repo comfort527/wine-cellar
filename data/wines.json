@@ -6303,15 +6303,20 @@
      "quantity": 1
     }
    ],
-   "photo": "",
-   "thumb": "",
-   "photos": [],
+   "photo": "images/W171-1796391391749.jpg",
+   "thumb": "images/W171-1796391391749-t.jpg",
+   "photos": [
+    {
+     "photo": "images/W171-1796391391749.jpg",
+     "thumb": "images/W171-1796391391749-t.jpg"
+    }
+   ],
    "status": "active",
    "createdAt": "2026-12-03T14:22:41.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-03T14:45:02.674Z",
+   "updatedAt": "2026-12-04T13:36:33.243Z",
    "updatedBy": "芝琦",
-   "revision": 3
+   "revision": 4
   },
   "W172": {
    "wineName": "Château Montrose",
@@ -6372,8 +6377,8 @@
    "revision": 3
   }
  },
- "rev": 545,
- "updatedAt": "2026-12-04T13:36:08.634Z",
+ "rev": 546,
+ "updatedAt": "2026-12-04T13:36:33.243Z",
  "pending": [],
  "capacity": {
   "8樓右LB櫃": {
