@@ -5099,14 +5099,18 @@
     {
      "photo": "images/W137-1796385416607.jpg",
      "thumb": "images/W137-1796385416607-t.jpg"
+    },
+    {
+     "photo": "images/W137-1796385421170.jpg",
+     "thumb": "images/W137-1796385421170-t.jpg"
     }
    ],
    "status": "active",
    "createdAt": "2026-12-03T14:22:41.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-04T11:56:58.521Z",
+   "updatedAt": "2026-12-04T11:57:03.519Z",
    "updatedBy": "芝琦",
-   "revision": 2
+   "revision": 3
   },
   "W138": {
    "wineName": "Moulin de Duhart",
@@ -6153,8 +6157,8 @@
    "revision": 3
   }
  },
- "rev": 464,
- "updatedAt": "2026-12-04T11:56:58.521Z",
+ "rev": 465,
+ "updatedAt": "2026-12-04T11:57:03.519Z",
  "pending": [],
  "capacity": {
   "8樓右LB櫃": {
