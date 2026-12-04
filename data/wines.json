@@ -5556,14 +5556,18 @@
     {
      "photo": "images/W150-1796389449936.jpg",
      "thumb": "images/W150-1796389449936-t.jpg"
+    },
+    {
+     "photo": "images/W150-1796389470853.jpg",
+     "thumb": "images/W150-1796389470853-t.jpg"
     }
    ],
    "status": "active",
    "createdAt": "2026-12-03T14:22:41.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-04T13:04:22.552Z",
+   "updatedAt": "2026-12-04T13:04:36.808Z",
    "updatedBy": "芝琦",
-   "revision": 2
+   "revision": 3
   },
   "W151": {
    "wineName": "Brunello di Montalcino",
@@ -6233,8 +6237,8 @@
    "revision": 3
   }
  },
- "rev": 494,
- "updatedAt": "2026-12-04T13:04:22.552Z",
+ "rev": 495,
+ "updatedAt": "2026-12-04T13:04:36.808Z",
  "pending": [],
  "capacity": {
   "8樓右LB櫃": {
