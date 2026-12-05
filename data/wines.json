@@ -7238,10 +7238,11 @@
    "createdBy": "芝琦",
    "updatedAt": "2026-12-05T11:37:31.932Z",
    "updatedBy": "芝琦",
-   "revision": 2
+   "revision": 2,
+   "priority": 4
   }
  },
- "rev": 646,
+ "rev": 647,
  "updatedAt": "2026-12-05T11:37:31.932Z",
  "pending": [],
  "capacity": {
