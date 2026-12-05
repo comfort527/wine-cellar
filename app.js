@@ -160,7 +160,7 @@ const PHL_MQ = '(orientation:landscape) and (max-height:500px) and (max-width:10
 const PHONE_MQ = '(max-width:760px) and (orientation:portrait), (max-width:760px) and (min-height:501px)'; // 手機直式
 const SPLIT_MQ = '(min-width:761px) and (max-width:1180px) and (min-height:600px) and (orientation:landscape), (min-width:761px) and (max-width:1400px) and (min-height:600px) and (pointer:coarse) and (orientation:landscape)';
 /* 版本檢查：手機或瀏覽器可能留著舊的 style.css，新程式配舊樣式會讓酒櫃畫不出來。不一致就重新載入樣式。 */
-const APP_VER = '20261205d';
+const APP_VER = '20261205e';
 (function ensureCss() {
   const cur = getComputedStyle(document.documentElement).getPropertyValue('--ver').replace(/["'\s]/g, '');
   if (cur === APP_VER) return;
@@ -185,6 +185,7 @@ document.addEventListener('visibilitychange', () => { if (!document.hidden) chec
 setInterval(checkAppVersion, 5 * 60 * 1000);
 document.addEventListener('close', verReloadIfIdle, true);
 const isEng = () => S.session?.role === 'admin';   // 工程人員
+const canAssess = () => isEng() || S.session?.role === 'editor';   // 適飲評估的新增、編輯、刪除：工程人員與管理員
 const canDel = () => ['admin', 'editor'].includes(S.session?.role);   // 刪除櫃位／層位、刪除已喝完紀錄：工程人員與管理員
 const wines = () => S.data ? Object.entries(S.data.wines).map(([wineId, w]) => ({...w, wineId})).sort((a, b) => a.wineId < b.wineId ? -1 : 1) : [];
 const active = () => wines().filter(w => w.status !== 'archived');
@@ -935,7 +936,7 @@ function renderDrawer() {
   const ed = canEdit(), use = canUse(), t = total(w), archived = w.status === 'archived';
   const facts = `<div><dt>酒種</dt><dd>${colorName(w)}</dd></div>` + [['wineryRegion', '酒莊／產區'], ['origin', '產地'], ['volume', '容量'], ['source', '來源'], ['referencePrice', '參考價格'], ['entryDate', '入庫日期'], ['drinkWindow', '適飲期']]
     .map(([k, l]) => `<div><dt>${l}</dt><dd>${k === 'referencePrice' ? fmtPrice(w[k]) : esc(w[k] || '—')}${k === 'drinkWindow' && w.assess ? '<span class="as-ic" data-asgo role="button" title="看適飲評估">📝</span>' : ''}</dd></div>`).join('');
-  const locs = (w.locations || []).map(l => l.cabinet === BOX ? `<div class="dw-loc bx-loc"><span class="where"><img class="bx-ico" src="icons/basket-icon.png?v=20261205d" alt="">取出待放 <small>${esc([[l.boxAt ? fmtDate(l.boxAt.slice(0, 10)) : '', l.boxBy && nameOf(l.boxBy), '取出'].filter(Boolean).join(' '), l.shelf].join('・'))}</small></span><span class="n">${l.quantity}</span></div>` : `<div class="dw-loc ${S.filter?.cabinet === l.cabinet && (!S.filter.shelf || S.filter.shelf === l.shelf) ? 'here' : ''}"><span class="where">${esc(l.cabinet)} <small>· ${esc(l.shelf)}</small></span><span class="n">${l.quantity}</span></div>`).join('');
+  const locs = (w.locations || []).map(l => l.cabinet === BOX ? `<div class="dw-loc bx-loc"><span class="where"><img class="bx-ico" src="icons/basket-icon.png?v=20261205e" alt="">取出待放 <small>${esc([[l.boxAt ? fmtDate(l.boxAt.slice(0, 10)) : '', l.boxBy && nameOf(l.boxBy), '取出'].filter(Boolean).join(' '), l.shelf].join('・'))}</small></span><span class="n">${l.quantity}</span></div>` : `<div class="dw-loc ${S.filter?.cabinet === l.cabinet && (!S.filter.shelf || S.filter.shelf === l.shelf) ? 'here' : ''}"><span class="where">${esc(l.cabinet)} <small>· ${esc(l.shelf)}</small></span><span class="n">${l.quantity}</span></div>`).join('');
   const prevSl = $('drawerBody').querySelector('.slides'), keep = S.drawerShown === S.drawer && prevSl ? prevSl.scrollLeft : 0;
   S.drawerShown = S.drawer;
   $('drawerBody').innerHTML = `
@@ -1373,14 +1374,14 @@ async function submit(formId, errId, fn) {
 }
 const ADMIN_TABS = ['lib', 'outs', 'audit', 'assess', 'loc', 'ai', 'keys', 'export', 'storage'];
 // 這個身分看得到哪些管理分頁：使用者只有搜尋與自己的紀錄；裝置密碼只有工程人員
-const tabOK = t => !S.session ? false : t === 'assess' ? isEng() : S.session.role === 'user' ? ['lib', 'outs', 'audit'].includes(t) : t !== 'keys' || isEng();
+const tabOK = t => !S.session ? false : t === 'assess' ? canAssess() : S.session.role === 'user' ? ['lib', 'outs', 'audit'].includes(t) : t !== 'keys' || isEng();
 function admMenuShow() {
   document.querySelectorAll('#admMenu [data-tab]').forEach(b => { b.hidden = !tabOK(b.dataset.tab); });
   document.querySelectorAll('#admMenu .adm-grp').forEach(g => { g.hidden = !g.querySelector('.mi:not([hidden])'); });
   const own = S.session?.role === 'user';
   document.querySelector('#admMenu [data-tab=lib] small').textContent = own ? '所有登錄過的酒・飲用紀錄' : '所有登錄過的酒・飲用紀錄・再買一次';
   document.querySelector('#admMenu [data-tab=outs] small').textContent = own ? '你自己記的出庫' : '自飲、聚餐、送禮與已出清的酒';
-  if (isEng() && S.data) { const all = active().filter(w => total(w) > 0); $('assessSub').textContent = `已評估 ${all.filter(w => w.assess).length}／${all.length} 款`; }
+  if (canAssess() && S.data) { const all = active().filter(w => total(w) > 0); $('assessSub').textContent = `已評估 ${all.filter(w => w.assess).length}／${all.length} 款`; }
   document.querySelector('#admMenu [data-tab=audit] small').textContent = own ? '你自己做過的異動' : '誰在什麼時候改了什麼';
 }
 const admWide = () => matchMedia('(min-width: 761px), ' + PHL_MQ).matches;
@@ -1807,7 +1808,7 @@ async function mergeRebuy(target, r, who) {
   $('wineModal').close(); openDrawer(id); toast(`已加到原本的「${target.wineName}${target.vintage ? ' ' + target.vintage : ''}」，庫存 ${res.before} → ${res.after} 瓶。`);
 }
 
-/* ---------- 適飲評估：工程人員用 Claude（Opus，讀酒標照片、可上網查資料）產生或貼上一篇評估；其他人只能看 ----------
+/* ---------- 適飲評估：工程人員與管理員用 Claude（Opus，讀酒標照片、可上網查資料）產生或貼上一篇評估；其他人只能看 ----------
    存在 w.assess = {text, verdict: past|now|hold, source, by, at}；「適飲期」短欄位照舊由管理員在編輯表單填 */
 // 結論三種，照急迫程度排：past＝優先飲用（超過適飲期或尾段）、now＝盡快飲用（正值高峰，可喝可放）、hold＝再放更好（還可放或必須放）
 const AS_VERDICT = {past: '優先飲用', now: '盡快飲用', hold: '再放更好'};
@@ -1871,9 +1872,9 @@ function assessCard(a, {preview = false} = {}) {
   // 預設收合，只顯示「適飲評估」標題列；點一下展開全文
   return `<section class="as-card"><button type="button" class="as-h as-toggle" data-asmore aria-expanded="false"><b>📝 適飲評估</b><span class="as-hr">${badge}<span class="as-chev" aria-hidden="true">›</span></span></button>
     <div class="as-body" hidden><div class="as-full">${assessBody(a.text)}</div>
-    <div class="as-foot"><span>${a.source ? `來源：${esc(a.source)}・` : ''}${a.at ? fmtDate(String(a.at).slice(0, 10)) : ''}${a.by ? `・${esc(nameOf(a.by))}` : ''}・AI 推估，非專業品飲紀錄</span>${isEng() ? '<span class="acts"><button type="button" data-asedit>編輯</button><button type="button" data-asdel>刪除</button></span>' : ''}</div></div></section>`;
+    <div class="as-foot"><span>${a.source ? `來源：${esc(a.source)}・` : ''}${a.at ? fmtDate(String(a.at).slice(0, 10)) : ''}${a.by ? `・${esc(nameOf(a.by))}` : ''}・AI 推估，非專業品飲紀錄</span>${canAssess() ? '<span class="acts"><button type="button" data-asedit>編輯</button><button type="button" data-asdel>刪除</button></span>' : ''}</div></div></section>`;
 }
-const assessHtml = w => w.assess ? assessCard(w.assess) : isEng() ? '<button type="button" class="as-add" data-asedit>＋ 適飲評估</button>' : '';
+const assessHtml = w => w.assess ? assessCard(w.assess) : canAssess() ? '<button type="button" class="as-add" data-asedit>＋ 適飲評估</button>' : '';
 // 從內容猜結論與高峰期
 function assessGuess(text) {
   const t = String(text || ''), m = t.match(/VERDICT[:：]\s*(hold|now|past)/i);
@@ -1885,7 +1886,7 @@ function assessGuess(text) {
 // 把 Claude 回傳的機器用標記拿掉，只留給人看的內容
 const assessClean = t => String(t || '').replace(/^\s*(VERDICT|PEAK)[:：].*$/gim, '').replace(/\n{3,}/g, '\n\n').trim();
 function openAssess(id) {
-  const w = byId(id); if (!w || !isEng()) return;
+  const w = byId(id); if (!w || !canAssess()) return;
   S.assessId = id; const a = w.assess || {};
   $('asWine').textContent = [w.wineName, w.vintage, w.wineryRegion].filter(Boolean).join('・');
   $('asText').value = a.text ? assessReorder(a.text) : ''; $('asSource').value = a.source || ''; S.asVerdict = a.verdict || ''; $('asGuess').hidden = true;
@@ -1966,13 +1967,13 @@ async function saveAssess() {
   } catch (e) { showErr('asErr', msgOf(e)); }
 }
 async function deleteAssess(id) {
-  if (!isEng()) return;
+  if (!canAssess()) return;
   try { await mutate(d => { const cur = wineOf(d, id); delete cur.assess; touch(cur, S.session.label); }, `刪除適飲評估 ${id} ${byId(id)?.wineName || ''}`); toast('已刪除適飲評估。'); }
   catch (e) { toast(msgOf(e)); }
 }
-/* 管理 → 適飲評估（工程人員）：目前有庫存的酒，哪些有評估、哪些還沒有；點一款打開詳細資料 */
+/* 管理 → 適飲評估（工程人員、管理員）：目前有庫存的酒，哪些有評估、哪些還沒有；點一款打開詳細資料 */
 function renderAssessList() {
-  if (!isEng()) return;
+  if (!canAssess()) return;
   const g = S.aslGroup || 'none';
   setChips('asl_group', b => b.dataset.v === g);
   const all = active().filter(w => total(w) > 0), done = all.filter(w => w.assess).length;
