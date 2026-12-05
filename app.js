@@ -24,7 +24,7 @@ const S = {
   busy: 0, lastPoll: 0, syncedAt: null, rawFallback: false, auditPage: 1, auditWine: '', audit: []
 };
 S.view = 'grid';
-try { S.mapView = localStorage.getItem('cellarMapView') || ''; } catch {}
+try { S.mapView = localStorage.getItem('cellarMapView') || ''; S.cabTab = localStorage.getItem('cellarCabTab') || ''; } catch {}
 try { S.view = localStorage.getItem('cellarView') === 'list' ? 'list' : 'grid'; S.sort = localStorage.getItem('cellarSort') || 'loc'; } catch {}
 if (!['loc', 'vintage', 'vintage-desc', 'prio', 'qty'].includes(S.sort)) S.sort = 'loc';   // 「依酒名」「依登錄先後」已拿掉，舊設定改回依位置
 
@@ -160,7 +160,7 @@ const PHL_MQ = '(orientation:landscape) and (max-height:500px) and (max-width:10
 const PHONE_MQ = '(max-width:760px) and (orientation:portrait), (max-width:760px) and (min-height:501px)'; // 手機直式
 const SPLIT_MQ = '(min-width:761px) and (max-width:1180px) and (min-height:600px) and (orientation:landscape), (min-width:761px) and (max-width:1400px) and (min-height:600px) and (pointer:coarse) and (orientation:landscape)';
 /* 版本檢查：手機或瀏覽器可能留著舊的 style.css，新程式配舊樣式會讓酒櫃畫不出來。不一致就重新載入樣式。 */
-const APP_VER = '20261204k';
+const APP_VER = '20261205a';
 (function ensureCss() {
   const cur = getComputedStyle(document.documentElement).getPropertyValue('--ver').replace(/["'\s]/g, '');
   if (cur === APP_VER) return;
@@ -632,13 +632,22 @@ function renderMap(list) {
   if (!overview || !all.some(([c]) => c === S.cabOpen)) S.cabOpen = overview ? null : S.cabOpen;
   if (overview && !S.cabOpen) {
     $('map').classList.add('mini-mode');
-    $('map').innerHTML = boxCardHtml(list) + all.map(([cab, sh]) => miniCabHtml(cab, sh)).join('');
+    $('map').innerHTML = boxCardHtml(list) + miniColumns(all);
+    boxReveal();
     renderLegend(all);
     return;
   }
   $('map').classList.remove('mini-mode');
   const back = overview ? `<button type="button" class="cab-back" data-cabback>‹ 全部 ${all.length} 個櫃子</button>` : '';
-  const html = back + all.filter(([cab]) => !overview || cab === S.cabOpen).map(([cab, sh]) => {
+  // 酒櫃模式：櫃子 2 個以上時一次只畫一個（櫃子層數差很多，全部疊起來長短不一），上面一排櫃名按鈕切換；有篩選某個櫃子時就顯示那個櫃子
+  const tabs = !overview && all.length >= 2;
+  if (tabs) {
+    const fc = S.filter?.cabinet;
+    if (fc && fc !== BOX && all.some(([c]) => c === fc)) S.cabTab = fc;
+    if (!all.some(([c]) => c === S.cabTab)) S.cabTab = all[0][0];
+  }
+  const tabHtml = tabs ? `<div class="cab-tabs" role="tablist" aria-label="選擇酒櫃">${all.map(([cab, sh]) => `<button type="button" role="tab" aria-selected="${cab === S.cabTab}" data-cabtab="${esc(cab)}">${esc(cab)}<em>${[...sh.values()].reduce((a, s) => a + countSum(s), 0)}</em></button>`).join('')}</div>` : '';
+  const html = back + tabHtml + all.filter(([cab]) => overview ? cab === S.cabOpen : !tabs || cab === S.cabTab).map(([cab, sh]) => {
     const sum = [...sh.values()].reduce((a, s) => a + countSum(s), 0);
     const on = S.filter?.cabinet === cab;
     const shelves = shelfEntries(sh).map(([name, s]) => {
@@ -652,9 +661,23 @@ function renderMap(list) {
   const box = boxCardHtml(list, S.filter?.cabinet === BOX);
   $('map').innerHTML = S.filter?.cabinet === BOX && box ? box : html || box ? box + html : '<p class="hint">還沒有存放位置。</p>';
   fillBottles(true);
+  boxReveal();
   if (html) renderLegend(all);
 }
-/* 取出待放（箱子）：首頁畫成打開的紙箱（箱蓋 icons/box-top.png、紙板 icons/box-tex.jpg）。從櫃子拿出來、還沒決定放哪的酒。位置記成 {cabinet: '取出待放', shelf: '原 <櫃位> <層位>', quantity, boxAt: 取出日期, boxBy: 誰}；
+// 籃子裡的各列：籃子捲進畫面時才一列一列淡入往上滑，每次打開網頁只播一次（之後重畫直接顯示）
+let bxIO = null;
+function boxReveal() {
+  const el = $('map').querySelector('.mc.bx'); bxIO?.disconnect(); bxIO = null;
+  if (!el) return;
+  // 籃子只露兩列，多的在籃子裡捲動；下緣淡出表示還有，捲到底就不淡出
+  const L = el.querySelector('.bx-list.scroll');
+  L?.addEventListener('scroll', () => L.classList.toggle('more', L.scrollTop + L.clientHeight < L.scrollHeight - 2), {passive: true});
+  if (S.bxSeen || !motionOK() || !('IntersectionObserver' in window)) return el.classList.add('rv-done');
+  el.classList.add('rv-wait');
+  bxIO = new IntersectionObserver(es => { if (!es.some(e => e.isIntersecting)) return; S.bxSeen = true; el.classList.replace('rv-wait', 'rv-on'); bxIO.disconnect(); bxIO = null; }, {threshold: .3});
+  bxIO.observe(el);
+}
+/* 取出待放（箱子）：首頁畫成鉻線酒籃（icons/basket.png）。從櫃子拿出來、還沒決定放哪的酒。位置記成 {cabinet: '取出待放', shelf: '原 <櫃位> <層位>', quantity, boxAt: 取出日期, boxBy: 誰}；
    箱子裡沒酒時首頁不顯示，不列進櫃位選單與 catalog。決定位置後照平常按「移動」放進櫃子 */
 const BOX = '取出待放', BOX_LATE = 7;
 const boxDays = l => l.boxAt ? Math.max(0, Math.round((Date.parse(today()) - Date.parse(l.boxAt.slice(0, 10))) / 864e5)) : 0;
@@ -663,8 +686,9 @@ function boxCardHtml(list, open) {
   if (!items.length) return '';
   items.sort((a, b) => boxDays(b.l) - boxDays(a.l));
   const n = items.reduce((s, x) => s + x.l.quantity, 0), late = items.some(x => boxDays(x.l) >= BOX_LATE);
-  const rows = items.map(({w, l}) => { const d = boxDays(l); return `<button type="button" class="bx-row" data-boxopen="${esc(w.wineId)}"><span class="bx-nm"><b>${esc(w.wineName)}</b> <small>${esc(w.vintage || 'NV')}</small></span><span class="bx-q">×${l.quantity}</span><small class="bx-meta ${d >= BOX_LATE ? 'late' : ''}">${[l.boxBy && nameOf(l.boxBy), (d ? d + ' 天前' : '今天') + '取出', l.shelf].filter(Boolean).map(esc).join('・')}</small></button>`; }).join('');
-  return `<div class="mc bx ${late ? 'late' : ''} ${open ? 'open' : ''}"><div class="bx-front"><button type="button" class="mc-h" data-cab="${BOX}" data-shelf="" aria-pressed="${!!open}" aria-label="取出待放：${n} 瓶，點一下只看箱子裡的酒"><span class="mc-n">取出待放</span><span class="mc-led">${n}</span></button><div class="bx-list">${rows}</div><div class="bx-f">${late ? `⚠ 有酒放超過 ${BOX_LATE} 天還沒歸位` : `${items.length} 款・決定位置後按「移動」`}</div></div></div>`;
+  // 每列：誰、幾天前取出（超過 BOX_LATE 天變紅字）；原本在哪個櫃位層位寫在酒的詳細資料和滑鼠提示
+  const rows = items.map(({w, l}, i) => { const d = boxDays(l); return `<button type="button" class="bx-row" style="--i:${i}" data-boxopen="${esc(w.wineId)}" title="${esc(l.shelf || '')}"><span class="bx-nm"><b>${esc(w.wineName)}</b> <small>${esc(w.vintage || 'NV')}</small></span><span class="bx-q">×${l.quantity}</span><small class="bx-meta ${d >= BOX_LATE ? 'late' : ''}">${[l.boxBy && nameOf(l.boxBy), (d ? d + ' 天前' : '今天') + '取出'].filter(Boolean).map(esc).join('・')}</small></button>`; }).join('');
+  return `<div class="mc bx ${late ? 'late' : ''} ${open ? 'open' : ''}"><button type="button" class="mc-h bx-hit" data-cab="${BOX}" data-shelf="" aria-pressed="${!!open}" aria-label="取出待放：${n} 瓶，點一下只看籃子裡的酒"></button><div class="bx-front"><div class="bx-list${items.length > 2 ? ' scroll more' : ''}">${rows}</div></div></div>`;
 }
 // 酒櫃下方的圖例：紅酒、白酒／香檳一定列；甜酒／貴腐、清酒有放在酒櫃裡才列
 function renderLegend(all) {
@@ -672,6 +696,18 @@ function renderLegend(all) {
   const html = KINDS.filter(([k]) => k === 'red' || k === 'white' || has[k]).map(([k, n]) => `<span><i class="lg-${k}"></i>${n}</span>`).join('');
   if (!$('mapLegend')) $('map').insertAdjacentHTML('afterend', '<div class="map-legend" id="mapLegend"></div>');
   if ($('mapLegend').innerHTML !== html) $('mapLegend').innerHTML = html;
+}
+// 總覽分欄：櫃子層數差很多，一排一排對齊會在矮櫃旁邊空一大塊。改成幾欄各自往下排：
+// 先把高的櫃子分到目前最矮的那欄（估計高度＝層數＋3），每欄裡面再照原本順序排，第一個櫃子所在的欄放最左邊
+const miniCols = () => { const w = $('map').clientWidth || 360; return Math.max(1, Math.floor((w + 12) / (170 + 12))); };
+function miniColumns(all) {
+  const n = Math.min(miniCols(), all.length), cols = Array.from({length: n}, () => ({h: 0, items: []}));
+  const order = all.map((c, i) => ({c, i, h: c[1].size + 3})).sort((a, b) => b.h - a.h || a.i - b.i);
+  for (const it of order) { const col = cols.reduce((m, c) => c.h < m.h ? c : m); col.h += it.h; col.items.push(it); }
+  for (const col of cols) col.items.sort((a, b) => a.i - b.i);
+  cols.sort((a, b) => (a.items[0]?.i ?? 1e9) - (b.items[0]?.i ?? 1e9));
+  $('map').dataset.cols = n;
+  return `<div class="mc-cols" style="--cols:${n}">${cols.map(col => `<div class="mc-col">${col.items.map(it => miniCabHtml(it.c[0], it.c[1])).join('')}</div>`).join('')}</div>`;
 }
 function miniCabHtml(cab, sh) {
   const rows = shelfEntries(sh).map(([name, s]) => ({name, ...s, n: countSum(s), free: freeAt(cab, name, countSum(s))}));
@@ -896,7 +932,7 @@ function renderDrawer() {
   const ed = canEdit(), use = canUse(), t = total(w), archived = w.status === 'archived';
   const facts = `<div><dt>酒種</dt><dd>${colorName(w)}</dd></div>` + [['wineryRegion', '酒莊／產區'], ['origin', '產地'], ['volume', '容量'], ['source', '來源'], ['referencePrice', '參考價格'], ['entryDate', '入庫日期'], ['drinkWindow', '適飲期']]
     .map(([k, l]) => `<div><dt>${l}</dt><dd>${k === 'referencePrice' ? fmtPrice(w[k]) : esc(w[k] || '—')}${k === 'drinkWindow' && w.assess ? '<span class="as-ic" data-asgo role="button" title="看適飲評估">📝</span>' : ''}</dd></div>`).join('');
-  const locs = (w.locations || []).map(l => l.cabinet === BOX ? `<div class="dw-loc bx-loc"><span class="where">📦 取出待放 <small>${esc([[l.boxAt ? fmtDate(l.boxAt.slice(0, 10)) : '', l.boxBy && nameOf(l.boxBy), '取出'].filter(Boolean).join(' '), l.shelf].join('・'))}</small></span><span class="n">${l.quantity}</span></div>` : `<div class="dw-loc ${S.filter?.cabinet === l.cabinet && (!S.filter.shelf || S.filter.shelf === l.shelf) ? 'here' : ''}"><span class="where">${esc(l.cabinet)} <small>· ${esc(l.shelf)}</small></span><span class="n">${l.quantity}</span></div>`).join('');
+  const locs = (w.locations || []).map(l => l.cabinet === BOX ? `<div class="dw-loc bx-loc"><span class="where"><img class="bx-ico" src="icons/basket-icon.png?v=20261205a" alt="">取出待放 <small>${esc([[l.boxAt ? fmtDate(l.boxAt.slice(0, 10)) : '', l.boxBy && nameOf(l.boxBy), '取出'].filter(Boolean).join(' '), l.shelf].join('・'))}</small></span><span class="n">${l.quantity}</span></div>` : `<div class="dw-loc ${S.filter?.cabinet === l.cabinet && (!S.filter.shelf || S.filter.shelf === l.shelf) ? 'here' : ''}"><span class="where">${esc(l.cabinet)} <small>· ${esc(l.shelf)}</small></span><span class="n">${l.quantity}</span></div>`).join('');
   const prevSl = $('drawerBody').querySelector('.slides'), keep = S.drawerShown === S.drawer && prevSl ? prevSl.scrollLeft : 0;
   S.drawerShown = S.drawer;
   $('drawerBody').innerHTML = `
@@ -1135,11 +1171,13 @@ function wire() {
   $('exportBtn').addEventListener('click', exportCsv);
   $('migBtn').addEventListener('click', migratePhotos);
   $('exportXlsxBtn').addEventListener('click', exportXlsx);
-  let fbRaf = 0; window.addEventListener('resize', () => { cancelAnimationFrame(fbRaf); fbRaf = requestAnimationFrame(fillBottles); });
+  let fbRaf = 0; window.addEventListener('resize', () => { cancelAnimationFrame(fbRaf); fbRaf = requestAnimationFrame(() => { if ($('map').classList.contains('mini-mode') && +$('map').dataset.cols !== Math.min(miniCols(), $('map').querySelectorAll('.mc-col .mc').length)) render(); else fillBottles(); }); });
   $('map').addEventListener('click', e => {
     const op = e.target.closest('[data-cabopen]');
     if (op) { S.cabOpen = op.dataset.cabopen; S.filter = {cabinet: S.cabOpen, shelf: ''}; render(); return; }
     const bo = e.target.closest('[data-boxopen]'); if (bo) { openDrawer(bo.dataset.boxopen); return; }
+    const tb = e.target.closest('[data-cabtab]');
+    if (tb) { S.cabTab = tb.dataset.cabtab; try { localStorage.setItem('cellarCabTab', S.cabTab); } catch {} if (S.filter?.cabinet && S.filter.cabinet !== S.cabTab) S.filter = null; render(); return; }
     if (e.target.closest('[data-cabback]')) { S.cabOpen = null; if (S.filter?.cabinet) S.filter = null; render(); return; }
     const b = e.target.closest('[data-cab]'); if (!b) return;
     const next = {cabinet: b.dataset.cab, shelf: b.dataset.shelf || ''};
@@ -2158,7 +2196,7 @@ function openMove(id, cab, shelf) {
   $('m_date').value = today(); $('m_date').max = today();
   showDialog('moveModal');
 }
-// 移到哪裡：「📦 先取出」不用選櫃位，放進取出待放；「🗄 放到指定櫃位」照舊選櫃位和層位。從箱子移出時只能選櫃位
+// 移到哪裡：「先取出」（鐵籃圖示）不用選櫃位，放進取出待放；「🗄 放到指定櫃位」照舊選櫃位和層位。從箱子移出時只能選櫃位
 function setMoveMode(m) {
   const fromBox = pickedLoc('m_fromr', S.move)?.cabinet === BOX; if (fromBox) m = 'loc';
   S.moveMode = m;
@@ -2179,7 +2217,7 @@ async function saveMove() {
   const res = await runOp('move', {id, from: {cabinet: from.cabinet, shelf: from.shelf}, to, qty, date, note, who},
     x => `移動 ${id} ${x.name}：${from.cabinet}/${from.shelf} → ${to.cabinet}/${to.shelf}（×${qty}）\n\n日期：${date}${note ? '\n備註：' + note : ''}`);
   $('moveModal').close();
-  if (to.cabinet === BOX) return toast(res.brief ? `已取出 ${qty} 瓶到「📦 取出待放」${res.note}` : `已取出 ${qty} 瓶，放在首頁的「📦 取出待放」。決定位置後再按「移動」。`);
+  if (to.cabinet === BOX) return toast(res.brief ? `已取出 ${qty} 瓶到「取出待放」${res.note}` : `已取出 ${qty} 瓶，放在首頁最上面的鐵籃（取出待放）。決定位置後再按「移動」。`);
   toast(res.brief ? `已移動 ${qty} 瓶到 ${to.cabinet} / ${to.shelf}${res.note}` : `已移動 ${qty} 瓶到 ${to.cabinet} / ${to.shelf}（那裡現有 ${res.now} 瓶）。`);
 }
 function moveIn(d, {id, from, to, qty, date, note, who}) {

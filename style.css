@@ -522,39 +522,47 @@ div.card:focus-visible{outline:2px solid var(--wine);outline-offset:2px}
 
 /* 酒櫃外觀（仿實體酒櫃） */
 .map{display:grid;align-items:start;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:28px}
-.fridge{max-width:420px;width:100%;--bs:30px;--gap:3px;position:relative;padding-bottom:10px}
+/* 酒櫃（B 樣式：不鏽鋼框、玻璃門的恆溫酒櫃）：不鏽鋼外框、白色數字顯示、上方白色 LED 燈條、玻璃反光、鐵線層架＋米色層標 */
+.fridge{max-width:420px;width:100%;--bs:28px;--gap:3px;position:relative;padding:7px;margin-bottom:8px;border-radius:12px;
+  --steel:linear-gradient(90deg,#8e9297,#dfe2e5 14%,#b2b6ba 30%,#eef0f2 52%,#a8acb1 76%,#d3d6d9 92%,#94989d);
+  background:repeating-linear-gradient(0deg,rgba(255,255,255,.06) 0 1px,transparent 1px 3px),var(--steel);box-shadow:0 16px 30px -12px rgba(0,0,0,.5),inset 0 0 0 1px rgba(0,0,0,.25)}
 .fr-top,.fr-shelf,.adm-menu .mi,.bnav button,.tnav button,.mc button{all:unset;box-sizing:border-box;cursor:pointer}
-.fr-top{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:10px;width:100%;height:52px;padding:0 16px;background:linear-gradient(#1b1b1b,#070707);border-radius:10px 10px 0 0;color:#e9e6e1}
+.fr-top{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:10px;width:100%;height:50px;padding:0 14px;background:linear-gradient(#17191c,#0b0c0e);border-radius:6px 6px 0 0;color:#eef1f4}
 .fr-name{font:600 17px/1.2 var(--body);letter-spacing:.06em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.fr-led{font:600 21px/1 ui-monospace,Menlo,Consolas,monospace;color:#7dff9b;text-shadow:0 0 6px rgba(125,255,155,.6);background:#020302;border:1px solid #2a2a2a;border-radius:4px;padding:5px 9px;min-width:3.2ch;text-align:center}
-.fr-sub{justify-self:end;font:500 15px var(--body);color:#9a968f}
-.fridge.on .fr-top,.fr-top:focus-visible{box-shadow:inset 0 0 0 2px #ffcf8a}
-.fr-door{position:relative;background:#0a0a0a;padding:12px 12px 14px;border-radius:0 0 10px 10px;box-shadow:0 16px 30px -12px rgba(0,0,0,.45)}
-.fr-door::before{content:"";position:absolute;left:-7px;top:46px;width:9px;height:150px;max-height:40%;background:linear-gradient(90deg,#000,#2a2a2a 45%,#050505);border-radius:4px;box-shadow:1px 0 2px rgba(0,0,0,.6)}
-.fr-in{position:relative;border:3px solid #1c1c1c;border-radius:3px;padding:10px 12px 0;overflow:hidden;
-  background:radial-gradient(ellipse 28% 70px at 30% 0,rgba(255,214,160,.28),transparent),radial-gradient(ellipse 28% 70px at 70% 0,rgba(255,214,160,.28),transparent),
-  radial-gradient(circle,rgba(0,0,0,.35) 1.3px,transparent 1.8px) 0 0/9px 9px,linear-gradient(#34302c,#262320)}
-.fr-in::after{content:"";position:absolute;right:3px;top:6px;bottom:6px;width:3px;border-radius:2px;background:linear-gradient(#ffd79a,#ffb85c 50%,#ffd79a);box-shadow:0 0 8px 2px rgba(255,190,100,.55)}
-.fr-in::before{content:"";position:absolute;inset:0;background:linear-gradient(112deg,rgba(255,255,255,.07),transparent 38%);pointer-events:none;z-index:2}
-.fr-shelf{display:flex;flex-direction:column;width:100%;padding-top:10px;position:relative;border-radius:4px}
+.fr-led{font:600 21px/1 ui-monospace,Menlo,Consolas,monospace;color:#f4f8ff;text-shadow:0 0 6px rgba(200,225,255,.7);background:#030405;border:1px solid #2c3035;border-radius:4px;padding:5px 9px;min-width:3.2ch;text-align:center}
+.fr-sub{justify-self:end;font:500 15px var(--body);color:#a3a9b0}
+.fridge.on .fr-top,.fr-top:focus-visible{box-shadow:inset 0 0 0 2px #cfe3ff}
+.fr-door{position:relative;background:#0b0c0e;padding:0 8px 8px;border-radius:0 0 6px 6px}
+/* 門把：左邊外框上的不鏽鋼直桿 */
+.fr-door::before{content:"";position:absolute;left:-6px;top:30px;width:6px;height:170px;max-height:42%;background:linear-gradient(90deg,#6f7378,#f2f4f6 45%,#8f9398);border-radius:3px;box-shadow:1px 1px 3px rgba(0,0,0,.55);z-index:3}
+.fr-in{position:relative;border:2px solid #24272b;border-radius:3px;padding:12px 12px 0;overflow:hidden;
+  background:radial-gradient(ellipse 60% 60px at 50% 0,rgba(225,238,255,.22),transparent),linear-gradient(#1a1d21,#121417 40%,#16191c)}
+/* 上方白色 LED 燈條 */
+.fr-in::after{content:"";position:absolute;left:12%;right:12%;top:4px;height:3px;border-radius:2px;background:#f4f9ff;box-shadow:0 0 8px 2px rgba(210,230,255,.7),0 2px 14px 4px rgba(210,230,255,.25)}
+/* 玻璃門的斜向反光 */
+.fr-in::before{content:"";position:absolute;inset:0;background:linear-gradient(115deg,rgba(255,255,255,.09),transparent 32%,transparent 58%,rgba(255,255,255,.05) 66%,transparent 74%);pointer-events:none;z-index:2}
+.fr-shelf{display:flex;flex-direction:column;width:100%;padding-top:6px;position:relative;border-radius:4px}
 .fr-btl{position:relative;display:flex;flex-wrap:wrap-reverse;align-content:flex-start;justify-content:center;gap:var(--gap);height:calc(var(--bs) * 2 + var(--gap));overflow:hidden;padding:0 6px}
-.fr-more{flex:none;display:grid;place-items:center;min-width:var(--bs);height:var(--bs);box-sizing:border-box;padding:0 4px;border-radius:999px;font:700 14px/1 var(--body);color:#ffe1b5;background:rgba(0,0,0,.5);border:1px dashed rgba(255,214,160,.55)}
+.fr-more{flex:none;display:grid;place-items:center;min-width:var(--bs);height:var(--bs);box-sizing:border-box;padding:0 4px;border-radius:999px;font:700 14px/1 var(--body);color:#eef4ff;background:rgba(0,0,0,.5);border:1px dashed rgba(220,235,255,.55)}
 .fr-btl i{flex:none;width:var(--bs);height:var(--bs);border-radius:50%;
   background:radial-gradient(circle at 36% 32%,rgba(255,255,255,.4) 0 7%,transparent 13%),radial-gradient(circle,#0b0305 0 26%,#4a1220 31% 55%,#7a2032 62%,#2b0a10 74%);
   box-shadow:0 1px 2px rgba(0,0,0,.7)}
 .fr-btl i.w{background:radial-gradient(circle at 36% 32%,rgba(255,255,255,.45) 0 7%,transparent 13%),radial-gradient(circle,#0e1306 0 26%,#4c5a1e 31% 55%,#a3ad5c 62%,#2e3510 74%)}
 .fr-btl i.s{background:radial-gradient(circle at 36% 32%,rgba(255,255,255,.5) 0 7%,transparent 13%),radial-gradient(circle,#2a1404 0 26%,#9a5414 31% 55%,#f0b04e 62%,#5a2c06 74%)}
 .fr-btl i.k{background:radial-gradient(circle at 36% 32%,rgba(255,255,255,.8) 0 7%,transparent 13%),radial-gradient(circle,#4e5a62 0 26%,#c9d3da 31% 55%,#ffffff 62%,#8a979f 74%)}
-.fr-rail{display:flex;justify-content:space-between;align-items:center;height:26px;margin:2px -12px 0;padding:0 14px;
-  background:linear-gradient(#f0c99a,#d7a26b 55%,#b98351);box-shadow:0 -4px 0 #6b4a2f,0 3px 4px rgba(0,0,0,.5);color:#4a2f18;font:600 15px var(--body)}
+/* 鐵線層架（瓶子底下那排細鐵線）＋米色層標 */
+.fr-shelf::after{content:"";position:absolute;left:-12px;right:-12px;bottom:24px;height:5px;pointer-events:none;
+  background:repeating-linear-gradient(90deg,transparent 0 9px,rgba(205,212,220,.55) 9px 10px),linear-gradient(transparent 1px,#c3c9cf 1px 2px,transparent 2px 3px,#7d838a 3px 4px,transparent 4px)}
+.fr-rail{display:flex;justify-content:space-between;align-items:center;height:24px;margin:5px -12px 0;padding:0 14px;
+  background:linear-gradient(#f1ebe0,#ddd3c3);box-shadow:0 -1px 0 #9aa1a8,0 3px 4px rgba(0,0,0,.55);color:#3a3128;font:600 15px var(--body)}
 .fr-rail b{font:700 16px var(--body)}
 .fr-rail em{font-style:normal}
 .fr-shelf:hover .fr-btl{filter:brightness(1.15)}
-.fr-shelf.on{box-shadow:inset 0 0 0 2px #ffcf8a,0 0 18px rgba(255,200,120,.35)}
-.fr-shelf.on .fr-rail{background:linear-gradient(#ffe1b5,#f0b878 55%,#d09358)}
+.fr-shelf.on{box-shadow:inset 0 0 0 2px #cfe3ff,0 0 18px rgba(190,215,255,.35)}
+.fr-shelf.on .fr-rail{background:linear-gradient(#ffffff,#eae3d6)}
 .fr-shelf.zero .fr-btl{opacity:.5}
 .fr-shelf:focus-visible{box-shadow:inset 0 0 0 2px #fff}
-.fr-feet{position:absolute;bottom:0;left:22px;right:22px;height:10px;background:radial-gradient(circle at 10px 0,#111 0 9px,transparent 10px) left/30px 10px no-repeat,radial-gradient(circle at 20px 0,#111 0 9px,transparent 10px) right/30px 10px no-repeat}
+.fr-feet{position:absolute;bottom:-8px;left:22px;right:22px;height:8px;background:radial-gradient(circle at 10px 0,#1a1c1f 0 8px,transparent 9px) left/30px 8px no-repeat,radial-gradient(circle at 20px 0,#1a1c1f 0 8px,transparent 9px) right/30px 8px no-repeat}
 .map-legend i.lg-red{background:radial-gradient(circle,#0b0305 0 26%,#4a1220 31% 55%,#7a2032 62%,#2b0a10 74%)}
 .map-legend i.lg-white{background:radial-gradient(circle,#0e1306 0 26%,#4c5a1e 31% 55%,#a3ad5c 62%,#2e3510 74%)}
 .map-legend i.lg-sweet{background:radial-gradient(circle,#2a1404 0 26%,#9a5414 31% 55%,#f0b04e 62%,#5a2c06 74%)}
@@ -568,7 +576,7 @@ div.card:focus-visible{outline:2px solid var(--wine);outline-offset:2px}
 .pend-add .hint{margin:0}
 
 /* 紅酒紅色框、白酒綠色框 */
-:root{--ver:"20261204k";
+:root{--ver:"20261205a";
   --bg:#eef0ec; --surface:#ffffff; --surface-2:#f6f7f4; --sunk:#e4e8e3;
   --ink:#18201c; --muted:#5f6a64; --faint:#8c968f; --line:#dbe0da;
   --wine:#7a1f33; --wine-2:#5c1626; --on-wine:#ffffff; --wine-soft:#f3e4e7;
@@ -773,7 +781,7 @@ fieldset.colorpick{display:flex;flex-direction:row;flex-wrap:wrap;align-items:ce
   .pgrid{grid-template-columns:1fr}
   .ptile{display:grid;grid-template-columns:120px minmax(0,1fr);align-items:stretch}
   .ptile .pimg img{height:100%;min-height:160px;aspect-ratio:auto}
-  .pbtns{justify-content:center;padding:10px}.pend-list{grid-template-columns:1fr}.map{grid-template-columns:1fr}.fridge{--bs:27px}.fr-name{font-size:16px}
+  .pbtns{justify-content:center;padding:10px}.pend-list{grid-template-columns:1fr}.map{grid-template-columns:1fr}.fridge{--bs:25px}.fr-name{font-size:16px}
   .bnav{display:grid;grid-template-columns:repeat(var(--n,5),1fr);align-items:end;padding:6px 6px calc(6px + env(safe-area-inset-bottom,0px))}
   .bnav[data-n="3"]{--n:3}
   .bnav button{position:relative;display:flex;flex-direction:column;align-items:center;gap:2px;padding:4px 0;font:600 14px var(--body);color:var(--muted)}
@@ -842,23 +850,28 @@ fieldset.colorpick{display:flex;flex-direction:row;flex-wrap:wrap;align-items:ce
 }
 
 /* 電腦版：櫃子 3 個以上時的縮圖總覽 */
-.map.mini-mode{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),1fr));gap:12px;align-items:start}
-.mc{background:#0b0b0b;border-radius:12px;padding:10px 10px 6px;color:#e9e6e1;box-shadow:0 8px 18px -10px rgba(0,0,0,.5)}
-.mc.on{box-shadow:0 0 0 3px #ffcf8a,0 8px 18px -10px rgba(0,0,0,.5)}
-.mc button:focus-visible{outline:2px solid #ffcf8a;outline-offset:1px;border-radius:6px}
+/* 總覽：兩欄各自往下排（短的櫃子補進空位），每張小卡是縮小的不鏽鋼酒櫃 */
+.map.mini-mode{display:block}
+.mc-cols{display:grid;grid-template-columns:repeat(var(--cols,2),minmax(0,1fr));gap:12px;align-items:start}
+.mc-col{display:flex;flex-direction:column;gap:12px;min-width:0}
+.map.mini-mode>.mc.bx{margin-bottom:12px}
+.mc{border:5px solid transparent;border-radius:12px;padding:8px 9px 5px;color:#eef1f4;box-shadow:0 8px 18px -10px rgba(0,0,0,.55);
+  background:linear-gradient(#16191c,#0f1113) padding-box,linear-gradient(90deg,#8e9297,#dfe2e5 14%,#b2b6ba 30%,#eef0f2 52%,#a8acb1 76%,#d3d6d9 92%,#94989d) border-box}
+.mc.on{box-shadow:0 0 0 3px #cfe3ff,0 8px 18px -10px rgba(0,0,0,.55)}
+.mc button:focus-visible{outline:2px solid #cfe3ff;outline-offset:1px;border-radius:6px}
 .mc .mc-h{display:flex;justify-content:space-between;align-items:center;gap:8px;width:100%;margin-bottom:6px}
 .mc-n{font:600 16px var(--body);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.mc-led{font:600 18px ui-monospace,Menlo,Consolas,monospace;color:#7dff9b;background:#020302;border:1px solid #2a2a2a;border-radius:4px;padding:2px 8px}
-.mc .sb{display:grid;grid-template-columns:18px 1fr 54px;align-items:center;gap:7px;width:100%;padding:3px 2px;border-radius:5px;font:600 13px var(--body);color:#c9b79c}
-.mc .sb:hover{background:#1c1a17}
-.mc .sb.on{background:#3a2e1f;color:#ffe1b5}
-.mc .mbar{height:11px;border-radius:3px;background:#2d2924;overflow:hidden;display:flex}
+.mc-led{font:600 18px ui-monospace,Menlo,Consolas,monospace;color:#f4f8ff;text-shadow:0 0 5px rgba(200,225,255,.6);background:#030405;border:1px solid #2c3035;border-radius:4px;padding:2px 8px}
+.mc .sb{display:grid;grid-template-columns:18px 1fr 54px;align-items:center;gap:7px;width:100%;padding:3px 2px;border-radius:5px;font:600 13px var(--body);color:#c3c9d0}
+.mc .sb:hover{background:#1f2328}
+.mc .sb.on{background:#26323f;color:#e8f1ff}
+.mc .mbar{height:11px;border-radius:3px;background:#2b2f34;overflow:hidden;display:flex}
 .mc .mbar i{display:block;height:100%}.mc .mbar i.r{background:#8a2638}.mc .mbar i.w{background:#a3ad5c}.mc .mbar i.s{background:#e0943a}.mc .mbar i.k{background:#e9eef1}
 .mc .mbar i.f{background:repeating-linear-gradient(90deg,#4f8a5c 0 3px,transparent 3px 6px)}
 .mc .sc{text-align:right;white-space:nowrap}
 .mc .sc .full{font-style:normal;margin-left:4px;padding:0 5px;border-radius:999px;background:#9b2335;color:#fff;font-size:11px}
-.mc .mc-f{display:flex;justify-content:space-between;gap:8px;width:100%;margin-top:6px;padding:4px 2px;font:500 13px var(--body);color:#9a968f;white-space:nowrap}
-.mc .mc-f:hover span{color:#ffe1b5}
+.mc .mc-f{display:flex;justify-content:space-between;gap:8px;width:100%;margin-top:6px;padding:4px 2px;font:500 13px var(--body);color:#9aa1a9;white-space:nowrap}
+.mc .mc-f:hover span{color:#e8f1ff}
 .mc .mc-f em{font-style:normal;color:#7dff9b}
 .cab-back{all:unset;cursor:pointer;display:inline-block;margin:0 0 10px;color:var(--wine);font:600 18px var(--body)}
 .cab-back:focus-visible{outline:2px solid var(--wine);outline-offset:2px;border-radius:6px}
@@ -935,7 +948,7 @@ i[data-icon],.bnav button i,.tnav button i{font-style:normal;display:inline-flex
   .sec-h{margin-bottom:8px}.sec-h h2{font-size:18px}.sec-h .hint{font-size:16px}
   .map-wrap{grid-column:1;position:sticky;top:calc(50px + env(safe-area-inset-top,0px));max-height:calc(100dvh - 62px);overflow:auto;overscroll-behavior:contain;padding-right:4px}
   .map-wrap .map{grid-template-columns:1fr;gap:16px}
-  .map-wrap .fridge{max-width:none;--bs:26px}
+  .map-wrap .fridge{max-width:none;--bs:24px}
   .ledger,.foot{grid-column:2}
   .ledger{scroll-margin-top:calc(54px + env(safe-area-inset-top,0px))}
   .tools .search{flex-basis:100%}.tools select{flex:1 1 auto}
@@ -1223,23 +1236,36 @@ div.card.ext{border:2px solid var(--line)}
 /* 取出待放（箱子）與移動視窗的「移到哪裡」 */
 .mv-mode{display:grid;grid-template-columns:1fr 1fr;gap:8px}.mv-mode button{border-radius:14px;padding:12px 6px;display:flex;flex-direction:column;align-items:center;gap:3px;line-height:1.2}.mv-mode button b{font-size:16px}.mv-mode button small{font-size:12px;opacity:.7;font-weight:400}.mv-mode button.on{background:#7a1f33;border-color:#7a1f33;color:#fff}.mv-mode button:disabled{opacity:.4}
 /* 取出待放：打開的紙箱。上面箱蓋是圖片（兩側箱蓋比正面各寬 7.4%），正面是紙板 */
-.mc.bx{background:none;border:0;box-shadow:none;padding:0;color:#3b2210}
-.mc.bx::before{content:'';display:block;aspect-ratio:728/98;background:url(icons/box-top.png?v=20261204k) center/100% 100% no-repeat;margin-bottom:-1px;position:relative;z-index:1}
-.bx-front{position:relative;margin:0 7.4%;padding:10px 12px 8px;background:#c98a4a url(icons/box-tex.jpg?v=20261204k) center/cover;border:2px solid #3f2412;border-top:0;border-radius:0 0 8px 8px;box-shadow:0 10px 12px -8px rgba(0,0,0,.45)}
-.bx-front::after{content:'';position:absolute;inset:6px;border:1.5px dashed rgba(80,45,15,.45);border-radius:6px;pointer-events:none}
-.bx-front>*{position:relative;z-index:1}
-.mc.bx .mc-h{color:#3b2210}.mc.bx .mc-n{font-weight:800;letter-spacing:.08em}
-.mc.bx .mc-led{background:#fffaf0;color:#7a1f33;border:2px solid #3f2412;border-radius:6px;transform:rotate(-4deg);box-shadow:1px 2px 0 rgba(63,36,18,.35)}
-.mc.bx.open .bx-front{box-shadow:0 0 0 3px rgba(122,31,51,.55),0 10px 12px -8px rgba(0,0,0,.45)}
+/* 取出待放：鉻線酒籃（icons/basket.png）。用九宮格切法：上面的提把和酒瓶、兩側鐵框、底框固定，中間的直鐵線跟著列數拉長。前面一整片磨砂面板，列與列之間用細線分隔 */
+.mc.bx{width:100%;max-width:320px;margin-left:auto;margin-right:auto;padding:0;color:#24272b;background:none;box-shadow:none;
+  border-style:solid;border-color:transparent;border-width:55px 48px 37px;border-image-source:url(icons/basket.png?v=20261205a);border-image-slice:111 96 75 fill;border-image-width:55px 48px 37px;border-image-repeat:stretch;filter:drop-shadow(0 8px 8px rgba(0,0,0,.22))}
+.bx-front{position:relative;margin:-1px -15px -21px;background:rgba(244,246,248,.86);-webkit-backdrop-filter:blur(3px);backdrop-filter:blur(3px);border:1px solid rgba(255,255,255,.75);border-radius:5px;box-shadow:0 1px 3px rgba(0,0,0,.14);overflow:hidden}
+.mc.bx{position:relative}
+/* 籃口（提把和酒瓶那塊）：點一下只看籃子裡的酒 */
+.mc.bx .bx-hit{position:absolute;top:-55px;left:-48px;right:-48px;height:56px;width:auto;margin:0;border-radius:10px;z-index:3}
+.mc.bx .bx-hit:hover{background:rgba(255,255,255,.08)}
+/* 各列捲進畫面時淡入往上滑（只播一次，見 boxReveal） */
+.mc.bx.rv-wait .bx-row{opacity:0;transform:translateY(12px)}
+.mc.bx.rv-on .bx-row{animation:rvUp .5s cubic-bezier(.2,.7,.2,1) both;animation-delay:calc(var(--i,0) * 90ms + 60ms)}
+@keyframes rvUp{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+/* 鐵籃小圖示：移動視窗「先取出」、詳細資料裡的取出待放 */
+.bx-ico{display:inline-block;height:1.25em;width:auto;vertical-align:-.3em;margin-right:.3em}
+.mc.bx.open .bx-front{box-shadow:0 0 0 3px rgba(122,31,51,.6)}
 .mc.bx button:focus-visible{outline-color:#7a1f33}
-.bx-list{display:flex;flex-direction:column;gap:5px;margin:2px 0 6px}.mc .bx-row{display:grid;grid-template-columns:1fr auto;gap:0 8px;padding:6px 9px;border-radius:8px;background:rgba(255,249,238,.85);color:#3b2210;box-shadow:0 1px 0 rgba(63,36,18,.2);font:600 13px var(--body)}.mc .bx-row:hover{background:#fffaf0}.bx-row .bx-nm{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.bx-row .bx-nm small{opacity:.7;font-weight:400}.bx-row .bx-q{color:#7a1f33}.bx-row .bx-meta{grid-column:1/-1;font-weight:400;font-size:12px;color:#6b4423}.bx-row .bx-meta.late{color:#b3261e;font-weight:700}
-.bx-f{font-size:12px;font-weight:600;color:#5a3517;padding:2px 2px 4px}.mc.bx.late .bx-f{color:#a3161a;display:inline-block;border:2px solid #a3161a;border-radius:4px;padding:1px 6px;margin:4px 0 2px;transform:rotate(-1.5deg);background:rgba(255,240,230,.6)}
-#map:not(.mini-mode) .mc.bx{margin-bottom:14px}
+.bx-list{display:block;margin:0}.bx-list.scroll{max-height:95px;overflow-y:auto;overscroll-behavior-x:none;scrollbar-width:thin;scrollbar-color:rgba(0,0,0,.25) transparent}.bx-list.more{-webkit-mask-image:linear-gradient(#000 calc(100% - 22px),rgba(0,0,0,.15));mask-image:linear-gradient(#000 calc(100% - 22px),rgba(0,0,0,.15))}.mc .bx-row{display:grid;grid-template-columns:1fr auto;gap:0 6px;width:100%;padding:6px 10px;color:#24272b;font:600 13px/18px var(--body)}.mc .bx-row+.bx-row{border-top:1px solid rgba(0,0,0,.1)}.mc .bx-row:hover{background:rgba(255,255,255,.6)}.bx-row .bx-nm{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.bx-row .bx-nm small{opacity:.65;font-weight:400}.bx-row .bx-q{color:#7a1f33}.bx-row .bx-meta{grid-column:1/-1;font-weight:400;font-size:12px;line-height:17px;color:#5b6168}.bx-row .bx-meta.late{color:#b3261e;font-weight:700}
+#map:not(.mini-mode) .mc.bx{margin-bottom:0}
+/* 酒櫃模式：一次看一個櫃子，上面一排櫃名按鈕切換 */
+.cab-tabs{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 -14px;padding:2px 1px 4px;scrollbar-width:none}
+.cab-tabs::-webkit-scrollbar{display:none}
+.cab-tabs button{all:unset;box-sizing:border-box;cursor:pointer;flex:none;display:flex;align-items:center;gap:6px;padding:7px 12px;border-radius:999px;border:1px solid var(--line,#d6cfc6);background:var(--surface,#fff);color:var(--ink,#222);font:600 15px var(--body)}
+.cab-tabs button em{font-style:normal;font:600 13px ui-monospace,Menlo,Consolas,monospace;opacity:.65}
+.cab-tabs button[aria-selected=true]{background:#202327;border-color:#202327;color:#f4f8ff}
+.cab-tabs button[aria-selected=true] em{opacity:.9}
+.cab-tabs button:focus-visible{outline:2px solid var(--wine);outline-offset:2px}
 .dw-loc.bx-loc small{display:block;margin-top:2px}.dw-loc.bx-loc{background:#fbf1e3;border:1px dashed #c9955a;border-radius:10px;padding:8px 10px;margin:4px 6px}
 :root[data-theme="dark"] .dw-loc.bx-loc{background:#2a2117}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .dw-loc.bx-loc{background:#2a2117}}
 
-#map.mini-mode .mc.bx{grid-column:1/-1}
 @media (max-width:520px){.as-vw{flex-direction:column;align-items:flex-end}}
 
 /* 適飲評估篩選（排序選單下面那排按鈕）：顏色和小字跟評估表單一樣 */
