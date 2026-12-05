@@ -7760,16 +7760,24 @@
    "status": "active",
    "createdAt": "2026-12-05T13:44:33.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-05T13:44:33.000Z",
-   "updatedBy": "Claude",
-   "revision": 1,
+   "updatedAt": "2026-12-05T15:20:47.814Z",
+   "updatedBy": "芝琦",
+   "revision": 2,
    "assess": {
     "text": "結論：正值黃金巔峰。1996特級園紅酒，展現出強大的陳年實力，如今單寧已融入酒體，展現出宏大的格局與複雜的辛香料感。",
     "verdict": "now",
     "source": "Excel 行館小酒冰箱202612（重整版）",
     "by": "Claude",
     "at": "2026-12-05T13:44:33.000Z"
-   }
+   },
+   "photos": [
+    {
+     "photo": "images/W187-1796484045441.jpg",
+     "thumb": "images/W187-1796484045441-t.jpg"
+    }
+   ],
+   "photo": "images/W187-1796484045441.jpg",
+   "thumb": "images/W187-1796484045441-t.jpg"
   },
   "W188": {
    "wineName": "Le Corton Grand Cru",
@@ -8102,8 +8110,8 @@
    }
   }
  },
- "rev": 686,
- "updatedAt": "2026-12-05T15:19:45.141Z",
+ "rev": 687,
+ "updatedAt": "2026-12-05T15:20:47.814Z",
  "pending": [],
  "capacity": {
   "8樓右LB櫃": {
