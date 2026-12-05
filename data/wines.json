@@ -7245,45 +7245,10 @@
    "updatedBy": "芝琦",
    "revision": 2,
    "priority": 4
-  },
-  "W176": {
-   "wineName": "Marsannay Les Longeroies",
-   "wineryRegion": "Domaine Bruno Clair",
-   "vintage": "2005",
-   "entryDate": "",
-   "drinkWindow": "現在-2028",
-   "grapeNotes": "",
-   "origin": "France",
-   "volume": "750ml",
-   "source": "",
-   "color": "red",
-   "referencePrice": 2850,
-   "locations": [
-    {
-     "cabinet": "7樓SUB",
-     "shelf": "第4層",
-     "quantity": 1
-    }
-   ],
-   "photo": "images/new-1796471126341.jpg",
-   "thumb": "images/new-1796471126341-t.jpg",
-   "photos": [
-    {
-     "photo": "images/new-1796471126341.jpg",
-     "thumb": "images/new-1796471126341-t.jpg"
-    }
-   ],
-   "status": "active",
-   "createdAt": "2026-12-05T11:45:28.795Z",
-   "createdBy": "芝琦",
-   "updatedAt": "2026-12-05T11:48:24.718Z",
-   "updatedBy": "芝琦",
-   "revision": 2,
-   "priority": 2
   }
  },
- "rev": 652,
- "updatedAt": "2026-12-05T11:49:16.695Z",
+ "rev": 653,
+ "updatedAt": "2026-12-05T11:53:02.000Z",
  "pending": [],
  "capacity": {
   "8樓右LB櫃": {
