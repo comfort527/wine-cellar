@@ -7735,16 +7735,24 @@
    "status": "active",
    "createdAt": "2026-12-05T13:44:33.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-05T13:44:33.000Z",
-   "updatedBy": "Claude",
-   "revision": 1,
+   "updatedAt": "2026-12-05T15:23:20.414Z",
+   "updatedBy": "芝琦",
+   "revision": 2,
    "assess": {
     "text": "結論：黃金適飲期（需注意溫度與醒酒）。這是清單中珍貴的頂級白酒，2008年酸度高，給予這瓶酒極長壽命。CellarTracker近期回饋顯示這款村莊級白酒目前正散發極美的烤榛果、蜂蠟與冷冽礦物香，狀態滿分，但不建議再賭它的陳年潛力，未來2-3年內喝掉是最保險且最驚艷的決定。",
     "verdict": "now",
     "source": "Excel 行館小酒冰箱202612（重整版）",
     "by": "Claude",
     "at": "2026-12-05T13:44:33.000Z"
-   }
+   },
+   "photos": [
+    {
+     "photo": "images/W186-1796484198320.jpg",
+     "thumb": "images/W186-1796484198320-t.jpg"
+    }
+   ],
+   "photo": "images/W186-1796484198320.jpg",
+   "thumb": "images/W186-1796484198320-t.jpg"
   },
   "W187": {
    "wineName": "Clos de Vougeot Grand Cru",
@@ -8126,8 +8134,8 @@
    }
   }
  },
- "rev": 693,
- "updatedAt": "2026-12-05T15:22:49.356Z",
+ "rev": 694,
+ "updatedAt": "2026-12-05T15:23:20.414Z",
  "pending": [],
  "capacity": {
   "8樓右LB櫃": {
