@@ -7278,10 +7278,11 @@
    "createdBy": "芝琦",
    "updatedAt": "2026-12-05T11:55:32.082Z",
    "updatedBy": "芝琦",
-   "revision": 1
+   "revision": 1,
+   "priority": 4
   }
  },
- "rev": 654,
+ "rev": 655,
  "updatedAt": "2026-12-05T11:55:32.082Z",
  "pending": [],
  "capacity": {
