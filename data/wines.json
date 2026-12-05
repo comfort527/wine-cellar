@@ -7489,9 +7489,9 @@
    "status": "active",
    "createdAt": "2026-12-05T13:44:33.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-05T15:18:04.162Z",
+   "updatedAt": "2026-12-05T15:18:08.638Z",
    "updatedBy": "芝琦",
-   "revision": 3,
+   "revision": 4,
    "assess": {
     "text": "結論：正值極佳適飲期。2001是瑪歌堡非常優雅、古典的年份，目前陳年已達25年，單寧絲滑如綢緞，現已完全盛開，且還能輕鬆續放20年以上。",
     "verdict": "now",
@@ -7501,16 +7501,12 @@
    },
    "photos": [
     {
-     "photo": "images/W180-1796483848479.jpg",
-     "thumb": "images/W180-1796483848479-t.jpg"
-    },
-    {
      "photo": "images/W180-1796483881619.jpg",
      "thumb": "images/W180-1796483881619-t.jpg"
     }
    ],
-   "photo": "images/W180-1796483848479.jpg",
-   "thumb": "images/W180-1796483848479-t.jpg"
+   "photo": "images/W180-1796483881619.jpg",
+   "thumb": "images/W180-1796483881619-t.jpg"
   },
   "W181": {
    "wineName": "Brut Rosé Champagne",
@@ -8074,8 +8070,8 @@
    }
   }
  },
- "rev": 681,
- "updatedAt": "2026-12-05T15:18:04.162Z",
+ "rev": 682,
+ "updatedAt": "2026-12-05T15:18:08.638Z",
  "pending": [],
  "capacity": {
   "8樓右LB櫃": {
