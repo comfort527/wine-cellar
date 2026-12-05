@@ -660,11 +660,11 @@
    "origin": "France",
    "photo": "images/W016-1794053494809.jpg",
    "referencePrice": 1200,
-   "revision": 7,
+   "revision": 8,
    "source": "購",
    "status": "active",
-   "updatedAt": "2026-12-05T02:50:21.316Z",
-   "updatedBy": "廖炎鴻",
+   "updatedAt": "2026-12-04T15:37:31.000Z",
+   "updatedBy": "Claude",
    "vintage": "2019",
    "volume": "750ml",
    "wineName": "Major",
@@ -705,39 +705,7 @@
     "source": "Claude Opus",
     "by": "Claude",
     "at": "2026-12-04T15:37:31.000Z"
-   },
-   "moves": [
-    {
-     "date": "2026-12-05",
-     "qty": 1,
-     "from": {
-      "cabinet": "7樓CAF",
-      "shelf": "整櫃"
-     },
-     "to": {
-      "cabinet": "取出待放",
-      "shelf": "原 7樓CAF 整櫃"
-     },
-     "note": "",
-     "by": "廖炎鴻",
-     "at": "2026-12-05T02:48:23.684Z"
-    },
-    {
-     "date": "2026-12-05",
-     "qty": 1,
-     "from": {
-      "cabinet": "取出待放",
-      "shelf": "原 7樓CAF 整櫃"
-     },
-     "to": {
-      "cabinet": "7樓CAF",
-      "shelf": "整櫃"
-     },
-     "note": "",
-     "by": "廖炎鴻",
-     "at": "2026-12-05T02:50:21.316Z"
-    }
-   ]
+   }
   },
   "W017": {
    "createdAt": "",
@@ -1291,11 +1259,11 @@
    "origin": "United States",
    "photo": "images/W030-1794142303511.jpg",
    "referencePrice": 1000,
-   "revision": 14,
+   "revision": 15,
    "source": "贈",
    "status": "active",
-   "updatedAt": "2026-12-05T02:50:57.677Z",
-   "updatedBy": "廖炎鴻",
+   "updatedAt": "2026-12-04T15:50:49.000Z",
+   "updatedBy": "Claude",
    "vintage": "2023",
    "volume": "750ml",
    "wineName": "Diamond Collection Black Label Claret",
@@ -1347,39 +1315,7 @@
     "source": "Claude Opus",
     "by": "Claude",
     "at": "2026-12-04T15:50:49.000Z"
-   },
-   "moves": [
-    {
-     "date": "2026-12-05",
-     "qty": 1,
-     "from": {
-      "cabinet": "7樓CAF",
-      "shelf": "整櫃"
-     },
-     "to": {
-      "cabinet": "取出待放",
-      "shelf": "原 7樓CAF 整櫃"
-     },
-     "note": "",
-     "by": "廖炎鴻",
-     "at": "2026-12-05T02:48:58.900Z"
-    },
-    {
-     "date": "2026-12-05",
-     "qty": 1,
-     "from": {
-      "cabinet": "取出待放",
-      "shelf": "原 7樓CAF 整櫃"
-     },
-     "to": {
-      "cabinet": "7樓CAF",
-      "shelf": "整櫃"
-     },
-     "note": "",
-     "by": "廖炎鴻",
-     "at": "2026-12-05T02:50:57.677Z"
-    }
-   ]
+   }
   },
   "W031": {
    "createdAt": "",
@@ -1694,23 +1630,23 @@
    "locations": [
     {
      "cabinet": "8樓右LB櫃",
-     "quantity": 9,
+     "quantity": 10,
      "shelf": "第7層"
     },
     {
      "cabinet": "7樓CAF",
      "shelf": "整櫃",
-     "quantity": 3
+     "quantity": 2
     }
    ],
    "origin": "Italy",
    "photo": "images/W040-1794708463809.jpg",
    "referencePrice": 1217,
-   "revision": 8,
+   "revision": 9,
    "source": "購",
    "status": "active",
-   "updatedAt": "2026-12-05T02:51:53.335Z",
-   "updatedBy": "廖炎鴻",
+   "updatedAt": "2026-12-04T15:03:53.333Z",
+   "updatedBy": "芝琦",
    "vintage": "2019",
    "volume": "750ml",
    "wineName": "Ser Lapo",
@@ -1750,53 +1686,6 @@
      "note": "入庫",
      "by": "芝琦",
      "at": "2026-12-04T15:03:53.333Z"
-    }
-   ],
-   "moves": [
-    {
-     "date": "2026-12-05",
-     "qty": 1,
-     "from": {
-      "cabinet": "7樓CAF",
-      "shelf": "整櫃"
-     },
-     "to": {
-      "cabinet": "取出待放",
-      "shelf": "原 7樓CAF 整櫃"
-     },
-     "note": "",
-     "by": "廖炎鴻",
-     "at": "2026-12-05T02:49:46.035Z"
-    },
-    {
-     "date": "2026-12-05",
-     "qty": 1,
-     "from": {
-      "cabinet": "8樓右LB櫃",
-      "shelf": "第7層"
-     },
-     "to": {
-      "cabinet": "7樓CAF",
-      "shelf": "整櫃"
-     },
-     "note": "",
-     "by": "廖炎鴻",
-     "at": "2026-12-05T02:50:40.632Z"
-    },
-    {
-     "date": "2026-12-05",
-     "qty": 1,
-     "from": {
-      "cabinet": "取出待放",
-      "shelf": "原 7樓CAF 整櫃"
-     },
-     "to": {
-      "cabinet": "7樓CAF",
-      "shelf": "整櫃"
-     },
-     "note": "",
-     "by": "廖炎鴻",
-     "at": "2026-12-05T02:51:53.335Z"
     }
    ]
   },
@@ -7304,8 +7193,8 @@
    }
   }
  },
- "rev": 623,
- "updatedAt": "2026-12-05T02:51:53.335Z",
+ "rev": 624,
+ "updatedAt": "2026-12-05T02:55:00.000Z",
  "pending": [],
  "capacity": {
   "8樓右LB櫃": {
