@@ -8201,20 +8201,28 @@
    "status": "active",
    "createdAt": "2026-12-05T13:44:33.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-05T13:44:33.000Z",
-   "updatedBy": "Claude",
-   "revision": 1,
+   "updatedAt": "2026-12-05T15:31:35.765Z",
+   "updatedBy": "芝琦",
+   "revision": 2,
    "assess": {
     "text": "結論：黃金適飲期。經典好年，這款獨占一級園目前結構依然非常完整，帶有明顯的煙燻、黑松露與深色果實味，口感正處於平衡點。",
     "verdict": "now",
     "source": "Excel 行館小酒冰箱202612（重整版）",
     "by": "Claude",
     "at": "2026-12-05T13:44:33.000Z"
-   }
+   },
+   "photos": [
+    {
+     "photo": "images/W197-1796484693212.jpg",
+     "thumb": "images/W197-1796484693212-t.jpg"
+    }
+   ],
+   "photo": "images/W197-1796484693212.jpg",
+   "thumb": "images/W197-1796484693212-t.jpg"
   }
  },
- "rev": 714,
- "updatedAt": "2026-12-05T15:31:09.081Z",
+ "rev": 715,
+ "updatedAt": "2026-12-05T15:31:35.765Z",
  "pending": [],
  "capacity": {
   "8樓右LB櫃": {
