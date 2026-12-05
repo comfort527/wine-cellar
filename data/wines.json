@@ -7866,9 +7866,9 @@
    "status": "active",
    "createdAt": "2026-12-05T13:44:33.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-05T15:24:01.898Z",
+   "updatedAt": "2026-12-05T15:24:07.474Z",
    "updatedBy": "芝琦",
-   "revision": 2,
+   "revision": 3,
    "assess": {
     "text": "結論：建議繼續陳年。邱吉爾自信之作，2015年是非常有力量、厚實的年份，目前酒體仍非常強壯緊實，建議再存放1-2年會更為綻放。",
     "verdict": "hold",
@@ -7876,14 +7876,9 @@
     "by": "Claude",
     "at": "2026-12-05T13:44:33.000Z"
    },
-   "photos": [
-    {
-     "photo": "images/W189-1796484239457.jpg",
-     "thumb": "images/W189-1796484239457-t.jpg"
-    }
-   ],
-   "photo": "images/W189-1796484239457.jpg",
-   "thumb": "images/W189-1796484239457-t.jpg"
+   "photos": [],
+   "photo": "",
+   "thumb": ""
   },
   "W190": {
    "wineName": "Gevrey-Chambertin",
@@ -8150,8 +8145,8 @@
    }
   }
  },
- "rev": 696,
- "updatedAt": "2026-12-05T15:24:01.898Z",
+ "rev": 697,
+ "updatedAt": "2026-12-05T15:24:07.474Z",
  "pending": [],
  "capacity": {
   "8樓右LB櫃": {
