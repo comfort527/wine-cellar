@@ -7694,16 +7694,24 @@
    "status": "active",
    "createdAt": "2026-12-05T13:44:33.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-05T13:44:33.000Z",
-   "updatedBy": "Claude",
-   "revision": 1,
+   "updatedAt": "2026-12-05T15:22:23.682Z",
+   "updatedBy": "芝琦",
+   "revision": 2,
    "assess": {
     "text": "結論：盛放期。2004是非常優雅且經典的香檳年份，此時已發展出迷人的烤布蕾、蜂蜜與柑橘成熟風味，現在喝狀態極佳。",
     "verdict": "now",
     "source": "Excel 行館小酒冰箱202612（重整版）",
     "by": "Claude",
     "at": "2026-12-05T13:44:33.000Z"
-   }
+   },
+   "photos": [
+    {
+     "photo": "images/W185-1796484141548.jpg",
+     "thumb": "images/W185-1796484141548-t.jpg"
+    }
+   ],
+   "photo": "images/W185-1796484141548.jpg",
+   "thumb": "images/W185-1796484141548-t.jpg"
   },
   "W186": {
    "wineName": "Puligny-Montrachet",
@@ -8118,8 +8126,8 @@
    }
   }
  },
- "rev": 690,
- "updatedAt": "2026-12-05T15:22:04.980Z",
+ "rev": 691,
+ "updatedAt": "2026-12-05T15:22:23.682Z",
  "pending": [],
  "capacity": {
   "8樓右LB櫃": {
