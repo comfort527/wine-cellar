@@ -2588,7 +2588,8 @@
     "source": "Claude Opus",
     "by": "廖炎鴻",
     "at": "2026-11-24T11:33:54.379Z"
-   }
+   },
+   "priority": 3
   },
   "W065": {
    "wineName": "INSIGNIA-Claire借放",
@@ -7196,7 +7197,7 @@
    }
   }
  },
- "rev": 628,
+ "rev": 629,
  "updatedAt": "2026-12-05T02:55:00.000Z",
  "pending": [],
  "capacity": {
