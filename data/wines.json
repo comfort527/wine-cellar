@@ -7866,16 +7866,24 @@
    "status": "active",
    "createdAt": "2026-12-05T13:44:33.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-05T13:44:33.000Z",
-   "updatedBy": "Claude",
-   "revision": 1,
+   "updatedAt": "2026-12-05T15:24:01.898Z",
+   "updatedBy": "芝琦",
+   "revision": 2,
    "assess": {
     "text": "結論：建議繼續陳年。邱吉爾自信之作，2015年是非常有力量、厚實的年份，目前酒體仍非常強壯緊實，建議再存放1-2年會更為綻放。",
     "verdict": "hold",
     "source": "Excel 行館小酒冰箱202612（重整版）",
     "by": "Claude",
     "at": "2026-12-05T13:44:33.000Z"
-   }
+   },
+   "photos": [
+    {
+     "photo": "images/W189-1796484239457.jpg",
+     "thumb": "images/W189-1796484239457-t.jpg"
+    }
+   ],
+   "photo": "images/W189-1796484239457.jpg",
+   "thumb": "images/W189-1796484239457-t.jpg"
   },
   "W190": {
    "wineName": "Gevrey-Chambertin",
@@ -8142,8 +8150,8 @@
    }
   }
  },
- "rev": 695,
- "updatedAt": "2026-12-05T15:23:40.337Z",
+ "rev": 696,
+ "updatedAt": "2026-12-05T15:24:01.898Z",
  "pending": [],
  "capacity": {
   "8樓右LB櫃": {
