@@ -7242,7 +7242,7 @@
    "priority": 4
   },
   "W176": {
-   "wineName": "Marsannay「Les Longeroies」2005",
+   "wineName": "Marsannay Les Longeroies",
    "wineryRegion": "Domaine Bruno Clair",
    "vintage": "2005",
    "entryDate": "",
@@ -7271,14 +7271,14 @@
    "status": "active",
    "createdAt": "2026-12-05T11:45:28.795Z",
    "createdBy": "芝琦",
-   "updatedAt": "2026-12-05T11:45:28.795Z",
+   "updatedAt": "2026-12-05T11:48:24.718Z",
    "updatedBy": "芝琦",
-   "revision": 1,
+   "revision": 2,
    "priority": 2
   }
  },
- "rev": 650,
- "updatedAt": "2026-12-05T11:45:28.795Z",
+ "rev": 651,
+ "updatedAt": "2026-12-05T11:48:24.718Z",
  "pending": [],
  "capacity": {
   "8樓右LB櫃": {
