@@ -7982,16 +7982,24 @@
    "status": "active",
    "createdAt": "2026-12-05T13:44:33.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-05T13:44:33.000Z",
-   "updatedBy": "Claude",
-   "revision": 1,
+   "updatedAt": "2026-12-05T15:25:56.832Z",
+   "updatedBy": "芝琦",
+   "revision": 2,
    "assess": {
     "text": "結論：正值極佳的成熟巔峰期。這款『卡諾古園』是寶尚父子在Volnay最具代表性的招牌一級園。2003年是極度炎熱且早熟的年份，Volnay本質上以優雅、絲滑、多汁的紅色漿果著稱，在2003年高溫下單寧成熟度極高。經過20多年的陳年，原本豐沛的果味已轉化為迷人的皮革、乾花、香料與泥土氣息，單寧如天鵝絨般柔順。現在喝狀態非常好，不需要再等待，近期有聚餐即可安排開瓶享用！",
     "verdict": "now",
     "source": "Excel 行館小酒冰箱202612（重整版）",
     "by": "Claude",
     "at": "2026-12-05T13:44:33.000Z"
-   }
+   },
+   "photos": [
+    {
+     "photo": "images/W192-1796484354355.jpg",
+     "thumb": "images/W192-1796484354355-t.jpg"
+    }
+   ],
+   "photo": "images/W192-1796484354355.jpg",
+   "thumb": "images/W192-1796484354355-t.jpg"
   },
   "W193": {
    "wineName": "Gevrey-Chambertin",
@@ -8159,8 +8167,8 @@
    }
   }
  },
- "rev": 701,
- "updatedAt": "2026-12-05T15:24:41.895Z",
+ "rev": 702,
+ "updatedAt": "2026-12-05T15:25:56.832Z",
  "pending": [],
  "capacity": {
   "8樓右LB櫃": {
