@@ -7925,7 +7925,7 @@
    ],
    "photo": "images/W190-1796484279645.jpg",
    "thumb": "images/W190-1796484279645-t.jpg",
-   "priority": 3
+   "priority": 4
   },
   "W191": {
    "wineName": "Meursault Genevrières",
@@ -8159,7 +8159,7 @@
    }
   }
  },
- "rev": 700,
+ "rev": 701,
  "updatedAt": "2026-12-05T15:24:41.895Z",
  "pending": [],
  "capacity": {
