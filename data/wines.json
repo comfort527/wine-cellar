@@ -8114,8 +8114,8 @@
    }
   },
   "W196": {
-   "wineName": "Pessac-Léognan (Grand Cru Classé)",
-   "wineryRegion": "Château Smith Haut-Lafitte",
+   "wineName": "Château Smith Haut-Lafitte",
+   "wineryRegion": "Château Smith Haut-Lafitte/Pessac-Léognan (Grand Cru Classé)",
    "vintage": "1996",
    "entryDate": "",
    "drinkWindow": "現在-2035",
@@ -8135,9 +8135,9 @@
    "status": "active",
    "createdAt": "2026-12-05T13:44:33.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-05T13:44:33.000Z",
-   "updatedBy": "Claude",
-   "revision": 1,
+   "updatedAt": "2026-12-05T15:28:37.669Z",
+   "updatedBy": "芝琦",
+   "revision": 2,
    "assess": {
     "text": "結論：波爾多成熟老酒。1996年左岸波爾多表現極佳，這款酒目前帶有經典的煙燻、雪松、黑醋栗與石墨氣息依舊清晰，表現沉穩，，單寧絲滑，還能再戰10年。。",
     "verdict": "now",
@@ -8180,8 +8180,8 @@
    }
   }
  },
- "rev": 706,
- "updatedAt": "2026-12-05T15:27:31.349Z",
+ "rev": 707,
+ "updatedAt": "2026-12-05T15:28:37.669Z",
  "pending": [],
  "capacity": {
   "8樓右LB櫃": {
