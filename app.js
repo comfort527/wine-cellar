@@ -160,7 +160,7 @@ const PHL_MQ = '(orientation:landscape) and (max-height:500px) and (max-width:10
 const PHONE_MQ = '(max-width:760px) and (orientation:portrait), (max-width:760px) and (min-height:501px)'; // 手機直式
 const SPLIT_MQ = '(min-width:761px) and (max-width:1180px) and (min-height:600px) and (orientation:landscape), (min-width:761px) and (max-width:1400px) and (min-height:600px) and (pointer:coarse) and (orientation:landscape)';
 /* 版本檢查：手機或瀏覽器可能留著舊的 style.css，新程式配舊樣式會讓酒櫃畫不出來。不一致就重新載入樣式。 */
-const APP_VER = '20261205e';
+const APP_VER = '20261205f';
 (function ensureCss() {
   const cur = getComputedStyle(document.documentElement).getPropertyValue('--ver').replace(/["'\s]/g, '');
   if (cur === APP_VER) return;
@@ -935,8 +935,8 @@ function renderDrawer() {
   const w = byId(S.drawer); if (!w) { closeDrawer(); return; }
   const ed = canEdit(), use = canUse(), t = total(w), archived = w.status === 'archived';
   const facts = `<div><dt>酒種</dt><dd>${colorName(w)}</dd></div>` + [['wineryRegion', '酒莊／產區'], ['origin', '產地'], ['volume', '容量'], ['source', '來源'], ['referencePrice', '參考價格'], ['entryDate', '入庫日期'], ['drinkWindow', '適飲期']]
-    .map(([k, l]) => `<div><dt>${l}</dt><dd>${k === 'referencePrice' ? fmtPrice(w[k]) : esc(w[k] || '—')}${k === 'drinkWindow' && w.assess ? '<span class="as-ic" data-asgo role="button" title="看適飲評估">📝</span>' : ''}</dd></div>`).join('');
-  const locs = (w.locations || []).map(l => l.cabinet === BOX ? `<div class="dw-loc bx-loc"><span class="where"><img class="bx-ico" src="icons/basket-icon.png?v=20261205e" alt="">取出待放 <small>${esc([[l.boxAt ? fmtDate(l.boxAt.slice(0, 10)) : '', l.boxBy && nameOf(l.boxBy), '取出'].filter(Boolean).join(' '), l.shelf].join('・'))}</small></span><span class="n">${l.quantity}</span></div>` : `<div class="dw-loc ${S.filter?.cabinet === l.cabinet && (!S.filter.shelf || S.filter.shelf === l.shelf) ? 'here' : ''}"><span class="where">${esc(l.cabinet)} <small>· ${esc(l.shelf)}</small></span><span class="n">${l.quantity}</span></div>`).join('');
+    .map(([k, l]) => k === 'drinkWindow' ? drinkWinHtml(w) : `<div><dt>${l}</dt><dd>${k === 'referencePrice' ? fmtPrice(w[k]) : esc(w[k] || '—')}</dd></div>`).join('');
+  const locs = (w.locations || []).map(l => l.cabinet === BOX ? `<div class="dw-loc bx-loc"><span class="where"><img class="bx-ico" src="icons/basket-icon.png?v=20261205f" alt="">取出待放 <small>${esc([[l.boxAt ? fmtDate(l.boxAt.slice(0, 10)) : '', l.boxBy && nameOf(l.boxBy), '取出'].filter(Boolean).join(' '), l.shelf].join('・'))}</small></span><span class="n">${l.quantity}</span></div>` : `<div class="dw-loc ${S.filter?.cabinet === l.cabinet && (!S.filter.shelf || S.filter.shelf === l.shelf) ? 'here' : ''}"><span class="where">${esc(l.cabinet)} <small>· ${esc(l.shelf)}</small></span><span class="n">${l.quantity}</span></div>`).join('');
   const prevSl = $('drawerBody').querySelector('.slides'), keep = S.drawerShown === S.drawer && prevSl ? prevSl.scrollLeft : 0;
   S.drawerShown = S.drawer;
   $('drawerBody').innerHTML = `
@@ -1808,6 +1808,23 @@ async function mergeRebuy(target, r, who) {
   $('wineModal').close(); openDrawer(id); toast(`已加到原本的「${target.wineName}${target.vintage ? ' ' + target.vintage : ''}」，庫存 ${res.before} → ${res.after} 瓶。`);
 }
 
+/* 適飲期分兩格：第一格是人工填的（有就照原樣顯示，不會被蓋掉）；第二格從適飲評估的「適飲階段」表格算：
+   高峰期的起始年 → 平穩到慢慢下滑那一列的結束年（沒有那一列就用高峰期的結束年）；起始年不晚於今年寫「現在」，例如「現在-2033年」；結束年早於今年寫「已過高峰」。不存進資料，評估改了就跟著變 */
+function assessWindow(text) {
+  const m = String(text || '').match(/適飲階段\n([\s\S]*?)(?:\n\n|$)/); if (!m) return '';
+  const rows = m[1].split('\n').filter(l => l.includes('\t')).slice(1).map(l => { const [a, b] = l.split('\t'); return [a.split('（')[0], b || '']; });
+  const yr = new Date().getFullYear(), ys = s => (s.replace(/現在/g, yr).match(/(?<!\d)(19|20)\d\d(?!\d)/g) || []).map(Number);
+  const peak = rows.find(([a]) => /高峰|成熟期/.test(a) && !/過了|已過|後段|下滑|下坡|下降|衰退/.test(a));
+  const end = rows.filter(([a]) => /平穩|慢慢下滑|緩慢下滑|緩慢下坡|慢慢走下坡|緩慢下降|高峰後段/.test(a)).pop() || peak;
+  const s = peak && ys(peak[1])[0], e = end && Math.max(...ys(end[1]));
+  if (!s || !e || !isFinite(e)) return '';
+  return e < yr ? '已過高峰' : `${s <= yr ? '現在' : s}-${e}年`;
+}
+function drinkWinHtml(w) {
+  const man = (w.drinkWindow || '').trim(), auto = w.assess ? assessWindow(w.assess.text) : '';
+  const cell = (v, tag, go) => `<span class="dwin-c${go ? ' go' : ''}"${go ? ' data-asgo role="button" title="看適飲評估"' : ''}><b>${esc(v)}</b><small>${tag}</small></span>`;
+  return `<div class="wide"><dt>適飲期</dt><dd class="dwin${man.length > 14 ? ' long' : ''}">${man || auto ? (man ? cell(man, '人工填寫') : '') + (auto ? cell(auto, '依適飲評估 📝', true) : '') : '—'}</dd></div>`;
+}
 /* ---------- 適飲評估：工程人員與管理員用 Claude（Opus，讀酒標照片、可上網查資料）產生或貼上一篇評估；其他人只能看 ----------
    存在 w.assess = {text, verdict: past|now|hold, source, by, at}；「適飲期」短欄位照舊由管理員在編輯表單填 */
 // 結論三種，照急迫程度排：past＝優先飲用（超過適飲期或尾段）、now＝盡快飲用（正值高峰，可喝可放）、hold＝再放更好（還可放或必須放）
@@ -1896,8 +1913,6 @@ function openAssess(id) {
 function renderAssessForm() {
   const w = byId(S.assessId), text = $('asText').value, g = assessGuess(text), c = getAI();
   document.querySelectorAll('#asVerdict [data-v]').forEach(b => { const on = b.dataset.v === S.asVerdict; b.classList.toggle('on', on); b.setAttribute('aria-checked', on); });
-  const fill = g.peak && w && g.peak !== (w.drinkWindow || '').replace(/\s/g, '').replace('-', '–');
-  $('asFillBox').hidden = !fill; if (fill) $('asFillTxt').textContent = `同時把「適飲期」填成 ${g.peak}${w.drinkWindow ? `（目前是 ${w.drinkWindow}）` : ''}`;
   $('asPreview').innerHTML = text.trim() ? assessCard({text, verdict: S.asVerdict}, {preview: true}) : '<p class="hint" style="margin:0">產生或貼上內容後，這裡會顯示排好版的樣子。</p>';
   $('asGen').disabled = !!S.asBusy;
   if (!S.asBusy && !$('asGenMsg').dataset.keep) $('asGenMsg').textContent = c?.ok && c.provider === 'claude' ? `會讀這款酒的 ${photosOf(w).length} 張照片，必要時上網查資料，約需 1 分鐘。費用算在你的 Claude 金鑰。` : '要先到「管理 → 智慧辨識」貼上 Claude 的金鑰（30 分鐘內有效）。也可以直接把別處做好的評估貼在下面。';
@@ -1956,14 +1971,13 @@ PEAK: 高峰期的起訖年份，例如 2005–2015；無法判斷就寫 PEAK: -
   finally { S.asBusy = false; $('asGen').textContent = '用 Claude Opus 讀照片產生'; renderAssessForm(); delete $('asGenMsg').dataset.keep; }
 }
 async function saveAssess() {
-  const id = S.assessId, text = assessClean($('asText').value), source = $('asSource').value.trim(), verdict = S.asVerdict, g = assessGuess($('asText').value);
-  const fill = !$('asFillBox').hidden && $('asFill').checked ? g.peak : '';
+  const id = S.assessId, text = assessClean($('asText').value), source = $('asSource').value.trim(), verdict = S.asVerdict;
   if (!text) return showErr('asErr', '請先產生或貼上評估內容。');
   if (!AS_VERDICT[verdict]) return showErr('asErr', '請選擇結論：優先飲用、盡快飲用或再放更好。');
   try {
-    await mutate(d => { const cur = wineOf(d, id); cur.assess = {text, verdict, source, by: S.session.label, at: now()}; if (fill) cur.drinkWindow = fill; touch(cur, S.session.label); },
-      `適飲評估 ${id} ${byId(id)?.wineName || ''}：${AS_VERDICT[verdict]}${fill ? `\n\n適飲期改為 ${fill}` : ''}`);
-    $('assessModal').close(); toast(fill ? `已儲存適飲評估，適飲期填成 ${fill}。` : '已儲存適飲評估。');
+    await mutate(d => { const cur = wineOf(d, id); cur.assess = {text, verdict, source, by: S.session.label, at: now()}; touch(cur, S.session.label); },
+      `適飲評估 ${id} ${byId(id)?.wineName || ''}：${AS_VERDICT[verdict]}`);
+    $('assessModal').close(); toast('已儲存適飲評估。');   // 人工填的適飲期不動；依評估算出的適飲期是顯示時即時算的
   } catch (e) { showErr('asErr', msgOf(e)); }
 }
 async function deleteAssess(id) {
