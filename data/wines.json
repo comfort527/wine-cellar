@@ -825,7 +825,8 @@
     "source": "Claude Sonnet",
     "by": "廖炎鴻",
     "at": "2026-11-24T08:43:17.304Z"
-   }
+   },
+   "priority": 4
   },
   "W020": {
    "createdAt": "",
@@ -7198,7 +7199,7 @@
    }
   }
  },
- "rev": 630,
+ "rev": 631,
  "updatedAt": "2026-12-05T02:55:00.000Z",
  "pending": [],
  "capacity": {
