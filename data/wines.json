@@ -7284,10 +7284,44 @@
    "updatedBy": "芝琦",
    "revision": 3,
    "priority": 4
+  },
+  "W177": {
+   "wineName": "Gaja Barbaresco",
+   "wineryRegion": "GAJA",
+   "vintage": "2020",
+   "entryDate": "",
+   "drinkWindow": "2027-2040",
+   "grapeNotes": "",
+   "origin": "",
+   "volume": "750ml",
+   "source": "購",
+   "color": "red",
+   "referencePrice": 15000,
+   "locations": [
+    {
+     "cabinet": "7樓SUB",
+     "shelf": "第12層",
+     "quantity": 1
+    }
+   ],
+   "photo": "images/new-1796473010118.jpg",
+   "thumb": "images/new-1796473010118-t.jpg",
+   "photos": [
+    {
+     "photo": "images/new-1796473010118.jpg",
+     "thumb": "images/new-1796473010118-t.jpg"
+    }
+   ],
+   "status": "active",
+   "createdAt": "2026-12-05T12:16:52.998Z",
+   "createdBy": "芝琦",
+   "updatedAt": "2026-12-05T12:16:52.998Z",
+   "updatedBy": "芝琦",
+   "revision": 1
   }
  },
- "rev": 658,
- "updatedAt": "2026-12-05T12:05:58.036Z",
+ "rev": 659,
+ "updatedAt": "2026-12-05T12:16:52.999Z",
  "pending": [],
  "capacity": {
   "8樓右LB櫃": {
