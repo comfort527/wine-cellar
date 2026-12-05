@@ -7694,9 +7694,9 @@
    "status": "active",
    "createdAt": "2026-12-05T13:44:33.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-05T15:22:44.535Z",
+   "updatedAt": "2026-12-05T15:22:49.356Z",
    "updatedBy": "芝琦",
-   "revision": 3,
+   "revision": 4,
    "assess": {
     "text": "結論：盛放期。2004是非常優雅且經典的香檳年份，此時已發展出迷人的烤布蕾、蜂蜜與柑橘成熟風味，現在喝狀態極佳。",
     "verdict": "now",
@@ -7706,16 +7706,12 @@
    },
    "photos": [
     {
-     "photo": "images/W185-1796484141548.jpg",
-     "thumb": "images/W185-1796484141548-t.jpg"
-    },
-    {
      "photo": "images/W185-1796484162432.jpg",
      "thumb": "images/W185-1796484162432-t.jpg"
     }
    ],
-   "photo": "images/W185-1796484141548.jpg",
-   "thumb": "images/W185-1796484141548-t.jpg"
+   "photo": "images/W185-1796484162432.jpg",
+   "thumb": "images/W185-1796484162432-t.jpg"
   },
   "W186": {
    "wineName": "Puligny-Montrachet",
@@ -8130,8 +8126,8 @@
    }
   }
  },
- "rev": 692,
- "updatedAt": "2026-12-05T15:22:44.535Z",
+ "rev": 693,
+ "updatedAt": "2026-12-05T15:22:49.356Z",
  "pending": [],
  "capacity": {
   "8樓右LB櫃": {
