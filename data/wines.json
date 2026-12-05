@@ -4612,7 +4612,7 @@
     "by": "Claude",
     "at": "2026-12-04T04:20:00.000Z"
    },
-   "priority": 4
+   "priority": 3
   },
   "W113": {
    "wineName": "Château Pontet-Canet",
@@ -8225,7 +8225,7 @@
    "thumb": "images/W197-1796484693212-t.jpg"
   }
  },
- "rev": 716,
+ "rev": 717,
  "updatedAt": "2026-12-05T15:32:53.680Z",
  "pending": [],
  "capacity": {
