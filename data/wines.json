@@ -7538,16 +7538,24 @@
    "status": "active",
    "createdAt": "2026-12-05T13:44:33.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-05T13:44:33.000Z",
-   "updatedBy": "Claude",
-   "revision": 1,
+   "updatedAt": "2026-12-05T15:19:45.141Z",
+   "updatedBy": "芝琦",
+   "revision": 2,
    "assess": {
     "text": "結論：成熟巔峰。2000年的粉紅香檳目前帶有豐富的烘焙、乾果與野莓風味，氣泡細緻，正處於風味最複雜且圓潤的黃金期。",
     "verdict": "now",
     "source": "Excel 行館小酒冰箱202612（重整版）",
     "by": "Claude",
     "at": "2026-12-05T13:44:33.000Z"
-   }
+   },
+   "photos": [
+    {
+     "photo": "images/W181-1796483983385.jpg",
+     "thumb": "images/W181-1796483983385-t.jpg"
+    }
+   ],
+   "photo": "images/W181-1796483983385.jpg",
+   "thumb": "images/W181-1796483983385-t.jpg"
   },
   "W182": {
    "wineName": "Morey-St-Denis 1er Cru 'Les Chaffots'",
@@ -8094,8 +8102,8 @@
    }
   }
  },
- "rev": 685,
- "updatedAt": "2026-12-05T15:19:18.426Z",
+ "rev": 686,
+ "updatedAt": "2026-12-05T15:19:45.141Z",
  "pending": [],
  "capacity": {
   "8樓右LB櫃": {
