@@ -7571,16 +7571,24 @@
    "status": "active",
    "createdAt": "2026-12-05T13:44:33.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-05T13:44:33.000Z",
-   "updatedBy": "Claude",
-   "revision": 1,
+   "updatedAt": "2026-12-05T15:19:18.426Z",
+   "updatedBy": "芝琦",
+   "revision": 2,
    "assess": {
     "text": "結論：完全成熟。1999是布根地偉大年份，歷經20多年陳年，此酒已轉化出經典的老布根地風土味（迷人的野菌、野禽與森林地表香氣），但骨架與果味依然完美平衡，可現飲，亦可再放3-4年。",
     "verdict": "now",
     "source": "Excel 行館小酒冰箱202612（重整版）",
     "by": "Claude",
     "at": "2026-12-05T13:44:33.000Z"
-   }
+   },
+   "photos": [
+    {
+     "photo": "images/W182-1796483956468.jpg",
+     "thumb": "images/W182-1796483956468-t.jpg"
+    }
+   ],
+   "photo": "images/W182-1796483956468.jpg",
+   "thumb": "images/W182-1796483956468-t.jpg"
   },
   "W183": {
    "wineName": "Volnay 1er Cru 'Les Santenots du Milieu'",
@@ -8086,8 +8094,8 @@
    }
   }
  },
- "rev": 684,
- "updatedAt": "2026-12-05T15:18:51.825Z",
+ "rev": 685,
+ "updatedAt": "2026-12-05T15:19:18.426Z",
  "pending": [],
  "capacity": {
   "8樓右LB櫃": {
