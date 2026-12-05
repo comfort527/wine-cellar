@@ -7760,9 +7760,9 @@
    "status": "active",
    "createdAt": "2026-12-05T13:44:33.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-05T15:20:47.814Z",
+   "updatedAt": "2026-12-05T15:21:22.730Z",
    "updatedBy": "芝琦",
-   "revision": 2,
+   "revision": 3,
    "assess": {
     "text": "結論：正值黃金巔峰。1996特級園紅酒，展現出強大的陳年實力，如今單寧已融入酒體，展現出宏大的格局與複雜的辛香料感。",
     "verdict": "now",
@@ -7774,6 +7774,10 @@
     {
      "photo": "images/W187-1796484045441.jpg",
      "thumb": "images/W187-1796484045441-t.jpg"
+    },
+    {
+     "photo": "images/W187-1796484080394.jpg",
+     "thumb": "images/W187-1796484080394-t.jpg"
     }
    ],
    "photo": "images/W187-1796484045441.jpg",
@@ -8110,8 +8114,8 @@
    }
   }
  },
- "rev": 687,
- "updatedAt": "2026-12-05T15:20:47.814Z",
+ "rev": 688,
+ "updatedAt": "2026-12-05T15:21:22.730Z",
  "pending": [],
  "capacity": {
   "8樓右LB櫃": {
