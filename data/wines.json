@@ -7907,16 +7907,24 @@
    "status": "active",
    "createdAt": "2026-12-05T13:44:33.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-05T13:44:33.000Z",
-   "updatedBy": "Claude",
-   "revision": 1,
+   "updatedAt": "2026-12-05T15:24:41.895Z",
+   "updatedBy": "芝琦",
+   "revision": 2,
    "assess": {
     "text": "結論：已達巔峰。2002村莊級，老藤帶來的集中度讓它至今依然迷人，但至今其果味已開始走下坡，此時喝能保留最後的細緻，不建議再存，今年就開。",
     "verdict": "past",
     "source": "Excel 行館小酒冰箱202612（重整版）",
     "by": "Claude",
     "at": "2026-12-05T13:44:33.000Z"
-   }
+   },
+   "photos": [
+    {
+     "photo": "images/W190-1796484279645.jpg",
+     "thumb": "images/W190-1796484279645-t.jpg"
+    }
+   ],
+   "photo": "images/W190-1796484279645.jpg",
+   "thumb": "images/W190-1796484279645-t.jpg"
   },
   "W191": {
    "wineName": "Meursault Genevrières",
@@ -8150,8 +8158,8 @@
    }
   }
  },
- "rev": 698,
- "updatedAt": "2026-12-05T15:24:14.096Z",
+ "rev": 699,
+ "updatedAt": "2026-12-05T15:24:41.895Z",
  "pending": [],
  "capacity": {
   "8樓右LB櫃": {
