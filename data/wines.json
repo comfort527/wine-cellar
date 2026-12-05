@@ -8119,16 +8119,24 @@
    "status": "active",
    "createdAt": "2026-12-05T13:44:33.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-05T13:44:33.000Z",
-   "updatedBy": "Claude",
-   "revision": 1,
+   "updatedAt": "2026-12-05T15:31:09.081Z",
+   "updatedBy": "芝琦",
+   "revision": 2,
    "assess": {
     "text": "結論：正值適飲。Chevillon是NSG的無冕王，LesCailles園風格向來優雅絲滑，2004年款現在喝花香與果香兼具，非常迷人。",
     "verdict": "now",
     "source": "Excel 行館小酒冰箱202612（重整版）",
     "by": "Claude",
     "at": "2026-12-05T13:44:33.000Z"
-   }
+   },
+   "photos": [
+    {
+     "photo": "images/W195-1796484666574.jpg",
+     "thumb": "images/W195-1796484666574-t.jpg"
+    }
+   ],
+   "photo": "images/W195-1796484666574.jpg",
+   "thumb": "images/W195-1796484666574-t.jpg"
   },
   "W196": {
    "wineName": "Château Smith Haut-Lafitte",
@@ -8205,8 +8213,8 @@
    }
   }
  },
- "rev": 713,
- "updatedAt": "2026-12-05T15:30:02.705Z",
+ "rev": 714,
+ "updatedAt": "2026-12-05T15:31:09.081Z",
  "pending": [],
  "capacity": {
   "8樓右LB櫃": {
