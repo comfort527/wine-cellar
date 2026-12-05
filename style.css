@@ -576,7 +576,7 @@ div.card:focus-visible{outline:2px solid var(--wine);outline-offset:2px}
 .pend-add .hint{margin:0}
 
 /* 紅酒紅色框、白酒綠色框 */
-:root{--ver:"20261205b";
+:root{--ver:"20261205c";
   --bg:#eef0ec; --surface:#ffffff; --surface-2:#f6f7f4; --sunk:#e4e8e3;
   --ink:#18201c; --muted:#5f6a64; --faint:#8c968f; --line:#dbe0da;
   --wine:#7a1f33; --wine-2:#5c1626; --on-wine:#ffffff; --wine-soft:#f3e4e7;
@@ -1238,7 +1238,7 @@ div.card.ext{border:2px solid var(--line)}
 /* 取出待放：打開的紙箱。上面箱蓋是圖片（兩側箱蓋比正面各寬 7.4%），正面是紙板 */
 /* 取出待放：鉻線酒籃（icons/basket.png）。用九宮格切法：上面的提把和酒瓶、兩側鐵框、底框固定，中間的直鐵線跟著列數拉長。前面一整片磨砂面板，列與列之間用細線分隔 */
 .mc.bx{width:100%;max-width:320px;margin-left:auto;margin-right:auto;padding:0;color:#24272b;background:none;box-shadow:none;
-  border-style:solid;border-color:transparent;border-width:55px 48px 37px;border-image-source:url(icons/basket.png?v=20261205b);border-image-slice:111 96 75 fill;border-image-width:55px 48px 37px;border-image-repeat:stretch;filter:drop-shadow(0 8px 8px rgba(0,0,0,.22))}
+  border-style:solid;border-color:transparent;border-width:55px 48px 37px;border-image-source:url(icons/basket.png?v=20261205c);border-image-slice:111 96 75 fill;border-image-width:55px 48px 37px;border-image-repeat:stretch;filter:drop-shadow(0 8px 8px rgba(0,0,0,.22))}
 .bx-front{position:relative;margin:-1px -15px -21px;background:rgba(244,246,248,.86);-webkit-backdrop-filter:blur(3px);backdrop-filter:blur(3px);border:1px solid rgba(255,255,255,.75);border-radius:5px;box-shadow:0 1px 3px rgba(0,0,0,.14);overflow:hidden}
 .mc.bx{position:relative}
 /* 籃口（提把和酒瓶那塊）：點一下只看籃子裡的酒 */
@@ -1255,9 +1255,9 @@ div.card.ext{border:2px solid var(--line)}
 .bx-list{display:block;margin:0}.bx-list.scroll{max-height:95px;overflow-y:auto;overscroll-behavior-x:none;scrollbar-width:thin;scrollbar-color:rgba(0,0,0,.25) transparent}.bx-list.more{-webkit-mask-image:linear-gradient(#000 calc(100% - 22px),rgba(0,0,0,.15));mask-image:linear-gradient(#000 calc(100% - 22px),rgba(0,0,0,.15))}.mc .bx-row{display:grid;grid-template-columns:1fr auto;gap:0 6px;width:100%;padding:6px 10px;color:#24272b;font:600 13px/18px var(--body)}.mc .bx-row+.bx-row{border-top:1px solid rgba(0,0,0,.1)}.mc .bx-row:hover{background:rgba(255,255,255,.6)}.bx-row .bx-nm{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.bx-row .bx-nm small{opacity:.65;font-weight:400}.bx-row .bx-q{color:#7a1f33}.bx-row .bx-meta{grid-column:1/-1;font-weight:400;font-size:12px;line-height:17px;color:#5b6168}.bx-row .bx-meta.late{color:#b3261e;font-weight:700}
 #map:not(.mini-mode) .mc.bx{margin-bottom:0}
 /* 酒櫃模式：一次看一個櫃子，上面一排櫃名按鈕切換 */
-.cab-tabs{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 -14px;padding:2px 1px 4px;scrollbar-width:none}
+.cab-tabs{display:flex;flex-wrap:nowrap;gap:5px;margin:0 0 -14px;padding:2px 1px 4px;scrollbar-width:none}
 .cab-tabs::-webkit-scrollbar{display:none}
-.cab-tabs button{all:unset;box-sizing:border-box;cursor:pointer;flex:none;display:flex;align-items:center;gap:6px;padding:7px 12px;border-radius:999px;border:1px solid var(--line,#d6cfc6);background:var(--surface,#fff);color:var(--ink,#222);font:600 15px var(--body)}
+.cab-tabs button{all:unset;box-sizing:border-box;cursor:pointer;flex:1 1 auto;min-width:0;display:block;text-align:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;padding:7px 8px;border-radius:999px;border:1px solid var(--line,#d6cfc6);background:var(--surface,#fff);color:var(--ink,#222);font:600 clamp(12px,3.6vw,15px)/1.3 var(--body)}
 .cab-tabs button[aria-selected=true]{background:#202327;border-color:#202327;color:#f4f8ff}
 .cab-tabs button:focus-visible{outline:2px solid var(--wine);outline-offset:2px}
 .dw-loc.bx-loc small{display:block;margin-top:2px}.dw-loc.bx-loc{background:#fbf1e3;border:1px dashed #c9955a;border-radius:10px;padding:8px 10px;margin:4px 6px}
