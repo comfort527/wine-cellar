@@ -7342,18 +7342,14 @@
     {
      "photo": "images/new-1796471729658.jpg",
      "thumb": "images/new-1796471729658-t.jpg"
-    },
-    {
-     "photo": "images/W176-1796471884555.jpg",
-     "thumb": "images/W176-1796471884555-t.jpg"
     }
    ],
    "status": "active",
    "createdAt": "2026-12-05T11:55:32.082Z",
    "createdBy": "芝琦",
-   "updatedAt": "2026-12-05T11:58:47.565Z",
+   "updatedAt": "2026-12-05T15:09:15.359Z",
    "updatedBy": "芝琦",
-   "revision": 3,
+   "revision": 4,
    "priority": 4
   },
   "W177": {
@@ -8058,8 +8054,8 @@
    }
   }
  },
- "rev": 674,
- "updatedAt": "2026-12-05T15:08:57.674Z",
+ "rev": 675,
+ "updatedAt": "2026-12-05T15:09:15.359Z",
  "pending": [],
  "capacity": {
   "8樓右LB櫃": {
