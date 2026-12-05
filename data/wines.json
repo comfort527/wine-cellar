@@ -7245,10 +7245,44 @@
    "updatedBy": "芝琦",
    "revision": 2,
    "priority": 4
+  },
+  "W176": {
+   "wineName": "La Lettre à Louis Arnaud – Les Silex",
+   "wineryRegion": "Château Cabrières/法國隆河谷南隆河Châteauneuf-du-Pape",
+   "vintage": "2000",
+   "entryDate": "",
+   "drinkWindow": "2005-2020",
+   "grapeNotes": "",
+   "origin": "France",
+   "volume": "750ml",
+   "source": "",
+   "color": "red",
+   "referencePrice": null,
+   "locations": [
+    {
+     "cabinet": "7樓SUB",
+     "shelf": "第5層",
+     "quantity": 1
+    }
+   ],
+   "photo": "images/new-1796471729658.jpg",
+   "thumb": "images/new-1796471729658-t.jpg",
+   "photos": [
+    {
+     "photo": "images/new-1796471729658.jpg",
+     "thumb": "images/new-1796471729658-t.jpg"
+    }
+   ],
+   "status": "active",
+   "createdAt": "2026-12-05T11:55:32.082Z",
+   "createdBy": "芝琦",
+   "updatedAt": "2026-12-05T11:55:32.082Z",
+   "updatedBy": "芝琦",
+   "revision": 1
   }
  },
- "rev": 653,
- "updatedAt": "2026-12-05T11:53:02.000Z",
+ "rev": 654,
+ "updatedAt": "2026-12-05T11:55:32.082Z",
  "pending": [],
  "capacity": {
   "8樓右LB櫃": {
