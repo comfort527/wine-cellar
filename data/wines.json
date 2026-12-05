@@ -7801,16 +7801,24 @@
    "status": "active",
    "createdAt": "2026-12-05T13:44:33.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-05T13:44:33.000Z",
-   "updatedBy": "Claude",
-   "revision": 1,
+   "updatedAt": "2026-12-05T15:22:04.980Z",
+   "updatedBy": "芝琦",
+   "revision": 2,
    "assess": {
     "text": "結論：正值適飲期。2002是布根地極佳的經典年份，Corton特級園通常需要時間柔化，這瓶經過20多年陳年，正展現出雄渾又優雅的姿態。",
     "verdict": "now",
     "source": "Excel 行館小酒冰箱202612（重整版）",
     "by": "Claude",
     "at": "2026-12-05T13:44:33.000Z"
-   }
+   },
+   "photos": [
+    {
+     "photo": "images/W188-1796484121449.jpg",
+     "thumb": "images/W188-1796484121449-t.jpg"
+    }
+   ],
+   "photo": "images/W188-1796484121449.jpg",
+   "thumb": "images/W188-1796484121449-t.jpg"
   },
   "W189": {
    "wineName": "Sir Winston Churchill Brut Champagne",
@@ -8110,8 +8118,8 @@
    }
   }
  },
- "rev": 689,
- "updatedAt": "2026-12-05T15:21:27.236Z",
+ "rev": 690,
+ "updatedAt": "2026-12-05T15:22:04.980Z",
  "pending": [],
  "capacity": {
   "8樓右LB櫃": {
