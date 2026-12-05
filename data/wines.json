@@ -1009,16 +1009,21 @@
      "cabinet": "8樓右LB櫃",
      "shelf": "第3層",
      "quantity": 5
+    },
+    {
+     "cabinet": "7樓SUB",
+     "shelf": "第4層",
+     "quantity": 2
     }
    ],
    "origin": "France",
    "photo": "images/W024-1794286899564.jpg",
    "referencePrice": 1485,
-   "revision": 6,
+   "revision": 7,
    "source": "購",
    "status": "active",
-   "updatedAt": "2026-12-04T14:16:57.000Z",
-   "updatedBy": "Claude",
+   "updatedAt": "2026-12-05T01:29:45.420Z",
+   "updatedBy": "芝琦",
    "vintage": "2022",
    "volume": "750ml",
    "wineName": "Le Clos",
@@ -1037,7 +1042,18 @@
     "source": "Claude Opus",
     "by": "廖炎鴻",
     "at": "2026-11-24T12:11:37.885Z"
-   }
+   },
+   "ins": [
+    {
+     "date": "2026-12-05",
+     "qty": 2,
+     "cabinet": "7樓SUB",
+     "shelf": "第4層",
+     "note": "入庫",
+     "by": "芝琦",
+     "at": "2026-12-05T01:29:45.420Z"
+    }
+   ]
   },
   "W026": {
    "createdAt": "",
@@ -7181,8 +7197,8 @@
    }
   }
  },
- "rev": 611,
- "updatedAt": "2026-12-05T01:26:31.009Z",
+ "rev": 612,
+ "updatedAt": "2026-12-05T01:29:45.420Z",
  "pending": [],
  "capacity": {
   "8樓右LB櫃": {
