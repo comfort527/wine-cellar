@@ -2036,7 +2036,8 @@
     "source": "Claude Opus",
     "by": "廖炎鴻",
     "at": "2026-11-24T12:31:29.716Z"
-   }
+   },
+   "priority": 1
   },
   "W052": {
    "createdAt": "",
@@ -7206,7 +7207,7 @@
    }
   }
  },
- "rev": 643,
+ "rev": 644,
  "updatedAt": "2026-12-05T02:55:00.000Z",
  "pending": [],
  "capacity": {
