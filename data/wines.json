@@ -7953,16 +7953,24 @@
    "status": "active",
    "createdAt": "2026-12-05T13:44:33.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-05T13:44:33.000Z",
-   "updatedBy": "Claude",
-   "revision": 1,
+   "updatedAt": "2026-12-05T15:27:31.349Z",
+   "updatedBy": "芝琦",
+   "revision": 2,
    "assess": {
     "text": "結論：已完全盛開。2005年大年份的Meursault一級園白酒，已經完全轉化為成熟期白酒的姿態（濃郁的爆米花、奶油、蜂蜜、糖漬檸檬）。目前口感極為圓潤黏稠，酸度開始變溫和。強烈建議在今年至明年間開瓶享用。",
     "verdict": "past",
     "source": "Excel 行館小酒冰箱202612（重整版）",
     "by": "Claude",
     "at": "2026-12-05T13:44:33.000Z"
-   }
+   },
+   "photos": [
+    {
+     "photo": "images/W191-1796484448854.jpg",
+     "thumb": "images/W191-1796484448854-t.jpg"
+    }
+   ],
+   "photo": "images/W191-1796484448854.jpg",
+   "thumb": "images/W191-1796484448854-t.jpg"
   },
   "W192": {
    "wineName": "Volnay 1er Cru 'Caillerets' Ancienne Cuvée Carnot",
@@ -8171,8 +8179,8 @@
    }
   }
  },
- "rev": 704,
- "updatedAt": "2026-12-05T15:26:31.551Z",
+ "rev": 705,
+ "updatedAt": "2026-12-05T15:27:31.349Z",
  "pending": [],
  "capacity": {
   "8樓右LB櫃": {
