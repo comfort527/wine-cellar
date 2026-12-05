@@ -7456,16 +7456,24 @@
    "status": "active",
    "createdAt": "2026-12-05T13:44:33.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-05T13:44:33.000Z",
-   "updatedBy": "Claude",
-   "revision": 1,
+   "updatedAt": "2026-12-05T15:18:28.195Z",
+   "updatedBy": "芝琦",
+   "revision": 2,
    "assess": {
     "text": "結論：完美巔峰期。04年混釀奇蹟的另一款，帶有Leroy經典的草本與細緻花香，架構非常完整。現開瓶有明顯的紅茶、泥土與野菌菇香，正是風味最豐富的時刻，不建議再存過久。",
     "verdict": "now",
     "source": "Excel 行館小酒冰箱202612（重整版）",
     "by": "Claude",
     "at": "2026-12-05T13:44:33.000Z"
-   }
+   },
+   "photos": [
+    {
+     "photo": "images/W179-1796483905830.jpg",
+     "thumb": "images/W179-1796483905830-t.jpg"
+    }
+   ],
+   "photo": "images/W179-1796483905830.jpg",
+   "thumb": "images/W179-1796483905830-t.jpg"
   },
   "W180": {
    "wineName": "Château Margaux (Premier Grand Cru Classé)",
@@ -8070,8 +8078,8 @@
    }
   }
  },
- "rev": 682,
- "updatedAt": "2026-12-05T15:18:08.638Z",
+ "rev": 683,
+ "updatedAt": "2026-12-05T15:18:28.195Z",
  "pending": [],
  "capacity": {
   "8樓右LB櫃": {
