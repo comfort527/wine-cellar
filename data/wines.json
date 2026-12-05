@@ -8077,16 +8077,24 @@
    "status": "active",
    "createdAt": "2026-12-05T13:44:33.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-05T13:44:33.000Z",
-   "updatedBy": "Claude",
-   "revision": 1,
+   "updatedAt": "2026-12-05T15:30:02.705Z",
+   "updatedBy": "芝琦",
+   "revision": 2,
    "assess": {
     "text": "結論：已適飲。高溫的2003年的村莊級，多數網友回饋表示口感略帶甜膩、缺乏布根地應有的酸度。今年是很好的飲用時機，建議優先於1999年款開瓶。",
     "verdict": "past",
     "source": "Excel 行館小酒冰箱202612（重整版）",
     "by": "Claude",
     "at": "2026-12-05T13:44:33.000Z"
-   }
+   },
+   "photos": [
+    {
+     "photo": "images/W194-1796484600402.jpg",
+     "thumb": "images/W194-1796484600402-t.jpg"
+    }
+   ],
+   "photo": "images/W194-1796484600402.jpg",
+   "thumb": "images/W194-1796484600402-t.jpg"
   },
   "W195": {
    "wineName": "Nuits-Saint-Georges 1er Cru 'Les Cailles'",
@@ -8196,8 +8204,8 @@
    }
   }
  },
- "rev": 711,
- "updatedAt": "2026-12-05T15:29:44.986Z",
+ "rev": 712,
+ "updatedAt": "2026-12-05T15:30:02.705Z",
  "pending": [],
  "capacity": {
   "8樓右LB櫃": {
