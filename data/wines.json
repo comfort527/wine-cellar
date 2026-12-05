@@ -7209,7 +7209,7 @@
   "W175": {
    "wineName": "Beaune Grèves Vigne de l’Enfant Jésus",
    "wineryRegion": "Domaine Bouchard Père & Fils",
-   "vintage": "1956",
+   "vintage": "1959",
    "entryDate": "",
    "drinkWindow": "現在",
    "grapeNotes": "",
@@ -7236,13 +7236,13 @@
    "status": "active",
    "createdAt": "2026-12-05T11:37:21.028Z",
    "createdBy": "芝琦",
-   "updatedAt": "2026-12-05T11:37:21.028Z",
+   "updatedAt": "2026-12-05T11:37:31.932Z",
    "updatedBy": "芝琦",
-   "revision": 1
+   "revision": 2
   }
  },
- "rev": 645,
- "updatedAt": "2026-12-05T11:37:21.028Z",
+ "rev": 646,
+ "updatedAt": "2026-12-05T11:37:31.932Z",
  "pending": [],
  "capacity": {
   "8樓右LB櫃": {
