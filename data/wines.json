@@ -7252,12 +7252,12 @@
    "vintage": "2000",
    "entryDate": "",
    "drinkWindow": "2005-2020",
-   "grapeNotes": "",
+   "grapeNotes": "李大維2025.8",
    "origin": "France",
    "volume": "750ml",
-   "source": "",
+   "source": "贈",
    "color": "red",
-   "referencePrice": null,
+   "referencePrice": 7180,
    "locations": [
     {
      "cabinet": "7樓SUB",
@@ -7280,14 +7280,14 @@
    "status": "active",
    "createdAt": "2026-12-05T11:55:32.082Z",
    "createdBy": "芝琦",
-   "updatedAt": "2026-12-05T11:58:06.843Z",
+   "updatedAt": "2026-12-05T11:58:47.565Z",
    "updatedBy": "芝琦",
-   "revision": 2,
+   "revision": 3,
    "priority": 4
   }
  },
- "rev": 656,
- "updatedAt": "2026-12-05T11:58:06.843Z",
+ "rev": 657,
+ "updatedAt": "2026-12-05T11:58:47.566Z",
  "pending": [],
  "capacity": {
   "8樓右LB櫃": {
