@@ -1167,7 +1167,8 @@
     "source": "Claude Opus",
     "by": "Claude",
     "at": "2026-12-04T15:50:49.000Z"
-   }
+   },
+   "priority": 1
   },
   "W029": {
    "createdAt": "",
@@ -7197,7 +7198,7 @@
    }
   }
  },
- "rev": 629,
+ "rev": 630,
  "updatedAt": "2026-12-05T02:55:00.000Z",
  "pending": [],
  "capacity": {
