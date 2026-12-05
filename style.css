@@ -568,7 +568,7 @@ div.card:focus-visible{outline:2px solid var(--wine);outline-offset:2px}
 .pend-add .hint{margin:0}
 
 /* 紅酒紅色框、白酒綠色框 */
-:root{--ver:"20261204j";
+:root{--ver:"20261204k";
   --bg:#eef0ec; --surface:#ffffff; --surface-2:#f6f7f4; --sunk:#e4e8e3;
   --ink:#18201c; --muted:#5f6a64; --faint:#8c968f; --line:#dbe0da;
   --wine:#7a1f33; --wine-2:#5c1626; --on-wine:#ffffff; --wine-soft:#f3e4e7;
@@ -1222,9 +1222,18 @@ div.card.ext{border:2px solid var(--line)}
 
 /* 取出待放（箱子）與移動視窗的「移到哪裡」 */
 .mv-mode{display:grid;grid-template-columns:1fr 1fr;gap:8px}.mv-mode button{border-radius:14px;padding:12px 6px;display:flex;flex-direction:column;align-items:center;gap:3px;line-height:1.2}.mv-mode button b{font-size:16px}.mv-mode button small{font-size:12px;opacity:.7;font-weight:400}.mv-mode button.on{background:#7a1f33;border-color:#7a1f33;color:#fff}.mv-mode button:disabled{opacity:.4}
-.mc.bx{background:linear-gradient(#5b3d22,#3e2914);border:2px dashed #c9955a;color:#f6e7d2}.mc.bx .mc-led{color:#ffd48a}.mc.bx.late{border-color:#ff9a3c;box-shadow:0 0 0 3px rgba(255,154,60,.35)}
-.bx-list{display:flex;flex-direction:column;gap:4px;margin:2px 0 6px}.mc .bx-row{display:grid;grid-template-columns:1fr auto;gap:0 8px;padding:6px 8px;border-radius:8px;background:rgba(0,0,0,.25);font:600 13px var(--body)}.bx-row .bx-nm{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.bx-row .bx-nm small{opacity:.7;font-weight:400}.bx-row .bx-q{color:#ffd48a}.bx-row .bx-meta{grid-column:1/-1;font-weight:400;font-size:12px;opacity:.75}.bx-row .bx-meta.late{color:#ffb070;opacity:1}
-.bx-f{font-size:12px;color:#e8cfa8;padding:2px 2px 4px}.mc.bx.late .bx-f{color:#ffb070;font-weight:700}
+/* 取出待放：打開的紙箱。上面箱蓋是圖片（兩側箱蓋比正面各寬 7.4%），正面是紙板 */
+.mc.bx{background:none;border:0;box-shadow:none;padding:0;color:#3b2210}
+.mc.bx::before{content:'';display:block;aspect-ratio:728/98;background:url(icons/box-top.png?v=20261204k) center/100% 100% no-repeat;margin-bottom:-1px;position:relative;z-index:1}
+.bx-front{position:relative;margin:0 7.4%;padding:10px 12px 8px;background:#c98a4a url(icons/box-tex.jpg?v=20261204k) center/cover;border:2px solid #3f2412;border-top:0;border-radius:0 0 8px 8px;box-shadow:0 10px 12px -8px rgba(0,0,0,.45)}
+.bx-front::after{content:'';position:absolute;inset:6px;border:1.5px dashed rgba(80,45,15,.45);border-radius:6px;pointer-events:none}
+.bx-front>*{position:relative;z-index:1}
+.mc.bx .mc-h{color:#3b2210}.mc.bx .mc-n{font-weight:800;letter-spacing:.08em}
+.mc.bx .mc-led{background:#fffaf0;color:#7a1f33;border:2px solid #3f2412;border-radius:6px;transform:rotate(-4deg);box-shadow:1px 2px 0 rgba(63,36,18,.35)}
+.mc.bx.open .bx-front{box-shadow:0 0 0 3px rgba(122,31,51,.55),0 10px 12px -8px rgba(0,0,0,.45)}
+.mc.bx button:focus-visible{outline-color:#7a1f33}
+.bx-list{display:flex;flex-direction:column;gap:5px;margin:2px 0 6px}.mc .bx-row{display:grid;grid-template-columns:1fr auto;gap:0 8px;padding:6px 9px;border-radius:8px;background:rgba(255,249,238,.85);color:#3b2210;box-shadow:0 1px 0 rgba(63,36,18,.2);font:600 13px var(--body)}.mc .bx-row:hover{background:#fffaf0}.bx-row .bx-nm{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.bx-row .bx-nm small{opacity:.7;font-weight:400}.bx-row .bx-q{color:#7a1f33}.bx-row .bx-meta{grid-column:1/-1;font-weight:400;font-size:12px;color:#6b4423}.bx-row .bx-meta.late{color:#b3261e;font-weight:700}
+.bx-f{font-size:12px;font-weight:600;color:#5a3517;padding:2px 2px 4px}.mc.bx.late .bx-f{color:#a3161a;display:inline-block;border:2px solid #a3161a;border-radius:4px;padding:1px 6px;margin:4px 0 2px;transform:rotate(-1.5deg);background:rgba(255,240,230,.6)}
 #map:not(.mini-mode) .mc.bx{margin-bottom:14px}
 .dw-loc.bx-loc small{display:block;margin-top:2px}.dw-loc.bx-loc{background:#fbf1e3;border:1px dashed #c9955a;border-radius:10px;padding:8px 10px;margin:4px 6px}
 :root[data-theme="dark"] .dw-loc.bx-loc{background:#2a2117}

@@ -160,7 +160,7 @@ const PHL_MQ = '(orientation:landscape) and (max-height:500px) and (max-width:10
 const PHONE_MQ = '(max-width:760px) and (orientation:portrait), (max-width:760px) and (min-height:501px)'; // 手機直式
 const SPLIT_MQ = '(min-width:761px) and (max-width:1180px) and (min-height:600px) and (orientation:landscape), (min-width:761px) and (max-width:1400px) and (min-height:600px) and (pointer:coarse) and (orientation:landscape)';
 /* 版本檢查：手機或瀏覽器可能留著舊的 style.css，新程式配舊樣式會讓酒櫃畫不出來。不一致就重新載入樣式。 */
-const APP_VER = '20261204j';
+const APP_VER = '20261204k';
 (function ensureCss() {
   const cur = getComputedStyle(document.documentElement).getPropertyValue('--ver').replace(/["'\s]/g, '');
   if (cur === APP_VER) return;
@@ -654,7 +654,7 @@ function renderMap(list) {
   fillBottles(true);
   if (html) renderLegend(all);
 }
-/* 取出待放（箱子）：從櫃子拿出來、還沒決定放哪的酒。位置記成 {cabinet: '取出待放', shelf: '原 <櫃位> <層位>', quantity, boxAt: 取出日期, boxBy: 誰}；
+/* 取出待放（箱子）：首頁畫成打開的紙箱（箱蓋 icons/box-top.png、紙板 icons/box-tex.jpg）。從櫃子拿出來、還沒決定放哪的酒。位置記成 {cabinet: '取出待放', shelf: '原 <櫃位> <層位>', quantity, boxAt: 取出日期, boxBy: 誰}；
    箱子裡沒酒時首頁不顯示，不列進櫃位選單與 catalog。決定位置後照平常按「移動」放進櫃子 */
 const BOX = '取出待放', BOX_LATE = 7;
 const boxDays = l => l.boxAt ? Math.max(0, Math.round((Date.parse(today()) - Date.parse(l.boxAt.slice(0, 10))) / 864e5)) : 0;
@@ -664,7 +664,7 @@ function boxCardHtml(list, open) {
   items.sort((a, b) => boxDays(b.l) - boxDays(a.l));
   const n = items.reduce((s, x) => s + x.l.quantity, 0), late = items.some(x => boxDays(x.l) >= BOX_LATE);
   const rows = items.map(({w, l}) => { const d = boxDays(l); return `<button type="button" class="bx-row" data-boxopen="${esc(w.wineId)}"><span class="bx-nm"><b>${esc(w.wineName)}</b> <small>${esc(w.vintage || 'NV')}</small></span><span class="bx-q">×${l.quantity}</span><small class="bx-meta ${d >= BOX_LATE ? 'late' : ''}">${[l.boxBy && nameOf(l.boxBy), (d ? d + ' 天前' : '今天') + '取出', l.shelf].filter(Boolean).map(esc).join('・')}</small></button>`; }).join('');
-  return `<div class="mc bx ${late ? 'late' : ''} ${open ? 'open' : ''}"><button type="button" class="mc-h" data-cab="${BOX}" data-shelf="" aria-pressed="${!!open}" aria-label="取出待放：${n} 瓶，點一下只看箱子裡的酒"><span class="mc-n">📦 取出待放</span><span class="mc-led">${n}</span></button><div class="bx-list">${rows}</div><div class="bx-f">${late ? `⚠ 有酒放超過 ${BOX_LATE} 天還沒歸位` : `${items.length} 款・決定位置後按「移動」`}</div></div>`;
+  return `<div class="mc bx ${late ? 'late' : ''} ${open ? 'open' : ''}"><div class="bx-front"><button type="button" class="mc-h" data-cab="${BOX}" data-shelf="" aria-pressed="${!!open}" aria-label="取出待放：${n} 瓶，點一下只看箱子裡的酒"><span class="mc-n">取出待放</span><span class="mc-led">${n}</span></button><div class="bx-list">${rows}</div><div class="bx-f">${late ? `⚠ 有酒放超過 ${BOX_LATE} 天還沒歸位` : `${items.length} 款・決定位置後按「移動」`}</div></div></div>`;
 }
 // 酒櫃下方的圖例：紅酒、白酒／香檳一定列；甜酒／貴腐、清酒有放在酒櫃裡才列
 function renderLegend(all) {
