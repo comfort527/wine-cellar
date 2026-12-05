@@ -8036,16 +8036,24 @@
    "status": "active",
    "createdAt": "2026-12-05T13:44:33.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-05T13:44:33.000Z",
-   "updatedBy": "Claude",
-   "revision": 1,
+   "updatedAt": "2026-12-05T15:29:44.986Z",
+   "updatedBy": "芝琦",
+   "revision": 2,
    "assess": {
     "text": "結論：已適飲。Serafin的風格紮實有力，1999年款優雅細緻，目前帶有草本、老皮革與成熟紅莓香，口感細緻，已達單寧柔潤的成熟期，可於近年內享用。",
     "verdict": "now",
     "source": "Excel 行館小酒冰箱202612（重整版）",
     "by": "Claude",
     "at": "2026-12-05T13:44:33.000Z"
-   }
+   },
+   "photos": [
+    {
+     "photo": "images/W193-1796484582764.jpg",
+     "thumb": "images/W193-1796484582764-t.jpg"
+    }
+   ],
+   "photo": "images/W193-1796484582764.jpg",
+   "thumb": "images/W193-1796484582764-t.jpg"
   },
   "W194": {
    "wineName": "Gevrey-Chambertin",
@@ -8188,8 +8196,8 @@
    }
   }
  },
- "rev": 710,
- "updatedAt": "2026-12-05T15:29:25.129Z",
+ "rev": 711,
+ "updatedAt": "2026-12-05T15:29:44.986Z",
  "pending": [],
  "capacity": {
   "8樓右LB櫃": {
