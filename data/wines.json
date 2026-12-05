@@ -6991,7 +6991,8 @@
     "source": "Claude Opus",
     "by": "Claude",
     "at": "2026-12-04T15:36:56.000Z"
-   }
+   },
+   "priority": 2
   },
   "W170": {
    "wineName": "Château Rauzan-Ségla",
@@ -7203,7 +7204,7 @@
    }
   }
  },
- "rev": 637,
+ "rev": 638,
  "updatedAt": "2026-12-05T02:55:00.000Z",
  "pending": [],
  "capacity": {
