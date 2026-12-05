@@ -7604,16 +7604,24 @@
    "status": "active",
    "createdAt": "2026-12-05T13:44:33.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-05T13:44:33.000Z",
-   "updatedBy": "Claude",
-   "revision": 1,
+   "updatedAt": "2026-12-05T15:18:51.825Z",
+   "updatedBy": "芝琦",
+   "revision": 2,
    "assess": {
     "text": "結論：罕見老酒，適飲。白酒之王ArnaudEnte極罕見的紅酒作品，1996年酸度挺拔，目前展現出極為纖細、近乎透明的骨架，帶有乾玫瑰花瓣香氣。已是老酒風貌，建議近期開瓶。",
     "verdict": "past",
     "source": "Excel 行館小酒冰箱202612（重整版）",
     "by": "Claude",
     "at": "2026-12-05T13:44:33.000Z"
-   }
+   },
+   "photos": [
+    {
+     "photo": "images/W183-1796483929672.jpg",
+     "thumb": "images/W183-1796483929672-t.jpg"
+    }
+   ],
+   "photo": "images/W183-1796483929672.jpg",
+   "thumb": "images/W183-1796483929672-t.jpg"
   },
   "W184": {
    "wineName": "Dom Pérignon Brut",
@@ -8078,8 +8086,8 @@
    }
   }
  },
- "rev": 683,
- "updatedAt": "2026-12-05T15:18:28.195Z",
+ "rev": 684,
+ "updatedAt": "2026-12-05T15:18:51.825Z",
  "pending": [],
  "capacity": {
   "8樓右LB櫃": {
