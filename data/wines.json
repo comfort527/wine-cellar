@@ -6485,7 +6485,8 @@
     "source": "Claude Opus",
     "by": "Claude",
     "at": "2026-12-04T15:43:04.000Z"
-   }
+   },
+   "priority": 3
   },
   "W158": {
    "wineName": "Château Latour",
@@ -7201,7 +7202,7 @@
    }
   }
  },
- "rev": 633,
+ "rev": 634,
  "updatedAt": "2026-12-05T02:55:00.000Z",
  "pending": [],
  "capacity": {
