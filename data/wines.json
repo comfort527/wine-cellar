@@ -7415,16 +7415,24 @@
    "status": "active",
    "createdAt": "2026-12-05T13:44:33.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-05T13:44:33.000Z",
-   "updatedBy": "Claude",
-   "revision": 1,
+   "updatedAt": "2026-12-05T15:17:13.899Z",
+   "updatedBy": "芝琦",
+   "revision": 2,
    "assess": {
     "text": "結論：已達極致成熟。1996為布根地經典老年份，這款村莊級獨占園已展現完美的松露、皮革與成熟果香。目前單寧已柔化，酸度依然骨感挺拔，但果味已接近衰退臨界點，再放可能只剩酸度。網友實飲指出：開瓶後香氣綻放極快，有驚人的動物皮革與中藥乾果香，建議今年或兩年內開瓶享用。",
     "verdict": "past",
     "source": "Excel 行館小酒冰箱202612（重整版）",
     "by": "Claude",
     "at": "2026-12-05T13:44:33.000Z"
-   }
+   },
+   "photos": [
+    {
+     "photo": "images/W178-1796483831385.jpg",
+     "thumb": "images/W178-1796483831385-t.jpg"
+    }
+   ],
+   "photo": "images/W178-1796483831385.jpg",
+   "thumb": "images/W178-1796483831385-t.jpg"
   },
   "W179": {
    "wineName": "Nuits-Saint-Georges",
@@ -8054,8 +8062,8 @@
    }
   }
  },
- "rev": 678,
- "updatedAt": "2026-12-05T15:13:09.849Z",
+ "rev": 679,
+ "updatedAt": "2026-12-05T15:17:13.899Z",
  "pending": [],
  "capacity": {
   "8樓右LB櫃": {
