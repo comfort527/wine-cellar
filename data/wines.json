@@ -7970,7 +7970,8 @@
     }
    ],
    "photo": "images/W191-1796484448854.jpg",
-   "thumb": "images/W191-1796484448854-t.jpg"
+   "thumb": "images/W191-1796484448854-t.jpg",
+   "priority": 2
   },
   "W192": {
    "wineName": "Volnay 1er Cru 'Caillerets' Ancienne Cuvée Carnot",
@@ -8179,7 +8180,7 @@
    }
   }
  },
- "rev": 705,
+ "rev": 706,
  "updatedAt": "2026-12-05T15:27:31.349Z",
  "pending": [],
  "capacity": {
