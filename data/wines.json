@@ -7291,12 +7291,12 @@
    "vintage": "2020",
    "entryDate": "",
    "drinkWindow": "2027-2040",
-   "grapeNotes": "",
+   "grapeNotes": "2026.6義大利購台灣酒商售約$11900-15300",
    "origin": "",
    "volume": "750ml",
    "source": "購",
    "color": "red",
-   "referencePrice": 15000,
+   "referencePrice": 13000,
    "locations": [
     {
      "cabinet": "7樓SUB",
@@ -7315,13 +7315,13 @@
    "status": "active",
    "createdAt": "2026-12-05T12:16:52.998Z",
    "createdBy": "芝琦",
-   "updatedAt": "2026-12-05T12:16:52.998Z",
+   "updatedAt": "2026-12-05T12:18:51.718Z",
    "updatedBy": "芝琦",
-   "revision": 1
+   "revision": 2
   }
  },
- "rev": 659,
- "updatedAt": "2026-12-05T12:16:52.999Z",
+ "rev": 660,
+ "updatedAt": "2026-12-05T12:18:51.718Z",
  "pending": [],
  "capacity": {
   "8樓右LB櫃": {
