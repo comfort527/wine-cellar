@@ -4307,7 +4307,8 @@
     "source": "Claude Opus",
     "by": "Claude",
     "at": "2026-12-04T02:22:43.000Z"
-   }
+   },
+   "priority": 2
   },
   "W107": {
    "wineName": "Château Mouton Rothschild",
@@ -7197,7 +7198,7 @@
    }
   }
  },
- "rev": 615,
+ "rev": 616,
  "updatedAt": "2026-12-05T01:34:03.060Z",
  "pending": [],
  "capacity": {
