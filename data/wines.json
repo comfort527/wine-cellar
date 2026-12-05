@@ -3014,16 +3014,16 @@
      "quantity": 1
     }
    ],
-   "photo": "images/W074-1795412153885.jpg",
-   "thumb": "images/W074-1795412153885-t.jpg",
+   "photo": "images/W074-1796484389057.jpg",
+   "thumb": "images/W074-1796484389057-t.jpg",
    "photos": [
-    {
-     "photo": "images/W074-1795412153885.jpg",
-     "thumb": "images/W074-1795412153885-t.jpg"
-    },
     {
      "photo": "images/W074-1796484389057.jpg",
      "thumb": "images/W074-1796484389057-t.jpg"
+    },
+    {
+     "photo": "images/W074-1795412153885.jpg",
+     "thumb": "images/W074-1795412153885-t.jpg"
     }
    ],
    "status": "active",
@@ -8171,7 +8171,7 @@
    }
   }
  },
- "rev": 703,
+ "rev": 704,
  "updatedAt": "2026-12-05T15:26:31.551Z",
  "pending": [],
  "capacity": {
