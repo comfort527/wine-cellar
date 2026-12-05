@@ -1700,23 +1700,16 @@
     {
      "cabinet": "7樓CAF",
      "shelf": "整櫃",
-     "quantity": 2
-    },
-    {
-     "cabinet": "取出待放",
-     "shelf": "原 7樓CAF 整櫃",
-     "quantity": 1,
-     "boxAt": "2026-12-05",
-     "boxBy": "廖炎鴻"
+     "quantity": 3
     }
    ],
    "origin": "Italy",
    "photo": "images/W040-1794708463809.jpg",
    "referencePrice": 1217,
-   "revision": 7,
+   "revision": 8,
    "source": "購",
    "status": "active",
-   "updatedAt": "2026-12-05T02:50:40.632Z",
+   "updatedAt": "2026-12-05T02:51:53.335Z",
    "updatedBy": "廖炎鴻",
    "vintage": "2019",
    "volume": "750ml",
@@ -1789,6 +1782,21 @@
      "note": "",
      "by": "廖炎鴻",
      "at": "2026-12-05T02:50:40.632Z"
+    },
+    {
+     "date": "2026-12-05",
+     "qty": 1,
+     "from": {
+      "cabinet": "取出待放",
+      "shelf": "原 7樓CAF 整櫃"
+     },
+     "to": {
+      "cabinet": "7樓CAF",
+      "shelf": "整櫃"
+     },
+     "note": "",
+     "by": "廖炎鴻",
+     "at": "2026-12-05T02:51:53.335Z"
     }
    ]
   },
@@ -7296,8 +7304,8 @@
    }
   }
  },
- "rev": 622,
- "updatedAt": "2026-12-05T02:50:57.677Z",
+ "rev": 623,
+ "updatedAt": "2026-12-05T02:51:53.335Z",
  "pending": [],
  "capacity": {
   "8樓右LB櫃": {
@@ -7345,7 +7353,8 @@
   "a39f8498-04b3-4dd4-a82a-ecd8102def72",
   "15d5d74a-e435-444d-9110-a2fed0dd30a3",
   "bb783c27-ee60-4f1a-b466-6e01c871c958",
-  "450b10c9-2963-413b-8b06-321241e18b6f"
+  "450b10c9-2963-413b-8b06-321241e18b6f",
+  "3b593bce-049f-4f39-b07a-3245a0627d98"
  ],
  "auditHidden": [
   "51d87ec0bde7de23989673806c3ed9a26164ec0b",
