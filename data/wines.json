@@ -8094,7 +8094,8 @@
     }
    ],
    "photo": "images/W194-1796484600402.jpg",
-   "thumb": "images/W194-1796484600402-t.jpg"
+   "thumb": "images/W194-1796484600402-t.jpg",
+   "priority": 3
   },
   "W195": {
    "wineName": "Nuits-Saint-Georges 1er Cru 'Les Cailles'",
@@ -8204,7 +8205,7 @@
    }
   }
  },
- "rev": 712,
+ "rev": 713,
  "updatedAt": "2026-12-05T15:30:02.705Z",
  "pending": [],
  "capacity": {
