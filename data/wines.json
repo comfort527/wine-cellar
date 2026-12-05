@@ -7661,16 +7661,24 @@
    "status": "active",
    "createdAt": "2026-12-05T13:44:33.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-05T13:44:33.000Z",
-   "updatedBy": "Claude",
-   "revision": 1,
+   "updatedAt": "2026-12-05T15:23:40.337Z",
+   "updatedBy": "芝琦",
+   "revision": 2,
    "assess": {
     "text": "結論：黃金適飲期。2010年香檳王經歷了初期的緊繃後，目前展現出極佳的銳利度與礦物感，果香與酵母感平衡得非常好，不論現在喝或繼續陳年皆宜。",
     "verdict": "now",
     "source": "Excel 行館小酒冰箱202612（重整版）",
     "by": "Claude",
     "at": "2026-12-05T13:44:33.000Z"
-   }
+   },
+   "photos": [
+    {
+     "photo": "images/W184-1796484218163.jpg",
+     "thumb": "images/W184-1796484218163-t.jpg"
+    }
+   ],
+   "photo": "images/W184-1796484218163.jpg",
+   "thumb": "images/W184-1796484218163-t.jpg"
   },
   "W185": {
    "wineName": "Dom Pérignon Brut",
@@ -8134,8 +8142,8 @@
    }
   }
  },
- "rev": 694,
- "updatedAt": "2026-12-05T15:23:20.414Z",
+ "rev": 695,
+ "updatedAt": "2026-12-05T15:23:40.337Z",
  "pending": [],
  "capacity": {
   "8樓右LB櫃": {
