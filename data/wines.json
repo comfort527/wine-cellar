@@ -7164,10 +7164,39 @@
     "by": "Claude",
     "at": "2026-12-04T15:36:56.000Z"
    }
+  },
+  "W174": {
+   "wineName": "Vosne-Romanée Vieilles Vignes",
+   "wineryRegion": "Bernard Dugat-Py",
+   "vintage": "2003",
+   "entryDate": "",
+   "drinkWindow": "現在-2029",
+   "grapeNotes": "",
+   "origin": "France",
+   "volume": "750ml",
+   "source": "",
+   "color": "red",
+   "referencePrice": 5900,
+   "locations": [
+    {
+     "cabinet": "7樓SUB",
+     "shelf": "第4層",
+     "quantity": 1
+    }
+   ],
+   "photo": "",
+   "thumb": "",
+   "photos": [],
+   "status": "active",
+   "createdAt": "2026-12-05T00:38:54.942Z",
+   "createdBy": "芝琦",
+   "updatedAt": "2026-12-05T00:38:54.942Z",
+   "updatedBy": "芝琦",
+   "revision": 1
   }
  },
- "rev": 606,
- "updatedAt": "2026-12-04T15:45:57.548Z",
+ "rev": 607,
+ "updatedAt": "2026-12-05T00:38:54.943Z",
  "pending": [],
  "capacity": {
   "8樓右LB櫃": {
