@@ -7205,10 +7205,44 @@
     "by": "Claude",
     "at": "2026-12-05T01:27:15.000Z"
    }
+  },
+  "W175": {
+   "wineName": "Beaune Grèves Vigne de l’Enfant Jésus",
+   "wineryRegion": "Domaine Bouchard Père & Fils",
+   "vintage": "1956",
+   "entryDate": "",
+   "drinkWindow": "現在",
+   "grapeNotes": "",
+   "origin": "France",
+   "volume": "750ml",
+   "source": "",
+   "color": "red",
+   "referencePrice": null,
+   "locations": [
+    {
+     "cabinet": "7樓SUB",
+     "shelf": "第2層",
+     "quantity": 1
+    }
+   ],
+   "photo": "images/new-1796470638417.jpg",
+   "thumb": "images/new-1796470638417-t.jpg",
+   "photos": [
+    {
+     "photo": "images/new-1796470638417.jpg",
+     "thumb": "images/new-1796470638417-t.jpg"
+    }
+   ],
+   "status": "active",
+   "createdAt": "2026-12-05T11:37:21.028Z",
+   "createdBy": "芝琦",
+   "updatedAt": "2026-12-05T11:37:21.028Z",
+   "updatedBy": "芝琦",
+   "revision": 1
   }
  },
- "rev": 644,
- "updatedAt": "2026-12-05T02:55:00.000Z",
+ "rev": 645,
+ "updatedAt": "2026-12-05T11:37:21.028Z",
  "pending": [],
  "capacity": {
   "8樓右LB櫃": {
