@@ -2,7 +2,7 @@
  "schema": 1,
  "catalog": {
   "cabinets": [
-   "8樓右LB櫃",
+   "8樓右LB",
    "8樓外冰箱",
    "7樓CAF",
    "7樓SUB",
@@ -48,7 +48,7 @@
    "grapeNotes": "淡江大橋落成紀念",
    "locations": [
     {
-     "cabinet": "8樓右LB櫃",
+     "cabinet": "8樓右LB",
      "quantity": 1,
      "shelf": "第1層"
     }
@@ -92,7 +92,7 @@
    "grapeNotes": "甜酒/貴腐酒",
    "locations": [
     {
-     "cabinet": "8樓右LB櫃",
+     "cabinet": "8樓右LB",
      "shelf": "第2層",
      "quantity": 1
     }
@@ -127,7 +127,7 @@
    "grapeNotes": "誠品/Pinot Noir",
    "locations": [
     {
-     "cabinet": "8樓右LB櫃",
+     "cabinet": "8樓右LB",
      "quantity": 1,
      "shelf": "第8層"
     }
@@ -171,7 +171,7 @@
    "grapeNotes": "誠品/Pinot Noir",
    "locations": [
     {
-     "cabinet": "8樓右LB櫃",
+     "cabinet": "8樓右LB",
      "quantity": 1,
      "shelf": "第8層"
     }
@@ -215,7 +215,7 @@
    "grapeNotes": "市價＄6500Cabernet Sauvignon",
    "locations": [
     {
-     "cabinet": "8樓右LB櫃",
+     "cabinet": "8樓右LB",
      "quantity": 4,
      "shelf": "第5層"
     }
@@ -259,7 +259,7 @@
    "grapeNotes": "新加坡Joseph",
    "locations": [
     {
-     "cabinet": "8樓右LB櫃",
+     "cabinet": "8樓右LB",
      "quantity": 1,
      "shelf": "第3層"
     }
@@ -299,7 +299,7 @@
    "grapeNotes": "新加坡駐台2019.1",
    "locations": [
     {
-     "cabinet": "8樓右LB櫃",
+     "cabinet": "8樓右LB",
      "quantity": 1,
      "shelf": "第8層"
     }
@@ -339,7 +339,7 @@
    "grapeNotes": "Connie法國購(另有二軍酒；原參考價格：NT$3500-4800",
    "locations": [
     {
-     "cabinet": "8樓右LB櫃",
+     "cabinet": "8樓右LB",
      "shelf": "第1層",
      "quantity": 4
     }
@@ -374,7 +374,7 @@
    "grapeNotes": "新加坡",
    "locations": [
     {
-     "cabinet": "8樓右LB櫃",
+     "cabinet": "8樓右LB",
      "quantity": 1,
      "shelf": "第3層"
     }
@@ -414,7 +414,7 @@
    "grapeNotes": "Connie",
    "locations": [
     {
-     "cabinet": "8樓右LB櫃",
+     "cabinet": "8樓右LB",
      "quantity": 1,
      "shelf": "第3層"
     }
@@ -458,7 +458,7 @@
    "grapeNotes": "",
    "locations": [
     {
-     "cabinet": "8樓右LB櫃",
+     "cabinet": "8樓右LB",
      "quantity": 1,
      "shelf": "第3層"
     }
@@ -498,7 +498,7 @@
    "grapeNotes": "★林戊坤/Cabernet Franc",
    "locations": [
     {
-     "cabinet": "8樓右LB櫃",
+     "cabinet": "8樓右LB",
      "quantity": 1,
      "shelf": "第8層"
     }
@@ -538,7 +538,7 @@
    "grapeNotes": "安貝松堡酒莊；原參考價格：*",
    "locations": [
     {
-     "cabinet": "8樓右LB櫃",
+     "cabinet": "8樓右LB",
      "shelf": "第1層",
      "quantity": 1
     }
@@ -572,7 +572,7 @@
    "grapeNotes": "宋文洲/Cabernet Sauvignon",
    "locations": [
     {
-     "cabinet": "8樓右LB櫃",
+     "cabinet": "8樓右LB",
      "shelf": "第3層",
      "quantity": 1
     }
@@ -613,7 +613,7 @@
    "grapeNotes": "",
    "locations": [
     {
-     "cabinet": "8樓右LB櫃",
+     "cabinet": "8樓右LB",
      "quantity": 1,
      "shelf": "第3層"
     }
@@ -653,7 +653,7 @@
    "grapeNotes": "",
    "locations": [
     {
-     "cabinet": "8樓右LB櫃",
+     "cabinet": "8樓右LB",
      "quantity": 1,
      "shelf": "第1層"
     },
@@ -682,7 +682,7 @@
      "type": "其他",
      "reason": "移至7樓",
      "qty": 1,
-     "cabinet": "8樓右LB櫃",
+     "cabinet": "8樓右LB",
      "shelf": "第1層",
      "by": "芝琦",
      "at": "2026-11-24T11:28:14.464Z"
@@ -721,7 +721,7 @@
    "grapeNotes": "★林戊坤",
    "locations": [
     {
-     "cabinet": "8樓右LB櫃",
+     "cabinet": "8樓右LB",
      "quantity": 1,
      "shelf": "第8層"
     }
@@ -761,7 +761,7 @@
    "grapeNotes": "親友",
    "locations": [
     {
-     "cabinet": "8樓右LB櫃",
+     "cabinet": "8樓右LB",
      "quantity": 1,
      "shelf": "第3層"
     }
@@ -801,7 +801,7 @@
    "grapeNotes": "",
    "locations": [
     {
-     "cabinet": "8樓右LB櫃",
+     "cabinet": "8樓右LB",
      "quantity": 1,
      "shelf": "第8層"
     }
@@ -842,7 +842,7 @@
    "grapeNotes": "家樂福(Michael Lin)",
    "locations": [
     {
-     "cabinet": "8樓右LB櫃",
+     "cabinet": "8樓右LB",
      "shelf": "第4層",
      "quantity": 6
     }
@@ -887,7 +887,7 @@
    "grapeNotes": "icheers/芙嵐侯堡二軍",
    "locations": [
     {
-     "cabinet": "8樓右LB櫃",
+     "cabinet": "8樓右LB",
      "quantity": 4,
      "shelf": "第7層"
     }
@@ -927,7 +927,7 @@
    "grapeNotes": "",
    "locations": [
     {
-     "cabinet": "8樓右LB櫃",
+     "cabinet": "8樓右LB",
      "shelf": "第3層",
      "quantity": 1
     }
@@ -968,7 +968,7 @@
    "grapeNotes": "",
    "locations": [
     {
-     "cabinet": "8樓右LB櫃",
+     "cabinet": "8樓右LB",
      "quantity": 1,
      "shelf": "第3層"
     }
@@ -1009,12 +1009,12 @@
    "grapeNotes": "",
    "locations": [
     {
-     "cabinet": "8樓右LB櫃",
+     "cabinet": "8樓右LB",
      "shelf": "第2層",
      "quantity": 7
     },
     {
-     "cabinet": "8樓右LB櫃",
+     "cabinet": "8樓右LB",
      "shelf": "第3層",
      "quantity": 5
     },
@@ -1071,7 +1071,7 @@
    "grapeNotes": "黃育徵",
    "locations": [
     {
-     "cabinet": "8樓右LB櫃",
+     "cabinet": "8樓右LB",
      "quantity": 1,
      "shelf": "第1層"
     }
@@ -1105,7 +1105,7 @@
    "grapeNotes": "法國民議會2019.9",
    "locations": [
     {
-     "cabinet": "8樓右LB櫃",
+     "cabinet": "8樓右LB",
      "quantity": 1,
      "shelf": "第3層"
     }
@@ -1145,7 +1145,7 @@
    "grapeNotes": "史明",
    "locations": [
     {
-     "cabinet": "8樓右LB櫃",
+     "cabinet": "8樓右LB",
      "quantity": 1,
      "shelf": "第8層"
     }
@@ -1186,12 +1186,12 @@
    "grapeNotes": "富奕酒藏購入",
    "locations": [
     {
-     "cabinet": "8樓右LB櫃",
+     "cabinet": "8樓右LB",
      "shelf": "第4層",
      "quantity": 3
     },
     {
-     "cabinet": "8樓右LB櫃",
+     "cabinet": "8樓右LB",
      "shelf": "第2層",
      "quantity": 2
     },
@@ -1234,7 +1234,7 @@
      "type": "其他",
      "reason": "移至7樓",
      "qty": 2,
-     "cabinet": "8樓右LB櫃",
+     "cabinet": "8樓右LB",
      "shelf": "第2層",
      "by": "芝琦",
      "at": "2026-11-24T12:41:59.668Z"
@@ -1285,7 +1285,7 @@
      "type": "其他",
      "reason": "移至7樓",
      "qty": 2,
-     "cabinet": "8樓右LB櫃",
+     "cabinet": "8樓右LB",
      "shelf": "第1層",
      "by": "芝琦",
      "at": "2026-11-24T11:22:31.393Z"
@@ -1334,7 +1334,7 @@
    "grapeNotes": "殷琪/Nebbiolo",
    "locations": [
     {
-     "cabinet": "8樓右LB櫃",
+     "cabinet": "8樓右LB",
      "quantity": 1,
      "shelf": "第8層"
     }
@@ -1374,7 +1374,7 @@
    "grapeNotes": "連律師/伯恩濟貧院拍賣",
    "locations": [
     {
-     "cabinet": "8樓右LB櫃",
+     "cabinet": "8樓右LB",
      "quantity": 2,
      "shelf": "第8層"
     }
@@ -1414,7 +1414,7 @@
    "grapeNotes": "",
    "locations": [
     {
-     "cabinet": "8樓右LB櫃",
+     "cabinet": "8樓右LB",
      "quantity": 1,
      "shelf": "第1層"
     }
@@ -1448,7 +1448,7 @@
    "grapeNotes": "黃輝珍",
    "locations": [
     {
-     "cabinet": "8樓右LB櫃",
+     "cabinet": "8樓右LB",
      "quantity": 1,
      "shelf": "第1層"
     }
@@ -1482,7 +1482,7 @@
    "grapeNotes": "留存紀念。AIT處長先生",
    "locations": [
     {
-     "cabinet": "8樓右LB櫃",
+     "cabinet": "8樓右LB",
      "quantity": 1,
      "shelf": "第7層"
     }
@@ -1522,7 +1522,7 @@
    "grapeNotes": "林鴻道/Pinot Noir",
    "locations": [
     {
-     "cabinet": "8樓右LB櫃",
+     "cabinet": "8樓右LB",
      "quantity": 1,
      "shelf": "第8層"
     }
@@ -1562,12 +1562,12 @@
    "grapeNotes": "吳榮彬董事長",
    "locations": [
     {
-     "cabinet": "8樓右LB櫃",
+     "cabinet": "8樓右LB",
      "shelf": "第4層",
      "quantity": 3
     },
     {
-     "cabinet": "8樓右LB櫃",
+     "cabinet": "8樓右LB",
      "shelf": "第7層",
      "quantity": 2
     }
@@ -1609,7 +1609,7 @@
    "grapeNotes": "",
    "locations": [
     {
-     "cabinet": "8樓右LB櫃",
+     "cabinet": "8樓右LB",
      "quantity": 10,
      "shelf": "第7層"
     },
@@ -1644,7 +1644,7 @@
      "type": "其他",
      "reason": "移至7樓",
      "qty": 2,
-     "cabinet": "8樓右LB櫃",
+     "cabinet": "8樓右LB",
      "shelf": "第7層",
      "by": "芝琦",
      "at": "2026-11-24T11:25:22.755Z"
@@ -1677,7 +1677,7 @@
    "grapeNotes": "留存紀念",
    "locations": [
     {
-     "cabinet": "8樓右LB櫃",
+     "cabinet": "8樓右LB",
      "quantity": 1,
      "shelf": "第7層"
     }
@@ -1717,12 +1717,12 @@
    "grapeNotes": "",
    "locations": [
     {
-     "cabinet": "8樓右LB櫃",
+     "cabinet": "8樓右LB",
      "quantity": 1,
      "shelf": "第5層"
     },
     {
-     "cabinet": "8樓右LB櫃",
+     "cabinet": "8樓右LB",
      "quantity": 1,
      "shelf": "第7層"
     }
@@ -1762,12 +1762,12 @@
    "grapeNotes": "",
    "locations": [
     {
-     "cabinet": "8樓右LB櫃",
+     "cabinet": "8樓右LB",
      "shelf": "第5層",
      "quantity": 9
     },
     {
-     "cabinet": "8樓右LB櫃",
+     "cabinet": "8樓右LB",
      "shelf": "第7層",
      "quantity": 2
     }
@@ -1808,7 +1808,7 @@
    "grapeNotes": "",
    "locations": [
     {
-     "cabinet": "8樓右LB櫃",
+     "cabinet": "8樓右LB",
      "quantity": 3,
      "shelf": "第7層"
     }
@@ -1852,7 +1852,7 @@
    "grapeNotes": "留存紀念",
    "locations": [
     {
-     "cabinet": "8樓右LB櫃",
+     "cabinet": "8樓右LB",
      "quantity": 1,
      "shelf": "第7層"
     }
@@ -1892,7 +1892,7 @@
    "grapeNotes": "留存紀念",
    "locations": [
     {
-     "cabinet": "8樓右LB櫃",
+     "cabinet": "8樓右LB",
      "quantity": 1,
      "shelf": "第7層"
     }
@@ -1932,12 +1932,12 @@
    "grapeNotes": "",
    "locations": [
     {
-     "cabinet": "8樓右LB櫃",
+     "cabinet": "8樓右LB",
      "quantity": 4,
      "shelf": "第2層"
     },
     {
-     "cabinet": "8樓右LB櫃",
+     "cabinet": "8樓右LB",
      "quantity": 2,
      "shelf": "第3層"
     }
@@ -1981,7 +1981,7 @@
    "grapeNotes": "大瓶裝",
    "locations": [
     {
-     "cabinet": "8樓右LB櫃",
+     "cabinet": "8樓右LB",
      "shelf": "第6層",
      "quantity": 1
     }
@@ -2023,7 +2023,7 @@
    "grapeNotes": "新加坡贈後自購",
    "locations": [
     {
-     "cabinet": "8樓右LB櫃",
+     "cabinet": "8樓右LB",
      "shelf": "第4層",
      "quantity": 3
     }
@@ -2065,7 +2065,7 @@
    "grapeNotes": "簡社長",
    "locations": [
     {
-     "cabinet": "8樓右LB櫃",
+     "cabinet": "8樓右LB",
      "quantity": 3,
      "shelf": "第2層"
     }
@@ -2106,7 +2106,7 @@
    "grapeNotes": "簡社長",
    "locations": [
     {
-     "cabinet": "8樓右LB櫃",
+     "cabinet": "8樓右LB",
      "shelf": "第6層",
      "quantity": 5
     }
@@ -2147,7 +2147,7 @@
    "grapeNotes": "簡社長",
    "locations": [
     {
-     "cabinet": "8樓右LB櫃",
+     "cabinet": "8樓右LB",
      "shelf": "第6層",
      "quantity": 4
     },
@@ -2183,7 +2183,7 @@
      "type": "其他",
      "reason": "移至7樓",
      "qty": 2,
-     "cabinet": "8樓右LB櫃",
+     "cabinet": "8樓右LB",
      "shelf": "第6層",
      "by": "芝琦",
      "at": "2026-11-24T11:26:38.539Z"
@@ -2216,7 +2216,7 @@
    "grapeNotes": "簡社長",
    "locations": [
     {
-     "cabinet": "8樓右LB櫃",
+     "cabinet": "8樓右LB",
      "quantity": 1,
      "shelf": "第6層"
     }
@@ -2256,7 +2256,7 @@
    "grapeNotes": "白酒；簡社長",
    "locations": [
     {
-     "cabinet": "8樓右LB櫃",
+     "cabinet": "8樓右LB",
      "shelf": "第7層",
      "quantity": 1
     }
@@ -2297,7 +2297,7 @@
    "grapeNotes": "誠品",
    "locations": [
     {
-     "cabinet": "8樓右LB櫃",
+     "cabinet": "8樓右LB",
      "shelf": "第1層",
      "quantity": 3
     },
@@ -2341,7 +2341,7 @@
      "type": "其他",
      "reason": "移至7樓",
      "qty": 1,
-     "cabinet": "8樓右LB櫃",
+     "cabinet": "8樓右LB",
      "shelf": "第1層",
      "by": "芝琦",
      "at": "2026-11-24T11:23:43.245Z"
@@ -2410,7 +2410,7 @@
      "quantity": 3
     },
     {
-     "cabinet": "8樓右LB櫃",
+     "cabinet": "8樓右LB",
      "quantity": 1,
      "shelf": "第3層"
     }
@@ -2590,7 +2590,7 @@
    "referencePrice": 9800,
    "locations": [
     {
-     "cabinet": "8樓右LB櫃",
+     "cabinet": "8樓右LB",
      "shelf": "第8層",
      "quantity": 1
     }
@@ -8253,20 +8253,10 @@
    "thumb": "images/W197-1796484693212-t.jpg"
   }
  },
- "rev": 755,
- "updatedAt": "2026-12-06T15:19:27.478Z",
+ "rev": 756,
+ "updatedAt": "2026-12-06T15:41:57.900Z",
  "pending": [],
  "capacity": {
-  "8樓右LB櫃": {
-   "第1層": 18,
-   "第2層": 18,
-   "第3層": 18,
-   "第4層": 18,
-   "第5層": 20,
-   "第6層": 15,
-   "第7層": 36,
-   "第8層": 12
-  },
   "7樓SUB": {
    "第1層": 10,
    "第2層": 10,
@@ -8294,6 +8284,16 @@
    "第4層": 6,
    "第5層": 6,
    "最底層": 6
+  },
+  "8樓右LB": {
+   "第1層": 18,
+   "第2層": 18,
+   "第3層": 18,
+   "第4層": 18,
+   "第5層": 20,
+   "第6層": 15,
+   "第7層": 36,
+   "第8層": 12
   }
  },
  "appliedOps": [
