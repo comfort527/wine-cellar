@@ -13,10 +13,10 @@
 <meta name="theme-color" content="#eef0ec" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0f1412" media="(prefers-color-scheme: dark)">
 <title>酒窖</title>
-<link rel="icon" href="icons/favicon.svg?v=20261206a" type="image/svg+xml">
-<link rel="icon" href="icons/favicon-96.png?v=20261206a" sizes="96x96" type="image/png">
-<link rel="apple-touch-icon" href="icons/apple-touch-icon.png?v=20261206a">
-<link rel="manifest" href="manifest.webmanifest?v=20261206a">
+<link rel="icon" href="icons/favicon.svg?v=20261206b" type="image/svg+xml">
+<link rel="icon" href="icons/favicon-96.png?v=20261206b" sizes="96x96" type="image/png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png?v=20261206b">
+<link rel="manifest" href="manifest.webmanifest?v=20261206b">
 <meta name="apple-mobile-web-app-title" content="酒窖">
 <meta name="application-name" content="酒窖">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -24,13 +24,13 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Noto+Serif+TC:wght@600;700&family=Noto+Sans+TC:wght@400;500;700&display=swap">
-<link rel="stylesheet" href="style.css?v=20261206a" id="mainCss">
+<link rel="stylesheet" href="style.css?v=20261206b" id="mainCss">
 </head>
 <body class="loading">
 <header class="bar">
  <div class="bar-in">
   <a class="mark" href="#" id="homeLink" aria-label="回到全部酒款">
-   <img class="mark-ic" src="icons/logo.svg?v=20261206a" alt="" width="36" height="40">
+   <img class="mark-ic" src="icons/logo.svg?v=20261206b" alt="" width="36" height="40">
    <span class="mark-t">酒窖</span>
   </a>
   <span class="sync" id="sync"><span class="dot"></span><span id="syncText">讀取中</span></span>
@@ -173,7 +173,7 @@
   <div class="field"><label for="f_entryDate">入庫日期</label><input id="f_entryDate" type="date"></div>
   <div class="field"><label for="f_volumeChoice">容量</label><select id="f_volumeChoice"><option>750ml</option><option>500ml</option><option>375ml</option><option>1500ml</option><option>3000ml</option><option value="__other__">其他（手動輸入）</option></select><input id="f_volumeOther" hidden maxlength="40" placeholder="例如 187ml"></div>
   <div class="field"><label for="f_sourceChoice">來源</label><select id="f_sourceChoice"><option value="">請選擇</option><option>購</option><option>贈</option><option>寄存</option><option value="__other__">其他（手動輸入）</option></select><input id="f_sourceOther" hidden maxlength="80" placeholder="輸入其他來源"></div>
-  <div class="field"><label for="f_referencePrice">參考價格（NT$）</label><input id="f_referencePrice" type="number" min="0" step="1" inputmode="numeric"></div>
+  <div class="field"><label for="f_referencePrice">參考價格</label><input id="f_referencePrice" maxlength="80" placeholder="例如 NT$ 12,000、約 3 萬、USD 150"></div>
   <div class="field"><label for="f_originChoice">產地</label><select id="f_originChoice"></select><input id="f_originOther" maxlength="200" hidden placeholder="輸入產地，例如 Portugal" aria-label="自行輸入產地" style="margin-top:6px"></div>
   <div class="field"><label for="f_drinkWindow">適飲期</label><input id="f_drinkWindow" maxlength="200" placeholder="例如 2026–2035"></div>
   <div class="field span"><label for="f_grapeNotes">葡萄品種／備註</label><textarea id="f_grapeNotes" maxlength="2000"></textarea><span class="hint keep-hint" id="keepHint" hidden>備註裡有「留存紀念」：照片會蓋上「留存」戳記</span></div>
@@ -206,7 +206,7 @@
 <form class="db" id="moveForm" novalidate>
  <p id="moveWine" class="strong"></p>
  <fieldset class="locpick" id="m_from"></fieldset>
- <div class="field"><span class="lbl">移到哪裡</span><div class="mv-mode" id="mvMode"><button type="button" data-mm="box" aria-pressed="true"><b><img class="bx-ico" src="icons/basket-icon.png?v=20261206a" alt="">先取出</b><small>還沒決定放哪</small></button><button type="button" data-mm="loc" aria-pressed="false"><b>🗄 放到指定櫃位</b><small>選櫃位和層位</small></button></div></div>
+ <div class="field"><span class="lbl">移到哪裡</span><div class="mv-mode" id="mvMode"><button type="button" data-mm="box" aria-pressed="true"><b><img class="bx-ico" src="icons/basket-icon.png?v=20261206b" alt="">先取出</b><small>還沒決定放哪</small></button><button type="button" data-mm="loc" aria-pressed="false"><b>🗄 放到指定櫃位</b><small>選櫃位和層位</small></button></div></div>
  <div class="move-to" id="mvLoc">
   <div class="field"><label for="m_cab">移到櫃位</label><select id="m_cab"></select></div>
   <div class="field"><label for="m_shelf">層位</label><select id="m_shelf"></select></div>
@@ -416,7 +416,7 @@
 
 <div class="toast" id="toast" role="status" hidden></div>
 
-<script src="config.js?v=20261206a"></script>
-<script src="app.js?v=20261206a"></script>
+<script src="config.js?v=20261206b"></script>
+<script src="app.js?v=20261206b"></script>
 </body>
 </html>
