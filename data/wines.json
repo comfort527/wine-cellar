@@ -336,22 +336,22 @@
    "createdBy": "comfort527",
    "drinkWindow": "",
    "entryDate": "",
-   "grapeNotes": "Connie法國購(行館另有二軍酒*2）；原參考價格：NT$3500-4800",
+   "grapeNotes": "Connie法國購(另有二軍酒；原參考價格：NT$3500-4800",
    "locations": [
     {
      "cabinet": "8樓右LB櫃",
-     "quantity": 4,
-     "shelf": "第1層"
+     "shelf": "第1層",
+     "quantity": 4
     }
    ],
    "origin": "France,Bdx",
    "photo": "images/W008-1794230364125.jpg",
-   "referencePrice": null,
-   "revision": 3,
+   "referencePrice": 4200,
+   "revision": 4,
    "source": "購",
    "status": "active",
-   "updatedAt": "2026-11-24T12:42:45.555Z",
-   "updatedBy": "廖炎鴻",
+   "updatedAt": "2026-12-06T02:22:31.173Z",
+   "updatedBy": "芝琦",
    "vintage": "2017",
    "volume": "750ml",
    "wineName": "Château Duhart-Milon",
@@ -363,7 +363,8 @@
     "source": "Claude Opus",
     "by": "廖炎鴻",
     "at": "2026-11-24T12:42:45.555Z"
-   }
+   },
+   "color": "red"
   },
   "W009": {
    "createdAt": "",
@@ -8281,8 +8282,8 @@
    "thumb": "images/W197-1796484693212-t.jpg"
   }
  },
- "rev": 729,
- "updatedAt": "2026-12-05T17:22:44.214Z",
+ "rev": 730,
+ "updatedAt": "2026-12-06T02:22:31.173Z",
  "pending": [],
  "capacity": {
   "8樓右LB櫃": {
