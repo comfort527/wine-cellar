@@ -160,7 +160,7 @@ const PHL_MQ = '(orientation:landscape) and (max-height:500px) and (max-width:10
 const PHONE_MQ = '(max-width:760px) and (orientation:portrait), (max-width:760px) and (min-height:501px)'; // 手機直式
 const SPLIT_MQ = '(min-width:761px) and (max-width:1180px) and (min-height:600px) and (orientation:landscape), (min-width:761px) and (max-width:1400px) and (min-height:600px) and (pointer:coarse) and (orientation:landscape)';
 /* 版本檢查：手機或瀏覽器可能留著舊的 style.css，新程式配舊樣式會讓酒櫃畫不出來。不一致就重新載入樣式。 */
-const APP_VER = '20261205n';
+const APP_VER = '20261206a';
 (function ensureCss() {
   const cur = getComputedStyle(document.documentElement).getPropertyValue('--ver').replace(/["'\s]/g, '');
   if (cur === APP_VER) return;
@@ -989,7 +989,7 @@ function renderDrawer() {
   const ed = canEdit(), use = canUse(), t = total(w), archived = w.status === 'archived';
   const facts = `<div><dt>酒種</dt><dd>${colorName(w)}</dd></div>` + [['wineryRegion', '酒莊／產區'], ['origin', '產地'], ['volume', '容量'], ['source', '來源'], ['referencePrice', '參考價格'], ['entryDate', '入庫日期'], ['drinkWindow', '適飲期']]
     .map(([k, l]) => k === 'drinkWindow' ? drinkWinHtml(w) : `<div><dt>${l}</dt><dd>${k === 'referencePrice' ? fmtPrice(w[k]) : esc(w[k] || '—')}</dd></div>`).join('');
-  const locs = (w.locations || []).map(l => l.cabinet === BOX ? `<div class="dw-loc bx-loc"><span class="where"><img class="bx-ico" src="icons/basket-icon.png?v=20261205n" alt="">取出待放 <small>${esc([[l.boxAt ? fmtDate(l.boxAt.slice(0, 10)) : '', l.boxBy && nameOf(l.boxBy), '取出'].filter(Boolean).join(' '), l.shelf].join('・'))}</small></span><span class="n">${l.quantity}</span></div>` : `<div class="dw-loc ${S.filter?.cabinet === l.cabinet && (!S.filter.shelf || S.filter.shelf === l.shelf) ? 'here' : ''}"><span class="where">${esc(l.cabinet)} <small>· ${esc(l.shelf)}</small></span><span class="n">${l.quantity}</span></div>`).join('');
+  const locs = (w.locations || []).map(l => l.cabinet === BOX ? `<div class="dw-loc bx-loc"><span class="where"><img class="bx-ico" src="icons/basket-icon.png?v=20261206a" alt="">取出待放 <small>${esc([[l.boxAt ? fmtDate(l.boxAt.slice(0, 10)) : '', l.boxBy && nameOf(l.boxBy), '取出'].filter(Boolean).join(' '), l.shelf].join('・'))}</small></span><span class="n">${l.quantity}</span></div>` : `<div class="dw-loc ${S.filter?.cabinet === l.cabinet && (!S.filter.shelf || S.filter.shelf === l.shelf) ? 'here' : ''}"><span class="where">${esc(l.cabinet)} <small>· ${esc(l.shelf)}</small></span><span class="n">${l.quantity}</span></div>`).join('');
   const prevSl = $('drawerBody').querySelector('.slides'), keep = S.drawerShown === S.drawer && prevSl ? prevSl.scrollLeft : 0;
   S.drawerShown = S.drawer;
   $('drawerBody').innerHTML = `
@@ -1363,6 +1363,15 @@ function wire() {
   $('moreAudit').addEventListener('click', () => loadAudit(S.auditWine, S.auditPage + 1));
   $('cabChips').addEventListener('click', e => { const b = e.target.closest('[data-rm]'); if (b && !confirmTap(b, '確定刪除？')) removeCatalog('cabinets', b.dataset.rm); });
   $('shelfChips').addEventListener('click', e => { const b = e.target.closest('[data-rm]'); if (b) removeCatalog('shelves', b.dataset.rm); });
+  $('tab-loc').addEventListener('click', e => {
+    const r = e.target.closest('[data-ren]'); if (r) { renEdit(r); return; }
+    if (e.target.closest('[data-rno]')) { renderAdmin(); return; }
+    const ok = e.target.closest('[data-rok]'); if (ok) renSave(ok.closest('.chip'));
+  });
+  $('tab-loc').addEventListener('keydown', e => {
+    const i = e.target.closest('.chip.ed input'); if (!i) return;
+    if (e.key === 'Enter') { e.preventDefault(); renSave(i.closest('.chip')); } else if (e.key === 'Escape') { e.preventDefault(); e.stopPropagation(); renderAdmin(); }
+  });
   $('locDelList').addEventListener('click', e => {
     const c = e.target.closest('[data-delcab]'); if (c && !c.disabled) { if (!confirmTap(c, '確定刪除整櫃？')) deleteLoc(c.dataset.delcab, ''); return; }
     const s = e.target.closest('[data-delsh]'); if (s && !s.disabled && !confirmTap(s, '確定？')) deleteLoc(s.dataset.cab, s.dataset.delsh);
@@ -3082,9 +3091,10 @@ async function saveCapacity() {
 function renderAdmin() {
   renderCapForm();
   const cat = S.data?.catalog || {cabinets: [], shelves: []};
-  const eng = canDel(), chip = n => `<span class="chip">${esc(n)}${eng ? `<button data-rm="${esc(n)}" aria-label="移除 ${esc(n)}">×</button>` : ''}</span>`;
-  $('cabChips').innerHTML = cat.cabinets.filter(c => !isRemoved(c, '')).map(chip).join('') || '<span class="hint">尚未建立。</span>';
-  $('shelfChips').innerHTML = cat.shelves.map(chip).join('') || '<span class="hint">尚未建立。</span>';
+  const eng = canDel(), chip = kind => n => `<span class="chip">${esc(n)}${eng ? renBtn(kind, n) + `<button data-rm="${esc(n)}" aria-label="移除 ${esc(n)}">×</button>` : ''}</span>`;
+  $('cabChips').innerHTML = cat.cabinets.filter(c => !isRemoved(c, '')).map(chip('cab')).join('') || '<span class="hint">尚未建立。</span>';
+  $('shelfChips').innerHTML = cat.shelves.map(chip('shelf')).join('') || '<span class="hint">尚未建立。</span>';
+  $('locRenHint').hidden = !eng;
   renderLocDel();
   renderHistory();
 }
@@ -3551,8 +3561,8 @@ function renderLocDel() {
   });
   $('locDelList').innerHTML = cabs.map(([cab, shs]) => {
     const n = shs.reduce((a, sh) => a + qtyAt(cab, sh), 0);
-    const shelf = sh => { const q = qtyAt(cab, sh); return `<span class="chip ${q ? 'full' : ''}">${esc(sh)}<small>${q ? `${q} 瓶` : '空'}</small><button type="button" data-delsh="${esc(sh)}" data-cab="${esc(cab)}" ${q ? 'disabled title="還有酒，要先移走或出庫才能刪除"' : ''} aria-label="刪除 ${esc(cab)} ${esc(sh)}">×</button></span>`; };
-    return `<div class="locdel"><div class="locdel-h"><b>${esc(cab)}</b><span class="hint">${n ? `${n} 瓶` : '空櫃'}</span><button type="button" class="small danger" data-delcab="${esc(cab)}" ${n ? 'disabled title="還有酒，要先移走或出庫才能刪除"' : ''}>刪除這一櫃</button></div><div class="chips">${shs.map(shelf).join('') || '<span class="hint">沒有層位。</span>'}</div></div>`;
+    const shelf = sh => { const q = qtyAt(cab, sh); return `<span class="chip ${q ? 'full' : ''}">${esc(sh)}<small>${q ? `${q} 瓶` : '空'}</small>${renBtn('shelf', sh, cab)}<button type="button" data-delsh="${esc(sh)}" data-cab="${esc(cab)}" ${q ? 'disabled title="還有酒，要先移走或出庫才能刪除"' : ''} aria-label="刪除 ${esc(cab)} ${esc(sh)}">×</button></span>`; };
+    return `<div class="locdel"><div class="locdel-h"><span class="chip plain"><b>${esc(cab)}</b>${renBtn('cab', cab)}</span><span class="hint">${n ? `${n} 瓶` : '空櫃'}</span><button type="button" class="small danger" data-delcab="${esc(cab)}" ${n ? 'disabled title="還有酒，要先移走或出庫才能刪除"' : ''}>刪除這一櫃</button></div><div class="chips">${shs.map(shelf).join('') || '<span class="hint">沒有層位。</span>'}</div></div>`;
   }).join('') || '<p class="hint">還沒有櫃位。</p>';
 }
 function confirmTap(btn, label) {   // 按第一次變成「確定刪除？」，4 秒內再按一次才執行
@@ -3596,6 +3606,97 @@ async function deleteWine(id) {
     toast(`已刪除「${[gone.wineName, gone.vintage].filter(Boolean).join(' ')}」的紀錄。`);
     const ps = photosOf(gone); if (ps.length) deleteFiles(ps.flatMap(p => [p.photo, p.thumb]), id).then(checkStorage);
   } catch (e) { toast(msgOf(e)); }
+}
+/* 工程人員、管理員：櫃位、層位改名。酒款的位置、入庫／出庫／移動紀錄、取出待放的「原 櫃 層」、空位設定都一起換成新名字。
+   櫃位改名＝整個櫃子；層位在「櫃位／層位清單」改＝所有櫃子裡的這個層名，在下方某一櫃裡改＝只改那一櫃 */
+const renBtn = (kind, name, cab = '') => `<button type="button" class="ren" data-ren="${kind}" data-name="${esc(name)}"${cab ? ` data-cab="${esc(cab)}"` : ''} aria-label="${esc(cab ? cab + ' ' : '')}${esc(name)} 改名">✎</button>`;
+function renEdit(btn) {
+  const {ren, name, cab = ''} = btn.dataset, hostId = btn.closest('#cabChips, #shelfChips, #locDelList')?.id; if (!hostId) return;
+  renderAdmin();   // 同時只開一個編輯框
+  const sel = `[data-ren="${ren}"][data-name="${CSS.escape(name)}"]${cab ? `[data-cab="${CSS.escape(cab)}"]` : ':not([data-cab])'}`;
+  const b2 = $(hostId).querySelector(sel); if (!b2) return;
+  const chip = b2.closest('.chip'); chip.className = 'chip ed'; Object.assign(chip.dataset, {kind: ren, name, cab});
+  chip.innerHTML = `<input maxlength="80" value="${esc(name)}" aria-label="新的名稱" enterkeyhint="done"><button type="button" class="small primary" data-rok>儲存</button><button type="button" class="small" data-rno>取消</button>`;
+  const i = chip.querySelector('input'); i.focus(); i.select();
+}
+async function renSave(chip) {
+  if (!canDel() || !chip) return;
+  const {kind, name: old, cab} = chip.dataset, name = chip.querySelector('input').value.trim();
+  showErr('locErr', '');
+  try {
+    if (name === old) { renderAdmin(); return; }
+    const res = kind === 'cab' ? await renameCab(old, name) : await renameShelf(cab || null, old, name);
+    if (kind === 'cab') {
+      if (S.cabTab === old) { S.cabTab = name; try { localStorage.setItem('cellarCabTab', name); } catch {} }
+      if (S.cabOpen === old) S.cabOpen = name;
+      if (S.filter?.cabinet === old) S.filter = {...S.filter, cabinet: name};
+    } else if (S.filter?.shelf === old && (!cab || S.filter.cabinet === cab)) S.filter = {...S.filter, shelf: name};
+    render(); renderAdmin(); toast(`已把「${old}」改成「${name}」${res ? `，${res} 款酒的位置一起更新` : ''}。`);
+  } catch (e) { showErr('locErr', msgOf(e)); }
+}
+function renameLocs(d, f) {   // 把每款酒裡所有 {cabinet, shelf} 交給 f 改；回傳有變動的款數
+  let n = 0;
+  for (const w of Object.values(d.wines)) {
+    let hit = false; const fix = x => { if (x && f(x)) hit = true; };
+    (w.locations || []).forEach(fix); (w.ins || []).forEach(fix); (w.outs || []).forEach(fix);
+    for (const m of w.moves || []) { fix(m.from); fix(m.to); }
+    if (hit) n++;
+  }
+  return n;
+}
+function checkLocName(name) {
+  if (!name) fail('請輸入名稱。');
+  if (name === BOX || /^原 /.test(name)) fail('這個名稱是系統保留的，請換一個。');
+}
+async function renameCab(old, name) {
+  checkLocName(name);
+  return mutate(d => {
+    const used = new Set([...(d.catalog?.cabinets || []), ...Object.values(d.wines).flatMap(w => (w.locations || []).map(l => l.cabinet))]);
+    const gone = (d.catalog?.removed || []).some(r => r.cabinet === name && !r.shelf);
+    if (used.has(name) && !gone) fail(`已經有「${name}」這個櫃位。`);
+    const pre = `原 ${old} `;
+    const n = renameLocs(d, x => {
+      if (x.cabinet === old) { x.cabinet = name; return true; }
+      if (x.cabinet === BOX && x.shelf?.startsWith(pre)) { x.shelf = `原 ${name} ` + x.shelf.slice(pre.length); return true; }
+    });
+    d.catalog = d.catalog || {cabinets: [], shelves: []};
+    const cs = (d.catalog.cabinets || []).filter(c => c !== name), i = cs.indexOf(old);
+    if (i >= 0) cs[i] = name; else cs.push(name);
+    d.catalog.cabinets = cs;
+    if (d.catalog.removed) d.catalog.removed = d.catalog.removed.filter(r => r.cabinet !== name).map(r => r.cabinet === old ? {...r, cabinet: name} : r);
+    if (d.capacity?.[old]) { d.capacity[name] = d.capacity[old]; delete d.capacity[old]; }
+    return n;
+  }, n => `櫃位改名 ${old} → ${name}${n ? `（${n} 款酒的位置一起更新）` : ''}`);
+}
+async function renameShelf(cab, old, name) {   // cab 空白＝所有櫃子
+  checkLocName(name);
+  return mutate(d => {
+    const inCab = c => !cab || c === cab;
+    if (cab) {
+      const here = new Set([...Object.values(d.wines).flatMap(w => (w.locations || []).filter(l => l.cabinet === cab).map(l => l.shelf)), ...Object.keys(d.capacity?.[cab] || {})]);
+      if (here.has(name)) fail(`${cab} 已經有「${name}」。`);
+    } else {
+      const shs = c => new Set([...Object.values(d.wines).flatMap(w => (w.locations || []).filter(l => l.cabinet === c).map(l => l.shelf)), ...Object.keys(d.capacity?.[c] || {})]);
+      const cabs = new Set(Object.values(d.wines).flatMap(w => (w.locations || []).map(l => l.cabinet)).concat(Object.keys(d.capacity || {})));
+      const clash = [...cabs].find(c => c !== BOX && shs(c).has(old) && shs(c).has(name));
+      if (clash) fail(`${clash} 已經有「${name}」，請到下方那一櫃個別改名。`);
+    }
+    const n = renameLocs(d, x => {
+      if (x.cabinet !== BOX && x.shelf === old && inCab(x.cabinet)) { x.shelf = name; return true; }
+      if (x.cabinet === BOX && x.shelf) {
+        const m = x.shelf.match(/^原 (.*) (\S+)$/);
+        if (m && m[2] === old && inCab(m[1])) { x.shelf = `原 ${m[1]} ${name}`; return true; }
+      }
+    });
+    for (const [c, caps] of Object.entries(d.capacity || {})) if (inCab(c) && old in caps && !(name in caps)) { caps[name] = caps[old]; delete caps[old]; }
+    d.catalog = d.catalog || {cabinets: [], shelves: []};
+    const sh = d.catalog.shelves || [];
+    const stillUsed = Object.values(d.wines).some(w => (w.locations || []).some(l => l.cabinet !== BOX && l.shelf === old)) || Object.values(d.capacity || {}).some(c => old in c);
+    if (!sh.includes(name)) { const i = sh.indexOf(old); if (i >= 0 && !stillUsed) sh[i] = name; else sh.push(name); }
+    if (!stillUsed) d.catalog.shelves = sh.filter(s => s !== old); else d.catalog.shelves = sh;
+    if (d.catalog.removed) d.catalog.removed = d.catalog.removed.map(r => r.shelf === old && inCab(r.cabinet) ? {...r, shelf: name} : r);
+    return n;
+  }, n => `層位改名 ${cab ? cab + ' ' : ''}${old} → ${name}${n ? `（${n} 款酒的位置一起更新）` : ''}`);
 }
 async function removeCatalog(kind, name) {
   if (!canDel()) return;
