@@ -342,16 +342,21 @@
      "cabinet": "8樓右LB",
      "shelf": "第1層",
      "quantity": 4
+    },
+    {
+     "cabinet": "行館大酒冰箱",
+     "shelf": "第3層",
+     "quantity": 1
     }
    ],
    "origin": "France,Bdx",
    "photo": "images/W008-1794230364125.jpg",
    "referencePrice": 4200,
-   "revision": 4,
+   "revision": 5,
    "source": "購",
    "status": "active",
-   "updatedAt": "2026-12-06T02:22:31.173Z",
-   "updatedBy": "芝琦",
+   "updatedAt": "2026-12-06T16:42:34.000Z",
+   "updatedBy": "Claude",
    "vintage": "2017",
    "volume": "750ml",
    "wineName": "Château Duhart-Milon",
@@ -648,7 +653,7 @@
   "W016": {
    "createdAt": "",
    "createdBy": "z1990729",
-   "drinkWindow": "",
+   "drinkWindow": "2023-2030",
    "entryDate": "",
    "grapeNotes": "",
    "locations": [
@@ -661,15 +666,20 @@
      "cabinet": "7樓CAF",
      "shelf": "整櫃",
      "quantity": 1
+    },
+    {
+     "cabinet": "行館大酒冰箱",
+     "shelf": "第1層",
+     "quantity": 4
     }
    ],
    "origin": "France",
    "photo": "images/W016-1794053494809.jpg",
    "referencePrice": 1200,
-   "revision": 8,
+   "revision": 9,
    "source": "購",
    "status": "active",
-   "updatedAt": "2026-12-04T15:37:31.000Z",
+   "updatedAt": "2026-12-06T16:42:34.000Z",
    "updatedBy": "Claude",
    "vintage": "2019",
    "volume": "750ml",
@@ -922,7 +932,7 @@
   "W022": {
    "createdAt": "",
    "createdBy": "comfort527",
-   "drinkWindow": "",
+   "drinkWindow": "2023-2035",
    "entryDate": "",
    "grapeNotes": "",
    "locations": [
@@ -930,15 +940,20 @@
      "cabinet": "8樓右LB",
      "shelf": "第3層",
      "quantity": 1
+    },
+    {
+     "cabinet": "行館大酒冰箱",
+     "shelf": "第2層",
+     "quantity": 2
     }
    ],
    "origin": "Australia",
    "photo": "images/W022-1794321425033.jpg",
    "referencePrice": 2880,
-   "revision": 4,
+   "revision": 5,
    "source": "",
    "status": "active",
-   "updatedAt": "2026-12-04T15:50:49.000Z",
+   "updatedAt": "2026-12-06T16:42:34.000Z",
    "updatedBy": "Claude",
    "vintage": "2015",
    "volume": "750ml",
@@ -1004,7 +1019,7 @@
   "W024": {
    "createdAt": "",
    "createdBy": "comfort527",
-   "drinkWindow": "",
+   "drinkWindow": "2024-2030",
    "entryDate": "",
    "grapeNotes": "",
    "locations": [
@@ -1022,16 +1037,21 @@
      "cabinet": "7樓SUB",
      "shelf": "第4層",
      "quantity": 2
+    },
+    {
+     "cabinet": "行館大酒冰箱",
+     "shelf": "第7層",
+     "quantity": 2
     }
    ],
    "origin": "France",
    "photo": "images/W024-1794286899564.jpg",
    "referencePrice": 1485,
-   "revision": 7,
+   "revision": 8,
    "source": "購",
    "status": "active",
-   "updatedAt": "2026-12-05T01:29:45.420Z",
-   "updatedBy": "芝琦",
+   "updatedAt": "2026-12-06T16:42:34.000Z",
+   "updatedBy": "Claude",
    "vintage": "2022",
    "volume": "750ml",
    "wineName": "Le Clos",
@@ -1181,7 +1201,7 @@
   "W029": {
    "createdAt": "",
    "createdBy": "comfort527",
-   "drinkWindow": "",
+   "drinkWindow": "現在-2028",
    "entryDate": "",
    "grapeNotes": "富奕酒藏購入",
    "locations": [
@@ -1199,16 +1219,21 @@
      "cabinet": "7樓CAF",
      "shelf": "整櫃",
      "quantity": 2
+    },
+    {
+     "cabinet": "行館大酒冰箱",
+     "shelf": "第1層",
+     "quantity": 2
     }
    ],
    "origin": "Italy",
    "photo": "images/W029-1794287528467.jpg",
    "referencePrice": 1750,
-   "revision": 8,
+   "revision": 9,
    "source": "購",
    "status": "active",
-   "updatedAt": "2026-12-04T14:54:55.767Z",
-   "updatedBy": "芝琦",
+   "updatedAt": "2026-12-06T16:42:34.000Z",
+   "updatedBy": "Claude",
    "vintage": "NV",
    "volume": "750ml",
    "wineName": "Edizione CINQUE AUTOCTONI(混血王子)",
@@ -1477,7 +1502,7 @@
   "W035": {
    "createdAt": "",
    "createdBy": "comfort527",
-   "drinkWindow": "",
+   "drinkWindow": "2024-2030",
    "entryDate": "",
    "grapeNotes": "留存紀念。AIT處長先生",
    "locations": [
@@ -1485,15 +1510,20 @@
      "cabinet": "8樓右LB",
      "quantity": 1,
      "shelf": "第7層"
+    },
+    {
+     "cabinet": "行館大酒冰箱",
+     "shelf": "第1層",
+     "quantity": 1
     }
    ],
    "origin": "Turkey",
    "photo": "images/W035-1794707360401.jpg",
    "referencePrice": 900,
-   "revision": 3,
+   "revision": 4,
    "source": "贈",
    "status": "active",
-   "updatedAt": "2026-12-04T15:50:49.000Z",
+   "updatedAt": "2026-12-06T16:42:34.000Z",
    "updatedBy": "Claude",
    "vintage": "2021",
    "volume": "750ml",
@@ -1557,7 +1587,7 @@
   "W038": {
    "createdAt": "",
    "createdBy": "comfort527",
-   "drinkWindow": "",
+   "drinkWindow": "2018-2028",
    "entryDate": "",
    "grapeNotes": "吳榮彬董事長",
    "locations": [
@@ -1570,16 +1600,21 @@
      "cabinet": "8樓右LB",
      "shelf": "第7層",
      "quantity": 2
+    },
+    {
+     "cabinet": "行館大酒冰箱",
+     "shelf": "最下層",
+     "quantity": 6
     }
    ],
    "origin": "Spain",
    "photo": "images/W038-1794287601736.jpg",
    "referencePrice": 930,
-   "revision": 6,
+   "revision": 7,
    "source": "贈",
    "status": "active",
-   "updatedAt": "2026-12-06T15:10:21.114Z",
-   "updatedBy": "芝琦",
+   "updatedAt": "2026-12-06T16:42:34.000Z",
+   "updatedBy": "Claude",
    "vintage": "2013",
    "volume": "750ml",
    "wineName": "Selección Especial/RIOJA",
@@ -1712,7 +1747,7 @@
   "W042": {
    "createdAt": "",
    "createdBy": "comfort527",
-   "drinkWindow": "",
+   "drinkWindow": "2022-2035",
    "entryDate": "",
    "grapeNotes": "",
    "locations": [
@@ -1725,15 +1760,20 @@
      "cabinet": "8樓右LB",
      "quantity": 1,
      "shelf": "第7層"
+    },
+    {
+     "cabinet": "行館大酒冰箱",
+     "shelf": "最下層",
+     "quantity": 3
     }
    ],
    "origin": "Italy",
    "photo": "images/W042-1794534549942.jpg",
    "referencePrice": 1150,
-   "revision": 3,
+   "revision": 4,
    "source": "購",
    "status": "active",
-   "updatedAt": "2026-12-04T15:47:11.000Z",
+   "updatedAt": "2026-12-06T16:42:34.000Z",
    "updatedBy": "Claude",
    "vintage": "2020",
    "volume": "750ml",
@@ -1803,7 +1843,7 @@
   "W044": {
    "createdAt": "",
    "createdBy": "comfort527",
-   "drinkWindow": "",
+   "drinkWindow": "2019-2040",
    "entryDate": "",
    "grapeNotes": "",
    "locations": [
@@ -1811,15 +1851,20 @@
      "cabinet": "8樓右LB",
      "quantity": 3,
      "shelf": "第7層"
+    },
+    {
+     "cabinet": "行館大酒冰箱",
+     "shelf": "最下層",
+     "quantity": 1
     }
    ],
    "origin": "Italy",
    "photo": "images/W044-1794708511302.jpg",
    "referencePrice": 2560,
-   "revision": 4,
+   "revision": 5,
    "source": "購",
    "status": "active",
-   "updatedAt": "2026-12-04T15:47:11.000Z",
+   "updatedAt": "2026-12-06T16:42:34.000Z",
    "updatedBy": "Claude",
    "vintage": "2016",
    "volume": "750ml",
@@ -1927,7 +1972,7 @@
   "W049": {
    "createdAt": "",
    "createdBy": "comfort527",
-   "drinkWindow": "",
+   "drinkWindow": "2025-2040",
    "entryDate": "",
    "grapeNotes": "",
    "locations": [
@@ -1940,16 +1985,21 @@
      "cabinet": "8樓右LB",
      "quantity": 2,
      "shelf": "第3層"
+    },
+    {
+     "cabinet": "行館大酒冰箱",
+     "shelf": "第3層",
+     "quantity": 3
     }
    ],
    "origin": "South Africa",
    "photo": "images/W049-1794286963760.jpg",
    "referencePrice": 1830,
-   "revision": 4,
+   "revision": 5,
    "source": "購",
    "status": "active",
-   "updatedAt": "2026-11-24T12:36:07.843Z",
-   "updatedBy": "廖炎鴻",
+   "updatedAt": "2026-12-06T16:42:34.000Z",
+   "updatedBy": "Claude",
    "vintage": "2020",
    "volume": "750ml",
    "wineName": "Rhodium",
@@ -2018,7 +2068,7 @@
   "W052": {
    "createdAt": "",
    "createdBy": "comfort527",
-   "drinkWindow": "",
+   "drinkWindow": "2022-2027",
    "entryDate": "",
    "grapeNotes": "新加坡贈後自購",
    "locations": [
@@ -2026,15 +2076,20 @@
      "cabinet": "8樓右LB",
      "shelf": "第4層",
      "quantity": 3
+    },
+    {
+     "cabinet": "行館大酒冰箱",
+     "shelf": "最下層",
+     "quantity": 1
     }
    ],
    "origin": "France",
    "photo": "images/W052-1794287941741.jpg",
    "referencePrice": 700,
-   "revision": 4,
+   "revision": 5,
    "source": "購",
    "status": "active",
-   "updatedAt": "2026-12-04T15:50:57.000Z",
+   "updatedAt": "2026-12-06T16:42:34.000Z",
    "updatedBy": "Claude",
    "vintage": "2020",
    "volume": "750ml",
@@ -2251,7 +2306,7 @@
   "W058": {
    "createdAt": "",
    "createdBy": "comfort527",
-   "drinkWindow": "",
+   "drinkWindow": "2023-2030",
    "entryDate": "",
    "grapeNotes": "白酒；簡社長",
    "locations": [
@@ -2259,16 +2314,21 @@
      "cabinet": "8樓右LB",
      "shelf": "第7層",
      "quantity": 1
+    },
+    {
+     "cabinet": "行館大酒冰箱",
+     "shelf": "第6層",
+     "quantity": 6
     }
    ],
    "origin": "Spain",
    "photo": "images/W058-1794708654882.jpg",
    "referencePrice": "NT$ 1245",
-   "revision": 5,
+   "revision": 6,
    "source": "贈",
    "status": "active",
-   "updatedAt": "2026-12-06T14:21:21.307Z",
-   "updatedBy": "芝琦",
+   "updatedAt": "2026-12-06T16:42:34.000Z",
+   "updatedBy": "Claude",
    "vintage": "2022",
    "volume": "750ml",
    "wineName": "Abracadabra",
@@ -2370,32 +2430,43 @@
   "W060": {
    "createdAt": "",
    "createdBy": "comfort527",
-   "drinkWindow": "",
+   "drinkWindow": "2023-2030",
    "entryDate": "",
    "grapeNotes": "酒商直購",
-   "locations": [],
+   "locations": [
+    {
+     "cabinet": "行館大酒冰箱",
+     "shelf": "最下層",
+     "quantity": 6
+    }
+   ],
    "origin": "",
    "photo": "images/W060-1795238372512.jpg",
    "referencePrice": 825,
-   "revision": 8,
+   "revision": 9,
    "source": "購",
-   "status": "archived",
-   "updatedAt": "2026-11-21T05:19:37.420Z",
-   "updatedBy": "芝琦",
+   "status": "active",
+   "updatedAt": "2026-12-06T16:42:34.000Z",
+   "updatedBy": "Claude",
    "vintage": "2020",
    "volume": "750ml",
    "wineName": "VITICCIO CHIANTI CLASSICO 55(金鑰匙)",
    "wineryRegion": "VITICCIO/CHIANTI CLASSICO",
    "color": "red",
-   "archivedAt": "2026-11-13T02:01:49.261Z",
-   "archivedBy": "芝琦",
    "photos": [
     {
      "photo": "images/W060-1795238372512.jpg",
      "thumb": "images/W060-1795238372512-t.jpg"
     }
    ],
-   "thumb": "images/W060-1795238372512-t.jpg"
+   "thumb": "images/W060-1795238372512-t.jpg",
+   "assess": {
+    "text": "結論：現在喝；中期陳年\n\n酒評與依據\n未找到與「55(金鑰匙)」完全吻合的權威資料；依Chianti Classico 2020與酒款層級保守估算。\n\n適飲階段\n建議適飲期：2023-2030\n2026 最佳飲用區間：2026-2029\n\n證據信心：低",
+    "verdict": "now",
+    "source": "Excel 行館大酒冰箱 適飲期研究版 202612",
+    "by": "Claude",
+    "at": "2026-12-06T16:42:34.000Z"
+   }
   },
   "W061": {
    "createdAt": "",
@@ -4055,6 +4126,11 @@
      "cabinet": "7樓SUB",
      "shelf": "第6層",
      "quantity": 1
+    },
+    {
+     "cabinet": "行館大酒冰箱",
+     "shelf": "第4層",
+     "quantity": 1
     }
    ],
    "photo": "images/W100-1796347361731.jpg",
@@ -4068,9 +4144,9 @@
    "status": "active",
    "createdAt": "2026-12-03T14:22:41.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-06T13:01:57.829Z",
-   "updatedBy": "廖炎鴻",
-   "revision": 5,
+   "updatedAt": "2026-12-06T16:42:34.000Z",
+   "updatedBy": "Claude",
+   "revision": 6,
    "assess": {
     "text": "結論：這支 1996 Monbousquet 已經 30 歲，進入成熟後期，現在正好喝，建議這一兩年內開，不必再放。\n\n年份背景\n酒標照片上寫的是 CHATEAU MONBOUSQUET，1996，SAINT-EMILION GRAND CRU，「C & G PERSE - VITICULTEURS」，下方寫 S.A. du Château Monbousquet、Saint-Sulpice-de-Faleyrens、Mis en bouteille au château（酒莊裝瓶）、750ml，跟你登錄的資料一致。酒標左側有一點皺摺，整體狀況不錯。照片沒拍到瓶頸，看不出液面高度。\n1996 年波爾多左岸（Médoc）表現很好，右岸的 Saint-Émilion 和 Pomerol 就比較普通。The Wine Independent 給 Médoc 95 分、Saint-Émilion 與 Pomerol 88 分；Jancis Robinson 也說這一年左岸比 Saint-Émilion、Pomerol 成功得多。天氣方面，3、4 月溫暖，5 月偏涼，6 月中開花，7 月初偏涼之後回暖，8 月有雨，8 月到 9 月中大致乾燥（這段天氣是整個波爾多的說法，不是只講 Saint-Émilion）。\n這是 Gérard Perse 1993 年買下酒莊後的第 4 個年份。他接手後整片葡萄園重做排水、大幅限制產量、重建釀酒廠和酒窖，並請 Michel Rolland 當顧問，所以這幾年的 Monbousquet 風格濃郁、成熟、現代。這個年份這支酒的混調比例查不到。\n\n專業酒評\nRobert Parker（Wine Advocate，1999 年 4 月）：90 分，說它很出色、單寧稍多，香氣帶異國風情，尾韻長（1998 年 2 月桶邊試飲給 90–91 分）。\nTom Cannavan：91 分（1999 年 1 月）。\nWine Spectator：88 分。\nCellarTracker 酒友平均：89.5 分（134 則品飲紀錄）。\n整體來說，各家分數在 88 到 91 分之間。\n[Comptoir des Millésimes](https://www.comptoirdesmillesimes.com/en/monbousquet/chateau-monbousquet-1996.html)\n[Farr Vintners](https://www.farrvintners.com/wine.php?wine=8963)\n[Wine-Searcher](https://www.wine-searcher.com/find/monbousquet+st+emilion+grand+cru+bordeaux+france/1996)\n[Wine.com](https://www.wine.com/product/chateau-monbousquet-1996/8531)\n[CellarTracker](https://www.cellartracker.com/wine.asp?iWine=289)\n[The Wine Independent：1996 波爾多](https://thewineindependent.com/1996-bordeaux/)\n[Jancis Robinson：1996 波爾多](https://www.jancisrobinson.com/articles/bordeaux-1996-how-do-they-look)\n\n適飲階段\n階段\t估計時間\n年輕期（果味濃、橡木味明顯，單寧稍緊）\t1999–2003\n開始成熟（單寧變柔順，香氣更有層次）\t2004–2008\n高峰期\t2009–2020\n平穩期（第三層香氣為主：皮革、菸草、菌菇、乾果，果味慢慢退）\t2021–2028（現在）\n走下坡\t2029 以後\n這張表是我自己推估的，沒有查到酒評家寫明的適飲期。根據有三個：第一，1996 年右岸表現普通，酒的結構不如同年的左岸，不適合放太久；第二，Perse 接手後的 Monbousquet 是濃郁、成熟、低產量的現代風格，年輕時就討喜，一般好年份大約 10 到 25 年最好喝；第三，有酒商已把這支酒標為「已經成熟，現在可以喝」。你原本填的「現極佳，杯醒」是對的：現在正好喝，不需要再放。\n\n酒莊定位\nMonbousquet 在 Saint-Émilion 南邊、靠近 Dordogne 河的 Saint-Sulpice-de-Faleyrens，土壤以沙質和礫石為主，種植以梅洛為主，葡萄園約 32 公頃。歷史可以追溯到 1540 年，二戰後由 Querre 家族擁有，1993 年賣給 Gérard Perse，這是他買的第一座酒莊（他 1998 年再買下 Pavie，2025 年 7 月過世）。Perse 接手後大幅改造，2006 年的分級升為 Grand Cru Classé（列級特等）。1996 年那時還沒列級，所以酒標只寫 Saint-Émilion Grand Cru。二軍酒是 Angélique de Monbousquet。風格是濃郁、成熟、果味豐富的現代風格，價格比一級特等親民很多。\n\n開瓶建議\n醒酒：開瓶前直立 1 天讓沉澱沉到瓶底，開瓶後去渣倒進醒酒器，醒 30 分鐘左右就可以喝；或照你寫的，直接在杯中慢慢醒。30 年的酒不要醒太久，先倒一小杯試，再決定要不要多等。\n開瓶：軟木塞可能已經變軟，螺旋鑽要插深一點、慢慢拉；老酒開瓶器（Ah-So 雙片式）更保險。\n溫度：16 到 18°C。台灣室溫偏高，開瓶前可以先冰 15 到 20 分鐘。\n酒杯：大肚的波爾多杯。\n搭配：烤鴨胸、烤羊排、燉牛肉、紅燒肉、菌菇料理、陳年硬質起司。不要配太辣或太甜的菜。\n份量：750ml 大約 6 杯，適合 4 到 6 人。\n保存：開瓶後當天喝完最好，喝不完充氮或用真空塞冷藏，隔天喝完。\n\n開瓶前先檢查\n液面：30 年的酒，液面在瓶頸底部到瓶肩頂端（top shoulder）都算正常；到瓶肩中段（mid shoulder）以下就要小心，可能已經氧化。\n瓶封與軟木塞：瓶封不應該有酒漬從瓶口滲出或結成硬塊。軟木塞不應該明顯凸出或陷進去。\n酒色：應該是石榴紅到磚紅色，邊緣帶一點橘色是正常的。如果整杯已經偏褐色，代表可能保存時太熱或已經過頭。\n香氣：正常是成熟黑色水果、皮革、菸草、雪松、菌菇的香氣。如果聞到濕紙板、霉味，可能是軟木塞污染；如果聞到醋味、醬油味或煮熟果醬味，可能曾經受熱或已經氧化。\n沉澱：這個年紀一定會有沉澱，開瓶前直立 1 天，倒的時候不要搖。\n保存環境：開瓶前放在 12 到 15°C、避光、恆溫的地方，平時躺著放，開瓶前再直立。",
     "verdict": "past",
@@ -5130,6 +5206,11 @@
      "cabinet": "7樓SUB",
      "shelf": "第10層",
      "quantity": 1
+    },
+    {
+     "cabinet": "行館大酒冰箱",
+     "shelf": "第3層",
+     "quantity": 2
     }
    ],
    "photo": "images/W125-1796359845951.jpg",
@@ -5143,9 +5224,9 @@
    "status": "active",
    "createdAt": "2026-12-03T14:22:41.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-05T12:23:00.986Z",
-   "updatedBy": "芝琦",
-   "revision": 6,
+   "updatedAt": "2026-12-06T16:42:34.000Z",
+   "updatedBy": "Claude",
+   "revision": 7,
    "assess": {
     "text": "結論：這支 2004 Remírez de Ganuza Rioja Reserva 已經 22 歲，正在高峰，現在喝很好，也還可以再放到 2029 年。\n\n年份背景\n酒標照片上寫的是 Remírez de Ganuza、RIOJA、Denominación de Origen Calificada、Reserva 2004、Este vino ha sido elaborado y embotellado en la propiedad（這支酒在酒莊釀造和裝瓶）、Bodegas Fernando Remírez de Ganuza, S.A.、Samaniego - España、Product of Spain、75cl、14% vol、R.E.N: 5811-VI，酒標左側邊框有很小的「LOTE 1」字樣，跟你登錄的酒名、酒莊、年份一致。酒標是亮黃色配紅色花紋邊框，很乾淨，沒有看到破損或泛黃。酒標下方瓶身貼了一張白色手寫紙條，只拍到一部分，看不清楚寫什麼。照片沒拍到瓶頸和瓶封，看不出液面，也沒拍到背標。\n2004 年是 Rioja 公認的經典好年份，Rioja 管制委員會給了最高的「Excelente（優異）」評等，當時還被形容是「歷史性」的收成。這一年開頭比較冷，3 月到 5 月初氣溫偏低，發芽比較晚；之後轉為晴朗溫暖，把落後的進度追了回來，專家說整體天氣對這個年份很理想。酒的顏色深、結構紮實、酸度好，很適合陳年。Decanter 後來做過 2014 和 2004 的年份回顧，品飲評論普遍認為 2004 年很適合陳年。\n酒商頁面寫這支 Reserva 是 90% 田帕尼歐（Tempranillo）加 10% 格拉西亞諾（Graciano），都是老藤，在一半新的法國和美國橡木桶陳年 25 個月，不澄清、不過濾就裝瓶。不過搜尋結果裡這段說明有時被標成同酒莊的另一支酒「Fincas de Ganuza Reserva」，所以不能百分之百確定是在講這一支，只能參考。\n\n專業酒評\n以下分數來自搜尋結果的轉載，沒有打開原文核對。\nRobert Parker（Wine Advocate）：91 分。美國酒商 Wine.com 這支酒的商品頁顯示「專業評分 91」，但沒寫是誰給的；把它歸給 Parker 的，只有 Wine.com 的「Wine Advocate 2004 年份」列表頁，同一個列表頁還寫 Wine Spectator 90 分，沒辦法從原始出處確認。另外 Wine.com 的 Fincas de Ganuza Reserva 2004 頁面也顯示 91 分，這兩支有可能是同一支酒的不同名稱，無法確認。\nJancis Robinson：有這支酒的品飲筆記，開頭寫「非常複雜、有層次、很豐富，不過橡木味……」，後面和分數要付費，查不到。\nDecanter 的 2004、2005 年 Rioja 評比有一支 Remírez de Ganuza 2004，評語是紅色水果和黑巧克力、單寧柔順、尾韻長，但看不出是 Reserva 還是 Gran Reserva，只能參考。\n要注意不要跟同酒莊的 2004 Gran Reserva 搞混，那一支拿過 Parker 100 分，是不同的酒。\n[Wine.com：Remírez de Ganuza Reserva 2004](https://www.wine.com/product/remirez-de-ganuza-rioja-reserva-2004/104721)\n[Wine.com：Wine Advocate 2004 年份列表](https://www.wine.com/list/wine/robert-parkers-wine-advocate/vintage-2004/7155-201-369/10)\n[Jancis Robinson：Remírez de Ganuza Reserva 2004](https://www.jancisrobinson.com/tastings/160844)\n[Wine.com：Remírez de Ganuza Reserva 2001（參考）](https://www.wine.com/product/remirez-de-ganuza-rioja-reserva-2001/83436)\n[Decanter：2004 和 2005 Rioja 評比](https://www.decanter.com/premium/2004-and-2005-rioja-panel-tasting-results-498498/)\n[Decanter：2004 Rioja 年份指南](https://www.decanter.com/learn/vintage-guides/spain-rioja/2004-rioja/2004-vintage-guide-for-spain-rioja-115181)\n[Decanter：Rioja 年份回顧 2014 和 2004](https://www.decanter.com/premium/rioja-vintage-spotlight-2014-and-2004-529814)\n\n適飲階段\n階段\t估計時間\n年輕期（果味濃、橡木和單寧明顯）\t2008–2012\n開始成熟（單寧變柔順，香氣打開）\t2013–2016\n高峰期\t2017–2029（現在）\n平穩到慢慢下滑（果味變淡，以皮革、菸草、乾果香為主）\t2030–2033\n走下坡\t2034 以後\n這張表是我自己推估的，沒有查到酒評家寫明的這支酒的適飲期。根據是：Remírez de Ganuza 走的是濃郁、結構紮實的現代 Rioja 風格，14% 酒精、新桶比例高，本來就是為陳年而做；2004 年又是酸度和結構都很好的經典年份。參考 Wine.com 轉載的 2001 年份 Reserva 酒評，當時預估「現在到 2015 年」成熟，但同酒莊 2001 年份的 Fincas de Ganuza Reserva，2023 年還有酒友說發展得很好，代表這個酒莊的酒比當初預估的耐放。你登錄的適飲期「現在-2032」算合理，2032 年可以看成平穩期的後段；如果想喝到最好的狀態，建議 2029 年以前開。\n\n酒莊定位\nRemírez de Ganuza 在 Rioja Alavesa 的 Samaniego 村，1989 年由 Fernando Remírez de Ganuza 創立，他原本是專門買賣葡萄園的仲介，對當地每一塊地都很熟。1991 年酒莊成為 Rioja 第一家使用挑選台的酒莊，他發現葡萄串上半部（「肩膀」）比較熟、比較濃縮，於是頂級酒只用肩膀，串尾另外處理，這種做法在當時非常前衛。1994 年起由釀酒師 Jesús Mendoza 長期負責，2004 Gran Reserva 拿下 Parker 100 分後全球知名。2010 年起 Urtasun 家族入股，後來完全買下，創辦人 Fernando 在 2024 年過世。\n\n開瓶建議\n醒酒：開瓶前直立 1 天讓沉澱沉到瓶底，開瓶後去渣，醒 30 到 45 分鐘。先倒一小杯試，如果還有點緊再多等一下。\n溫度：16 到 17°C。台灣室溫偏高，開瓶前可以先冰 20 到 30 分鐘。\n酒杯：大肚的波爾多杯。\n搭配：烤羊排、炭烤牛排、伊比利火腿、燉牛頰、紅燒肉、菌菇料理、熟成的曼徹格起司。\n份量：750ml 大約 6 杯，適合 4 到 6 人。\n保存：老酒開了當天喝完最好。\n\n開瓶前先檢查\n液面：22 年的酒，液面在瓶頸下方 2 到 3 公分內都算正常；如果降到瓶肩，要小心。\n瓶封與軟木塞：瓶封不應該有酒漬從瓶口滲出或結成硬塊；軟木塞不應該往外凸或往內陷。老酒的軟木塞可能比較脆，開的時候慢慢來，必要時用 Ah-So 兩片式開瓶器。\n酒色：應該是深石榴紅，邊緣帶磚紅或橘色是正常的。如果整杯偏褐色，代表已經過頭。\n香氣：正常是熟黑櫻桃、李子、香草、甜香料、皮革、菸草、雪松、一點菌菇。如果只剩果醬或葡萄乾味、沒有新鮮感，代表已經開始衰退；如果聞到濕紙板、霉味，可能是軟木塞污染。\n沉澱：酒商資料說這支酒沒有過濾，22 年應該會有沉澱，開瓶前直立 1 天，倒的時候不要搖，最後一點留在瓶底。\n保存環境：放在 12 到 15°C、避光、恆溫的地方，躺著放。",
     "verdict": "now",
@@ -5708,6 +5789,11 @@
      "cabinet": "7樓SUB",
      "shelf": "第11層",
      "quantity": 2
+    },
+    {
+     "cabinet": "行館大酒冰箱",
+     "shelf": "第4層",
+     "quantity": 2
     }
    ],
    "photo": "images/W138-1796385844800.jpg",
@@ -5721,9 +5807,9 @@
    "status": "active",
    "createdAt": "2026-12-03T14:22:41.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-04T15:43:04.000Z",
+   "updatedAt": "2026-12-06T16:42:34.000Z",
    "updatedBy": "Claude",
-   "revision": 3,
+   "revision": 4,
    "assess": {
     "text": "結論：這支 2020 Moulin de Duhart 才 6 歲，還在年輕期，果味和單寧都還很直接，建議再放，2027 年以後再開比較好。\n\n年份背景\n酒標照片上寫的是 MIS EN BOUTEILLE À LA PROPRIÉTÉ、MOULIN DE DUHART、2020、PAUILLAC，右下角有 DOMAINES BARONS DE ROTHSCHILD (LAFITE) 的圓形標誌，標面上方是一幅河邊房舍和帆船的版畫。酒名、年份、產區都跟你登錄的資料一致；酒標上沒有直接寫「Duhart-Milon」，但 Moulin de Duhart 確實是 Château Duhart-Milon 的二軍酒，跟你登錄的「Château Duhart-Milon 二軍」相符。標籤乾淨、沒看到破損或貼紙。照片沒拍到瓶頸和瓶口，看不出液面，也看不到瓶封和背標。\n2020 年是波爾多又一個好年份，走的是跟 2016、2018、2019 類似的模式：春天潮濕，夏天又熱又乾，採收期溫暖乾燥，屬於早熟的一年。6 月中到 8 月中幾乎不下雨，有資料算出從 6 月 18 日到 8 月 11 日乾旱了 54 天，之後由幾場暴雨解除。乾旱讓葡萄皮變厚、色素和單寧很多，釀酒時需要小心萃取。\n葡萄品種是卡本內蘇維濃和梅洛，但各來源寫的比例不一樣：有的說 53% 梅洛、47% 卡本內，有的說 60% 卡本內、40% 梅洛，也有寫 57% 卡本內、43% 梅洛。一般來說二軍酒的梅洛比例比正牌酒高，所以比較早熟、好入口。\n\n專業酒評\n以下分數來自搜尋結果的轉載，沒有打開原文核對。\nDecanter：92 分（Decanter 網站的酒評頁）。\nJames Suckling：92 分（Millesima 頁面轉載；他的網站上也有這支酒的品飲頁面）。\nJancis Robinson 網站：16/20（Millesima 轉載）。\nVinous（Antonio Galloni）：89 分（Millesima 轉載）。\nThe Wine Independent：89 分（Millesima 轉載）。\nWinedecider 彙整平均 89 分，最高 92、最低 89；這是彙整網站的整理，只能參考。\nSokolin 頁面轉載一位酒評家的評語，說這是「紮實的 Pauillac」，未來 10 到 15 年都適合喝。\n整體來說，這支酒大約在 89 到 92 分，以二軍酒來說評價很好。\n[Decanter：Moulin de Duhart 2020](https://www.decanter.com/wine-reviews/france/bordeaux/chateau-duhart-milon-moulin-de-duhart-pauillac-2020-48534/)\n[Millesima：Moulin de Duhart 2020](https://www.millesima-usa.com/chateau-duhart-milon-moulin-de-duhart-2020-c-cc-6.html)\n[James Suckling：Moulin de Duhart 2020](https://www.jamessuckling.com/tasting-notes/219511/moulin-de-duhart-pauillac-2020)\n[Winedecider：Moulin de Duhart 2020](https://winedecider.com/en/find/chateau-duhart-milon-pauillac-moulin-de-duhart/2020/all/EUR)\n[Sokolin：Moulin de Duhart 2020](https://www.sokolin.com/2020-moulin-de-duhart)\n[Jancis Robinson：2020 波爾多天氣與採收](https://www.jancisrobinson.com/articles/bordeaux-2020-weather-and-harvest-report)\n[波爾多大學 ISVV：2020 年份報告](https://www.gute-weine.de/fileadmin/user_upload/Weitere_Contentseiten/Subskription/2020/Report_on_the_2020_Vintage_-_ISVV.pdf)\n\n適飲階段\n階段\t估計時間\n年輕期（果味奔放，單寧還有點緊）\t2023–2026（現在）\n開始成熟（單寧變柔順，香氣更有層次）\t2027–2030\n高峰期\t2031–2038\n平穩到慢慢下滑（果味變淡，以陳年香氣為主）\t2039–2042\n走下坡\t2043 以後\n這張表是我自己推估的。根據是：2020 年葡萄皮厚、單寧多，結構比一般年份紮實；Sokolin 轉載的評語說未來 10 到 15 年都適合喝，大約是到 2032 到 2037 年。但二軍酒梅洛多、比正牌酒早熟，我把高峰放在 2031 到 2038 年。你登錄的適飲期「2027–2040」很合理，起點跟我的判斷一致；尾端 2040 年稍微樂觀一點，保守一點可以抓 2038 年以前喝完。\n\n酒莊定位\nChâteau Duhart-Milon 位在 Pauillac，緊鄰 Château Lafite Rothschild，是 1855 年分級的四級酒莊，也是 Pauillac 唯一的四級酒莊。1937 年之後的 25 年間換了五次主人、葡萄園一度荒廢，1962 年由羅斯柴爾德家族（Domaines Barons de Rothschild Lafite）買下，重新整理葡萄園，1970 年代起恢復水準。Moulin de Duhart 是它的二軍酒，一般來說二軍酒是用比較年輕的葡萄藤或沒被選進正牌酒的批次釀成，風格比較柔和、早熟，價格親民，是體驗 Lafite 集團風格的入門選擇。\n\n開瓶建議\n醒酒：如果現在就要開，建議醒 1 到 1.5 小時，讓單寧放鬆。2027 年以後再開，醒 30 到 45 分鐘就可以。\n溫度：16 到 18°C。台灣室溫偏高，開瓶前可以先冰 20 到 30 分鐘。\n酒杯：波爾多杯。\n搭配：炭烤牛排、烤羊排、漢堡排、滷牛腱、紅燒肉、切達或高達起司。\n份量：750ml 大約 6 杯，適合 4 到 6 人。你有 2 瓶，可以 2027 年以後先開一瓶試試狀態，另一瓶留到 2030 年以後。\n保存：開瓶後塞回瓶塞放冰箱，隔天還可以喝，最好兩天內喝完。\n\n開瓶前先檢查\n液面：6 歲的酒，液面應該在瓶頸，離瓶塞 1 公分左右；如果明顯偏低，代表保存有問題。\n瓶封與軟木塞：瓶封應該完整、可以輕微轉動，不應該有酒漬滲出或黏膩；軟木塞不應該往外凸。\n酒色：應該是很深的紫紅色，邊緣帶紫色是正常的。如果已經偏磚紅或褐色，代表曾經受熱。\n香氣：正常是黑醋栗、黑櫻桃、李子、雪松、一點香草和烘烤橡木味。如果聞到煮過的果醬味，可能曾經受熱；如果聞到濕紙板、霉味，可能是軟木塞污染。\n沉澱：年輕的酒幾乎沒有沉澱，可能有少量酒石結晶，是正常的。\n保存環境：放在 12 到 15°C、避光、恆溫的地方，躺著放。",
     "verdict": "hold",
@@ -7062,6 +7148,11 @@
      "cabinet": "7樓SUB",
      "shelf": "第15層",
      "quantity": 1
+    },
+    {
+     "cabinet": "行館大酒冰箱",
+     "shelf": "第4層",
+     "quantity": 2
     }
    ],
    "photo": "images/W169-1796391339647.jpg",
@@ -7083,9 +7174,9 @@
    "status": "active",
    "createdAt": "2026-12-03T14:22:41.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-06T13:32:57.165Z",
-   "updatedBy": "芝琦",
-   "revision": 8,
+   "updatedAt": "2026-12-06T16:42:34.000Z",
+   "updatedBy": "Claude",
+   "revision": 9,
    "assess": {
     "text": "結論：這支 1998 年 Bahans Haut-Brion（歐布里雍堡二軍）已經 28 歲，過了高峰、進入平穩到慢慢下滑的階段，建議優先喝，最好 2028 年以前開。\n\n年份背景\n三張照片拍的都是同一張正標，酒標上寫的是 CHATEAU BAHANS HAUT-BRION、1998、DOMAINE CLARENCE DILLON SA PROPRIETAIRE A PESSAC-FRANCE、PESSAC-LEOGNAN、Appellation Pessac-Léognan Contrôlée、Mis en bouteille au Château、PRODUCE OF FRANCE，跟你登錄的酒名、年份和「歐布里雍堡二軍」都一致。酒標整體乾淨、沒有明顯泛黃，「BRION」字尾旁邊有一小塊灰色擦痕，1998 字樣附近有幾個小水漬或小凸點；瓶身上半部有灰塵。照片沒拍到瓶頸、瓶封和液面，也沒拍到背標。\n1998 年的波爾多：8 月非常炎熱乾燥，葡萄濃縮度很好；但 9 月底到 10 月初下了大雨，梅多克晚熟的卡本內蘇維翁受到影響。格拉夫（Graves）的美洛（Merlot）採得早，是在好天氣下採收的，所以這一年 Pessac-Léognan 和右岸表現比梅多克好。Decanter 的評語是「梅多克困難，格拉夫比較好」，有些 Pessac-Léognan 的酒是全波爾多最好的之一。你寫的「左岸好年份」大致對，但更精確的說法是「格拉夫好年份」。\nBahans Haut-Brion 是歐布里雍堡的二軍酒，一般來說二軍用的是較年輕的樹，或沒被選進正牌的酒。官網說這個名字從 20 世紀初就開始使用，一直用到 2006 年份，從 2007 年份起改名為 Le Clarence de Haut-Brion。1998 年的品種比例和釀造細節查不到。\n\n專業酒評\n以下分數來自搜尋結果的轉載，沒有打開原文核對。\nRobert Parker（Bordeaux Book，2003 年 12 月）：88 分，評語說顏色深、結構好，想用三分之一價格嘗到 Haut-Brion 風味的人可以考慮。\nRobert Parker（Wine Advocate，2000 年 4 月，期酒）：90–91 分。\nWine.com：列出 92 分，但沒寫是哪位酒評家。\n另有一篇轉載把 88 分歸給 Lisa Perrotti-Brown（Wine Advocate，2018 年），跟 Parker 的 88 分可能是同一筆資料，無法確認。\n二軍酒的資料不多，大致落在 88 到 92 分之間。\n[Vinfolio：1998 Bahans Haut-Brion](https://www.vinfolio.com/product/612ec2800100000000027c70/1998-bahans-haut-brion-haut-brion)\n[Bid for Wine：1998 Bahans Haut-Brion](https://www.bidforwine.co.uk/component/catalog/the-wine-marketplace-archive-1/red-1998-chateau-bahans-haut-brion-pessac-leognan-212794.html)\n[Wine.com：1998 Bahans Haut-Brion](https://www.wine.com/product/chateau-haut-brion-bahans-haut-brion-1998/489790)\n[Wine Investment：1998 Bahans Haut-Brion](https://www.wineinvestment.com/us/learn/wine/bordeaux/pessac-leognan/chateau-haut-brion/bahans-haut-brion/1998/)\n[Haut-Brion 官網：Le Clarence de Haut-Brion 介紹](https://www.haut-brion.com/?p=469)\n[Decanter：1998 梅多克與格拉夫年份指南](https://www.decanter.com/learn/vintage-guides/bordeaux-vintage-guide/medoc-and-graves/1998-vintage-guide-for-medoc-and-graves-115736)\n\n適飲階段\n階段\t估計時間\n年輕期（果味為主，單寧還有點緊）\t2000–2004\n開始成熟（單寧變柔，香氣打開）\t2005–2010\n高峰期\t2011–2020\n平穩到慢慢下滑（果味變淡，以陳年香氣為主）\t2021–2028（現在）\n走下坡\t2029 以後\n這張表是我自己推估的，沒有查到酒評家寫明的適飲期。根據是：二軍酒通常比正牌早熟、也比較早衰退；1998 年是美洛表現好的年份，Pessac-Léognan 的酒結構不錯，所以撐到現在問題不大，但已經 28 歲，果味會一年比一年淡。你原本填的「現在-2030 前，近年開瓶佳」方向正確，我會建議再提早一點，2028 年以前喝完。\n\n酒莊定位\n歐布里雍堡是波爾多最古老的名莊之一，16 世紀就由 Pontac 家族經營，1855 年分級時是唯一一個不在梅多克、卻被列為一級酒莊的酒莊。1935 年美國銀行家 Clarence Dillon 買下它，現在由他的後代、盧森堡的 Robert 王子主持，釀酒團隊由 Delmas 家族三代傳承。Bahans Haut-Brion 是它的二軍，2007 年起改名 Le Clarence de Haut-Brion，以紀念 Clarence Dillon。二軍酒一向被認為是用較親民的價格認識 Haut-Brion 風格的入門選擇。\n\n開瓶建議\n醒酒：開瓶前直立 1 天讓沉澱沉到瓶底，開瓶後去渣，醒 20 到 30 分鐘就好。先倒一小杯試，老酒不要醒太久。\n溫度：16 到 17°C。台灣室溫偏高，開瓶前可以先放冰箱 20 分鐘。\n酒杯：大的波爾多杯。\n搭配：烤雞、烤鴨胸、紅燒肉、菌菇燉飯、中等熟成的起司。\n份量：750ml 大約 6 杯，適合 4 到 6 人。\n保存：老酒開了當天喝完最好。\n\n開瓶前先檢查\n液面：28 年的波爾多，液面在瓶肩上緣都算正常；落到瓶肩中段以下要小心，可能已經氧化。\n瓶封與軟木塞：瓶封不應該有酒漬從瓶口滲出或結成硬塊；老酒軟木塞可能比較脆，建議用老酒開瓶器（兩片式）慢慢開。\n酒色：應該是石榴紅，邊緣帶橘紅或磚紅是正常的。如果整杯偏褐色，代表已經過頭。\n香氣：正常是熟紅果、菸草、皮革、雪松、菌菇和一點煙燻。如果只剩下乾葉子、醬油或醋味，代表已經衰退；如果聞到濕紙板、霉味，可能是軟木塞污染。\n沉澱：一定會有沉澱，開瓶前直立放好，倒的時候不要搖。\n保存環境：放在 12 到 15°C、避光、恆溫的地方，躺著放。",
     "verdict": "past",
@@ -8251,10 +8342,1406 @@
    ],
    "photo": "images/W197-1796484693212.jpg",
    "thumb": "images/W197-1796484693212-t.jpg"
+  },
+  "W198": {
+   "wineName": "Pam de Nas",
+   "wineryRegion": "Trossos del Priorat",
+   "vintage": "2020",
+   "entryDate": "",
+   "drinkWindow": "2024-2030",
+   "grapeNotes": "簡社長",
+   "origin": "Spain",
+   "volume": "750ml",
+   "source": "贈",
+   "color": "red",
+   "referencePrice": 1704,
+   "locations": [
+    {
+     "cabinet": "行館大酒冰箱",
+     "shelf": "第1層",
+     "quantity": 5
+    }
+   ],
+   "status": "active",
+   "createdAt": "2026-12-06T16:42:34.000Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-06T16:42:34.000Z",
+   "updatedBy": "Claude",
+   "revision": 1,
+   "assess": {
+    "text": "結論：可喝；可留2–4年\n\n酒評與依據\n酒莊：12個月新桶；酒質新鮮、長、厚實。未找到精確2020權威窗口，依結構估算。\n\n適飲階段\n建議適飲期：2024-2030\n2026 最佳飲用區間：2026-2029\n\n證據信心：中",
+    "verdict": "now",
+    "source": "Excel 行館大酒冰箱 適飲期研究版 202612",
+    "by": "Claude",
+    "at": "2026-12-06T16:42:34.000Z"
+   }
+  },
+  "W199": {
+   "wineName": "Luce",
+   "wineryRegion": "Tenuta Luce/Toscana",
+   "vintage": "2020",
+   "entryDate": "",
+   "drinkWindow": "2026-2040",
+   "grapeNotes": "",
+   "origin": "Italy",
+   "volume": "750ml",
+   "source": "",
+   "color": "red",
+   "referencePrice": 4000,
+   "locations": [
+    {
+     "cabinet": "行館大酒冰箱",
+     "shelf": "第1層",
+     "quantity": 1
+    }
+   ],
+   "status": "active",
+   "createdAt": "2026-12-06T16:42:34.000Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-06T16:42:34.000Z",
+   "updatedBy": "Claude",
+   "revision": 1,
+   "assess": {
+    "text": "結論：現在可喝，但建議再放1–3年\n\n酒評與依據\nJames Suckling 97；Falstaff 95且指出單寧仍年輕；其他資料約2023/2029至2046。\n\n適飲階段\n建議適飲期：2026-2040\n2026 最佳飲用區間：2027-2035\n\n證據信心：高",
+    "verdict": "hold",
+    "source": "Excel 行館大酒冰箱 適飲期研究版 202612",
+    "by": "Claude",
+    "at": "2026-12-06T16:42:34.000Z"
+   }
+  },
+  "W200": {
+   "wineName": "獺祭純米大吟釀二割三分",
+   "wineryRegion": "旭酒造株式會社",
+   "vintage": "NV",
+   "entryDate": "",
+   "drinkWindow": "購買後約3個月內",
+   "grapeNotes": "",
+   "origin": "Japan",
+   "volume": "720ml",
+   "source": "贈",
+   "color": "sake",
+   "referencePrice": 2500,
+   "locations": [
+    {
+     "cabinet": "行館大酒冰箱",
+     "shelf": "第1層",
+     "quantity": 1
+    }
+   ],
+   "status": "active",
+   "createdAt": "2026-12-06T16:42:34.000Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-06T16:42:34.000Z",
+   "updatedBy": "Claude",
+   "revision": 1,
+   "assess": {
+    "text": "結論：優先飲用；不是長期陳年型\n\n酒評與依據\n獺祭官方：冷藏保存，購買後3個月內；開瓶後1週內。\n\n適飲階段\n建議適飲期：購買後約3個月內\n2026 最佳飲用區間：購入後即飲至3個月\n\n證據信心：高",
+    "verdict": "past",
+    "source": "Excel 行館大酒冰箱 適飲期研究版 202612",
+    "by": "Claude",
+    "at": "2026-12-06T16:42:34.000Z"
+   }
+  },
+  "W201": {
+   "wineName": "Major",
+   "wineryRegion": "Château l'Escadre",
+   "vintage": "2008",
+   "entryDate": "",
+   "drinkWindow": "2012-2028",
+   "grapeNotes": "",
+   "origin": "France",
+   "volume": "750ml",
+   "source": "購",
+   "color": "red",
+   "referencePrice": 930,
+   "locations": [
+    {
+     "cabinet": "行館大酒冰箱",
+     "shelf": "第1層",
+     "quantity": 1
+    }
+   ],
+   "status": "active",
+   "createdAt": "2026-12-06T16:42:34.000Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-06T16:42:34.000Z",
+   "updatedBy": "Claude",
+   "revision": 1,
+   "assess": {
+    "text": "結論：建議近期喝\n\n酒評與依據\n同酒款資料顯示屬可陳年型；2008已18年，未找到精確2008權威窗口。\n\n適飲階段\n建議適飲期：2012-2028\n2026 最佳飲用區間：現在-2027\n\n證據信心：中低",
+    "verdict": "past",
+    "source": "Excel 行館大酒冰箱 適飲期研究版 202612",
+    "by": "Claude",
+    "at": "2026-12-06T16:42:34.000Z"
+   }
+  },
+  "W202": {
+   "wineName": "Sainte Jeanne de Lestnnac",
+   "wineryRegion": "Château de Landiras",
+   "vintage": "2015",
+   "entryDate": "",
+   "drinkWindow": "2020-2028",
+   "grapeNotes": "慧玲贈",
+   "origin": "France",
+   "volume": "750ml",
+   "source": "贈",
+   "color": "red",
+   "referencePrice": 1590,
+   "locations": [
+    {
+     "cabinet": "行館大酒冰箱",
+     "shelf": "第2層",
+     "quantity": 1
+    }
+   ],
+   "status": "active",
+   "createdAt": "2026-12-06T16:42:34.000Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-06T16:42:34.000Z",
+   "updatedBy": "Claude",
+   "revision": 1,
+   "assess": {
+    "text": "結論：可喝；不建議再久放\n\n酒評與依據\n未找到精確年份權威適飲期；依Bordeaux結構估算。\n\n適飲階段\n建議適飲期：2020-2028\n2026 最佳飲用區間：2026-2027\n\n證據信心：低",
+    "verdict": "past",
+    "source": "Excel 行館大酒冰箱 適飲期研究版 202612",
+    "by": "Claude",
+    "at": "2026-12-06T16:42:34.000Z"
+   }
+  },
+  "W203": {
+   "wineName": "Reserve Cabernet Sauvignon",
+   "wineryRegion": "Ironstone",
+   "vintage": "2012",
+   "entryDate": "",
+   "drinkWindow": "2016-2028",
+   "grapeNotes": "AIT谷立言處長贈",
+   "origin": "United States",
+   "volume": "750ml",
+   "source": "贈",
+   "color": "red",
+   "referencePrice": 870,
+   "locations": [
+    {
+     "cabinet": "行館大酒冰箱",
+     "shelf": "第2層",
+     "quantity": 1
+    }
+   ],
+   "status": "active",
+   "createdAt": "2026-12-06T16:42:34.000Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-06T16:42:34.000Z",
+   "updatedBy": "Claude",
+   "revision": 1,
+   "assess": {
+    "text": "結論：建議近期喝\n\n酒評與依據\n酒莊技術表：82% Cab/18% Petite Sirah、24月桶、14.8%；釀酒師稱full-bodied、powerful。\n\n適飲階段\n建議適飲期：2016-2028\n2026 最佳飲用區間：現在-2027\n\n證據信心：中",
+    "verdict": "past",
+    "source": "Excel 行館大酒冰箱 適飲期研究版 202612",
+    "by": "Claude",
+    "at": "2026-12-06T16:42:34.000Z"
+   }
+  },
+  "W204": {
+   "wineName": "Meursault Perrieres",
+   "wineryRegion": "Bouchard Père & Fils",
+   "vintage": "2005",
+   "entryDate": "",
+   "drinkWindow": "2012-2025",
+   "grapeNotes": "白酒/小瓶裝",
+   "origin": "France",
+   "volume": "375ml",
+   "source": "",
+   "color": "white",
+   "referencePrice": 2000,
+   "locations": [
+    {
+     "cabinet": "行館大酒冰箱",
+     "shelf": "第2層",
+     "quantity": 2
+    }
+   ],
+   "status": "active",
+   "createdAt": "2026-12-06T16:42:34.000Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-06T16:42:34.000Z",
+   "updatedBy": "Claude",
+   "revision": 1,
+   "assess": {
+    "text": "結論：優先喝，注意白酒氧化風險\n\n酒評與依據\nBouchard官方確認Perrières為高聲望1er Cru；2005實喝資料稱礦物、酸度漂亮、很長。\n\n適飲階段\n建議適飲期：2012-2025\n2026 最佳飲用區間：現在-2027\n\n證據信心：高",
+    "verdict": "past",
+    "source": "Excel 行館大酒冰箱 適飲期研究版 202612",
+    "by": "Claude",
+    "at": "2026-12-06T16:42:34.000Z"
+   }
+  },
+  "W205": {
+   "wineName": "American Institute in Taiwan（AIT）California Cabernet Sauvignon",
+   "wineryRegion": "Round Hill Vineyards",
+   "vintage": "NV",
+   "entryDate": "",
+   "drinkWindow": "現在",
+   "grapeNotes": "一般 Round Hill Cabernet Sauvignon 零售約 US$11–14。",
+   "origin": "United States",
+   "volume": "750ml",
+   "source": "贈",
+   "color": "red",
+   "referencePrice": 400,
+   "locations": [
+    {
+     "cabinet": "行館大酒冰箱",
+     "shelf": "第2層",
+     "quantity": 1
+    }
+   ],
+   "status": "active",
+   "createdAt": "2026-12-06T16:42:34.000Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-06T16:42:34.000Z",
+   "updatedBy": "Claude",
+   "revision": 1,
+   "assess": {
+    "text": "結論：這類 Round Hill 加州卡本內屬日常型酒款，通常適合年輕時飲用。\n\n適飲階段\n2026 最佳飲用區間：現在",
+    "verdict": "past",
+    "source": "Excel 行館大酒冰箱 適飲期研究版 202612",
+    "by": "Claude",
+    "at": "2026-12-06T16:42:34.000Z"
+   }
+  },
+  "W206": {
+   "wineName": "M.P.H.S.",
+   "wineryRegion": "Alto Estate/Stellenbosch",
+   "vintage": "2015",
+   "entryDate": "",
+   "drinkWindow": "2024-2038",
+   "grapeNotes": "史瓦帝尼",
+   "origin": "South Africa",
+   "volume": "750ml",
+   "source": "贈",
+   "color": "red",
+   "referencePrice": 2010,
+   "locations": [
+    {
+     "cabinet": "行館大酒冰箱",
+     "shelf": "第2層",
+     "quantity": 1
+    }
+   ],
+   "status": "active",
+   "createdAt": "2026-12-06T16:42:34.000Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-06T16:42:34.000Z",
+   "updatedBy": "Claude",
+   "revision": 1,
+   "assess": {
+    "text": "結論：可喝但仍有陳年潛力\n\n酒評與依據\n酒莊/Tim Atkin：2015 M.P.H.S. 95分，50% Cab/50% Cab Franc，結構、優雅；限量旗艦。\n\n適飲階段\n建議適飲期：2024-2038\n2026 最佳飲用區間：2027-2035\n\n證據信心：高",
+    "verdict": "hold",
+    "source": "Excel 行館大酒冰箱 適飲期研究版 202612",
+    "by": "Claude",
+    "at": "2026-12-06T16:42:34.000Z"
+   }
+  },
+  "W207": {
+   "wineName": "Amiral Blaye - Côtes de Bordeaux",
+   "wineryRegion": "Vignobles Carreau",
+   "vintage": "2014",
+   "entryDate": "",
+   "drinkWindow": "2020-2024",
+   "grapeNotes": "許銘春",
+   "origin": "France",
+   "volume": "750ml",
+   "source": "贈",
+   "color": "red",
+   "referencePrice": 945,
+   "locations": [
+    {
+     "cabinet": "行館大酒冰箱",
+     "shelf": "第2層",
+     "quantity": 1
+    }
+   ],
+   "status": "active",
+   "createdAt": "2026-12-06T16:42:34.000Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-06T16:42:34.000Z",
+   "updatedBy": "Claude",
+   "revision": 1,
+   "assess": {
+    "text": "結論：應盡快喝\n\n酒評與依據\nGuide Hachette明確給2020-2024；評語稱和諧、圓潤、絲滑。\n\n適飲階段\n建議適飲期：2020-2024\n2026 最佳飲用區間：現在-2026\n\n證據信心：高",
+    "verdict": "past",
+    "source": "Excel 行館大酒冰箱 適飲期研究版 202612",
+    "by": "Claude",
+    "at": "2026-12-06T16:42:34.000Z"
+   }
+  },
+  "W208": {
+   "wineName": "Diamond Collections Black Label Claret Cabernet Sauvignon",
+   "wineryRegion": "Francis Ford Coppola Winery",
+   "vintage": "2022",
+   "entryDate": "",
+   "drinkWindow": "2025-2030",
+   "grapeNotes": "谷立言2025.12.3",
+   "origin": "United States",
+   "volume": "750ml",
+   "source": "贈",
+   "color": "red",
+   "referencePrice": 1000,
+   "locations": [
+    {
+     "cabinet": "行館大酒冰箱",
+     "shelf": "第2層",
+     "quantity": 1
+    }
+   ],
+   "status": "active",
+   "createdAt": "2026-12-06T16:42:34.000Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-06T16:42:34.000Z",
+   "updatedBy": "Claude",
+   "revision": 1,
+   "assess": {
+    "text": "結論：現在喝最佳\n\n酒評與依據\nFalstaff 92（2025）稱已可接近飲用、和諧；屬較易飲風格。\n\n適飲階段\n建議適飲期：2025-2030\n2026 最佳飲用區間：2026-2029\n\n證據信心：高",
+    "verdict": "now",
+    "source": "Excel 行館大酒冰箱 適飲期研究版 202612",
+    "by": "Claude",
+    "at": "2026-12-06T16:42:34.000Z"
+   }
+  },
+  "W209": {
+   "wineName": "Siepi",
+   "wineryRegion": "Mazzei",
+   "vintage": "2006",
+   "entryDate": "",
+   "drinkWindow": "現在-2030",
+   "grapeNotes": "誠品",
+   "origin": "Italy",
+   "volume": "750ml",
+   "source": "購",
+   "color": "red",
+   "referencePrice": 5149,
+   "locations": [
+    {
+     "cabinet": "行館大酒冰箱",
+     "shelf": "第2層",
+     "quantity": 1
+    },
+    {
+     "cabinet": "行館大酒冰箱",
+     "shelf": "第3層",
+     "quantity": 1
+    }
+   ],
+   "status": "active",
+   "createdAt": "2026-12-06T16:42:34.000Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-06T16:42:34.000Z",
+   "updatedBy": "Claude",
+   "revision": 1,
+   "assess": {
+    "text": "結論：正值成熟飲用期\n\n酒評與依據\nWine Advocate 95，明確稱2006已在drinking potential高點；酒莊列Siepi具長期陳年能力。\n\n適飲階段\n建議適飲期：現在-2030\n2026 最佳飲用區間：2026-2029\n\n證據信心：高",
+    "verdict": "now",
+    "source": "Excel 行館大酒冰箱 適飲期研究版 202612",
+    "by": "Claude",
+    "at": "2026-12-06T16:42:34.000Z"
+   }
+  },
+  "W210": {
+   "wineName": "Château Gaudin Pauillac",
+   "wineryRegion": "Château Gaudin",
+   "vintage": "2011",
+   "entryDate": "",
+   "drinkWindow": "2019-2026",
+   "grapeNotes": "誠品",
+   "origin": "France",
+   "volume": "750ml",
+   "source": "購",
+   "color": "red",
+   "referencePrice": 1360,
+   "locations": [
+    {
+     "cabinet": "行館大酒冰箱",
+     "shelf": "第2層",
+     "quantity": 1
+    }
+   ],
+   "status": "active",
+   "createdAt": "2026-12-06T16:42:34.000Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-06T16:42:34.000Z",
+   "updatedBy": "Claude",
+   "revision": 1,
+   "assess": {
+    "text": "結論：建議近期喝\n\n酒評與依據\nWine Enthusiast 92：不是長期陳年型，建議2019起喝。\n\n適飲階段\n建議適飲期：2019-2026\n2026 最佳飲用區間：現在-2026\n\n證據信心：高",
+    "verdict": "past",
+    "source": "Excel 行館大酒冰箱 適飲期研究版 202612",
+    "by": "Claude",
+    "at": "2026-12-06T16:42:34.000Z"
+   }
+  },
+  "W211": {
+   "wineName": "The Heart Cabernet Sauvignon",
+   "wineryRegion": "IL Cuore",
+   "vintage": "2016",
+   "entryDate": "",
+   "drinkWindow": "現在-2027",
+   "grapeNotes": "AIT處長2020.12",
+   "origin": "United States",
+   "volume": "750ml",
+   "source": "贈",
+   "color": "red",
+   "referencePrice": 6330,
+   "locations": [
+    {
+     "cabinet": "行館大酒冰箱",
+     "shelf": "第2層",
+     "quantity": 1
+    }
+   ],
+   "status": "active",
+   "createdAt": "2026-12-06T16:42:34.000Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-06T16:42:34.000Z",
+   "updatedBy": "Claude",
+   "revision": 1,
+   "assess": {
+    "text": "結論：現在喝\n\n酒評與依據\niCheers明確列「現在適飲」；76% Cab/16 Petite Sirah/8 Merlot。\n\n適飲階段\n建議適飲期：現在-2027\n2026 最佳飲用區間：2026-2027\n\n證據信心：高",
+    "verdict": "now",
+    "source": "Excel 行館大酒冰箱 適飲期研究版 202612",
+    "by": "Claude",
+    "at": "2026-12-06T16:42:34.000Z"
+   }
+  },
+  "W212": {
+   "wineName": "Premium Reserve Limited Edition",
+   "wineryRegion": "Kanu",
+   "vintage": "2017",
+   "entryDate": "",
+   "drinkWindow": "2022-2032",
+   "grapeNotes": "鄭文燦2021.10",
+   "origin": "South Africa",
+   "volume": "750ml",
+   "source": "贈",
+   "color": "red",
+   "referencePrice": 1600,
+   "locations": [
+    {
+     "cabinet": "行館大酒冰箱",
+     "shelf": "第2層",
+     "quantity": 1
+    }
+   ],
+   "status": "active",
+   "createdAt": "2026-12-06T16:42:34.000Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-06T16:42:34.000Z",
+   "updatedBy": "Claude",
+   "revision": 1,
+   "assess": {
+    "text": "結論：可喝；中期陳年\n\n酒評與依據\n未找到精確酒款/年份的權威窗口；依南非Premium Reserve結構估算。\n\n適飲階段\n建議適飲期：2022-2032\n2026 最佳飲用區間：2026-2030\n\n證據信心：低",
+    "verdict": "now",
+    "source": "Excel 行館大酒冰箱 適飲期研究版 202612",
+    "by": "Claude",
+    "at": "2026-12-06T16:42:34.000Z"
+   }
+  },
+  "W213": {
+   "wineName": "Merlot",
+   "wineryRegion": "Oldenburg Vineyards/Banghoek Valley",
+   "vintage": "2012",
+   "entryDate": "",
+   "drinkWindow": "2017-2026",
+   "grapeNotes": "",
+   "origin": "South Africa",
+   "volume": "750ml",
+   "source": "購",
+   "color": "red",
+   "referencePrice": 1100,
+   "locations": [
+    {
+     "cabinet": "行館大酒冰箱",
+     "shelf": "第3層",
+     "quantity": 2
+    }
+   ],
+   "status": "active",
+   "createdAt": "2026-12-06T16:42:34.000Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-06T16:42:34.000Z",
+   "updatedBy": "Claude",
+   "revision": 1,
+   "assess": {
+    "text": "結論：優先喝\n\n適飲階段\n建議適飲期：2017-2026\n2026 最佳飲用區間：現在-2026\n\n證據信心：低",
+    "verdict": "past",
+    "source": "Excel 行館大酒冰箱 適飲期研究版 202612",
+    "by": "Claude",
+    "at": "2026-12-06T16:42:34.000Z"
+   }
+  },
+  "W214": {
+   "wineName": "Siepi",
+   "wineryRegion": "Mazzei",
+   "vintage": "1999",
+   "entryDate": "",
+   "drinkWindow": "現在-2030",
+   "grapeNotes": "誠品",
+   "origin": "Italy",
+   "volume": "750ml",
+   "source": "購",
+   "color": "red",
+   "referencePrice": 3720,
+   "locations": [
+    {
+     "cabinet": "行館大酒冰箱",
+     "shelf": "第3層",
+     "quantity": 1
+    }
+   ],
+   "status": "active",
+   "createdAt": "2026-12-06T16:42:34.000Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-06T16:42:34.000Z",
+   "updatedBy": "Claude",
+   "revision": 1,
+   "assess": {
+    "text": "結論：正值成熟飲用期\n\n酒評與依據\nWine Advocate 95，明確稱2006已在drinking potential高點；酒莊列Siepi具長期陳年能力。\n\n適飲階段\n建議適飲期：現在-2030\n2026 最佳飲用區間：2026-2029\n\n證據信心：高",
+    "verdict": "now",
+    "source": "Excel 行館大酒冰箱 適飲期研究版 202612",
+    "by": "Claude",
+    "at": "2026-12-06T16:42:34.000Z"
+   }
+  },
+  "W215": {
+   "wineName": "Savigny-Les-Beaune Premier Cru Les Lavières",
+   "wineryRegion": "Bouchard Père & Fils",
+   "vintage": "2003",
+   "entryDate": "",
+   "drinkWindow": "現在-2027",
+   "grapeNotes": "誠品",
+   "origin": "France",
+   "volume": "750ml",
+   "source": "購",
+   "color": "red",
+   "referencePrice": 1495,
+   "locations": [
+    {
+     "cabinet": "行館大酒冰箱",
+     "shelf": "第3層",
+     "quantity": 1
+    }
+   ],
+   "status": "active",
+   "createdAt": "2026-12-06T16:42:34.000Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-06T16:42:34.000Z",
+   "updatedBy": "Claude",
+   "revision": 1,
+   "assess": {
+    "text": "結論：建議近期喝\n\n酒評與依據\n未找到精確2003 tasting window；2003年份與Pinot Noir已23年，保守建議。\n\n適飲階段\n建議適飲期：現在-2027\n2026 最佳飲用區間：現在-2026\n\n證據信心：低",
+    "verdict": "past",
+    "source": "Excel 行館大酒冰箱 適飲期研究版 202612",
+    "by": "Claude",
+    "at": "2026-12-06T16:42:34.000Z"
+   }
+  },
+  "W216": {
+   "wineName": "Rioja Reserva",
+   "wineryRegion": "Remírez de Ganuza",
+   "vintage": "2005",
+   "entryDate": "",
+   "drinkWindow": "2015-2046",
+   "grapeNotes": "誠品",
+   "origin": "Spain",
+   "volume": "750ml",
+   "source": "購",
+   "color": "red",
+   "referencePrice": 2573,
+   "locations": [
+    {
+     "cabinet": "行館大酒冰箱",
+     "shelf": "第3層",
+     "quantity": 1
+    }
+   ],
+   "status": "active",
+   "createdAt": "2026-12-06T16:42:34.000Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-06T16:42:34.000Z",
+   "updatedBy": "Claude",
+   "revision": 1,
+   "assess": {
+    "text": "結論：仍可陳年；現階段可喝\n\n酒評與依據\nWA 96：再8–10年後開展並可至2046；WE 92。\n\n適飲階段\n建議適飲期：2015-2046\n2026 最佳飲用區間：2026-2035\n\n證據信心：高",
+    "verdict": "now",
+    "source": "Excel 行館大酒冰箱 適飲期研究版 202612",
+    "by": "Claude",
+    "at": "2026-12-06T16:42:34.000Z"
+   }
+  },
+  "W217": {
+   "wineName": "Chambolle-Musigny",
+   "wineryRegion": "Bouchard Père & Fils",
+   "vintage": "2003",
+   "entryDate": "",
+   "drinkWindow": "現在-2027",
+   "grapeNotes": "誠品",
+   "origin": "France",
+   "volume": "750ml",
+   "source": "",
+   "color": "red",
+   "referencePrice": 1805,
+   "locations": [
+    {
+     "cabinet": "行館大酒冰箱",
+     "shelf": "第4層",
+     "quantity": 1
+    }
+   ],
+   "status": "active",
+   "createdAt": "2026-12-06T16:42:34.000Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-06T16:42:34.000Z",
+   "updatedBy": "Claude",
+   "revision": 1,
+   "assess": {
+    "text": "結論：建議近期喝\n\n酒評與依據\n未找到精確2003權威窗口；Pinot Noir老年份應以瓶況優先。\n\n適飲階段\n建議適飲期：現在-2027\n2026 最佳飲用區間：現在-2026\n\n證據信心：低",
+    "verdict": "past",
+    "source": "Excel 行館大酒冰箱 適飲期研究版 202612",
+    "by": "Claude",
+    "at": "2026-12-06T16:42:34.000Z"
+   }
+  },
+  "W218": {
+   "wineName": "Château L’Hermitage",
+   "wineryRegion": "Château L’Hermitage de Matras",
+   "vintage": "2000",
+   "entryDate": "",
+   "drinkWindow": "現在",
+   "grapeNotes": "約 70% Merlot、30% Cabernet Franc",
+   "origin": "France",
+   "volume": "750ml",
+   "source": "",
+   "color": "red",
+   "referencePrice": 2500,
+   "locations": [
+    {
+     "cabinet": "行館大酒冰箱",
+     "shelf": "第4層",
+     "quantity": 4
+    }
+   ],
+   "status": "active",
+   "createdAt": "2026-12-06T16:42:34.000Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-06T16:42:34.000Z",
+   "updatedBy": "Claude",
+   "revision": 1
+  },
+  "W219": {
+   "wineName": "Riesling Alsace Grand Cru 'Altenberg de Wolxheim",
+   "wineryRegion": "Clément Lissner",
+   "vintage": "2011",
+   "entryDate": "",
+   "drinkWindow": "2016-2030",
+   "grapeNotes": "白酒",
+   "origin": "France",
+   "volume": "750ml",
+   "source": "",
+   "color": "white",
+   "referencePrice": 1588,
+   "locations": [
+    {
+     "cabinet": "行館大酒冰箱",
+     "shelf": "第4層",
+     "quantity": 1
+    }
+   ],
+   "status": "active",
+   "createdAt": "2026-12-06T16:42:34.000Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-06T16:42:34.000Z",
+   "updatedBy": "Claude",
+   "revision": 1,
+   "assess": {
+    "text": "結論：可喝；依保存狀態決定\n\n酒評與依據\n未找到精確酒款窗口；Alsace Grand Cru Riesling酸度支撐，保守中長期估算。\n\n適飲階段\n建議適飲期：2016-2030\n2026 最佳飲用區間：2026-2029\n\n證據信心：低",
+    "verdict": "now",
+    "source": "Excel 行館大酒冰箱 適飲期研究版 202612",
+    "by": "Claude",
+    "at": "2026-12-06T16:42:34.000Z"
+   }
+  },
+  "W220": {
+   "wineName": "Château Grand-Puy-Lacoste/Pauillac",
+   "wineryRegion": "Château Grand-Puy-Lacoste",
+   "vintage": "2017",
+   "entryDate": "",
+   "drinkWindow": "現在-2038",
+   "grapeNotes": "Cabernet Sauvignon 80%、Merlot 20%",
+   "origin": "France",
+   "volume": "750ml",
+   "source": "",
+   "color": "red",
+   "referencePrice": 2940,
+   "locations": [
+    {
+     "cabinet": "行館大酒冰箱",
+     "shelf": "第4層",
+     "quantity": 1
+    }
+   ],
+   "status": "active",
+   "createdAt": "2026-12-06T16:42:34.000Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-06T16:42:34.000Z",
+   "updatedBy": "Claude",
+   "revision": 1
+  },
+  "W221": {
+   "wineName": "Anthonij Rupert Syrah",
+   "wineryRegion": "Anthonij Rupert",
+   "vintage": "2015",
+   "entryDate": "",
+   "drinkWindow": "2020-2030",
+   "grapeNotes": "史瓦帝尼2023.9",
+   "origin": "South Africa",
+   "volume": "750ml",
+   "source": "贈",
+   "color": "red",
+   "referencePrice": 821,
+   "locations": [
+    {
+     "cabinet": "行館大酒冰箱",
+     "shelf": "第5層",
+     "quantity": 1
+    }
+   ],
+   "status": "active",
+   "createdAt": "2026-12-06T16:42:34.000Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-06T16:42:34.000Z",
+   "updatedBy": "Claude",
+   "revision": 1,
+   "assess": {
+    "text": "結論：可喝；仍可留\n\n酒評與依據\n酒莊2015品飲：黑果、白胡椒、煙燻、絲滑、結構；JS 91、WS 91、Tim Atkin 89。\n\n適飲階段\n建議適飲期：2020-2030\n2026 最佳飲用區間：2026-2029\n\n證據信心：高",
+    "verdict": "now",
+    "source": "Excel 行館大酒冰箱 適飲期研究版 202612",
+    "by": "Claude",
+    "at": "2026-12-06T16:42:34.000Z"
+   }
+  },
+  "W222": {
+   "wineName": "Puligny-Montrachet 1er Cru 'Champ-Gain'",
+   "wineryRegion": "Olivier Bernstein",
+   "vintage": "2010",
+   "entryDate": "",
+   "drinkWindow": "2014-2024",
+   "grapeNotes": "白酒Chardonnay",
+   "origin": "France",
+   "volume": "750ml",
+   "source": "",
+   "color": "white",
+   "referencePrice": 6090,
+   "locations": [
+    {
+     "cabinet": "行館大酒冰箱",
+     "shelf": "第5層",
+     "quantity": 1
+    }
+   ],
+   "status": "active",
+   "createdAt": "2026-12-06T16:42:34.000Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-06T16:42:34.000Z",
+   "updatedBy": "Claude",
+   "revision": 1,
+   "assess": {
+    "text": "結論：優先喝，注意白酒氧化\n\n酒評與依據\n未找到Olivier Bernstein精確2010窗口；同園區2010白酒資料多已進成熟後段。\n\n適飲階段\n建議適飲期：2014-2024\n2026 最佳飲用區間：現在-2026\n\n證據信心：中低",
+    "verdict": "past",
+    "source": "Excel 行館大酒冰箱 適飲期研究版 202612",
+    "by": "Claude",
+    "at": "2026-12-06T16:42:34.000Z"
+   }
+  },
+  "W223": {
+   "wineName": "Favorite Pic Saint-Loup",
+   "wineryRegion": "Château de Valflaunes",
+   "vintage": "1998",
+   "entryDate": "",
+   "drinkWindow": "現在-2028",
+   "grapeNotes": "",
+   "origin": "France",
+   "volume": "750ml",
+   "source": "",
+   "color": "red",
+   "referencePrice": 840,
+   "locations": [
+    {
+     "cabinet": "行館大酒冰箱",
+     "shelf": "第5層",
+     "quantity": 1
+    }
+   ],
+   "status": "active",
+   "createdAt": "2026-12-06T16:42:34.000Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-06T16:42:34.000Z",
+   "updatedBy": "Claude",
+   "revision": 1,
+   "assess": {
+    "text": "結論：成熟期，建議喝\n\n酒評與依據\n論壇實喝1998 Favorite：16/20級評價，80% Syrah/20% Grenache，成熟果味與木質。\n\n適飲階段\n建議適飲期：現在-2028\n2026 最佳飲用區間：現在-2026\n\n證據信心：中高",
+    "verdict": "past",
+    "source": "Excel 行館大酒冰箱 適飲期研究版 202612",
+    "by": "Claude",
+    "at": "2026-12-06T16:42:34.000Z"
+   }
+  },
+  "W224": {
+   "wineName": "Marmann-Schneider Riesling Kabinett Feinherb Schweicher Annaberg",
+   "wineryRegion": "Familienweingut Marmann-Schneider/MOSEL",
+   "vintage": "2010",
+   "entryDate": "",
+   "drinkWindow": "2015-2035",
+   "grapeNotes": "白酒",
+   "origin": "Germany",
+   "volume": "750ml",
+   "source": "",
+   "color": "white",
+   "referencePrice": 1120,
+   "locations": [
+    {
+     "cabinet": "行館大酒冰箱",
+     "shelf": "第5層",
+     "quantity": 1
+    }
+   ],
+   "status": "active",
+   "createdAt": "2026-12-06T16:42:34.000Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-06T16:42:34.000Z",
+   "updatedBy": "Claude",
+   "revision": 1,
+   "assess": {
+    "text": "結論：仍可喝；酸度與甜度有利陳年\n\n酒評與依據\n未找到精確酒款窗口；Mosel Feinherb/Kabinett結構通常具長期潛力。\n\n適飲階段\n建議適飲期：2015-2035\n2026 最佳飲用區間：2026-2028\n\n證據信心：中低",
+    "verdict": "now",
+    "source": "Excel 行館大酒冰箱 適飲期研究版 202612",
+    "by": "Claude",
+    "at": "2026-12-06T16:42:34.000Z"
+   }
+  },
+  "W225": {
+   "wineName": "Rosé Millésimé Brut Champagne",
+   "wineryRegion": "Henriot",
+   "vintage": "1988",
+   "entryDate": "",
+   "drinkWindow": "現在-2028",
+   "grapeNotes": "香檳",
+   "origin": "France",
+   "volume": "750ml",
+   "source": "",
+   "color": "white",
+   "referencePrice": 6660,
+   "locations": [
+    {
+     "cabinet": "行館大酒冰箱",
+     "shelf": "第5層",
+     "quantity": 1
+    }
+   ],
+   "status": "active",
+   "createdAt": "2026-12-06T16:42:34.000Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-06T16:42:34.000Z",
+   "updatedBy": "Claude",
+   "revision": 1,
+   "assess": {
+    "text": "結論：立即安排飲用\n\n酒評與依據\nTastingbook：1988經典年份、長壽慢熟；多位實喝者評分，已屬老年份香檳。\n\n適飲階段\n建議適飲期：現在-2028\n2026 最佳飲用區間：現在-2027\n\n證據信心：中高",
+    "verdict": "past",
+    "source": "Excel 行館大酒冰箱 適飲期研究版 202612",
+    "by": "Claude",
+    "at": "2026-12-06T16:42:34.000Z"
+   }
+  },
+  "W226": {
+   "wineName": "Château Fuissé Pouilly-Fuissé Les Combettes",
+   "wineryRegion": "Château Fuissé",
+   "vintage": "2006",
+   "entryDate": "",
+   "drinkWindow": "2012-2022",
+   "grapeNotes": "馬貢白酒",
+   "origin": "France",
+   "volume": "750ml",
+   "source": "",
+   "color": "white",
+   "referencePrice": 1050,
+   "locations": [
+    {
+     "cabinet": "行館大酒冰箱",
+     "shelf": "第5層",
+     "quantity": 1
+    }
+   ],
+   "status": "active",
+   "createdAt": "2026-12-06T16:42:34.000Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-06T16:42:34.000Z",
+   "updatedBy": "Claude",
+   "revision": 1,
+   "assess": {
+    "text": "結論：優先喝，注意氧化\n\n酒評與依據\nChâteau-Fuissé官方確認Les Combettes為代表地塊；未找到2006精確窗口。\n\n適飲階段\n建議適飲期：2012-2022\n2026 最佳飲用區間：現在-2026\n\n證據信心：中低",
+    "verdict": "past",
+    "source": "Excel 行館大酒冰箱 適飲期研究版 202612",
+    "by": "Claude",
+    "at": "2026-12-06T16:42:34.000Z"
+   }
+  },
+  "W227": {
+   "wineName": "Champagne Gioria-Latizeau Saulchery Brut香檳",
+   "wineryRegion": "Gioria-Latizeau/semi委製",
+   "vintage": "2012",
+   "entryDate": "",
+   "drinkWindow": "2018-2028",
+   "grapeNotes": "SEMI(非訂製同款約$800)",
+   "origin": "France",
+   "volume": "750ml",
+   "source": "贈",
+   "color": "white",
+   "referencePrice": 800,
+   "locations": [
+    {
+     "cabinet": "行館大酒冰箱",
+     "shelf": "第5層",
+     "quantity": 1
+    }
+   ],
+   "status": "active",
+   "createdAt": "2026-12-06T16:42:34.000Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-06T16:42:34.000Z",
+   "updatedBy": "Claude",
+   "revision": 1,
+   "assess": {
+    "text": "結論：現在喝\n\n酒評與依據\n酒莊：2012高日照、低產量、38% Chardonnay/59% Pinot Noir/3% Meunier；稱2012為great vintage。\n\n適飲階段\n建議適飲期：2018-2028\n2026 最佳飲用區間：2026-2028\n\n證據信心：高",
+    "verdict": "now",
+    "source": "Excel 行館大酒冰箱 適飲期研究版 202612",
+    "by": "Claude",
+    "at": "2026-12-06T16:42:34.000Z"
+   }
+  },
+  "W228": {
+   "wineName": "MUSANN BLANC",
+   "wineryRegion": "Weightstone威石東",
+   "vintage": "2023",
+   "entryDate": "",
+   "drinkWindow": "2024-2028",
+   "grapeNotes": "白酒/王震緯",
+   "origin": "Taiwan",
+   "volume": "750ml",
+   "source": "贈",
+   "color": "white",
+   "referencePrice": 3200,
+   "locations": [
+    {
+     "cabinet": "行館大酒冰箱",
+     "shelf": "第5層",
+     "quantity": 2
+    }
+   ],
+   "status": "active",
+   "createdAt": "2026-12-06T16:42:34.000Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-06T16:42:34.000Z",
+   "updatedBy": "Claude",
+   "revision": 1,
+   "assess": {
+    "text": "結論：現在喝最佳\n\n適飲階段\n建議適飲期：2024-2028\n2026 最佳飲用區間：2026-2027\n\n證據信心：中",
+    "verdict": "now",
+    "source": "Excel 行館大酒冰箱 適飲期研究版 202612",
+    "by": "Claude",
+    "at": "2026-12-06T16:42:34.000Z"
+   }
+  },
+  "W229": {
+   "wineName": "R&L Legras Cuvée Saint-Vincent",
+   "wineryRegion": "R&L Legras",
+   "vintage": "2000",
+   "entryDate": "",
+   "drinkWindow": "",
+   "grapeNotes": "2026.11估算價",
+   "origin": "France",
+   "volume": "750ml",
+   "source": "",
+   "color": "white",
+   "referencePrice": 5000,
+   "locations": [
+    {
+     "cabinet": "行館大酒冰箱",
+     "shelf": "第5層",
+     "quantity": 1
+    }
+   ],
+   "status": "active",
+   "createdAt": "2026-12-06T16:42:34.000Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-06T16:42:34.000Z",
+   "updatedBy": "Claude",
+   "revision": 1
+  },
+  "W230": {
+   "wineName": "Blanc de Blancs Brut N.V.",
+   "wineryRegion": "Veuve Ambal",
+   "vintage": "NV",
+   "entryDate": "",
+   "drinkWindow": "上市後約1-3年",
+   "grapeNotes": "香檳",
+   "origin": "France",
+   "volume": "750ml",
+   "source": "",
+   "color": "white",
+   "referencePrice": 730,
+   "locations": [
+    {
+     "cabinet": "行館大酒冰箱",
+     "shelf": "第5層",
+     "quantity": 1
+    }
+   ],
+   "status": "active",
+   "createdAt": "2026-12-06T16:42:34.000Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-06T16:42:34.000Z",
+   "updatedBy": "Claude",
+   "revision": 1,
+   "assess": {
+    "text": "結論：以新鮮度為主，近期喝\n\n酒評與依據\n酒莊：Chardonnay/Aligoté，18個月酒泥，強調鮮度與礦物感；NV不適合長期囤。\n\n適飲階段\n建議適飲期：上市後約1-3年\n2026 最佳飲用區間：2026-2027\n\n證據信心：高",
+    "verdict": "now",
+    "source": "Excel 行館大酒冰箱 適飲期研究版 202612",
+    "by": "Claude",
+    "at": "2026-12-06T16:42:34.000Z"
+   }
+  },
+  "W231": {
+   "wineName": "ALPS Musée du Vin 善光寺竜眼 Ryugan",
+   "wineryRegion": "株式会社アルプス（ALPS）",
+   "vintage": "2023",
+   "entryDate": "",
+   "drinkWindow": "",
+   "grapeNotes": "托哥哥日本帶回",
+   "origin": "Japan",
+   "volume": "750ml",
+   "source": "",
+   "color": "white",
+   "referencePrice": 350,
+   "locations": [
+    {
+     "cabinet": "行館大酒冰箱",
+     "shelf": "第6層",
+     "quantity": 1
+    }
+   ],
+   "status": "active",
+   "createdAt": "2026-12-06T16:42:34.000Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-06T16:42:34.000Z",
+   "updatedBy": "Claude",
+   "revision": 1
+  },
+  "W232": {
+   "wineName": "Abracadabra",
+   "wineryRegion": "Trossos del Priorat",
+   "vintage": "2021",
+   "entryDate": "",
+   "drinkWindow": "2022-2029",
+   "grapeNotes": "白酒/簡社長",
+   "origin": "Spain",
+   "volume": "750ml",
+   "source": "",
+   "color": "white",
+   "referencePrice": 1245,
+   "locations": [
+    {
+     "cabinet": "行館大酒冰箱",
+     "shelf": "第6層",
+     "quantity": 2
+    }
+   ],
+   "status": "active",
+   "createdAt": "2026-12-06T16:42:34.000Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-06T16:42:34.000Z",
+   "updatedBy": "Claude",
+   "revision": 1,
+   "assess": {
+    "text": "結論：現在喝\n\n酒評與依據\n酒莊：Garnacha Blanca/Macabeo，5月法國桶；實喝2023認為柔順、木質明顯但可飲。\n\n適飲階段\n建議適飲期：2022-2029\n2026 最佳飲用區間：2026-2027\n\n證據信心：中",
+    "verdict": "now",
+    "source": "Excel 行館大酒冰箱 適飲期研究版 202612",
+    "by": "Claude",
+    "at": "2026-12-06T16:42:34.000Z"
+   }
+  },
+  "W233": {
+   "wineName": "Chablis Grand Cru Les Clos",
+   "wineryRegion": "Domaine William Fevre",
+   "vintage": "2006",
+   "entryDate": "",
+   "drinkWindow": "2012-2025+",
+   "grapeNotes": "白酒/2026.12估算價",
+   "origin": "France",
+   "volume": "750ml",
+   "source": "",
+   "color": "white",
+   "referencePrice": "約7000",
+   "locations": [
+    {
+     "cabinet": "行館大酒冰箱",
+     "shelf": "第6層",
+     "quantity": 1
+    }
+   ],
+   "status": "active",
+   "createdAt": "2026-12-06T16:42:34.000Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-06T16:42:34.000Z",
+   "updatedBy": "Claude",
+   "revision": 1,
+   "assess": {
+    "text": "結論：成熟但仍可能很好；瓶況重要\n\n酒評與依據\nRP 95-96、ST 96、BH 92-95/95；早期評語稱可至少15年以上；論壇2011實喝95分。\n\n適飲階段\n建議適飲期：2012-2025+\n2026 最佳飲用區間：現在-2028\n\n證據信心：高",
+    "verdict": "now",
+    "source": "Excel 行館大酒冰箱 適飲期研究版 202612",
+    "by": "Claude",
+    "at": "2026-12-06T16:42:34.000Z"
+   }
+  },
+  "W234": {
+   "wineName": "Chablis Grand Cru Les Clos",
+   "wineryRegion": "Domaine William Fevre",
+   "vintage": "2008",
+   "entryDate": "",
+   "drinkWindow": "2015-2040+",
+   "grapeNotes": "白酒/2026.12估算價",
+   "origin": "France",
+   "volume": "750ml",
+   "source": "",
+   "color": "white",
+   "referencePrice": 6880,
+   "locations": [
+    {
+     "cabinet": "行館大酒冰箱",
+     "shelf": "第6層",
+     "quantity": 2
+    }
+   ],
+   "status": "active",
+   "createdAt": "2026-12-06T16:42:34.000Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-06T16:42:34.000Z",
+   "updatedBy": "Claude",
+   "revision": 1,
+   "assess": {
+    "text": "結論：現在非常值得喝，仍可長放\n\n酒評與依據\nBH 96、RP 96、JG/ST 95、WE 95；BH稱可做old bones；2016論壇實喝95且認為還能5年以上。\n\n適飲階段\n建議適飲期：2015-2040+\n2026 最佳飲用區間：2026-2035\n\n證據信心：高",
+    "verdict": "now",
+    "source": "Excel 行館大酒冰箱 適飲期研究版 202612",
+    "by": "Claude",
+    "at": "2026-12-06T16:42:34.000Z"
+   }
+  },
+  "W235": {
+   "wineName": "Chablis Premier Cru Vaulorent",
+   "wineryRegion": "Domaine William Fevre",
+   "vintage": "2008",
+   "entryDate": "",
+   "drinkWindow": "2012-2030+",
+   "grapeNotes": "白酒",
+   "origin": "France",
+   "volume": "750ml",
+   "source": "",
+   "color": "white",
+   "referencePrice": 2000,
+   "locations": [
+    {
+     "cabinet": "行館大酒冰箱",
+     "shelf": "第6層",
+     "quantity": 2
+    }
+   ],
+   "status": "active",
+   "createdAt": "2026-12-06T16:42:34.000Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-06T16:42:34.000Z",
+   "updatedBy": "Claude",
+   "revision": 1,
+   "assess": {
+    "text": "結論：成熟好喝，仍有潛力\n\n酒評與依據\nRP 95、BH 94、ST 93、WE/WS 92；RP稱可再dazzling decade+；2016論壇稱youthful。\n\n適飲階段\n建議適飲期：2012-2030+\n2026 最佳飲用區間：2026-2029\n\n證據信心：高",
+    "verdict": "now",
+    "source": "Excel 行館大酒冰箱 適飲期研究版 202612",
+    "by": "Claude",
+    "at": "2026-12-06T16:42:34.000Z"
+   }
+  },
+  "W236": {
+   "wineName": "Duhart-Milon Blanc",
+   "wineryRegion": "Château Duhart-Milon/Pauillac",
+   "vintage": "2023",
+   "entryDate": "",
+   "drinkWindow": "2024-2034",
+   "grapeNotes": "白酒",
+   "origin": "France",
+   "volume": "750ml",
+   "source": "",
+   "color": "white",
+   "referencePrice": 5400,
+   "locations": [
+    {
+     "cabinet": "行館大酒冰箱",
+     "shelf": "第6層",
+     "quantity": 2
+    }
+   ],
+   "status": "active",
+   "createdAt": "2026-12-06T16:42:34.000Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-06T16:42:34.000Z",
+   "updatedBy": "Claude",
+   "revision": 1,
+   "assess": {
+    "text": "結論：現在可喝；可留5年\n\n酒評與依據\nNeal Martin 91：2024-2034；Jeb Dunnuck 94；2023為新年份。\n\n適飲階段\n建議適飲期：2024-2034\n2026 最佳飲用區間：2026-2031\n\n證據信心：高",
+    "verdict": "now",
+    "source": "Excel 行館大酒冰箱 適飲期研究版 202612",
+    "by": "Claude",
+    "at": "2026-12-06T16:42:34.000Z"
+   }
+  },
+  "W237": {
+   "wineName": "Almaviva智利王",
+   "wineryRegion": "Almaviva",
+   "vintage": "2011",
+   "entryDate": "",
+   "drinkWindow": "2017-2030",
+   "grapeNotes": "吳寶田2025端午節贈*6",
+   "origin": "Chile",
+   "volume": "750ml",
+   "source": "贈",
+   "color": "red",
+   "referencePrice": 5910,
+   "locations": [
+    {
+     "cabinet": "行館大酒冰箱",
+     "shelf": "第7層",
+     "quantity": 4
+    }
+   ],
+   "status": "active",
+   "createdAt": "2026-12-06T16:42:34.000Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-06T16:42:34.000Z",
+   "updatedBy": "Claude",
+   "revision": 1,
+   "assess": {
+    "text": "結論：成熟期，建議喝\n\n酒評與依據\niCheers：WA 93、JS 95，明確列現在適飲；Magnum更利陳年。\n\n適飲階段\n建議適飲期：2017-2030\n2026 最佳飲用區間：現在-2028\n\n證據信心：高",
+    "verdict": "now",
+    "source": "Excel 行館大酒冰箱 適飲期研究版 202612",
+    "by": "Claude",
+    "at": "2026-12-06T16:42:34.000Z"
+   }
+  },
+  "W238": {
+   "wineName": "Cuvée des Enchanteleurs Brut Champagne(1500ml)",
+   "wineryRegion": "Henriot香檳★",
+   "vintage": "1988",
+   "entryDate": "",
+   "drinkWindow": "2020-2035",
+   "grapeNotes": "香檳",
+   "origin": "France",
+   "volume": "1500ml",
+   "source": "",
+   "color": "white",
+   "referencePrice": 12840,
+   "locations": [
+    {
+     "cabinet": "行館大酒冰箱",
+     "shelf": "第7層",
+     "quantity": 1
+    }
+   ],
+   "status": "active",
+   "createdAt": "2026-12-06T16:42:34.000Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-06T16:42:34.000Z",
+   "updatedBy": "Claude",
+   "revision": 1,
+   "assess": {
+    "text": "結論：成熟巔峰型，現在喝\n\n酒評與依據\nGault&Millau 98（2018）仍有新鮮度、結構與張力；Guide Hachette 2002亦稱13年後仍非常新鮮；Tastingbook 2020-2035。\n\n適飲階段\n建議適飲期：2020-2035\n2026 最佳飲用區間：現在-2030\n\n證據信心：高",
+    "verdict": "now",
+    "source": "Excel 行館大酒冰箱 適飲期研究版 202612",
+    "by": "Claude",
+    "at": "2026-12-06T16:42:34.000Z"
+   }
+  },
+  "W239": {
+   "wineName": "Fonterutoli Chianti Classico(1500ml)",
+   "wineryRegion": "Mazzei/Fonterutoli",
+   "vintage": "2002",
+   "entryDate": "",
+   "drinkWindow": "2010-2026",
+   "grapeNotes": "大瓶裝",
+   "origin": "Italy",
+   "volume": "1500ml",
+   "source": "",
+   "color": "red",
+   "referencePrice": 5000,
+   "locations": [
+    {
+     "cabinet": "行館大酒冰箱",
+     "shelf": "第7層",
+     "quantity": 1
+    }
+   ],
+   "status": "active",
+   "createdAt": "2026-12-06T16:42:34.000Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-06T16:42:34.000Z",
+   "updatedBy": "Claude",
+   "revision": 1,
+   "assess": {
+    "text": "結論：優先喝\n\n酒評與依據\n2002 Wine.com彙整WS/WE等約89分；已24年，Magnum稍有優勢但不宜再拖。\n\n適飲階段\n建議適飲期：2010-2026\n2026 最佳飲用區間：現在-2026\n\n證據信心：中",
+    "verdict": "past",
+    "source": "Excel 行館大酒冰箱 適飲期研究版 202612",
+    "by": "Claude",
+    "at": "2026-12-06T16:42:34.000Z"
+   }
+  },
+  "W240": {
+   "wineName": "Chianti Classico Riserva",
+   "wineryRegion": "Castello di Monsanto",
+   "vintage": "2018",
+   "entryDate": "",
+   "drinkWindow": "2023-2035",
+   "grapeNotes": "",
+   "origin": "Italy",
+   "volume": "750ml",
+   "source": "購",
+   "color": "red",
+   "referencePrice": 1300,
+   "locations": [
+    {
+     "cabinet": "行館大酒冰箱",
+     "shelf": "最下層",
+     "quantity": 3
+    }
+   ],
+   "status": "active",
+   "createdAt": "2026-12-06T16:42:34.000Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-06T16:42:34.000Z",
+   "updatedBy": "Claude",
+   "revision": 1,
+   "assess": {
+    "text": "結論：現在可喝，仍有潛力\n\n酒評與依據\nJS 95：需2–3年軟化、after 2023；Vinous 92；WS/W&S亦有評分。\n\n適飲階段\n建議適飲期：2023-2035\n2026 最佳飲用區間：2026-2032\n\n證據信心：高",
+    "verdict": "now",
+    "source": "Excel 行館大酒冰箱 適飲期研究版 202612",
+    "by": "Claude",
+    "at": "2026-12-06T16:42:34.000Z"
+   }
   }
  },
- "rev": 757,
- "updatedAt": "2026-12-06T15:42:46.836Z",
+ "rev": 758,
+ "updatedAt": "2026-12-06T16:42:34.000Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
