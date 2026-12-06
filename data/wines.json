@@ -1605,14 +1605,14 @@
    "origin": "Spain",
    "photo": "images/W038-1794287601736.jpg",
    "referencePrice": 930,
-   "revision": 5,
+   "revision": 6,
    "source": "贈",
    "status": "active",
-   "updatedAt": "2026-12-04T14:16:57.000Z",
-   "updatedBy": "Claude",
+   "updatedAt": "2026-12-06T15:10:21.114Z",
+   "updatedBy": "芝琦",
    "vintage": "2013",
    "volume": "750ml",
-   "wineName": "Selección Especial",
+   "wineName": "Selección Especial/RIOJA",
    "wineryRegion": "Marqués de Arviza(Boltun Group)",
    "color": "red",
    "photos": [
@@ -8283,8 +8283,8 @@
    "thumb": "images/W197-1796484693212-t.jpg"
   }
  },
- "rev": 753,
- "updatedAt": "2026-12-06T14:21:21.307Z",
+ "rev": 754,
+ "updatedAt": "2026-12-06T15:10:21.114Z",
  "pending": [],
  "capacity": {
   "8樓右LB櫃": {
