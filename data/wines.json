@@ -2293,11 +2293,11 @@
    ],
    "origin": "Spain",
    "photo": "images/W058-1794708654882.jpg",
-   "referencePrice": "NT$ 1345",
-   "revision": 4,
+   "referencePrice": "NT$ 1245",
+   "revision": 5,
    "source": "贈",
    "status": "active",
-   "updatedAt": "2026-12-06T14:21:11.706Z",
+   "updatedAt": "2026-12-06T14:21:21.307Z",
    "updatedBy": "芝琦",
    "vintage": "2022",
    "volume": "750ml",
@@ -8283,8 +8283,8 @@
    "thumb": "images/W197-1796484693212-t.jpg"
   }
  },
- "rev": 752,
- "updatedAt": "2026-12-06T14:21:11.706Z",
+ "rev": 753,
+ "updatedAt": "2026-12-06T14:21:21.307Z",
  "pending": [],
  "capacity": {
   "8樓右LB櫃": {
