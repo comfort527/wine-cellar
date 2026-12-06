@@ -1514,36 +1514,6 @@
     "at": "2026-12-04T15:50:49.000Z"
    }
   },
-  "W036": {
-   "createdAt": "",
-   "createdBy": "comfort527",
-   "drinkWindow": "",
-   "entryDate": "",
-   "grapeNotes": "AIT處長先生",
-   "locations": [],
-   "origin": "Turkey",
-   "photo": "images/W036-1795228186915.jpg",
-   "referencePrice": 900,
-   "revision": 6,
-   "source": "贈",
-   "status": "archived",
-   "updatedAt": "2026-11-21T03:53:34.650Z",
-   "updatedBy": "芝琦",
-   "vintage": "2021",
-   "volume": "750ml",
-   "wineName": "Arkeo Acikara/Cabernet Sauvignon",
-   "wineryRegion": "Likya/Mediterranean",
-   "color": "red",
-   "photos": [
-    {
-     "photo": "images/W036-1795228186915.jpg",
-     "thumb": "images/W036-1795228186915-t.jpg"
-    }
-   ],
-   "thumb": "images/W036-1795228186915-t.jpg",
-   "archivedAt": "2026-11-21T03:53:34.650Z",
-   "archivedBy": "芝琦"
-  },
   "W037": {
    "createdAt": "",
    "createdBy": "comfort527",
@@ -8283,8 +8253,8 @@
    "thumb": "images/W197-1796484693212-t.jpg"
   }
  },
- "rev": 754,
- "updatedAt": "2026-12-06T15:10:21.114Z",
+ "rev": 755,
+ "updatedAt": "2026-12-06T15:19:27.478Z",
  "pending": [],
  "capacity": {
   "8樓右LB櫃": {
