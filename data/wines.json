@@ -2287,18 +2287,18 @@
    "locations": [
     {
      "cabinet": "8樓右LB櫃",
-     "quantity": 1,
-     "shelf": "第7層"
+     "shelf": "第7層",
+     "quantity": 1
     }
    ],
    "origin": "Spain",
    "photo": "images/W058-1794708654882.jpg",
-   "referencePrice": 960,
-   "revision": 3,
+   "referencePrice": "NT$ 1345",
+   "revision": 4,
    "source": "贈",
    "status": "active",
-   "updatedAt": "2026-12-04T15:50:57.000Z",
-   "updatedBy": "Claude",
+   "updatedAt": "2026-12-06T14:21:11.706Z",
+   "updatedBy": "芝琦",
    "vintage": "2022",
    "volume": "750ml",
    "wineName": "Abracadabra",
@@ -2316,7 +2316,8 @@
     "source": "Claude Opus",
     "by": "Claude",
     "at": "2026-12-04T15:50:57.000Z"
-   }
+   },
+   "color": "white"
   },
   "W059": {
    "createdAt": "",
@@ -8282,8 +8283,8 @@
    "thumb": "images/W197-1796484693212-t.jpg"
   }
  },
- "rev": 751,
- "updatedAt": "2026-12-06T13:32:57.165Z",
+ "rev": 752,
+ "updatedAt": "2026-12-06T14:21:11.706Z",
  "pending": [],
  "capacity": {
   "8樓右LB櫃": {
