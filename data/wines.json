@@ -1290,7 +1290,7 @@
    "createdBy": "z1990729",
    "drinkWindow": "",
    "entryDate": "",
-   "grapeNotes": "利錦祥贈(7樓*3)",
+   "grapeNotes": "利錦祥贈",
    "locations": [
     {
      "cabinet": "7樓CAF",
@@ -1301,11 +1301,11 @@
    "origin": "United States",
    "photo": "images/W030-1794142303511.jpg",
    "referencePrice": 1000,
-   "revision": 15,
+   "revision": 16,
    "source": "贈",
    "status": "active",
-   "updatedAt": "2026-12-04T15:50:49.000Z",
-   "updatedBy": "Claude",
+   "updatedAt": "2026-12-07T01:26:29.418Z",
+   "updatedBy": "芝琦",
    "vintage": "2023",
    "volume": "750ml",
    "wineName": "Diamond Collection Black Label Claret",
@@ -9872,8 +9872,8 @@
    }
   }
  },
- "rev": 783,
- "updatedAt": "2026-12-07T01:25:51.225Z",
+ "rev": 784,
+ "updatedAt": "2026-12-07T01:26:29.418Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
