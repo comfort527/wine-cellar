@@ -9994,16 +9994,24 @@
    "status": "active",
    "createdAt": "2026-12-06T16:42:34.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-07T02:01:36.712Z",
+   "updatedAt": "2026-12-07T02:01:59.570Z",
    "updatedBy": "芝琦",
-   "revision": 3,
+   "revision": 4,
    "assess": {
     "text": "結論：成熟巔峰型，現在喝\n\n酒評與依據\nGault&Millau 98（2018）仍有新鮮度、結構與張力；Guide Hachette 2002亦稱13年後仍非常新鮮；Tastingbook 2020-2035。\n\n適飲階段\n建議適飲期：2020-2035\n2026 最佳飲用區間：現在-2030\n\n證據信心：高",
     "verdict": "now",
     "source": "Excel 行館大酒冰箱 適飲期研究版 202612",
     "by": "Claude",
     "at": "2026-12-06T16:42:34.000Z"
-   }
+   },
+   "photos": [
+    {
+     "photo": "images/W238-1796608917100.jpg",
+     "thumb": "images/W238-1796608917100-t.jpg"
+    }
+   ],
+   "photo": "images/W238-1796608917100.jpg",
+   "thumb": "images/W238-1796608917100-t.jpg"
   },
   "W239": {
    "wineName": "Fonterutoli Chianti Classico(1500ml)",
@@ -10072,8 +10080,8 @@
    }
   }
  },
- "rev": 835,
- "updatedAt": "2026-12-07T02:01:36.712Z",
+ "rev": 836,
+ "updatedAt": "2026-12-07T02:01:59.570Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
