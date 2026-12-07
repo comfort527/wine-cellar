@@ -9569,7 +9569,8 @@
     }
    ],
    "photo": "images/W224-1796608539891.jpg",
-   "thumb": "images/W224-1796608539891-t.jpg"
+   "thumb": "images/W224-1796608539891-t.jpg",
+   "priority": 2
   },
   "W225": {
    "wineName": "Cuvée des Enchanteleurs Brut Champagne",
@@ -10220,7 +10221,7 @@
    "thumb": "images/W240-1796609614669-t.jpg"
   }
  },
- "rev": 887,
+ "rev": 888,
  "updatedAt": "2026-12-07T14:27:36.214Z",
  "pending": [],
  "capacity": {
