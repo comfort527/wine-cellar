@@ -8451,16 +8451,24 @@
    "status": "active",
    "createdAt": "2026-12-06T16:42:34.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-06T16:42:34.000Z",
-   "updatedBy": "Claude",
-   "revision": 1,
+   "updatedAt": "2026-12-07T01:16:53.899Z",
+   "updatedBy": "芝琦",
+   "revision": 2,
    "assess": {
     "text": "結論：優先飲用；不是長期陳年型\n\n酒評與依據\n獺祭官方：冷藏保存，購買後3個月內；開瓶後1週內。\n\n適飲階段\n建議適飲期：購買後約3個月內\n2026 最佳飲用區間：購入後即飲至3個月\n\n證據信心：高",
     "verdict": "past",
     "source": "Excel 行館大酒冰箱 適飲期研究版 202612",
     "by": "Claude",
     "at": "2026-12-06T16:42:34.000Z"
-   }
+   },
+   "photos": [
+    {
+     "photo": "images/W200-1796606212047.jpg",
+     "thumb": "images/W200-1796606212047-t.jpg"
+    }
+   ],
+   "photo": "images/W200-1796606212047.jpg",
+   "thumb": "images/W200-1796606212047-t.jpg"
   },
   "W201": {
    "wineName": "Major",
@@ -9760,8 +9768,8 @@
    }
   }
  },
- "rev": 761,
- "updatedAt": "2026-12-07T01:16:39.099Z",
+ "rev": 762,
+ "updatedAt": "2026-12-07T01:16:53.899Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
