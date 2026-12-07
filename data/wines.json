@@ -9654,16 +9654,24 @@
    "status": "active",
    "createdAt": "2026-12-06T16:42:34.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-06T16:42:34.000Z",
-   "updatedBy": "Claude",
-   "revision": 1,
+   "updatedAt": "2026-12-07T02:06:00.232Z",
+   "updatedBy": "芝琦",
+   "revision": 2,
    "assess": {
     "text": "結論：現在喝\n\n酒評與依據\n酒莊：2012高日照、低產量、38% Chardonnay/59% Pinot Noir/3% Meunier；稱2012為great vintage。\n\n適飲階段\n建議適飲期：2018-2028\n2026 最佳飲用區間：2026-2028\n\n證據信心：高",
     "verdict": "now",
     "source": "Excel 行館大酒冰箱 適飲期研究版 202612",
     "by": "Claude",
     "at": "2026-12-06T16:42:34.000Z"
-   }
+   },
+   "photos": [
+    {
+     "photo": "images/W227-1796609158292.jpg",
+     "thumb": "images/W227-1796609158292-t.jpg"
+    }
+   ],
+   "photo": "images/W227-1796609158292.jpg",
+   "thumb": "images/W227-1796609158292-t.jpg"
   },
   "W228": {
    "wineName": "MUSANN BLANC",
@@ -10089,8 +10097,8 @@
    }
   }
  },
- "rev": 840,
- "updatedAt": "2026-12-07T02:05:17.599Z",
+ "rev": 841,
+ "updatedAt": "2026-12-07T02:06:00.232Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
