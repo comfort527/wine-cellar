@@ -8506,7 +8506,8 @@
     }
    ],
    "photo": "images/W200-1796606212047.jpg",
-   "thumb": "images/W200-1796606212047-t.jpg"
+   "thumb": "images/W200-1796606212047-t.jpg",
+   "priority": 4
   },
   "W201": {
    "wineName": "Major",
@@ -10206,7 +10207,7 @@
    "thumb": "images/W240-1796609614669-t.jpg"
   }
  },
- "rev": 859,
+ "rev": 860,
  "updatedAt": "2026-12-07T02:14:39.653Z",
  "pending": [],
  "capacity": {
