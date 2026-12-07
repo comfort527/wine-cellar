@@ -590,7 +590,7 @@ div.card:focus-visible{outline:2px solid var(--wine);outline-offset:2px}
 .pend-add .hint{margin:0}
 
 /* 紅酒紅色框、白酒綠色框 */
-:root{--ver:"20261207a";
+:root{--ver:"20261207b";
   --bg:#eef0ec; --surface:#ffffff; --surface-2:#f6f7f4; --sunk:#e4e8e3;
   --ink:#18201c; --muted:#5f6a64; --faint:#8c968f; --line:#dbe0da;
   --wine:#7a1f33; --wine-2:#5c1626; --on-wine:#ffffff; --wine-soft:#f3e4e7;
@@ -599,9 +599,9 @@ div.card:focus-visible{outline:2px solid var(--wine);outline-offset:2px}
   --ok:#2d7650; --bad:#a3233b; --bad-soft:#fbe8ec; --warn:#8a6315; --warn-soft:#fbf3df;
   --shadow:0 1px 2px rgba(20,30,25,.06),0 8px 24px rgba(20,30,25,.06);
   --shadow-lg:0 24px 64px rgba(10,16,13,.28);
-  --display:"Cormorant Garamond","Noto Serif TC",Georgia,"Times New Roman",serif;
-  --serif-tc:"Noto Serif TC","Songti TC",serif;
-  --body:"Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;
+  --display:"Cormorant Garamond","Iansui",Georgia,"Times New Roman",serif;   /* 數字、英文酒名用 Cormorant，中文用芫荽體 */
+  --serif-tc:"Iansui","Noto Sans TC","PingFang TC",serif;
+  --body:"Iansui","Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;
   --r:14px; --r-sm:10px;
   color-scheme:light;--ext:#9a7426;--star:#d99a14;--frame-red:#c65c6f;--frame-white:#6eb385;--frame-sweet:#e08a2e;--frame-sake:#ffffff;--frame-sake-edge:#c9cec7}
 @media (prefers-color-scheme:dark){:root{
@@ -1257,7 +1257,7 @@ div.card.ext{border:2px solid var(--line)}
 /* 取出待放：打開的紙箱。上面箱蓋是圖片（兩側箱蓋比正面各寬 7.4%），正面是紙板 */
 /* 取出待放：鉻線酒籃（icons/basket.png）。用九宮格切法：上面的提把和酒瓶、兩側鐵框、底框固定，中間的直鐵線跟著列數拉長。前面一整片磨砂面板，列與列之間用細線分隔 */
 .mc.bx{width:100%;max-width:320px;margin-left:auto;margin-right:auto;padding:0;color:#24272b;background:none;box-shadow:none;
-  border-style:solid;border-color:transparent;border-width:55px 48px 37px;border-image-source:url(icons/basket.png?v=20261207a);border-image-slice:111 96 75 fill;border-image-width:55px 48px 37px;border-image-repeat:stretch;filter:drop-shadow(0 8px 8px rgba(0,0,0,.22))}
+  border-style:solid;border-color:transparent;border-width:55px 48px 37px;border-image-source:url(icons/basket.png?v=20261207b);border-image-slice:111 96 75 fill;border-image-width:55px 48px 37px;border-image-repeat:stretch;filter:drop-shadow(0 8px 8px rgba(0,0,0,.22))}
 .bx-front{position:relative;margin:-1px -15px -21px;background:rgba(244,246,248,.86);-webkit-backdrop-filter:blur(3px);backdrop-filter:blur(3px);border:1px solid rgba(255,255,255,.75);border-radius:5px;box-shadow:0 1px 3px rgba(0,0,0,.14);overflow:hidden}
 .mc.bx{position:relative}
 /* 籃口（提把和酒瓶那塊）：點一下只看籃子裡的酒 */
