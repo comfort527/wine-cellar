@@ -10137,16 +10137,24 @@
    "status": "active",
    "createdAt": "2026-12-06T16:42:34.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-06T16:42:34.000Z",
-   "updatedBy": "Claude",
-   "revision": 1,
+   "updatedAt": "2026-12-07T02:12:41.890Z",
+   "updatedBy": "芝琦",
+   "revision": 2,
    "assess": {
     "text": "結論：優先喝\n\n酒評與依據\n2002 Wine.com彙整WS/WE等約89分；已24年，Magnum稍有優勢但不宜再拖。\n\n適飲階段\n建議適飲期：2010-2026\n2026 最佳飲用區間：現在-2026\n\n證據信心：中",
     "verdict": "past",
     "source": "Excel 行館大酒冰箱 適飲期研究版 202612",
     "by": "Claude",
     "at": "2026-12-06T16:42:34.000Z"
-   }
+   },
+   "photos": [
+    {
+     "photo": "images/W239-1796609560294.jpg",
+     "thumb": "images/W239-1796609560294-t.jpg"
+    }
+   ],
+   "photo": "images/W239-1796609560294.jpg",
+   "thumb": "images/W239-1796609560294-t.jpg"
   },
   "W240": {
    "wineName": "Chianti Classico Riserva",
@@ -10182,8 +10190,8 @@
    }
   }
  },
- "rev": 853,
- "updatedAt": "2026-12-07T02:12:16.284Z",
+ "rev": 854,
+ "updatedAt": "2026-12-07T02:12:41.890Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
