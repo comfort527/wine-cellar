@@ -8598,7 +8598,8 @@
     }
    ],
    "photo": "images/W202-1796606482887.jpg",
-   "thumb": "images/W202-1796606482887-t.jpg"
+   "thumb": "images/W202-1796606482887-t.jpg",
+   "priority": 2
   },
   "W203": {
    "wineName": "Reserve Cabernet Sauvignon",
@@ -10208,7 +10209,7 @@
    "thumb": "images/W240-1796609614669-t.jpg"
   }
  },
- "rev": 861,
+ "rev": 862,
  "updatedAt": "2026-12-07T02:14:39.653Z",
  "pending": [],
  "capacity": {
