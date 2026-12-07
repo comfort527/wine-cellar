@@ -8410,16 +8410,24 @@
    "status": "active",
    "createdAt": "2026-12-06T16:42:34.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-06T16:42:34.000Z",
-   "updatedBy": "Claude",
-   "revision": 1,
+   "updatedAt": "2026-12-07T01:16:39.099Z",
+   "updatedBy": "芝琦",
+   "revision": 2,
    "assess": {
     "text": "結論：現在可喝，但建議再放1–3年\n\n酒評與依據\nJames Suckling 97；Falstaff 95且指出單寧仍年輕；其他資料約2023/2029至2046。\n\n適飲階段\n建議適飲期：2026-2040\n2026 最佳飲用區間：2027-2035\n\n證據信心：高",
     "verdict": "hold",
     "source": "Excel 行館大酒冰箱 適飲期研究版 202612",
     "by": "Claude",
     "at": "2026-12-06T16:42:34.000Z"
-   }
+   },
+   "photos": [
+    {
+     "photo": "images/W199-1796606196773.jpg",
+     "thumb": "images/W199-1796606196773-t.jpg"
+    }
+   ],
+   "photo": "images/W199-1796606196773.jpg",
+   "thumb": "images/W199-1796606196773-t.jpg"
   },
   "W200": {
    "wineName": "獺祭純米大吟釀二割三分",
@@ -9752,8 +9760,8 @@
    }
   }
  },
- "rev": 760,
- "updatedAt": "2026-12-07T01:16:01.935Z",
+ "rev": 761,
+ "updatedAt": "2026-12-07T01:16:39.099Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
