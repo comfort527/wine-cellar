@@ -8545,16 +8545,24 @@
    "status": "active",
    "createdAt": "2026-12-06T16:42:34.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-06T16:42:34.000Z",
-   "updatedBy": "Claude",
-   "revision": 1,
+   "updatedAt": "2026-12-07T01:21:25.338Z",
+   "updatedBy": "芝琦",
+   "revision": 2,
    "assess": {
     "text": "結論：可喝；不建議再久放\n\n酒評與依據\n未找到精確年份權威適飲期；依Bordeaux結構估算。\n\n適飲階段\n建議適飲期：2020-2028\n2026 最佳飲用區間：2026-2027\n\n證據信心：低",
     "verdict": "past",
     "source": "Excel 行館大酒冰箱 適飲期研究版 202612",
     "by": "Claude",
     "at": "2026-12-06T16:42:34.000Z"
-   }
+   },
+   "photos": [
+    {
+     "photo": "images/W202-1796606482887.jpg",
+     "thumb": "images/W202-1796606482887-t.jpg"
+    }
+   ],
+   "photo": "images/W202-1796606482887.jpg",
+   "thumb": "images/W202-1796606482887-t.jpg"
   },
   "W203": {
    "wineName": "Reserve Cabernet Sauvignon",
@@ -9788,8 +9796,8 @@
    }
   }
  },
- "rev": 767,
- "updatedAt": "2026-12-07T01:20:55.206Z",
+ "rev": 768,
+ "updatedAt": "2026-12-07T01:21:25.338Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
