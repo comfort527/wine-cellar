@@ -9612,16 +9612,24 @@
    "status": "active",
    "createdAt": "2026-12-06T16:42:34.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-06T16:42:34.000Z",
-   "updatedBy": "Claude",
-   "revision": 1,
+   "updatedAt": "2026-12-07T02:02:37.781Z",
+   "updatedBy": "芝琦",
+   "revision": 2,
    "assess": {
     "text": "結論：優先喝，注意氧化\n\n酒評與依據\nChâteau-Fuissé官方確認Les Combettes為代表地塊；未找到2006精確窗口。\n\n適飲階段\n建議適飲期：2012-2022\n2026 最佳飲用區間：現在-2026\n\n證據信心：中低",
     "verdict": "past",
     "source": "Excel 行館大酒冰箱 適飲期研究版 202612",
     "by": "Claude",
     "at": "2026-12-06T16:42:34.000Z"
-   }
+   },
+   "photos": [
+    {
+     "photo": "images/W226-1796608955838.jpg",
+     "thumb": "images/W226-1796608955838-t.jpg"
+    }
+   ],
+   "photo": "images/W226-1796608955838.jpg",
+   "thumb": "images/W226-1796608955838-t.jpg"
   },
   "W227": {
    "wineName": "Champagne Gioria-Latizeau Saulchery Brut香檳",
@@ -10080,8 +10088,8 @@
    }
   }
  },
- "rev": 836,
- "updatedAt": "2026-12-07T02:01:59.570Z",
+ "rev": 837,
+ "updatedAt": "2026-12-07T02:02:37.781Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
