@@ -8694,7 +8694,8 @@
     }
    ],
    "photo": "images/W204-1796606563707.jpg",
-   "thumb": "images/W204-1796606563707-t.jpg"
+   "thumb": "images/W204-1796606563707-t.jpg",
+   "priority": 3
   },
   "W205": {
    "wineName": "American Institute in Taiwan（AIT）California Cabernet Sauvignon",
@@ -10210,7 +10211,7 @@
    "thumb": "images/W240-1796609614669-t.jpg"
   }
  },
- "rev": 863,
+ "rev": 864,
  "updatedAt": "2026-12-07T02:14:39.653Z",
  "pending": [],
  "capacity": {
