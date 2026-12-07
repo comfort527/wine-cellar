@@ -8815,16 +8815,24 @@
    "status": "active",
    "createdAt": "2026-12-06T16:42:34.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-06T16:42:34.000Z",
-   "updatedBy": "Claude",
-   "revision": 1,
+   "updatedAt": "2026-12-07T01:25:46.142Z",
+   "updatedBy": "芝琦",
+   "revision": 2,
    "assess": {
     "text": "結論：現在喝最佳\n\n酒評與依據\nFalstaff 92（2025）稱已可接近飲用、和諧；屬較易飲風格。\n\n適飲階段\n建議適飲期：2025-2030\n2026 最佳飲用區間：2026-2029\n\n證據信心：高",
     "verdict": "now",
     "source": "Excel 行館大酒冰箱 適飲期研究版 202612",
     "by": "Claude",
     "at": "2026-12-06T16:42:34.000Z"
-   }
+   },
+   "photos": [
+    {
+     "photo": "images/W208-1796606744726.jpg",
+     "thumb": "images/W208-1796606744726-t.jpg"
+    }
+   ],
+   "photo": "images/W208-1796606744726.jpg",
+   "thumb": "images/W208-1796606744726-t.jpg"
   },
   "W209": {
    "wineName": "Siepi",
@@ -9860,8 +9868,8 @@
    }
   }
  },
- "rev": 781,
- "updatedAt": "2026-12-07T01:24:58.246Z",
+ "rev": 782,
+ "updatedAt": "2026-12-07T01:25:46.142Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
