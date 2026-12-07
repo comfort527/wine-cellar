@@ -8955,16 +8955,24 @@
    "status": "active",
    "createdAt": "2026-12-06T16:42:34.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-06T16:42:34.000Z",
-   "updatedBy": "Claude",
-   "revision": 1,
+   "updatedAt": "2026-12-07T01:29:50.267Z",
+   "updatedBy": "芝琦",
+   "revision": 2,
    "assess": {
     "text": "結論：現在喝\n\n酒評與依據\niCheers明確列「現在適飲」；76% Cab/16 Petite Sirah/8 Merlot。\n\n適飲階段\n建議適飲期：現在-2027\n2026 最佳飲用區間：2026-2027\n\n證據信心：高",
     "verdict": "now",
     "source": "Excel 行館大酒冰箱 適飲期研究版 202612",
     "by": "Claude",
     "at": "2026-12-06T16:42:34.000Z"
-   }
+   },
+   "photos": [
+    {
+     "photo": "images/W211-1796606988950.jpg",
+     "thumb": "images/W211-1796606988950-t.jpg"
+    }
+   ],
+   "photo": "images/W211-1796606988950.jpg",
+   "thumb": "images/W211-1796606988950-t.jpg"
   },
   "W212": {
    "wineName": "Premium Reserve Limited Edition",
@@ -9896,8 +9904,8 @@
    }
   }
  },
- "rev": 790,
- "updatedAt": "2026-12-07T01:29:20.675Z",
+ "rev": 791,
+ "updatedAt": "2026-12-07T01:29:50.267Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
