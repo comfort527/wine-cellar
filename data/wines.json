@@ -5278,7 +5278,8 @@
      "by": "芝琦",
      "at": "2026-12-05T12:23:00.986Z"
     }
-   ]
+   ],
+   "priority": 1
   },
   "W126": {
    "wineName": "Remírez de Ganuza Gran Reserva★",
@@ -10217,7 +10218,7 @@
    "thumb": "images/W240-1796609614669-t.jpg"
   }
  },
- "rev": 876,
+ "rev": 877,
  "updatedAt": "2026-12-07T06:34:22.887Z",
  "pending": [],
  "capacity": {
