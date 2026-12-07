@@ -8631,9 +8631,9 @@
    "status": "active",
    "createdAt": "2026-12-06T16:42:34.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-07T01:22:45.795Z",
+   "updatedAt": "2026-12-07T01:22:49.688Z",
    "updatedBy": "芝琦",
-   "revision": 2,
+   "revision": 3,
    "assess": {
     "text": "結論：優先喝，注意白酒氧化風險\n\n酒評與依據\nBouchard官方確認Perrières為高聲望1er Cru；2005實喝資料稱礦物、酸度漂亮、很長。\n\n適飲階段\n建議適飲期：2012-2025\n2026 最佳飲用區間：現在-2027\n\n證據信心：高",
     "verdict": "past",
@@ -8645,6 +8645,10 @@
     {
      "photo": "images/W204-1796606563707.jpg",
      "thumb": "images/W204-1796606563707-t.jpg"
+    },
+    {
+     "photo": "images/W204-1796606568004.jpg",
+     "thumb": "images/W204-1796606568004-t.jpg"
     }
    ],
    "photo": "images/W204-1796606563707.jpg",
@@ -9816,8 +9820,8 @@
    }
   }
  },
- "rev": 771,
- "updatedAt": "2026-12-07T01:22:45.795Z",
+ "rev": 772,
+ "updatedAt": "2026-12-07T01:22:49.688Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
