@@ -9629,7 +9629,8 @@
     }
    ],
    "photo": "images/W226-1796608955838.jpg",
-   "thumb": "images/W226-1796608955838-t.jpg"
+   "thumb": "images/W226-1796608955838-t.jpg",
+   "priority": 4
   },
   "W227": {
    "wineName": "Champagne Gioria-Latizeau Saulchery Brut香檳",
@@ -10088,7 +10089,7 @@
    }
   }
  },
- "rev": 839,
+ "rev": 840,
  "updatedAt": "2026-12-07T02:05:17.599Z",
  "pending": [],
  "capacity": {
