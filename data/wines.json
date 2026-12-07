@@ -352,11 +352,11 @@
    "origin": "France,Bdx",
    "photo": "images/W008-1794230364125.jpg",
    "referencePrice": 4200,
-   "revision": 5,
+   "revision": 6,
    "source": "購",
    "status": "active",
-   "updatedAt": "2026-12-06T16:42:34.000Z",
-   "updatedBy": "Claude",
+   "updatedAt": "2026-12-07T01:33:22.592Z",
+   "updatedBy": "芝琦",
    "vintage": "2017",
    "volume": "750ml",
    "wineName": "Château Duhart-Milon",
@@ -369,7 +369,17 @@
     "by": "廖炎鴻",
     "at": "2026-11-24T12:42:45.555Z"
    },
-   "color": "red"
+   "color": "red",
+   "photos": [
+    {
+     "photo": "images/W008-1794230364125.jpg",
+     "thumb": "images/W008-1794230364125-q60-t.jpg"
+    },
+    {
+     "photo": "images/W008-1796607200775.jpg",
+     "thumb": "images/W008-1796607200775-t.jpg"
+    }
+   ]
   },
   "W009": {
    "createdAt": "",
@@ -9932,8 +9942,8 @@
    }
   }
  },
- "rev": 796,
- "updatedAt": "2026-12-07T01:32:58.417Z",
+ "rev": 797,
+ "updatedAt": "2026-12-07T01:33:22.592Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
