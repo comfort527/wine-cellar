@@ -9256,7 +9256,8 @@
     }
    ],
    "photo": "images/W217-1796607783685.jpg",
-   "thumb": "images/W217-1796607783685-t.jpg"
+   "thumb": "images/W217-1796607783685-t.jpg",
+   "priority": 4
   },
   "W218": {
    "wineName": "Château L’Hermitage",
@@ -9990,7 +9991,7 @@
    }
   }
  },
- "rev": 813,
+ "rev": 814,
  "updatedAt": "2026-12-07T01:43:13.613Z",
  "pending": [],
  "capacity": {
