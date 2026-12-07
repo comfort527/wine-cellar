@@ -8644,7 +8644,8 @@
     }
    ],
    "photo": "images/W203-1796606512494.jpg",
-   "thumb": "images/W203-1796606512494-t.jpg"
+   "thumb": "images/W203-1796606512494-t.jpg",
+   "priority": 2
   },
   "W204": {
    "wineName": "Meursault Perrieres",
@@ -10209,7 +10210,7 @@
    "thumb": "images/W240-1796609614669-t.jpg"
   }
  },
- "rev": 862,
+ "rev": 863,
  "updatedAt": "2026-12-07T02:14:39.653Z",
  "pending": [],
  "capacity": {
