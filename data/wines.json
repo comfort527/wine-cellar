@@ -8725,9 +8725,9 @@
    "status": "active",
    "createdAt": "2026-12-06T16:42:34.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-07T01:24:01.490Z",
+   "updatedAt": "2026-12-07T01:24:06.380Z",
    "updatedBy": "芝琦",
-   "revision": 2,
+   "revision": 3,
    "assess": {
     "text": "結論：可喝但仍有陳年潛力\n\n酒評與依據\n酒莊/Tim Atkin：2015 M.P.H.S. 95分，50% Cab/50% Cab Franc，結構、優雅；限量旗艦。\n\n適飲階段\n建議適飲期：2024-2038\n2026 最佳飲用區間：2027-2035\n\n證據信心：高",
     "verdict": "hold",
@@ -8739,6 +8739,10 @@
     {
      "photo": "images/W206-1796606640087.jpg",
      "thumb": "images/W206-1796606640087-t.jpg"
+    },
+    {
+     "photo": "images/W206-1796606644251.jpg",
+     "thumb": "images/W206-1796606644251-t.jpg"
     }
    ],
    "photo": "images/W206-1796606640087.jpg",
@@ -9844,8 +9848,8 @@
    }
   }
  },
- "rev": 776,
- "updatedAt": "2026-12-07T01:24:01.490Z",
+ "rev": 777,
+ "updatedAt": "2026-12-07T01:24:06.380Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
