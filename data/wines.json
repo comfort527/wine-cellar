@@ -9343,8 +9343,8 @@
    "thumb": "images/W219-1796607979530-t.jpg"
   },
   "W220": {
-   "wineName": "Château Grand-Puy-Lacoste/Pauillac",
-   "wineryRegion": "Château Grand-Puy-Lacoste",
+   "wineName": "Château Grand-Puy-Lacoste",
+   "wineryRegion": "Château Grand-Puy-Lacoste/Pauillac",
    "vintage": "2017",
    "entryDate": "",
    "drinkWindow": "現在-2038",
@@ -9364,9 +9364,9 @@
    "status": "active",
    "createdAt": "2026-12-06T16:42:34.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-06T16:42:34.000Z",
-   "updatedBy": "Claude",
-   "revision": 1
+   "updatedAt": "2026-12-07T01:47:09.128Z",
+   "updatedBy": "芝琦",
+   "revision": 2
   },
   "W221": {
    "wineName": "Anthonij Rupert Syrah",
@@ -10015,8 +10015,8 @@
    }
   }
  },
- "rev": 822,
- "updatedAt": "2026-12-07T01:46:25.743Z",
+ "rev": 823,
+ "updatedAt": "2026-12-07T01:47:09.128Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
