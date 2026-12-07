@@ -8968,7 +8968,8 @@
     }
    ],
    "photo": "images/W210-1796606928413.jpg",
-   "thumb": "images/W210-1796606928413-t.jpg"
+   "thumb": "images/W210-1796606928413-t.jpg",
+   "priority": 4
   },
   "W211": {
    "wineName": "The Heart Cabernet Sauvignon",
@@ -10213,7 +10214,7 @@
    "thumb": "images/W240-1796609614669-t.jpg"
   }
  },
- "rev": 866,
+ "rev": 867,
  "updatedAt": "2026-12-07T02:14:39.653Z",
  "pending": [],
  "capacity": {
