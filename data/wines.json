@@ -9364,9 +9364,17 @@
    "status": "active",
    "createdAt": "2026-12-06T16:42:34.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-07T01:47:09.128Z",
+   "updatedAt": "2026-12-07T01:47:57.747Z",
    "updatedBy": "芝琦",
-   "revision": 2
+   "revision": 3,
+   "photos": [
+    {
+     "photo": "images/W220-1796608075160.jpg",
+     "thumb": "images/W220-1796608075160-t.jpg"
+    }
+   ],
+   "photo": "images/W220-1796608075160.jpg",
+   "thumb": "images/W220-1796608075160-t.jpg"
   },
   "W221": {
    "wineName": "Anthonij Rupert Syrah",
@@ -10015,8 +10023,8 @@
    }
   }
  },
- "rev": 823,
- "updatedAt": "2026-12-07T01:47:09.128Z",
+ "rev": 824,
+ "updatedAt": "2026-12-07T01:47:57.747Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
