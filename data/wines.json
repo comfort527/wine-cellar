@@ -10051,16 +10051,24 @@
    "status": "active",
    "createdAt": "2026-12-06T16:42:34.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-06T16:42:34.000Z",
-   "updatedBy": "Claude",
-   "revision": 1,
+   "updatedAt": "2026-12-07T02:12:11.891Z",
+   "updatedBy": "芝琦",
+   "revision": 2,
    "assess": {
     "text": "結論：成熟期，建議喝\n\n酒評與依據\niCheers：WA 93、JS 95，明確列現在適飲；Magnum更利陳年。\n\n適飲階段\n建議適飲期：2017-2030\n2026 最佳飲用區間：現在-2028\n\n證據信心：高",
     "verdict": "now",
     "source": "Excel 行館大酒冰箱 適飲期研究版 202612",
     "by": "Claude",
     "at": "2026-12-06T16:42:34.000Z"
-   }
+   },
+   "photos": [
+    {
+     "photo": "images/W237-1796609529885.jpg",
+     "thumb": "images/W237-1796609529885-t.jpg"
+    }
+   ],
+   "photo": "images/W237-1796609529885.jpg",
+   "thumb": "images/W237-1796609529885-t.jpg"
   },
   "W238": {
    "wineName": "Rosé Millésimé Brut Champagne(1500ml)",
@@ -10170,8 +10178,8 @@
    }
   }
  },
- "rev": 851,
- "updatedAt": "2026-12-07T02:11:52.119Z",
+ "rev": 852,
+ "updatedAt": "2026-12-07T02:12:11.891Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
