@@ -8799,7 +8799,7 @@
    "vintage": "2022",
    "entryDate": "",
    "drinkWindow": "2025-2030",
-   "grapeNotes": "谷立言2025.12.3",
+   "grapeNotes": "谷立言2025.12.3（利錦祥贈2023年份）",
    "origin": "United States",
    "volume": "750ml",
    "source": "贈",
@@ -8815,9 +8815,9 @@
    "status": "active",
    "createdAt": "2026-12-06T16:42:34.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-07T01:25:51.225Z",
+   "updatedAt": "2026-12-07T01:27:42.489Z",
    "updatedBy": "芝琦",
-   "revision": 3,
+   "revision": 4,
    "assess": {
     "text": "結論：現在喝最佳\n\n酒評與依據\nFalstaff 92（2025）稱已可接近飲用、和諧；屬較易飲風格。\n\n適飲階段\n建議適飲期：2025-2030\n2026 最佳飲用區間：2026-2029\n\n證據信心：高",
     "verdict": "now",
@@ -9872,8 +9872,8 @@
    }
   }
  },
- "rev": 785,
- "updatedAt": "2026-12-07T01:27:13.038Z",
+ "rev": 786,
+ "updatedAt": "2026-12-07T01:27:42.489Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
