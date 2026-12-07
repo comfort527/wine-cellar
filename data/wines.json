@@ -8865,16 +8865,24 @@
    "status": "active",
    "createdAt": "2026-12-06T16:42:34.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-06T16:42:34.000Z",
-   "updatedBy": "Claude",
-   "revision": 1,
+   "updatedAt": "2026-12-07T01:28:10.738Z",
+   "updatedBy": "芝琦",
+   "revision": 2,
    "assess": {
     "text": "結論：正值成熟飲用期\n\n酒評與依據\nWine Advocate 95，明確稱2006已在drinking potential高點；酒莊列Siepi具長期陳年能力。\n\n適飲階段\n建議適飲期：現在-2030\n2026 最佳飲用區間：2026-2029\n\n證據信心：高",
     "verdict": "now",
     "source": "Excel 行館大酒冰箱 適飲期研究版 202612",
     "by": "Claude",
     "at": "2026-12-06T16:42:34.000Z"
-   }
+   },
+   "photos": [
+    {
+     "photo": "images/W209-1796606888320.jpg",
+     "thumb": "images/W209-1796606888320-t.jpg"
+    }
+   ],
+   "photo": "images/W209-1796606888320.jpg",
+   "thumb": "images/W209-1796606888320-t.jpg"
   },
   "W210": {
    "wineName": "Château Gaudin Pauillac",
@@ -9872,8 +9880,8 @@
    }
   }
  },
- "rev": 786,
- "updatedAt": "2026-12-07T01:27:42.489Z",
+ "rev": 787,
+ "updatedAt": "2026-12-07T01:28:10.738Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
