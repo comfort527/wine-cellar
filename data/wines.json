@@ -8906,9 +8906,9 @@
    "status": "active",
    "createdAt": "2026-12-06T16:42:34.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-07T01:28:50.045Z",
+   "updatedAt": "2026-12-07T01:28:54.869Z",
    "updatedBy": "芝琦",
-   "revision": 2,
+   "revision": 3,
    "assess": {
     "text": "結論：建議近期喝\n\n酒評與依據\nWine Enthusiast 92：不是長期陳年型，建議2019起喝。\n\n適飲階段\n建議適飲期：2019-2026\n2026 最佳飲用區間：現在-2026\n\n證據信心：高",
     "verdict": "past",
@@ -8920,6 +8920,10 @@
     {
      "photo": "images/W210-1796606928413.jpg",
      "thumb": "images/W210-1796606928413-t.jpg"
+    },
+    {
+     "photo": "images/W210-1796606932493.jpg",
+     "thumb": "images/W210-1796606932493-t.jpg"
     }
    ],
    "photo": "images/W210-1796606928413.jpg",
@@ -9888,8 +9892,8 @@
    }
   }
  },
- "rev": 788,
- "updatedAt": "2026-12-07T01:28:50.045Z",
+ "rev": 789,
+ "updatedAt": "2026-12-07T01:28:54.869Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
