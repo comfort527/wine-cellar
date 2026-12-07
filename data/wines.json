@@ -8770,9 +8770,9 @@
    "status": "active",
    "createdAt": "2026-12-06T16:42:34.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-07T01:24:50.130Z",
+   "updatedAt": "2026-12-07T01:24:54.129Z",
    "updatedBy": "芝琦",
-   "revision": 3,
+   "revision": 4,
    "assess": {
     "text": "結論：應盡快喝\n\n酒評與依據\nGuide Hachette明確給2020-2024；評語稱和諧、圓潤、絲滑。\n\n適飲階段\n建議適飲期：2020-2024\n2026 最佳飲用區間：現在-2026\n\n證據信心：高",
     "verdict": "past",
@@ -8782,16 +8782,12 @@
    },
    "photos": [
     {
-     "photo": "images/W207-1796606684603.jpg",
-     "thumb": "images/W207-1796606684603-t.jpg"
-    },
-    {
      "photo": "images/W207-1796606688504.jpg",
      "thumb": "images/W207-1796606688504-t.jpg"
     }
    ],
-   "photo": "images/W207-1796606684603.jpg",
-   "thumb": "images/W207-1796606684603-t.jpg"
+   "photo": "images/W207-1796606688504.jpg",
+   "thumb": "images/W207-1796606688504-t.jpg"
   },
   "W208": {
    "wineName": "Diamond Collections Black Label Claret Cabernet Sauvignon",
@@ -9860,8 +9856,8 @@
    }
   }
  },
- "rev": 779,
- "updatedAt": "2026-12-07T01:24:50.130Z",
+ "rev": 780,
+ "updatedAt": "2026-12-07T01:24:54.129Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
