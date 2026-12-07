@@ -10010,16 +10010,24 @@
    "status": "active",
    "createdAt": "2026-12-06T16:42:34.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-06T16:42:34.000Z",
-   "updatedBy": "Claude",
-   "revision": 1,
+   "updatedAt": "2026-12-07T02:11:52.119Z",
+   "updatedBy": "芝琦",
+   "revision": 2,
    "assess": {
     "text": "結論：現在可喝；可留5年\n\n酒評與依據\nNeal Martin 91：2024-2034；Jeb Dunnuck 94；2023為新年份。\n\n適飲階段\n建議適飲期：2024-2034\n2026 最佳飲用區間：2026-2031\n\n證據信心：高",
     "verdict": "now",
     "source": "Excel 行館大酒冰箱 適飲期研究版 202612",
     "by": "Claude",
     "at": "2026-12-06T16:42:34.000Z"
-   }
+   },
+   "photos": [
+    {
+     "photo": "images/W236-1796609510377.jpg",
+     "thumb": "images/W236-1796609510377-t.jpg"
+    }
+   ],
+   "photo": "images/W236-1796609510377.jpg",
+   "thumb": "images/W236-1796609510377-t.jpg"
   },
   "W237": {
    "wineName": "Almaviva智利王",
@@ -10162,8 +10170,8 @@
    }
   }
  },
- "rev": 850,
- "updatedAt": "2026-12-07T02:11:36.520Z",
+ "rev": 851,
+ "updatedAt": "2026-12-07T02:11:52.119Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
