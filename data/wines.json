@@ -9969,16 +9969,24 @@
    "status": "active",
    "createdAt": "2026-12-06T16:42:34.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-06T16:42:34.000Z",
-   "updatedBy": "Claude",
-   "revision": 1,
+   "updatedAt": "2026-12-07T02:11:36.520Z",
+   "updatedBy": "芝琦",
+   "revision": 2,
    "assess": {
     "text": "結論：成熟好喝，仍有潛力\n\n酒評與依據\nRP 95、BH 94、ST 93、WE/WS 92；RP稱可再dazzling decade+；2016論壇稱youthful。\n\n適飲階段\n建議適飲期：2012-2030+\n2026 最佳飲用區間：2026-2029\n\n證據信心：高",
     "verdict": "now",
     "source": "Excel 行館大酒冰箱 適飲期研究版 202612",
     "by": "Claude",
     "at": "2026-12-06T16:42:34.000Z"
-   }
+   },
+   "photos": [
+    {
+     "photo": "images/W235-1796609494026.jpg",
+     "thumb": "images/W235-1796609494026-t.jpg"
+    }
+   ],
+   "photo": "images/W235-1796609494026.jpg",
+   "thumb": "images/W235-1796609494026-t.jpg"
   },
   "W236": {
    "wineName": "Duhart-Milon Blanc",
@@ -10154,8 +10162,8 @@
    }
   }
  },
- "rev": 849,
- "updatedAt": "2026-12-07T02:11:16.374Z",
+ "rev": 850,
+ "updatedAt": "2026-12-07T02:11:36.520Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
