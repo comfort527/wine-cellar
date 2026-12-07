@@ -8552,7 +8552,8 @@
     }
    ],
    "photo": "images/W201-1796606235412.jpg",
-   "thumb": "images/W201-1796606235412-t.jpg"
+   "thumb": "images/W201-1796606235412-t.jpg",
+   "priority": 2
   },
   "W202": {
    "wineName": "Sainte Jeanne de Lestnnac",
@@ -10207,7 +10208,7 @@
    "thumb": "images/W240-1796609614669-t.jpg"
   }
  },
- "rev": 860,
+ "rev": 861,
  "updatedAt": "2026-12-07T02:14:39.653Z",
  "pending": [],
  "capacity": {
