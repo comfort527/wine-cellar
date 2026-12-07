@@ -9505,7 +9505,8 @@
     }
    ],
    "photo": "images/W223-1796608467318.jpg",
-   "thumb": "images/W223-1796608467318-t.jpg"
+   "thumb": "images/W223-1796608467318-t.jpg",
+   "priority": 4
   },
   "W224": {
    "wineName": "Marmann-Schneider Riesling Kabinett Feinherb Schweicher Annaberg",
@@ -10055,7 +10056,7 @@
    }
   }
  },
- "rev": 829,
+ "rev": 830,
  "updatedAt": "2026-12-07T01:54:28.728Z",
  "pending": [],
  "capacity": {
