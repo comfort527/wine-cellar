@@ -9141,9 +9141,9 @@
    "status": "active",
    "createdAt": "2026-12-06T16:42:34.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-07T01:35:54.414Z",
+   "updatedAt": "2026-12-07T01:35:58.942Z",
    "updatedBy": "芝琦",
-   "revision": 4,
+   "revision": 5,
    "assess": {
     "text": "結論：建議近期喝\n\n酒評與依據\n未找到精確2003 tasting window；2003年份與Pinot Noir已23年，保守建議。\n\n適飲階段\n建議適飲期：現在-2027\n2026 最佳飲用區間：現在-2026\n\n證據信心：低",
     "verdict": "past",
@@ -9155,6 +9155,10 @@
     {
      "photo": "images/W215-1796607347894.jpg",
      "thumb": "images/W215-1796607347894-t.jpg"
+    },
+    {
+     "photo": "images/W215-1796607352720.jpg",
+     "thumb": "images/W215-1796607352720-t.jpg"
     }
    ],
    "photo": "images/W215-1796607347894.jpg",
@@ -9970,8 +9974,8 @@
    }
   }
  },
- "rev": 803,
- "updatedAt": "2026-12-07T01:35:54.414Z",
+ "rev": 804,
+ "updatedAt": "2026-12-07T01:35:58.942Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
