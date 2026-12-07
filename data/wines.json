@@ -1229,11 +1229,11 @@
    "origin": "Italy",
    "photo": "images/W029-1794287528467.jpg",
    "referencePrice": 1750,
-   "revision": 9,
+   "revision": 10,
    "source": "購",
    "status": "active",
-   "updatedAt": "2026-12-06T16:42:34.000Z",
-   "updatedBy": "Claude",
+   "updatedAt": "2026-12-07T01:17:53.468Z",
+   "updatedBy": "芝琦",
    "vintage": "NV",
    "volume": "750ml",
    "wineName": "Edizione CINQUE AUTOCTONI(混血王子)",
@@ -1242,6 +1242,10 @@
     {
      "photo": "images/W029-1794287528467.jpg",
      "thumb": "images/W029-1794287528467-t.jpg"
+    },
+    {
+     "photo": "images/W029-1796606272050.jpg",
+     "thumb": "images/W029-1796606272050-t.jpg"
     }
    ],
    "thumb": "images/W029-1794287528467-t.jpg",
@@ -9780,8 +9784,8 @@
    }
   }
  },
- "rev": 764,
- "updatedAt": "2026-12-07T01:17:21.496Z",
+ "rev": 765,
+ "updatedAt": "2026-12-07T01:17:53.468Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
