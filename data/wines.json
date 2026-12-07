@@ -9571,16 +9571,24 @@
    "status": "active",
    "createdAt": "2026-12-06T16:42:34.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-06T16:42:34.000Z",
-   "updatedBy": "Claude",
-   "revision": 1,
+   "updatedAt": "2026-12-07T01:56:07.734Z",
+   "updatedBy": "芝琦",
+   "revision": 2,
    "assess": {
     "text": "結論：立即安排飲用\n\n酒評與依據\nTastingbook：1988經典年份、長壽慢熟；多位實喝者評分，已屬老年份香檳。\n\n適飲階段\n建議適飲期：現在-2028\n2026 最佳飲用區間：現在-2027\n\n證據信心：中高",
     "verdict": "past",
     "source": "Excel 行館大酒冰箱 適飲期研究版 202612",
     "by": "Claude",
     "at": "2026-12-06T16:42:34.000Z"
-   }
+   },
+   "photos": [
+    {
+     "photo": "images/W225-1796608565710.jpg",
+     "thumb": "images/W225-1796608565710-t.jpg"
+    }
+   ],
+   "photo": "images/W225-1796608565710.jpg",
+   "thumb": "images/W225-1796608565710-t.jpg"
   },
   "W226": {
    "wineName": "Château Fuissé Pouilly-Fuissé Les Combettes",
@@ -10064,8 +10072,8 @@
    }
   }
  },
- "rev": 831,
- "updatedAt": "2026-12-07T01:55:42.754Z",
+ "rev": 832,
+ "updatedAt": "2026-12-07T01:56:07.734Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
