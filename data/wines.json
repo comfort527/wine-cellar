@@ -9100,7 +9100,8 @@
     }
    ],
    "photo": "images/W213-1796607284249.jpg",
-   "thumb": "images/W213-1796607284249-t.jpg"
+   "thumb": "images/W213-1796607284249-t.jpg",
+   "priority": 4
   },
   "W214": {
    "wineName": "Siepi",
@@ -10214,7 +10215,7 @@
    "thumb": "images/W240-1796609614669-t.jpg"
   }
  },
- "rev": 867,
+ "rev": 868,
  "updatedAt": "2026-12-07T02:14:39.653Z",
  "pending": [],
  "capacity": {
