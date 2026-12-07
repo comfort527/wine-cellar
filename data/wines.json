@@ -10178,20 +10178,28 @@
    "status": "active",
    "createdAt": "2026-12-06T16:42:34.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-06T16:42:34.000Z",
-   "updatedBy": "Claude",
-   "revision": 1,
+   "updatedAt": "2026-12-07T02:13:16.478Z",
+   "updatedBy": "芝琦",
+   "revision": 2,
    "assess": {
     "text": "結論：現在可喝，仍有潛力\n\n酒評與依據\nJS 95：需2–3年軟化、after 2023；Vinous 92；WS/W&S亦有評分。\n\n適飲階段\n建議適飲期：2023-2035\n2026 最佳飲用區間：2026-2032\n\n證據信心：高",
     "verdict": "now",
     "source": "Excel 行館大酒冰箱 適飲期研究版 202612",
     "by": "Claude",
     "at": "2026-12-06T16:42:34.000Z"
-   }
+   },
+   "photos": [
+    {
+     "photo": "images/W240-1796609594779.jpg",
+     "thumb": "images/W240-1796609594779-t.jpg"
+    }
+   ],
+   "photo": "images/W240-1796609594779.jpg",
+   "thumb": "images/W240-1796609594779-t.jpg"
   }
  },
- "rev": 854,
- "updatedAt": "2026-12-07T02:12:41.890Z",
+ "rev": 855,
+ "updatedAt": "2026-12-07T02:13:16.478Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
