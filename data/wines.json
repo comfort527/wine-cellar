@@ -8736,7 +8736,8 @@
     }
    ],
    "photo": "images/W205-1796606612984.jpg",
-   "thumb": "images/W205-1796606612984-t.jpg"
+   "thumb": "images/W205-1796606612984-t.jpg",
+   "priority": 4
   },
   "W206": {
    "wineName": "M.P.H.S.",
@@ -10211,7 +10212,7 @@
    "thumb": "images/W240-1796609614669-t.jpg"
   }
  },
- "rev": 864,
+ "rev": 865,
  "updatedAt": "2026-12-07T02:14:39.653Z",
  "pending": [],
  "capacity": {
