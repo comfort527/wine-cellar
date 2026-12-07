@@ -8684,16 +8684,24 @@
    "status": "active",
    "createdAt": "2026-12-06T16:42:34.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-06T16:42:34.000Z",
-   "updatedBy": "Claude",
-   "revision": 1,
+   "updatedAt": "2026-12-07T01:23:34.512Z",
+   "updatedBy": "芝琦",
+   "revision": 2,
    "assess": {
     "text": "結論：這類 Round Hill 加州卡本內屬日常型酒款，通常適合年輕時飲用。\n\n適飲階段\n2026 最佳飲用區間：現在",
     "verdict": "past",
     "source": "Excel 行館大酒冰箱 適飲期研究版 202612",
     "by": "Claude",
     "at": "2026-12-06T16:42:34.000Z"
-   }
+   },
+   "photos": [
+    {
+     "photo": "images/W205-1796606612984.jpg",
+     "thumb": "images/W205-1796606612984-t.jpg"
+    }
+   ],
+   "photo": "images/W205-1796606612984.jpg",
+   "thumb": "images/W205-1796606612984-t.jpg"
   },
   "W206": {
    "wineName": "M.P.H.S.",
@@ -9828,8 +9836,8 @@
    }
   }
  },
- "rev": 774,
- "updatedAt": "2026-12-07T01:23:09.994Z",
+ "rev": 775,
+ "updatedAt": "2026-12-07T01:23:34.512Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
