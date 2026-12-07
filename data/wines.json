@@ -9166,16 +9166,24 @@
    "status": "active",
    "createdAt": "2026-12-06T16:42:34.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-06T16:42:34.000Z",
-   "updatedBy": "Claude",
-   "revision": 1,
+   "updatedAt": "2026-12-07T01:33:48.394Z",
+   "updatedBy": "芝琦",
+   "revision": 2,
    "assess": {
     "text": "結論：仍可陳年；現階段可喝\n\n酒評與依據\nWA 96：再8–10年後開展並可至2046；WE 92。\n\n適飲階段\n建議適飲期：2015-2046\n2026 最佳飲用區間：2026-2035\n\n證據信心：高",
     "verdict": "now",
     "source": "Excel 行館大酒冰箱 適飲期研究版 202612",
     "by": "Claude",
     "at": "2026-12-06T16:42:34.000Z"
-   }
+   },
+   "photos": [
+    {
+     "photo": "images/W216-1796607226347.jpg",
+     "thumb": "images/W216-1796607226347-t.jpg"
+    }
+   ],
+   "photo": "images/W216-1796607226347.jpg",
+   "thumb": "images/W216-1796607226347-t.jpg"
   },
   "W217": {
    "wineName": "Chambolle-Musigny",
@@ -9942,8 +9950,8 @@
    }
   }
  },
- "rev": 797,
- "updatedAt": "2026-12-07T01:33:22.592Z",
+ "rev": 798,
+ "updatedAt": "2026-12-07T01:33:48.394Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
