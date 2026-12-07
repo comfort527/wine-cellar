@@ -9402,16 +9402,24 @@
    "status": "active",
    "createdAt": "2026-12-06T16:42:34.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-06T16:42:34.000Z",
-   "updatedBy": "Claude",
-   "revision": 1,
+   "updatedAt": "2026-12-07T01:53:39.536Z",
+   "updatedBy": "芝琦",
+   "revision": 2,
    "assess": {
     "text": "結論：可喝；仍可留\n\n酒評與依據\n酒莊2015品飲：黑果、白胡椒、煙燻、絲滑、結構；JS 91、WS 91、Tim Atkin 89。\n\n適飲階段\n建議適飲期：2020-2030\n2026 最佳飲用區間：2026-2029\n\n證據信心：高",
     "verdict": "now",
     "source": "Excel 行館大酒冰箱 適飲期研究版 202612",
     "by": "Claude",
     "at": "2026-12-06T16:42:34.000Z"
-   }
+   },
+   "photos": [
+    {
+     "photo": "images/W221-1796608417764.jpg",
+     "thumb": "images/W221-1796608417764-t.jpg"
+    }
+   ],
+   "photo": "images/W221-1796608417764.jpg",
+   "thumb": "images/W221-1796608417764-t.jpg"
   },
   "W222": {
    "wineName": "Puligny-Montrachet 1er Cru 'Champ-Gain'",
@@ -10027,8 +10035,8 @@
    }
   }
  },
- "rev": 825,
- "updatedAt": "2026-12-07T01:49:17.516Z",
+ "rev": 826,
+ "updatedAt": "2026-12-07T01:53:39.536Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
