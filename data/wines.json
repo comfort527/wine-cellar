@@ -9014,7 +9014,8 @@
     }
    ],
    "photo": "images/W211-1796606988950.jpg",
-   "thumb": "images/W211-1796606988950-t.jpg"
+   "thumb": "images/W211-1796606988950-t.jpg",
+   "priority": 3
   },
   "W212": {
    "wineName": "Premium Reserve Limited Edition",
@@ -10216,7 +10217,7 @@
    "thumb": "images/W240-1796609614669-t.jpg"
   }
  },
- "rev": 872,
+ "rev": 873,
  "updatedAt": "2026-12-07T06:34:22.887Z",
  "pending": [],
  "capacity": {
