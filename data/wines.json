@@ -9671,7 +9671,8 @@
     }
    ],
    "photo": "images/W227-1796609158292.jpg",
-   "thumb": "images/W227-1796609158292-t.jpg"
+   "thumb": "images/W227-1796609158292-t.jpg",
+   "priority": 2
   },
   "W228": {
    "wineName": "MUSANN BLANC",
@@ -10097,7 +10098,7 @@
    }
   }
  },
- "rev": 841,
+ "rev": 842,
  "updatedAt": "2026-12-07T02:06:00.232Z",
  "pending": [],
  "capacity": {
