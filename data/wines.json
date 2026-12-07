@@ -9530,16 +9530,24 @@
    "status": "active",
    "createdAt": "2026-12-06T16:42:34.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-06T16:42:34.000Z",
-   "updatedBy": "Claude",
-   "revision": 1,
+   "updatedAt": "2026-12-07T01:55:42.754Z",
+   "updatedBy": "芝琦",
+   "revision": 2,
    "assess": {
     "text": "結論：仍可喝；酸度與甜度有利陳年\n\n酒評與依據\n未找到精確酒款窗口；Mosel Feinherb/Kabinett結構通常具長期潛力。\n\n適飲階段\n建議適飲期：2015-2035\n2026 最佳飲用區間：2026-2028\n\n證據信心：中低",
     "verdict": "now",
     "source": "Excel 行館大酒冰箱 適飲期研究版 202612",
     "by": "Claude",
     "at": "2026-12-06T16:42:34.000Z"
-   }
+   },
+   "photos": [
+    {
+     "photo": "images/W224-1796608539891.jpg",
+     "thumb": "images/W224-1796608539891-t.jpg"
+    }
+   ],
+   "photo": "images/W224-1796608539891.jpg",
+   "thumb": "images/W224-1796608539891-t.jpg"
   },
   "W225": {
    "wineName": "Rosé Millésimé Brut Champagne",
@@ -10056,8 +10064,8 @@
    }
   }
  },
- "rev": 830,
- "updatedAt": "2026-12-07T01:54:28.728Z",
+ "rev": 831,
+ "updatedAt": "2026-12-07T01:55:42.754Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
