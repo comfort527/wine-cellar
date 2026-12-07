@@ -8865,9 +8865,9 @@
    "status": "active",
    "createdAt": "2026-12-06T16:42:34.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-07T01:28:10.738Z",
+   "updatedAt": "2026-12-07T01:29:20.675Z",
    "updatedBy": "芝琦",
-   "revision": 2,
+   "revision": 3,
    "assess": {
     "text": "結論：正值成熟飲用期\n\n酒評與依據\nWine Advocate 95，明確稱2006已在drinking potential高點；酒莊列Siepi具長期陳年能力。\n\n適飲階段\n建議適飲期：現在-2030\n2026 最佳飲用區間：2026-2029\n\n證據信心：高",
     "verdict": "now",
@@ -8879,6 +8879,10 @@
     {
      "photo": "images/W209-1796606888320.jpg",
      "thumb": "images/W209-1796606888320-t.jpg"
+    },
+    {
+     "photo": "images/W209-1796606958156.jpg",
+     "thumb": "images/W209-1796606958156-t.jpg"
     }
    ],
    "photo": "images/W209-1796606888320.jpg",
@@ -9892,8 +9896,8 @@
    }
   }
  },
- "rev": 789,
- "updatedAt": "2026-12-07T01:28:54.869Z",
+ "rev": 790,
+ "updatedAt": "2026-12-07T01:29:20.675Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
