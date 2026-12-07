@@ -9231,7 +9231,8 @@
     }
    ],
    "photo": "images/W216-1796607226347.jpg",
-   "thumb": "images/W216-1796607226347-t.jpg"
+   "thumb": "images/W216-1796607226347-t.jpg",
+   "priority": 1
   },
   "W217": {
    "wineName": "Chambolle-Musigny",
@@ -10218,7 +10219,7 @@
    "thumb": "images/W240-1796609614669-t.jpg"
   }
  },
- "rev": 879,
+ "rev": 880,
  "updatedAt": "2026-12-07T14:21:44.878Z",
  "pending": [],
  "capacity": {
