@@ -9485,7 +9485,8 @@
     }
    ],
    "photo": "images/W222-1796608449978.jpg",
-   "thumb": "images/W222-1796608449978-t.jpg"
+   "thumb": "images/W222-1796608449978-t.jpg",
+   "priority": 4
   },
   "W223": {
    "wineName": "Favorite Pic Saint-Loup",
@@ -10219,7 +10220,7 @@
    "thumb": "images/W240-1796609614669-t.jpg"
   }
  },
- "rev": 886,
+ "rev": 887,
  "updatedAt": "2026-12-07T14:27:36.214Z",
  "pending": [],
  "capacity": {
