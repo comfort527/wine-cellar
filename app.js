@@ -162,7 +162,7 @@ const PHL_MQ = '(orientation:landscape) and (max-height:500px) and (max-width:10
 const PHONE_MQ = '(max-width:760px) and (orientation:portrait), (max-width:760px) and (min-height:501px)'; // 手機直式
 const SPLIT_MQ = '(min-width:761px) and (max-width:1180px) and (min-height:600px) and (orientation:landscape), (min-width:761px) and (max-width:1400px) and (min-height:600px) and (pointer:coarse) and (orientation:landscape)';
 /* 版本檢查：手機或瀏覽器可能留著舊的 style.css，新程式配舊樣式會讓酒櫃畫不出來。不一致就重新載入樣式。 */
-const APP_VER = '20261206b';
+const APP_VER = '20261207a';
 (function ensureCss() {
   const cur = getComputedStyle(document.documentElement).getPropertyValue('--ver').replace(/["'\s]/g, '');
   if (cur === APP_VER) return;
@@ -991,7 +991,7 @@ function renderDrawer() {
   const ed = canEdit(), use = canUse(), t = total(w), archived = w.status === 'archived';
   const facts = `<div><dt>酒種</dt><dd>${colorName(w)}</dd></div>` + [['wineryRegion', '酒莊／產區'], ['origin', '產地'], ['volume', '容量'], ['source', '來源'], ['referencePrice', '參考價格'], ['entryDate', '入庫日期'], ['drinkWindow', '適飲期']]
     .map(([k, l]) => k === 'drinkWindow' ? drinkWinHtml(w) : `<div><dt>${l}</dt><dd>${k === 'referencePrice' ? fmtPrice(w[k]) : esc(w[k] || '—')}</dd></div>`).join('');
-  const locs = (w.locations || []).map(l => l.cabinet === BOX ? `<div class="dw-loc bx-loc"><span class="where"><img class="bx-ico" src="icons/basket-icon.png?v=20261206b" alt="">取出待放 <small>${esc([[l.boxAt ? fmtDate(l.boxAt.slice(0, 10)) : '', l.boxBy && nameOf(l.boxBy), '取出'].filter(Boolean).join(' '), l.shelf].join('・'))}</small></span><span class="n">${l.quantity}</span></div>` : `<div class="dw-loc ${S.filter?.cabinet === l.cabinet && (!S.filter.shelf || S.filter.shelf === l.shelf) ? 'here' : ''}"><span class="where">${esc(l.cabinet)} <small>· ${esc(l.shelf)}</small></span><span class="n">${l.quantity}</span></div>`).join('');
+  const locs = (w.locations || []).map(l => l.cabinet === BOX ? `<div class="dw-loc bx-loc"><span class="where"><img class="bx-ico" src="icons/basket-icon.png?v=20261207a" alt="">取出待放 <small>${esc([[l.boxAt ? fmtDate(l.boxAt.slice(0, 10)) : '', l.boxBy && nameOf(l.boxBy), '取出'].filter(Boolean).join(' '), l.shelf].join('・'))}</small></span><span class="n">${l.quantity}</span></div>` : `<div class="dw-loc ${S.filter?.cabinet === l.cabinet && (!S.filter.shelf || S.filter.shelf === l.shelf) ? 'here' : ''}"><span class="where">${esc(l.cabinet)} <small>· ${esc(l.shelf)}</small></span><span class="n">${l.quantity}</span></div>`).join('');
   const prevSl = $('drawerBody').querySelector('.slides'), keep = S.drawerShown === S.drawer && prevSl ? prevSl.scrollLeft : 0;
   S.drawerShown = S.drawer;
   $('drawerBody').innerHTML = `
@@ -1296,6 +1296,7 @@ function wire() {
   $('asl_group').addEventListener('click', e => { const b = e.target.closest('[data-v]'); if (b) { S.aslGroup = b.dataset.v; renderAssessList(); } });
   $('asl_list').addEventListener('click', e => { const b = e.target.closest('[data-aslopen]'); if (b) openFromAssessList(b.dataset.aslopen); });
   $('asGen').addEventListener('click', generateAssess);
+  $('asModel').addEventListener('change', () => { const c = getAI(); if (c) { try { localStorage.setItem('cellarASmodel:' + c.provider, $('asModel').value); } catch {} } renderAssessForm(); });
   $('asSave').addEventListener('click', saveAssess);
   $('asText').addEventListener('input', () => { const g = assessGuess($('asText').value); if (!S.asVerdict && g.verdict) { S.asVerdict = g.verdict; $('asGuess').hidden = false; } renderAssessForm(); });
   $('asVerdict').addEventListener('click', e => { const b = e.target.closest('[data-v]'); if (!b) return; S.asVerdict = b.dataset.v; $('asGuess').hidden = true; renderAssessForm(); });
@@ -1990,12 +1991,15 @@ function renderAssessForm() {
   document.querySelectorAll('#asVerdict [data-v]').forEach(b => { const on = b.dataset.v === S.asVerdict; b.classList.toggle('on', on); b.setAttribute('aria-checked', on); });
   $('asPreview').innerHTML = text.trim() ? assessCard({text, verdict: S.asVerdict}, {preview: true}) : '<p class="hint" style="margin:0">產生或貼上內容後，這裡會顯示排好版的樣子。</p>';
   $('asGen').disabled = !!S.asBusy;
-  if (!S.asBusy && !$('asGenMsg').dataset.keep) $('asGenMsg').textContent = c?.ok && c.provider === 'claude' ? `會讀這款酒的 ${photosOf(w).length} 張照片，必要時上網查資料，約需 1 分鐘。費用算在你的 Claude 金鑰。` : '要先到「管理 → 智慧辨識」貼上 Claude 的金鑰（30 分鐘內有效）。也可以直接把別處做好的評估貼在下面。';
+  $('asModelBox').hidden = !c?.ok;
+  if (c?.ok) { const ms = asModels(c), m = asModel(c); $('asModel').innerHTML = ms.map(x => `<option value="${esc(x)}" ${x === m ? 'selected' : ''}>${esc(modelName(x))}</option>`).join(''); $('asModel').disabled = !!S.asBusy; }
+  if (!S.asBusy) $('asGen').textContent = '讀照片產生評估';
+  if (!S.asBusy && !$('asGenMsg').dataset.keep) $('asGenMsg').textContent = c?.ok ? `會讀這款酒的 ${photosOf(w).length} 張照片，必要時上網查資料，約需 1 分鐘。費用算在你的 ${AI_NAMES[c.provider]} 金鑰。` : '要先到「管理 → 智慧辨識」貼上 AI 的金鑰（Claude、Gemini、OpenAI 都可以，30 分鐘內有效）。也可以直接把別處做好的評估貼在下面。';
 }
 async function generateAssess() {
   const w = byId(S.assessId), c = getAI();
   if (!w || S.asBusy) return;
-  if (!c?.ok || c.provider !== 'claude') return showErr('asErr', '請先到「管理 → 智慧辨識」選 Claude 並貼上金鑰。');
+  if (!c?.ok) return showErr('asErr', '請先到「管理 → 智慧辨識」貼上 AI 的金鑰。');
   if ($('asText').value.trim() && !confirmTap($('asGen'), '會取代目前的內容，再按一次')) return;
   S.asBusy = true; showErr('asErr', ''); $('asGenMsg').dataset.keep = '1'; $('asGenMsg').textContent = '讀照片、查資料中，約需 1 分鐘…'; $('asGen').textContent = '產生中…'; renderAssessForm();
   try {
@@ -2021,29 +2025,73 @@ ${imgs.length ? `附上 ${imgs.length} 張酒標照片，請先從照片確認�
 最後另外加兩行給程式讀：
 VERDICT: past 或 now 或 hold（past＝優先飲用：已超過適飲期，或在平穩期尾段、走下坡；now＝盡快飲用：正值高峰，可喝可放；hold＝再放更好：還沒到高峰，可以放或必須再放）
 PEAK: 高峰期的起訖年份，例如 2005–2015；無法判斷就寫 PEAK: -`;
+    const {text, srcs: found} = await assessCall(c, imgs, prompt);
+    const srcs = new Map([...found].filter(([u]) => !text.includes(u)));   // 引用的網頁：內文沒寫到的，補在最後
+    const g = assessGuess(text);
+    $('asText').value = assessClean(text) + (srcs.size ? '\n\n資料來源\n' + [...srcs].map(([u, t]) => `[${t}](${u})`).join('\n') : '');
+    if (g.verdict) { S.asVerdict = g.verdict; $('asGuess').hidden = false; }
+    $('asSource').value = asWho(c);
+    $('asGenMsg').textContent = `已讀 ${imgs.length} 張照片${imgs.length < all.length ? `（另有 ${all.length - imgs.length} 張讀取失敗）` : ''}產生評估，請看過內容、確認結論再儲存。`;
+  } catch (e) { $('asGenMsg').textContent = ''; showErr('asErr', aiError(e)); }
+  finally { S.asBusy = false; renderAssessForm(); delete $('asGenMsg').dataset.keep; }
+}
+/* 適飲評估用「管理 → 智慧辨識」貼的那家 AI（Claude、Gemini、OpenAI），都會讀照片、可以上網查資料 */
+/* 模型：可以在評估畫面另外選（每家各記一個，不影響智慧辨識用的模型）；沒選過時 Claude 預設 Opus，其他用設定頁選的模型 */
+const asModels = c => c.models?.length ? c.models : [c.model];
+function asModel(c) {
+  const ms = asModels(c); let m = ''; try { m = localStorage.getItem('cellarASmodel:' + c.provider) || ''; } catch {}
+  return ms.includes(m) ? m : c.provider === 'claude' && ms.includes(AS_MODEL) ? AS_MODEL : ms.includes(c.model) ? c.model : ms[0];
+}
+const modelName = m => {   // claude-opus-5-5 → Claude Opus 5.5；其他照原名（去掉 models/）
+  const x = m.replace(/^models\//, ''), k = x.match(/^claude-(opus|sonnet|haiku)-(\d+)(?:-(\d{1,2}))?(?!\d)/);
+  return k ? `Claude ${k[1][0].toUpperCase() + k[1].slice(1)} ${k[2]}${k[3] ? '.' + k[3] : ''}` : x;
+};
+const asWho = c => c.provider === 'claude' ? modelName(asModel(c)) : `${AI_NAMES[c.provider]}（${modelName(asModel(c))}）`;
+async function assessCall(c, imgs, prompt) {
+  const srcs = new Map(), host = u => { try { return new URL(u).hostname; } catch { return u; } };
+  if (c.provider === 'claude') {
     const client = await claudeClient(c.key);
     const messages = [{role: 'user', content: [...imgs.map(i => ({type: 'image', source: {type: 'base64', media_type: i.type, data: i.b64}})), {type: 'text', text: prompt}]}];
     let res;
     for (let turn = 0; turn < 4; turn++) {   // 用了上網搜尋時，回覆可能分段（pause_turn），把內容接回去繼續
-      res = await client.beta.messages.create({model: AS_MODEL, max_tokens: 16000, output_config: {effort: 'medium'},
-        tools: [{type: 'web_search_20260209', name: 'web_search', max_uses: 5}],
-        betas: ['server-side-fallback-2026-07-01'], fallbacks: 'default', messages});
+      const model = asModel(c), req = {model, max_tokens: 16000, tools: [{type: 'web_search_20260209', name: 'web_search', max_uses: 5}], messages};
+      // Opus、Sonnet：思考程度中等；遇到安全分類器婉拒時由伺服器改用替代模型重試（Haiku 沒有這兩項）
+      if (/opus|sonnet/.test(model)) Object.assign(req, {output_config: {effort: 'medium'}, betas: ['server-side-fallback-2026-07-01'], fallbacks: 'default'});
+      res = await client.beta.messages.create(req);
       if (res.stop_reason !== 'pause_turn') break;
       messages.push({role: 'assistant', content: res.content});
     }
     if (res.stop_reason === 'refusal') fail('Claude 婉拒評估這支酒，請改用貼上的方式。');
     if (res.stop_reason === 'max_tokens') fail('Claude 回覆不完整，請再試一次。');
+    for (const b of res.content) for (const ci of b.citations || []) if (ci.url) srcs.set(ci.url, ci.title || host(ci.url));
     const text = res.content.filter(b => b.type === 'text').map(b => b.text).join('');
     if (!text.trim()) fail('Claude 沒有回傳內容，請再試一次。');
-    // 引用的網頁：內文沒寫到的，補在最後
-    const srcs = new Map(); for (const b of res.content) for (const ci of b.citations || []) if (ci.url && !text.includes(ci.url)) srcs.set(ci.url, ci.title || new URL(ci.url).hostname);
-    const g = assessGuess(text);
-    $('asText').value = assessClean(text) + (srcs.size ? '\n\n資料來源\n' + [...srcs].map(([u, t]) => `[${t}](${u})`).join('\n') : '');
-    if (g.verdict) { S.asVerdict = g.verdict; $('asGuess').hidden = false; }
-    $('asSource').value = 'Claude Opus';
-    $('asGenMsg').textContent = `已讀 ${imgs.length} 張照片${imgs.length < all.length ? `（另有 ${all.length - imgs.length} 張讀取失敗）` : ''}產生評估，請看過內容、確認結論再儲存。`;
-  } catch (e) { $('asGenMsg').textContent = ''; showErr('asErr', aiError(e)); }
-  finally { S.asBusy = false; $('asGen').textContent = '用 Claude Opus 讀照片產生'; renderAssessForm(); delete $('asGenMsg').dataset.keep; }
+    return {text, srcs};
+  }
+  // Gemini、OpenAI：先開上網搜尋；這個模型不支援搜尋（回 400）就不搜尋再試一次
+  const withSearch = async call => { try { return await call(true); } catch (e) { if (e?.status === 400) return call(false); throw e; } };
+  if (c.provider === 'gemini') {
+    const j = await withSearch(search => aiFetch(`https://generativelanguage.googleapis.com/v1beta/${asModel(c)}:generateContent`, {method: 'POST', headers: {'Content-Type': 'application/json', 'x-goog-api-key': c.key},
+      body: JSON.stringify({contents: [{role: 'user', parts: [...imgs.map(i => ({inline_data: {mime_type: i.type, data: i.b64}})), {text: prompt}]}], ...(search ? {tools: [{google_search: {}}]} : {}), generationConfig: {maxOutputTokens: 16384}})}));
+    const cand = j.candidates?.[0];
+    if (!cand) fail(j.promptFeedback?.blockReason ? 'Gemini 婉拒評估這支酒，請改用貼上的方式。' : 'Gemini 沒有回傳內容，請再試一次。');
+    if (cand.finishReason === 'SAFETY' || cand.finishReason === 'PROHIBITED_CONTENT') fail('Gemini 婉拒評估這支酒，請改用貼上的方式。');
+    if (cand.finishReason === 'MAX_TOKENS') fail('Gemini 回覆不完整，請再試一次。');
+    for (const g of cand.groundingMetadata?.groundingChunks || []) if (g.web?.uri) srcs.set(g.web.uri, g.web.title || host(g.web.uri));
+    const text = (cand.content?.parts || []).filter(p => !p.thought).map(p => p.text || '').join('');
+    if (!text.trim()) fail('Gemini 沒有回傳內容，請再試一次。');
+    return {text, srcs};
+  }
+  const j = await withSearch(search => aiFetch('https://api.openai.com/v1/responses', {method: 'POST', headers: {'Content-Type': 'application/json', Authorization: 'Bearer ' + c.key},
+    body: JSON.stringify({model: asModel(c), ...(search ? {tools: [{type: 'web_search'}]} : {}),
+      input: [{role: 'user', content: [...imgs.map(i => ({type: 'input_image', image_url: `data:${i.type};base64,${i.b64}`})), {type: 'input_text', text: prompt}]}]})}));
+  if (j.status === 'incomplete') fail('OpenAI 回覆不完整，請再試一次。');
+  const parts = (j.output || []).filter(o => o.type === 'message').flatMap(o => o.content || []);
+  if (parts.some(p => p.type === 'refusal')) fail('OpenAI 婉拒評估這支酒，請改用貼上的方式。');
+  for (const p of parts) for (const a of p.annotations || []) if (a.type === 'url_citation' && a.url) srcs.set(a.url, a.title || host(a.url));
+  const text = parts.filter(p => p.type === 'output_text').map(p => p.text).join('');
+  if (!text.trim()) fail('OpenAI 沒有回傳內容，請再試一次。');
+  return {text, srcs};
 }
 async function saveAssess() {
   const id = S.assessId, text = assessClean($('asText').value), source = $('asSource').value.trim(), verdict = S.asVerdict;
