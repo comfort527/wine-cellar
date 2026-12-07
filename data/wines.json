@@ -9319,16 +9319,24 @@
    "status": "active",
    "createdAt": "2026-12-06T16:42:34.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-06T16:42:34.000Z",
-   "updatedBy": "Claude",
-   "revision": 1,
+   "updatedAt": "2026-12-07T01:44:49.279Z",
+   "updatedBy": "芝琦",
+   "revision": 2,
    "assess": {
     "text": "結論：可喝；依保存狀態決定\n\n酒評與依據\n未找到精確酒款窗口；Alsace Grand Cru Riesling酸度支撐，保守中長期估算。\n\n適飲階段\n建議適飲期：2016-2030\n2026 最佳飲用區間：2026-2029\n\n證據信心：低",
     "verdict": "now",
     "source": "Excel 行館大酒冰箱 適飲期研究版 202612",
     "by": "Claude",
     "at": "2026-12-06T16:42:34.000Z"
-   }
+   },
+   "photos": [
+    {
+     "photo": "images/W219-1796607886811.jpg",
+     "thumb": "images/W219-1796607886811-t.jpg"
+    }
+   ],
+   "photo": "images/W219-1796607886811.jpg",
+   "thumb": "images/W219-1796607886811-t.jpg"
   },
   "W220": {
    "wineName": "Château Grand-Puy-Lacoste/Pauillac",
@@ -10003,8 +10011,8 @@
    }
   }
  },
- "rev": 816,
- "updatedAt": "2026-12-07T01:44:03.156Z",
+ "rev": 817,
+ "updatedAt": "2026-12-07T01:44:49.279Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
