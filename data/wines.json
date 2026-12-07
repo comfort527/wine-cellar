@@ -9231,9 +9231,9 @@
    "status": "active",
    "createdAt": "2026-12-06T16:42:34.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-07T01:43:05.678Z",
+   "updatedAt": "2026-12-07T01:43:09.906Z",
    "updatedBy": "芝琦",
-   "revision": 2,
+   "revision": 3,
    "assess": {
     "text": "結論：建議近期喝\n\n酒評與依據\n未找到精確2003權威窗口；Pinot Noir老年份應以瓶況優先。\n\n適飲階段\n建議適飲期：現在-2027\n2026 最佳飲用區間：現在-2026\n\n證據信心：低",
     "verdict": "past",
@@ -9245,6 +9245,10 @@
     {
      "photo": "images/W217-1796607783685.jpg",
      "thumb": "images/W217-1796607783685-t.jpg"
+    },
+    {
+     "photo": "images/W217-1796607788158.jpg",
+     "thumb": "images/W217-1796607788158-t.jpg"
     }
    ],
    "photo": "images/W217-1796607783685.jpg",
@@ -9982,8 +9986,8 @@
    }
   }
  },
- "rev": 811,
- "updatedAt": "2026-12-07T01:43:05.678Z",
+ "rev": 812,
+ "updatedAt": "2026-12-07T01:43:09.906Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
