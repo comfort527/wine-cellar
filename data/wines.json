@@ -9189,7 +9189,7 @@
    "priority": 3
   },
   "W216": {
-   "wineName": "Remírez de Ganuza Reserva 2004",
+   "wineName": "Remírez de Ganuza Reserva 2005",
    "wineryRegion": "Bodegas Fernando Remírez de Ganuza/RIOJA",
    "vintage": "2005",
    "entryDate": "",
@@ -9210,9 +9210,9 @@
    "status": "active",
    "createdAt": "2026-12-06T16:42:34.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-07T14:26:42.699Z",
+   "updatedAt": "2026-12-07T14:26:51.085Z",
    "updatedBy": "芝琦",
-   "revision": 7,
+   "revision": 8,
    "assess": {
     "text": "結論：仍可陳年；現階段可喝\n\n酒評與依據\nWA 96：再8–10年後開展並可至2046；WE 92。\n\n適飲階段\n建議適飲期：2015-2046\n2026 最佳飲用區間：2026-2035\n\n證據信心：高",
     "verdict": "now",
@@ -10219,8 +10219,8 @@
    "thumb": "images/W240-1796609614669-t.jpg"
   }
  },
- "rev": 884,
- "updatedAt": "2026-12-07T14:26:42.699Z",
+ "rev": 885,
+ "updatedAt": "2026-12-07T14:26:51.085Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
