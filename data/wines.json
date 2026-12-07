@@ -10051,9 +10051,9 @@
    "status": "active",
    "createdAt": "2026-12-06T16:42:34.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-07T02:12:11.891Z",
+   "updatedAt": "2026-12-07T02:12:16.284Z",
    "updatedBy": "芝琦",
-   "revision": 2,
+   "revision": 3,
    "assess": {
     "text": "結論：成熟期，建議喝\n\n酒評與依據\niCheers：WA 93、JS 95，明確列現在適飲；Magnum更利陳年。\n\n適飲階段\n建議適飲期：2017-2030\n2026 最佳飲用區間：現在-2028\n\n證據信心：高",
     "verdict": "now",
@@ -10065,6 +10065,10 @@
     {
      "photo": "images/W237-1796609529885.jpg",
      "thumb": "images/W237-1796609529885-t.jpg"
+    },
+    {
+     "photo": "images/W237-1796609534463.jpg",
+     "thumb": "images/W237-1796609534463-t.jpg"
     }
    ],
    "photo": "images/W237-1796609529885.jpg",
@@ -10178,8 +10182,8 @@
    }
   }
  },
- "rev": 852,
- "updatedAt": "2026-12-07T02:12:11.891Z",
+ "rev": 853,
+ "updatedAt": "2026-12-07T02:12:16.284Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
