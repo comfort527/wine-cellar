@@ -9402,9 +9402,9 @@
    "status": "active",
    "createdAt": "2026-12-06T16:42:34.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-07T01:53:39.536Z",
+   "updatedAt": "2026-12-07T01:53:43.869Z",
    "updatedBy": "芝琦",
-   "revision": 2,
+   "revision": 3,
    "assess": {
     "text": "結論：可喝；仍可留\n\n酒評與依據\n酒莊2015品飲：黑果、白胡椒、煙燻、絲滑、結構；JS 91、WS 91、Tim Atkin 89。\n\n適飲階段\n建議適飲期：2020-2030\n2026 最佳飲用區間：2026-2029\n\n證據信心：高",
     "verdict": "now",
@@ -9416,6 +9416,10 @@
     {
      "photo": "images/W221-1796608417764.jpg",
      "thumb": "images/W221-1796608417764-t.jpg"
+    },
+    {
+     "photo": "images/W221-1796608422155.jpg",
+     "thumb": "images/W221-1796608422155-t.jpg"
     }
    ],
    "photo": "images/W221-1796608417764.jpg",
@@ -10035,8 +10039,8 @@
    }
   }
  },
- "rev": 826,
- "updatedAt": "2026-12-07T01:53:39.536Z",
+ "rev": 827,
+ "updatedAt": "2026-12-07T01:53:43.869Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
