@@ -8827,7 +8827,8 @@
     }
    ],
    "photo": "images/W207-1796606688504.jpg",
-   "thumb": "images/W207-1796606688504-t.jpg"
+   "thumb": "images/W207-1796606688504-t.jpg",
+   "priority": 4
   },
   "W208": {
    "wineName": "Diamond Collections Black Label Claret Cabernet Sauvignon",
@@ -10212,7 +10213,7 @@
    "thumb": "images/W240-1796609614669-t.jpg"
   }
  },
- "rev": 865,
+ "rev": 866,
  "updatedAt": "2026-12-07T02:14:39.653Z",
  "pending": [],
  "capacity": {
