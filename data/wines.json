@@ -9183,7 +9183,8 @@
     }
    ],
    "photo": "images/W215-1796607629001.jpg",
-   "thumb": "images/W215-1796607629001-t.jpg"
+   "thumb": "images/W215-1796607629001-t.jpg",
+   "priority": 3
   },
   "W216": {
    "wineName": "Rioja Reserva",
@@ -10215,7 +10216,7 @@
    "thumb": "images/W240-1796609614669-t.jpg"
   }
  },
- "rev": 870,
+ "rev": 871,
  "updatedAt": "2026-12-07T06:30:26.229Z",
  "pending": [],
  "capacity": {
