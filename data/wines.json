@@ -8545,9 +8545,9 @@
    "status": "active",
    "createdAt": "2026-12-06T16:42:34.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-07T01:21:25.338Z",
+   "updatedAt": "2026-12-07T01:23:09.994Z",
    "updatedBy": "芝琦",
-   "revision": 2,
+   "revision": 3,
    "assess": {
     "text": "結論：可喝；不建議再久放\n\n酒評與依據\n未找到精確年份權威適飲期；依Bordeaux結構估算。\n\n適飲階段\n建議適飲期：2020-2028\n2026 最佳飲用區間：2026-2027\n\n證據信心：低",
     "verdict": "past",
@@ -8559,6 +8559,10 @@
     {
      "photo": "images/W202-1796606482887.jpg",
      "thumb": "images/W202-1796606482887-t.jpg"
+    },
+    {
+     "photo": "images/W202-1796606588313.jpg",
+     "thumb": "images/W202-1796606588313-t.jpg"
     }
    ],
    "photo": "images/W202-1796606482887.jpg",
@@ -9824,8 +9828,8 @@
    }
   }
  },
- "rev": 773,
- "updatedAt": "2026-12-07T01:22:53.866Z",
+ "rev": 774,
+ "updatedAt": "2026-12-07T01:23:09.994Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
