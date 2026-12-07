@@ -8815,9 +8815,9 @@
    "status": "active",
    "createdAt": "2026-12-06T16:42:34.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-07T01:25:46.142Z",
+   "updatedAt": "2026-12-07T01:25:51.225Z",
    "updatedBy": "芝琦",
-   "revision": 2,
+   "revision": 3,
    "assess": {
     "text": "結論：現在喝最佳\n\n酒評與依據\nFalstaff 92（2025）稱已可接近飲用、和諧；屬較易飲風格。\n\n適飲階段\n建議適飲期：2025-2030\n2026 最佳飲用區間：2026-2029\n\n證據信心：高",
     "verdict": "now",
@@ -8829,6 +8829,10 @@
     {
      "photo": "images/W208-1796606744726.jpg",
      "thumb": "images/W208-1796606744726-t.jpg"
+    },
+    {
+     "photo": "images/W208-1796606748350.jpg",
+     "thumb": "images/W208-1796606748350-t.jpg"
     }
    ],
    "photo": "images/W208-1796606744726.jpg",
@@ -9868,8 +9872,8 @@
    }
   }
  },
- "rev": 782,
- "updatedAt": "2026-12-07T01:25:46.142Z",
+ "rev": 783,
+ "updatedAt": "2026-12-07T01:25:51.225Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
