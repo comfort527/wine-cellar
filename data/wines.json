@@ -9038,15 +9038,15 @@
    "status": "active",
    "createdAt": "2026-12-06T16:42:34.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-07T01:30:24.225Z",
+   "updatedAt": "2026-12-07T06:34:22.887Z",
    "updatedBy": "芝琦",
-   "revision": 3,
+   "revision": 4,
    "assess": {
     "text": "結論：可喝；中期陳年\n\n酒評與依據\n未找到精確酒款/年份的權威窗口；依南非Premium Reserve結構估算。\n\n適飲階段\n建議適飲期：2022-2032\n2026 最佳飲用區間：2026-2030\n\n證據信心：低",
     "verdict": "now",
     "source": "Excel 行館大酒冰箱 適飲期研究版 202612",
-    "by": "Claude",
-    "at": "2026-12-06T16:42:34.000Z"
+    "by": "芝琦",
+    "at": "2026-12-07T06:34:22.887Z"
    },
    "photos": [
     {
@@ -10216,8 +10216,8 @@
    "thumb": "images/W240-1796609614669-t.jpg"
   }
  },
- "rev": 871,
- "updatedAt": "2026-12-07T06:30:26.229Z",
+ "rev": 872,
+ "updatedAt": "2026-12-07T06:34:22.887Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
