@@ -9771,16 +9771,24 @@
    "status": "active",
    "createdAt": "2026-12-06T16:42:34.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-06T16:42:34.000Z",
-   "updatedBy": "Claude",
-   "revision": 1,
+   "updatedAt": "2026-12-07T02:07:12.579Z",
+   "updatedBy": "芝琦",
+   "revision": 2,
    "assess": {
     "text": "結論：以新鮮度為主，近期喝\n\n酒評與依據\n酒莊：Chardonnay/Aligoté，18個月酒泥，強調鮮度與礦物感；NV不適合長期囤。\n\n適飲階段\n建議適飲期：上市後約1-3年\n2026 最佳飲用區間：2026-2027\n\n證據信心：高",
     "verdict": "now",
     "source": "Excel 行館大酒冰箱 適飲期研究版 202612",
     "by": "Claude",
     "at": "2026-12-06T16:42:34.000Z"
-   }
+   },
+   "photos": [
+    {
+     "photo": "images/W230-1796609230210.jpg",
+     "thumb": "images/W230-1796609230210-t.jpg"
+    }
+   ],
+   "photo": "images/W230-1796609230210.jpg",
+   "thumb": "images/W230-1796609230210-t.jpg"
   },
   "W231": {
    "wineName": "ALPS Musée du Vin 善光寺竜眼 Ryugan",
@@ -10114,8 +10122,8 @@
    }
   }
  },
- "rev": 844,
- "updatedAt": "2026-12-07T02:06:53.063Z",
+ "rev": 845,
+ "updatedAt": "2026-12-07T02:07:12.579Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
