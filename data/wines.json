@@ -8955,9 +8955,9 @@
    "status": "active",
    "createdAt": "2026-12-06T16:42:34.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-07T01:29:50.267Z",
+   "updatedAt": "2026-12-07T01:29:55.288Z",
    "updatedBy": "芝琦",
-   "revision": 2,
+   "revision": 3,
    "assess": {
     "text": "結論：現在喝\n\n酒評與依據\niCheers明確列「現在適飲」；76% Cab/16 Petite Sirah/8 Merlot。\n\n適飲階段\n建議適飲期：現在-2027\n2026 最佳飲用區間：2026-2027\n\n證據信心：高",
     "verdict": "now",
@@ -8969,6 +8969,10 @@
     {
      "photo": "images/W211-1796606988950.jpg",
      "thumb": "images/W211-1796606988950-t.jpg"
+    },
+    {
+     "photo": "images/W211-1796606993094.jpg",
+     "thumb": "images/W211-1796606993094-t.jpg"
     }
    ],
    "photo": "images/W211-1796606988950.jpg",
@@ -9904,8 +9908,8 @@
    }
   }
  },
- "rev": 791,
- "updatedAt": "2026-12-07T01:29:50.267Z",
+ "rev": 792,
+ "updatedAt": "2026-12-07T01:29:55.288Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
