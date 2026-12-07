@@ -9193,7 +9193,7 @@
    "wineryRegion": "Remírez de Ganuza",
    "vintage": "2005",
    "entryDate": "",
-   "drinkWindow": "2015-2046",
+   "drinkWindow": "2015-2029",
    "grapeNotes": "誠品",
    "origin": "Spain",
    "volume": "750ml",
@@ -9210,9 +9210,9 @@
    "status": "active",
    "createdAt": "2026-12-06T16:42:34.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-07T01:33:52.694Z",
+   "updatedAt": "2026-12-07T14:21:44.878Z",
    "updatedBy": "芝琦",
-   "revision": 3,
+   "revision": 4,
    "assess": {
     "text": "結論：仍可陳年；現階段可喝\n\n酒評與依據\nWA 96：再8–10年後開展並可至2046；WE 92。\n\n適飲階段\n建議適飲期：2015-2046\n2026 最佳飲用區間：2026-2035\n\n證據信心：高",
     "verdict": "now",
@@ -10218,8 +10218,8 @@
    "thumb": "images/W240-1796609614669-t.jpg"
   }
  },
- "rev": 878,
- "updatedAt": "2026-12-07T14:21:01.843Z",
+ "rev": 879,
+ "updatedAt": "2026-12-07T14:21:44.878Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
