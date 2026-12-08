@@ -2512,21 +2512,21 @@
     },
     {
      "cabinet": "8樓右LB",
-     "quantity": 1,
-     "shelf": "第3層"
+     "shelf": "第3層",
+     "quantity": 1
     }
    ],
    "origin": "Germany",
    "photo": "images/W061-1794711992898.jpg",
    "referencePrice": 2060,
-   "revision": 6,
+   "revision": 7,
    "source": "贈",
    "status": "active",
-   "updatedAt": "2026-11-24T11:53:46.000Z",
-   "updatedBy": "Claude",
+   "updatedAt": "2026-12-08T04:37:26.912Z",
+   "updatedBy": "芝琦",
    "vintage": "2021",
    "volume": "750ml",
-   "wineName": "Kiedrich Klosterberg Riesling Trocken",
+   "wineName": "Kiedrich Gräfenberg Riesling Trocken",
    "wineryRegion": "Robert Weil",
    "photos": [
     {
@@ -10268,8 +10268,8 @@
    "thumb": "images/W240-1796609614669-t.jpg"
   }
  },
- "rev": 970,
- "updatedAt": "2026-12-08T04:36:07.310Z",
+ "rev": 971,
+ "updatedAt": "2026-12-08T04:37:26.912Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
