@@ -9743,7 +9743,8 @@
     }
    ],
    "photo": "images/W228-1796609193081.jpg",
-   "thumb": "images/W228-1796609193081-t.jpg"
+   "thumb": "images/W228-1796609193081-t.jpg",
+   "priority": 3
   },
   "W229": {
    "wineName": "R&L Legras Cuvée Saint-Vincent",
@@ -10228,7 +10229,7 @@
    "thumb": "images/W240-1796609614669-t.jpg"
   }
  },
- "rev": 890,
+ "rev": 891,
  "updatedAt": "2026-12-08T02:03:06.212Z",
  "pending": [],
  "capacity": {
