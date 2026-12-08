@@ -9953,7 +9953,8 @@
     }
    ],
    "photo": "images/W233-1796609458845.jpg",
-   "thumb": "images/W233-1796609458845-t.jpg"
+   "thumb": "images/W233-1796609458845-t.jpg",
+   "priority": 4
   },
   "W234": {
    "wineName": "Chablis Grand Cru Les Clos",
@@ -10247,7 +10248,7 @@
    "thumb": "images/W240-1796609614669-t.jpg"
   }
  },
- "rev": 906,
+ "rev": 907,
  "updatedAt": "2026-12-08T02:29:33.157Z",
  "pending": [],
  "capacity": {
