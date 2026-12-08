@@ -10124,20 +10124,20 @@
    },
    "photos": [
     {
-     "photo": "images/W237-1796609529885.jpg",
-     "thumb": "images/W237-1796609529885-t.jpg"
-    },
-    {
      "photo": "images/W237-1796609534463.jpg",
      "thumb": "images/W237-1796609534463-t.jpg"
     },
     {
      "photo": "images/W237-1796700378619.jpg",
      "thumb": "images/W237-1796700378619-t.jpg"
+    },
+    {
+     "photo": "images/W237-1796609529885.jpg",
+     "thumb": "images/W237-1796609529885-t.jpg"
     }
    ],
-   "photo": "images/W237-1796609529885.jpg",
-   "thumb": "images/W237-1796609529885-t.jpg"
+   "photo": "images/W237-1796609534463.jpg",
+   "thumb": "images/W237-1796609534463-t.jpg"
   },
   "W238": {
    "wineName": "Rosé Millésimé Brut Champagne(1500ml)",
@@ -10264,7 +10264,7 @@
    "thumb": "images/W240-1796609614669-t.jpg"
   }
  },
- "rev": 936,
+ "rev": 937,
  "updatedAt": "2026-12-08T03:26:21.216Z",
  "pending": [],
  "capacity": {
