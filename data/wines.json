@@ -1061,10 +1061,10 @@
    "origin": "France",
    "photo": "images/W024-1794286899564.jpg",
    "referencePrice": 1485,
-   "revision": 9,
+   "revision": 10,
    "source": "購",
    "status": "active",
-   "updatedAt": "2026-12-08T02:59:49.369Z",
+   "updatedAt": "2026-12-08T02:59:54.906Z",
    "updatedBy": "芝琦",
    "vintage": "2022",
    "volume": "750ml",
@@ -1083,7 +1083,7 @@
     "verdict": "hold",
     "source": "Claude Opus",
     "by": "芝琦",
-    "at": "2026-12-08T02:59:49.369Z"
+    "at": "2026-12-08T02:59:54.906Z"
    },
    "ins": [
     {
@@ -10259,8 +10259,8 @@
    "thumb": "images/W240-1796609614669-t.jpg"
   }
  },
- "rev": 921,
- "updatedAt": "2026-12-08T02:59:49.369Z",
+ "rev": 922,
+ "updatedAt": "2026-12-08T02:59:54.906Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
