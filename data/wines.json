@@ -10045,7 +10045,8 @@
     }
    ],
    "photo": "images/W235-1796609494026.jpg",
-   "thumb": "images/W235-1796609494026-t.jpg"
+   "thumb": "images/W235-1796609494026-t.jpg",
+   "priority": 2
   },
   "W236": {
    "wineName": "Duhart-Milon Blanc",
@@ -10257,7 +10258,7 @@
    "thumb": "images/W240-1796609614669-t.jpg"
   }
  },
- "rev": 913,
+ "rev": 914,
  "updatedAt": "2026-12-08T02:39:11.662Z",
  "pending": [],
  "capacity": {
