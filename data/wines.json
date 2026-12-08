@@ -10004,7 +10004,7 @@
    ],
    "photo": "images/W234-1796609474392.jpg",
    "thumb": "images/W234-1796609474392-t.jpg",
-   "priority": 1
+   "priority": 2
   },
   "W235": {
    "wineName": "Chablis Premier Cru Vaulorent",
@@ -10258,7 +10258,7 @@
    "thumb": "images/W240-1796609614669-t.jpg"
   }
  },
- "rev": 915,
+ "rev": 916,
  "updatedAt": "2026-12-08T02:39:39.493Z",
  "pending": [],
  "capacity": {
