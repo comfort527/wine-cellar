@@ -2373,7 +2373,8 @@
     "by": "Claude",
     "at": "2026-12-04T15:50:57.000Z"
    },
-   "color": "white"
+   "color": "white",
+   "priority": 2
   },
   "W059": {
    "createdAt": "",
@@ -10238,7 +10239,7 @@
    "thumb": "images/W240-1796609614669-t.jpg"
   }
  },
- "rev": 896,
+ "rev": 897,
  "updatedAt": "2026-12-08T02:15:09.964Z",
  "pending": [],
  "capacity": {
