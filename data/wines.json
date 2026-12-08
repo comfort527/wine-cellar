@@ -595,15 +595,15 @@
    "origin": "France",
    "photo": "images/W014-1794322016460.jpg",
    "referencePrice": 7272,
-   "revision": 11,
+   "revision": 12,
    "source": "贈",
    "status": "active",
-   "updatedAt": "2026-12-08T04:47:28.466Z",
+   "updatedAt": "2026-12-08T04:49:33.246Z",
    "updatedBy": "芝琦",
    "vintage": "2009",
    "volume": "750ml",
-   "wineName": "Saint-Julien (CRU CLASSÉ EN 1855)",
-   "wineryRegion": "Château Léoville Barton",
+   "wineName": "Château Léoville Barton 2009",
+   "wineryRegion": "Château Léoville Barton/Saint-Julien",
    "color": "red",
    "photos": [
     {
@@ -10268,8 +10268,8 @@
    "thumb": "images/W240-1796609614669-t.jpg"
   }
  },
- "rev": 984,
- "updatedAt": "2026-12-08T04:47:28.466Z",
+ "rev": 985,
+ "updatedAt": "2026-12-08T04:49:33.246Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
