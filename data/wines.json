@@ -10214,7 +10214,8 @@
     "source": "Gemini（gemini-robotics-er-2-preview）",
     "by": "芝琦",
     "at": "2026-12-08T02:45:03.140Z"
-   }
+   },
+   "priority": 4
   },
   "W240": {
    "wineName": "Chianti Classico Riserva",
@@ -10258,7 +10259,7 @@
    "thumb": "images/W240-1796609614669-t.jpg"
   }
  },
- "rev": 919,
+ "rev": 920,
  "updatedAt": "2026-12-08T02:45:03.140Z",
  "pending": [],
  "capacity": {
