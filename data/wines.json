@@ -1413,24 +1413,24 @@
   "W032": {
    "createdAt": "",
    "createdBy": "comfort527",
-   "drinkWindow": "",
+   "drinkWindow": "2030–2042",
    "entryDate": "",
    "grapeNotes": "連律師/伯恩濟貧院拍賣",
    "locations": [
     {
      "cabinet": "8樓右LB",
-     "quantity": 2,
-     "shelf": "第8層"
+     "shelf": "第8層",
+     "quantity": 2
     }
    ],
    "origin": "France",
    "photo": "images/W032-1794709667876.jpg",
    "referencePrice": 33600,
-   "revision": 3,
+   "revision": 4,
    "source": "贈",
    "status": "active",
-   "updatedAt": "2026-12-04T15:39:53.000Z",
-   "updatedBy": "Claude",
+   "updatedAt": "2026-12-08T04:26:00.066Z",
+   "updatedBy": "芝琦",
    "vintage": "2015",
    "volume": "750ml",
    "wineName": "Echezeaux Grand Cru Cuvee Jean-Luc Bissey",
@@ -1448,7 +1448,8 @@
     "source": "Claude Opus",
     "by": "Claude",
     "at": "2026-12-04T15:39:53.000Z"
-   }
+   },
+   "color": "red"
   },
   "W033": {
    "createdAt": "",
@@ -10266,8 +10267,8 @@
    "thumb": "images/W240-1796609614669-t.jpg"
   }
  },
- "rev": 965,
- "updatedAt": "2026-12-08T04:23:15.967Z",
+ "rev": 966,
+ "updatedAt": "2026-12-08T04:26:00.066Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
