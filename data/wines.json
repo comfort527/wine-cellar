@@ -9726,15 +9726,15 @@
    "status": "active",
    "createdAt": "2026-12-06T16:42:34.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-07T02:06:34.655Z",
+   "updatedAt": "2026-12-08T02:03:06.212Z",
    "updatedBy": "芝琦",
-   "revision": 2,
+   "revision": 3,
    "assess": {
-    "text": "結論：現在喝最佳\n\n適飲階段\n建議適飲期：2024-2028\n2026 最佳飲用區間：2026-2027\n\n證據信心：中",
+    "text": "結論：這支酒目前正處於生命期中風味最佳的高峰期。它的荔枝與白花香氣極為盛開、層次與酸度十分均衡，建議您把握這兩年盡快開瓶飲用。\n\n年份背景\n2023年適逢威石東木杉白酒推出的十週年紀念 [1.1]。本年份採用來自埔鹽莊園的100%木杉葡萄，於2023年7月分成三次進行夜間低溫手工採收 [1.1]。釀造上使用野生酵母進行低溫緩慢發酵，包含70%整串榨汁、20%綠汁（verjus）以及10%泡皮，並在舊橡木桶、不鏽鋼與陶甕中釀製熟成，總產量僅有2,880瓶 [1.1, 1.4]。\n[品迷網](https://www.winentaste.com)\n\n專業酒評\nInternational Wine Challenge (IWC)：銅牌，品飲評語為「非常芬芳的香氣，帶有萊姆與檸檬草的香氣，層疊著獨特出眾的風味細節」 [1.3]。\n[International Wine Challenge](https://www.internationalwinechallenge.com)\n\n適飲階段\n階段\t估計時間\n上升期\t2024\n高峰期\t2025–2027\n平穩期\t2028\n衰退期\t2029之後\n\n木杉葡萄擁有高度辨識度的芳香特質（帶有Muscat的香氣基因） [1.1]。2023年份白酒在裝瓶後的2至4年（也就是2025至2027年間）能夠發展出果香與陶甕、舊桶熟成感最平衡的「高峰期」。目前在2026年底，正值其黃金品飲階段，能完美展現它清雅而又充滿活力的風貌。\n\n酒莊定位\n威石東酒莊（Weightstone）是台灣頂級葡萄酒的代表，多次入選國宴與外交贈禮，並曾獲選為全球「最佳新創酒莊」之一 [1.3, 1.7]。酒莊堅持使用友善永續的技術將本土培育的品種（如木杉、黑后）發揮至極致 [1.3]。這款木杉白酒是酒莊的經典旗艦之作，風格精緻、果香芬芳、略帶迷人的礦物感與微鹹尾韻，屬於5年內品飲其鮮活度、層次感的精緻白酒，並不追求數十年的超長年期陳年 [1.1, 1.2]。\n[Tatler Asia](https://www.tatlerasia.com)\n\n開瓶建議\n醒酒：不需刻意醒酒，開瓶即可直接飲用。\n溫度：建議維持在10～12°C間飲用，最能釋放迷人的熱帶水果與花香 [1.1]。\n搭配：海鮮料理、各式經典台菜、帶有淡淡亞洲香料或辛辣感的菜餚 [1.1]。\n\n開瓶前先檢查\n液面：液面高於瓶肩、接近瓶口，屬於正常安全高度。\n軟木塞：檢視瓶口周圍有無明顯酒漬滲漏，確定瓶塞狀態完好。\n酒色：應為明亮清澈的淡黃色 [1.2]。若呈現暗褐色或嚴重混濁，可能已有提早氧化或受損情況。\n\n資料來源\n[winentaste.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH2pWqYMhULXhCzowr5hJxHHKiRJyFCLWxXq9z81djzMzNmk3SHo1SjN5w3m-HU0WyZ6IQqltcy82Nhb2_925pEKCkfwaSJqReASAkyVWG0EQRYypA1VPdT6spSJPgBRfGrPb_9)\n[tatlerasia.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEQKhGogeqt4hNdUi167WwXSd4Q7ER1KCmL5j0dDZfG5y9Bb9jU6emNMaj_1cqzIHco7Flv_sL_ee30P9gKypRpsNkT_aYHIJ4TsRPr0PhbEXdQgZg5HBrg031hEUw_qacuiWqPFwSbdkgjcI4tWiFONjnOQthnCKsiielCkPG2rfnktug=)",
     "verdict": "now",
-    "source": "Excel 行館大酒冰箱 適飲期研究版 202612",
-    "by": "Claude",
-    "at": "2026-12-06T16:42:34.000Z"
+    "source": "Gemini（gemini-robotics-er-2-preview）",
+    "by": "芝琦",
+    "at": "2026-12-08T02:03:06.211Z"
    },
    "photos": [
     {
@@ -10228,8 +10228,8 @@
    "thumb": "images/W240-1796609614669-t.jpg"
   }
  },
- "rev": 889,
- "updatedAt": "2026-12-07T15:56:29.918Z",
+ "rev": 890,
+ "updatedAt": "2026-12-08T02:03:06.212Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
