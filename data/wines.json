@@ -7436,7 +7436,8 @@
     "source": "Claude Opus",
     "by": "Claude",
     "at": "2026-12-05T01:27:15.000Z"
-   }
+   },
+   "priority": 2
   },
   "W175": {
    "wineName": "Beaune Grèves Vigne de l’Enfant Jésus",
@@ -10268,7 +10269,7 @@
    "thumb": "images/W240-1796609614669-t.jpg"
   }
  },
- "rev": 985,
+ "rev": 986,
  "updatedAt": "2026-12-08T04:49:33.246Z",
  "pending": [],
  "capacity": {
