@@ -2569,14 +2569,14 @@
    "origin": "Germany",
    "photo": "images/W062-1794712010167.jpg",
    "referencePrice": 2060,
-   "revision": 8,
+   "revision": 9,
    "source": "贈",
    "status": "active",
-   "updatedAt": "2026-11-24T11:37:34.161Z",
-   "updatedBy": "廖炎鴻",
+   "updatedAt": "2026-12-08T04:39:00.458Z",
+   "updatedBy": "芝琦",
    "vintage": "2023",
    "volume": "750ml",
-   "wineName": "Kiedrich Klosterberg Riesling Trocken",
+   "wineName": "Kiedrich Gräfenberg Riesling Trocken",
    "wineryRegion": "Robert Weil",
    "photos": [
     {
@@ -10268,8 +10268,8 @@
    "thumb": "images/W240-1796609614669-t.jpg"
   }
  },
- "rev": 972,
- "updatedAt": "2026-12-08T04:38:06.904Z",
+ "rev": 973,
+ "updatedAt": "2026-12-08T04:39:00.458Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
