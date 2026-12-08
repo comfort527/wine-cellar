@@ -1372,24 +1372,24 @@
   "W031": {
    "createdAt": "",
    "createdBy": "zickyfu",
-   "drinkWindow": "",
+   "drinkWindow": "現在-2033",
    "entryDate": "",
    "grapeNotes": "殷琪/Nebbiolo",
    "locations": [
     {
      "cabinet": "8樓右LB",
-     "quantity": 1,
-     "shelf": "第8層"
+     "shelf": "第8層",
+     "quantity": 1
     }
    ],
    "origin": "Italy",
    "photo": "images/W031-1794709602259.jpg",
    "referencePrice": 15500,
-   "revision": 3,
+   "revision": 4,
    "source": "贈",
    "status": "active",
-   "updatedAt": "2026-12-04T15:48:57.000Z",
-   "updatedBy": "Claude",
+   "updatedAt": "2026-12-08T04:18:40.261Z",
+   "updatedBy": "芝琦",
    "vintage": "2011",
    "volume": "750ml",
    "wineName": "Sorì Tildìn (Barbaresco) Langhe",
@@ -1407,7 +1407,8 @@
     "source": "Claude Opus",
     "by": "Claude",
     "at": "2026-12-04T15:48:57.000Z"
-   }
+   },
+   "color": "red"
   },
   "W032": {
    "createdAt": "",
@@ -10265,8 +10266,8 @@
    "thumb": "images/W240-1796609614669-t.jpg"
   }
  },
- "rev": 958,
- "updatedAt": "2026-12-08T04:17:11.007Z",
+ "rev": 959,
+ "updatedAt": "2026-12-08T04:18:40.262Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
