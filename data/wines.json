@@ -582,7 +582,7 @@
   "W014": {
    "createdAt": "",
    "createdBy": "comfort527",
-   "drinkWindow": "剛進高峰",
+   "drinkWindow": "剛進高峰；現在-2045",
    "entryDate": "",
    "grapeNotes": "宋文洲/Cabernet Sauvignon",
    "locations": [
@@ -595,10 +595,10 @@
    "origin": "France",
    "photo": "images/W014-1794322016460.jpg",
    "referencePrice": 7272,
-   "revision": 9,
+   "revision": 10,
    "source": "贈",
    "status": "active",
-   "updatedAt": "2026-12-08T04:46:01.936Z",
+   "updatedAt": "2026-12-08T04:46:50.801Z",
    "updatedBy": "芝琦",
    "vintage": "2009",
    "volume": "750ml",
@@ -10268,8 +10268,8 @@
    "thumb": "images/W240-1796609614669-t.jpg"
   }
  },
- "rev": 982,
- "updatedAt": "2026-12-08T04:46:01.936Z",
+ "rev": 983,
+ "updatedAt": "2026-12-08T04:46:50.801Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
