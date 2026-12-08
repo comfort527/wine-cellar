@@ -2467,14 +2467,14 @@
      "quantity": 6
     }
    ],
-   "origin": "",
+   "origin": "Italy",
    "photo": "images/W060-1795238372512.jpg",
    "referencePrice": 825,
-   "revision": 9,
+   "revision": 10,
    "source": "購",
    "status": "active",
-   "updatedAt": "2026-12-06T16:42:34.000Z",
-   "updatedBy": "Claude",
+   "updatedAt": "2026-12-08T03:48:14.262Z",
+   "updatedBy": "芝琦",
    "vintage": "2020",
    "volume": "750ml",
    "wineName": "VITICCIO CHIANTI CLASSICO 55(金鑰匙)",
@@ -10264,8 +10264,8 @@
    "thumb": "images/W240-1796609614669-t.jpg"
   }
  },
- "rev": 942,
- "updatedAt": "2026-12-08T03:47:05.279Z",
+ "rev": 943,
+ "updatedAt": "2026-12-08T03:48:14.263Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
