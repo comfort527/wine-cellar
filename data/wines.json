@@ -1488,24 +1488,24 @@
   "W034": {
    "createdAt": "",
    "createdBy": "comfort527",
-   "drinkWindow": "",
+   "drinkWindow": "現在-2029",
    "entryDate": "",
    "grapeNotes": "黃輝珍",
    "locations": [
     {
      "cabinet": "8樓右LB",
-     "quantity": 1,
-     "shelf": "第1層"
+     "shelf": "第1層",
+     "quantity": 1
     }
    ],
    "origin": "United States",
    "photo": "images/W034-1794230442292.jpg",
    "referencePrice": 961,
-   "revision": 3,
+   "revision": 4,
    "source": "贈",
    "status": "active",
-   "updatedAt": "2026-12-04T15:50:49.000Z",
-   "updatedBy": "Claude",
+   "updatedAt": "2026-12-08T04:36:07.310Z",
+   "updatedBy": "芝琦",
    "vintage": "2018",
    "volume": "750ml",
    "wineName": "Cabernet Sauvignon",
@@ -1517,7 +1517,8 @@
     "source": "Claude Opus",
     "by": "Claude",
     "at": "2026-12-04T15:50:49.000Z"
-   }
+   },
+   "color": "red"
   },
   "W035": {
    "createdAt": "",
@@ -10267,8 +10268,8 @@
    "thumb": "images/W240-1796609614669-t.jpg"
   }
  },
- "rev": 969,
- "updatedAt": "2026-12-08T04:35:12.203Z",
+ "rev": 970,
+ "updatedAt": "2026-12-08T04:36:07.310Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
