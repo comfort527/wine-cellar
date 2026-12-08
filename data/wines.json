@@ -9785,7 +9785,8 @@
     "source": "Gemini（gemini-robotics-er-2-preview）",
     "by": "芝琦",
     "at": "2026-12-08T02:15:09.964Z"
-   }
+   },
+   "priority": 3
   },
   "W230": {
    "wineName": "Blanc de Blancs Brut N.V.",
@@ -10236,7 +10237,7 @@
    "thumb": "images/W240-1796609614669-t.jpg"
   }
  },
- "rev": 894,
+ "rev": 895,
  "updatedAt": "2026-12-08T02:15:09.964Z",
  "pending": [],
  "capacity": {
