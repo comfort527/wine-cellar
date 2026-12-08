@@ -9460,7 +9460,8 @@
     }
    ],
    "photo": "images/W221-1796608417764.jpg",
-   "thumb": "images/W221-1796608417764-t.jpg"
+   "thumb": "images/W221-1796608417764-t.jpg",
+   "priority": 4
   },
   "W222": {
    "wineName": "Puligny-Montrachet 1er Cru 'Champ-Gain'",
@@ -10264,7 +10265,7 @@
    "thumb": "images/W240-1796609614669-t.jpg"
   }
  },
- "rev": 945,
+ "rev": 946,
  "updatedAt": "2026-12-08T03:58:47.524Z",
  "pending": [],
  "capacity": {
