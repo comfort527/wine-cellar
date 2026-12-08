@@ -9827,7 +9827,8 @@
     }
    ],
    "photo": "images/W230-1796609230210.jpg",
-   "thumb": "images/W230-1796609230210-t.jpg"
+   "thumb": "images/W230-1796609230210-t.jpg",
+   "priority": 4
   },
   "W231": {
    "wineName": "ALPS Musée du Vin 善光寺竜眼 Ryugan",
@@ -10237,7 +10238,7 @@
    "thumb": "images/W240-1796609614669-t.jpg"
   }
  },
- "rev": 895,
+ "rev": 896,
  "updatedAt": "2026-12-08T02:15:09.964Z",
  "pending": [],
  "capacity": {
