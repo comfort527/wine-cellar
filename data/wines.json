@@ -9627,7 +9627,8 @@
     }
    ],
    "photo": "images/W225-1796608565710.jpg",
-   "thumb": "images/W225-1796608565710-t.jpg"
+   "thumb": "images/W225-1796608565710-t.jpg",
+   "priority": 2
   },
   "W226": {
    "wineName": "Château Fuissé “Les Combettes”",
@@ -10259,7 +10260,7 @@
    "thumb": "images/W240-1796609614669-t.jpg"
   }
  },
- "rev": 925,
+ "rev": 926,
  "updatedAt": "2026-12-08T03:08:13.799Z",
  "pending": [],
  "capacity": {
