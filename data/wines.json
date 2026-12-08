@@ -2519,15 +2519,15 @@
    "origin": "Germany",
    "photo": "images/W061-1794711992898.jpg",
    "referencePrice": 2060,
-   "revision": 8,
+   "revision": 9,
    "source": "贈",
    "status": "active",
-   "updatedAt": "2026-12-08T04:38:06.904Z",
+   "updatedAt": "2026-12-08T04:40:47.610Z",
    "updatedBy": "芝琦",
    "vintage": "2021",
    "volume": "750ml",
    "wineName": "Kiedrich Gräfenberg Riesling Trocken",
-   "wineryRegion": "Robert Weil",
+   "wineryRegion": "Robert Weil/Rheingau",
    "photos": [
     {
      "photo": "images/W061-1794711992898.jpg",
@@ -10268,8 +10268,8 @@
    "thumb": "images/W240-1796609614669-t.jpg"
   }
  },
- "rev": 975,
- "updatedAt": "2026-12-08T04:40:34.766Z",
+ "rev": 976,
+ "updatedAt": "2026-12-08T04:40:47.610Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
