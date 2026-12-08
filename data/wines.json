@@ -9863,7 +9863,8 @@
     }
    ],
    "photo": "images/W231-1796609281882.jpg",
-   "thumb": "images/W231-1796609281882-t.jpg"
+   "thumb": "images/W231-1796609281882-t.jpg",
+   "priority": 4
   },
   "W232": {
    "wineName": "Abracadabra",
@@ -10239,7 +10240,7 @@
    "thumb": "images/W240-1796609614669-t.jpg"
   }
  },
- "rev": 897,
+ "rev": 898,
  "updatedAt": "2026-12-08T02:15:09.964Z",
  "pending": [],
  "capacity": {
