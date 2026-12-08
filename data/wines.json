@@ -9853,9 +9853,9 @@
    "status": "active",
    "createdAt": "2026-12-06T16:42:34.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-07T02:08:04.143Z",
+   "updatedAt": "2026-12-08T02:19:24.316Z",
    "updatedBy": "芝琦",
-   "revision": 2,
+   "revision": 3,
    "photos": [
     {
      "photo": "images/W231-1796609281882.jpg",
@@ -9864,7 +9864,14 @@
    ],
    "photo": "images/W231-1796609281882.jpg",
    "thumb": "images/W231-1796609281882-t.jpg",
-   "priority": 4
+   "priority": 4,
+   "assess": {
+    "text": "結論：這支酒目前正處於適飲期的高峰階段，建議您盡快在近期開瓶飲用，以享受其最完美的清新果香與細緻口感。\n\n年份背景\n長野縣在 2023 年夏季氣候炎熱且晴朗，葡萄熟成狀況良好 [1.9]。這款酒使用 100% 長野縣產的「善光寺竜眼」白葡萄，低溫發酵後部分於法國橡木桶中進行熟成，賦予其更為圓潤的質地與多層次的香氣 [1.9]。\n[仲沢酒店](https://www.nakasake.com)\n\n專業酒評\n查不到這支酒 2023 年份的國際專業酒評分數。\n[Vivino](https://www.vivino.com)\n\n適飲階段\n階段\t估計時間\n適飲高峰\t2024–2027\n衰退期\t2028年起\n\n這款酒屬於以「配餐」為導向的新鮮型日本白酒 [1.4]。竜眼葡萄本身的風味清雅細緻、口感輕盈，並不具備長期陳年的宏大結構。在 2026 年底，2023 年份正處於果香與圓潤度最平衡的頂峰後期，能展現出最和諧的風采，因此建議在近期盡快開瓶享用，不建議繼續存放。\n\n酒莊定位\n阿爾卑斯酒莊（Alps Wine, 株式会社アルプス）創立於 1927 年，位於長野縣鹽尻市 [1.8]。其「Musée du Vin」系列（法文意為葡萄酒博物館）是該酒莊的旗艦系列，致力於呈現長野單一品種的優美風貌，並獲得日本 GI 長野產地認證 [1.12, 1.15]。其風格著重展現新鮮果香與優雅質感，性價比極高，屬於適合日常餐酒搭配、應趁新鮮享用的類型 [1.4, 1.8]。\n[樂天市場](https://www.rakuten.co.jp)\n\n開瓶建議\n醒酒：不需要醒酒，開瓶即可直接飲用。\n溫度：建議冰鎮至 8 至 12 °C 飲用 [1.9]。\n搭配：非常適合搭配壽司、生魚片、蔬菜天婦羅或海鮮火鍋等精緻的日式料理 [1.4]。\n\n開瓶前先檢查\n液面：酒液高度應正常接近瓶口下方，無明顯短少。\n軟木塞：軟木塞外觀完整、乾燥，且瓶口無明顯酒液滲漏乾涸的痕跡。\n酒色：應呈現淡淡的檸檬黃色或略帶綠意的稻草黃色 [1.6]。如果酒色已轉為深琥珀色或棕色，則代表可能有過度氧化受損的狀況。\n\n資料來源\n[aeondewine.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEHesWBZcB8SN9moFFiEP8XfNpdx74aYq0Kixg2BvSkP53Bfcsmr_WCkn9v6BuGNL6q4wlSJ0eSN7KZDV2yqGJlFt9GuZbzmAzzHB2fGQ7oHX1LKfSLWujMIIqF46zuuPQ-MEQM5lYxehwVyWc0JVAw)\n[rakuten.co.jp](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQELDRtVJs614B4rAJ_2QmjoJuLblmtJVr8h_d6FtkOEnd5-sGMQPCACPhP22fXW10o_WDt9STC4m6BCG5PXL7lQ6OPvaF73XJQRamiD97kcHNKseSyCtxWOd0ujZl9hcLJAZOEu9CRFnhQg)\n[kakaku.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFdEFlItiSM-7xpaYarv4s8a04Yz9xFoESPsQDK3wLS_UCrH95rDG7AU1CA90NE5GagHqmSb0eH8jXMjYxKJzPK6E1zcg5lNlghcM3HHYE4FjfHdNrB55Eif4wp_lA1d-wVAWf_nQeDlQYtFJ3fXdjrBLx2cZ-EnmZ1mC4jesBBm8hie3Ud)",
+    "verdict": "past",
+    "source": "Gemini（gemini-robotics-er-2-preview）",
+    "by": "芝琦",
+    "at": "2026-12-08T02:19:24.316Z"
+   }
   },
   "W232": {
    "wineName": "Abracadabra",
@@ -10240,8 +10247,8 @@
    "thumb": "images/W240-1796609614669-t.jpg"
   }
  },
- "rev": 898,
- "updatedAt": "2026-12-08T02:15:09.964Z",
+ "rev": 899,
+ "updatedAt": "2026-12-08T02:19:24.316Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
