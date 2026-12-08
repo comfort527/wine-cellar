@@ -9328,7 +9328,8 @@
     "source": "Gemini（gemini-robotics-er-2-preview）",
     "by": "芝琦",
     "at": "2026-12-08T02:33:31.061Z"
-   }
+   },
+   "priority": 4
   },
   "W219": {
    "wineName": "Riesling Alsace Grand Cru 'Altenberg de Wolxheim",
@@ -10255,7 +10256,7 @@
    "thumb": "images/W240-1796609614669-t.jpg"
   }
  },
- "rev": 908,
+ "rev": 909,
  "updatedAt": "2026-12-08T02:33:31.061Z",
  "pending": [],
  "capacity": {
