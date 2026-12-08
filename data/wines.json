@@ -10197,16 +10197,9 @@
    "status": "active",
    "createdAt": "2026-12-06T16:42:34.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-07T02:12:41.890Z",
+   "updatedAt": "2026-12-08T02:42:50.467Z",
    "updatedBy": "芝琦",
-   "revision": 2,
-   "assess": {
-    "text": "結論：優先喝\n\n酒評與依據\n2002 Wine.com彙整WS/WE等約89分；已24年，Magnum稍有優勢但不宜再拖。\n\n適飲階段\n建議適飲期：2010-2026\n2026 最佳飲用區間：現在-2026\n\n證據信心：中",
-    "verdict": "past",
-    "source": "Excel 行館大酒冰箱 適飲期研究版 202612",
-    "by": "Claude",
-    "at": "2026-12-06T16:42:34.000Z"
-   },
+   "revision": 3,
    "photos": [
     {
      "photo": "images/W239-1796609560294.jpg",
@@ -10258,8 +10251,8 @@
    "thumb": "images/W240-1796609614669-t.jpg"
   }
  },
- "rev": 917,
- "updatedAt": "2026-12-08T02:40:23.349Z",
+ "rev": 918,
+ "updatedAt": "2026-12-08T02:42:50.467Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
