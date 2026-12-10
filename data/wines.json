@@ -1305,16 +1305,16 @@
     {
      "cabinet": "7樓CAF",
      "shelf": "整櫃",
-     "quantity": 1
+     "quantity": 0
     }
    ],
    "origin": "United States",
    "photo": "images/W030-1794142303511.jpg",
    "referencePrice": 1000,
-   "revision": 17,
+   "revision": 18,
    "source": "贈",
-   "status": "active",
-   "updatedAt": "2026-12-07T01:27:13.038Z",
+   "status": "archived",
+   "updatedAt": "2026-12-10T01:39:06.093Z",
    "updatedBy": "芝琦",
    "vintage": "2023",
    "volume": "750ml",
@@ -1342,6 +1342,16 @@
      "shelf": "整櫃",
      "by": "芝琦",
      "at": "2026-12-04T15:08:38.207Z"
+    },
+    {
+     "date": "2026-12-04",
+     "type": "聚餐",
+     "reason": "林右昌",
+     "qty": 1,
+     "cabinet": "7樓CAF",
+     "shelf": "整櫃",
+     "by": "芝琦",
+     "at": "2026-12-10T01:39:06.093Z"
     }
    ],
    "ins": [
@@ -1367,7 +1377,9 @@
     "source": "Claude Opus",
     "by": "Claude",
     "at": "2026-12-04T15:50:49.000Z"
-   }
+   },
+   "archivedAt": "2026-12-10T01:39:06.093Z",
+   "archivedBy": "芝琦"
   },
   "W031": {
    "createdAt": "",
@@ -10285,8 +10297,8 @@
    "thumb": "images/W240-1796609614669-t.jpg"
   }
  },
- "rev": 998,
- "updatedAt": "2026-12-10T01:36:25.942Z",
+ "rev": 999,
+ "updatedAt": "2026-12-10T01:39:06.093Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
@@ -10355,7 +10367,8 @@
   "450b10c9-2963-413b-8b06-321241e18b6f",
   "3b593bce-049f-4f39-b07a-3245a0627d98",
   "ea008313-6e3d-42d4-b889-36e750064704",
-  "77ec9c96-2818-4c73-a84b-b8e741f2acf8"
+  "77ec9c96-2818-4c73-a84b-b8e741f2acf8",
+  "5d09a612-8b52-46b5-ba1c-440006e8dbeb"
  ],
  "auditHidden": [
   "51d87ec0bde7de23989673806c3ed9a26164ec0b",
