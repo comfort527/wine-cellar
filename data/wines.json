@@ -8599,17 +8599,17 @@
    "referencePrice": 1500,
    "locations": [
     {
-     "cabinet": "行館小酒冰箱",
-     "shelf": "最底層",
+     "cabinet": "行館大酒冰箱",
+     "shelf": "第7層",
      "quantity": 1
     }
    ],
    "status": "active",
    "createdAt": "2026-12-05T13:44:33.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-05T15:31:35.765Z",
+   "updatedAt": "2026-12-10T09:49:48.721Z",
    "updatedBy": "芝琦",
-   "revision": 2,
+   "revision": 3,
    "assess": {
     "text": "結論：黃金適飲期。經典好年，這款獨占一級園目前結構依然非常完整，帶有明顯的煙燻、黑松露與深色果實味，口感正處於平衡點。",
     "verdict": "now",
@@ -8624,7 +8624,24 @@
     }
    ],
    "photo": "images/W197-1796484693212.jpg",
-   "thumb": "images/W197-1796484693212-t.jpg"
+   "thumb": "images/W197-1796484693212-t.jpg",
+   "moves": [
+    {
+     "date": "2026-12-10",
+     "qty": 1,
+     "from": {
+      "cabinet": "行館小酒冰箱",
+      "shelf": "最底層"
+     },
+     "to": {
+      "cabinet": "行館大酒冰箱",
+      "shelf": "第7層"
+     },
+     "note": "",
+     "by": "芝琦",
+     "at": "2026-12-10T09:49:48.721Z"
+    }
+   ]
   },
   "W198": {
    "wineName": "Pam de Nas",
@@ -10659,8 +10676,8 @@
    "revision": 4
   }
  },
- "rev": 1036,
- "updatedAt": "2026-12-10T09:49:32.156Z",
+ "rev": 1037,
+ "updatedAt": "2026-12-10T09:49:48.721Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
@@ -10748,7 +10765,8 @@
   "e3966cfa-6a8b-44f5-860d-b768014a4b62",
   "6876b42f-9d92-46ba-b832-94f955b48598",
   "210aa973-5687-4614-88b0-28de8842b243",
-  "e71855b2-f039-4a77-b6c1-86f15ad10e41"
+  "e71855b2-f039-4a77-b6c1-86f15ad10e41",
+  "e7f65d9d-d783-4c54-b8c3-d6d6195bd68d"
  ],
  "auditHidden": [
   "51d87ec0bde7de23989673806c3ed9a26164ec0b",
