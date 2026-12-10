@@ -9224,17 +9224,17 @@
    "referencePrice": 2000,
    "locations": [
     {
-     "cabinet": "行館大酒冰箱",
-     "shelf": "第2層",
+     "cabinet": "7樓CAF",
+     "shelf": "整櫃",
      "quantity": 2
     }
    ],
    "status": "active",
    "createdAt": "2026-12-06T16:42:34.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-07T01:22:53.866Z",
+   "updatedAt": "2026-12-10T10:30:51.669Z",
    "updatedBy": "芝琦",
-   "revision": 4,
+   "revision": 5,
    "assess": {
     "text": "結論：優先喝，注意白酒氧化風險\n\n酒評與依據\nBouchard官方確認Perrières為高聲望1er Cru；2005實喝資料稱礦物、酸度漂亮、很長。\n\n適飲階段\n建議適飲期：2012-2025\n2026 最佳飲用區間：現在-2027\n\n證據信心：高",
     "verdict": "past",
@@ -9258,7 +9258,24 @@
    ],
    "photo": "images/W204-1796606563707.jpg",
    "thumb": "images/W204-1796606563707-t.jpg",
-   "priority": 3
+   "priority": 3,
+   "moves": [
+    {
+     "date": "2026-12-10",
+     "qty": 2,
+     "from": {
+      "cabinet": "行館大酒冰箱",
+      "shelf": "第2層"
+     },
+     "to": {
+      "cabinet": "7樓CAF",
+      "shelf": "整櫃"
+     },
+     "note": "",
+     "by": "芝琦",
+     "at": "2026-12-10T10:30:51.669Z"
+    }
+   ]
   },
   "W205": {
    "wineName": "American Institute in Taiwan（AIT）California Cabernet Sauvignon",
@@ -10977,8 +10994,8 @@
    "revision": 4
   }
  },
- "rev": 1039,
- "updatedAt": "2026-12-10T10:25:22.169Z",
+ "rev": 1040,
+ "updatedAt": "2026-12-10T10:30:51.669Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
@@ -11068,7 +11085,8 @@
   "210aa973-5687-4614-88b0-28de8842b243",
   "e71855b2-f039-4a77-b6c1-86f15ad10e41",
   "e7f65d9d-d783-4c54-b8c3-d6d6195bd68d",
-  "bd2e97ce-6492-4008-b8f7-f9a3e03196b0"
+  "bd2e97ce-6492-4008-b8f7-f9a3e03196b0",
+  "5bbc990a-01da-409e-9658-c8f47cc5cd66"
  ],
  "auditHidden": [
   "51d87ec0bde7de23989673806c3ed9a26164ec0b",
