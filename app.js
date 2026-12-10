@@ -162,7 +162,7 @@ const PHL_MQ = '(orientation:landscape) and (max-height:500px) and (max-width:10
 const PHONE_MQ = '(max-width:760px) and (orientation:portrait), (max-width:760px) and (min-height:501px)'; // 手機直式
 const SPLIT_MQ = '(min-width:761px) and (max-width:1180px) and (min-height:600px) and (orientation:landscape), (min-width:761px) and (max-width:1400px) and (min-height:600px) and (pointer:coarse) and (orientation:landscape)';
 /* 版本檢查：手機或瀏覽器可能留著舊的 style.css，新程式配舊樣式會讓酒櫃畫不出來。不一致就重新載入樣式。 */
-const APP_VER = '20261210c';
+const APP_VER = '20261210d';
 (function ensureCss() {
   const cur = getComputedStyle(document.documentElement).getPropertyValue('--ver').replace(/["'\s]/g, '');
   if (cur === APP_VER) return;
@@ -356,11 +356,12 @@ async function loadData(force) {
     if (e.user) throw e;
     S.rawFallback = true; res = await readRaw(CFG.dataPath);
   }
-  S.syncedAt = now();
-  if (res === 'same') return false;
+  S.syncedAt = now(); S.offline = false;
+  if (res === 'same') { snapSave(); return false; }
   const json = res ? res.json : emptyData();
-  if (isOlder(json)) return false; // GitHub 偶爾回舊版本，忽略
+  if (isOlder(json)) { snapSave(); return false; } // GitHub 偶爾回舊版本，忽略
   S.base = json; S.etag = res?.etag || null; applyPending();
+  snapSave(); swPrefetch();
   return true;
 }
 async function loadKeys() {
@@ -388,7 +389,7 @@ async function mutate(fn, message, {quiet = false, timeout, skipGuard = false} =
       draft.rev = (base.rev || 0) + 1; if (!quiet) draft.updatedAt = now();
       const title = typeof message === 'function' ? message(result, draft) : message;
       const r = await putFile(CFG.dataPath, jsonBytes(draft), cur?.sha, `${title}\n\n操作者：${S.session.label}`, null, timeout);
-      if (r.ok) { S.base = draft; applyPending(); S.etag = null; S.syncedAt = now(); render(); return result; }
+      if (r.ok) { S.base = draft; applyPending(); S.etag = null; S.syncedAt = now(); snapSave(); render(); return result; }
       await sleep(500 * (i + 1));
     }
     fail('同時有其他人在修改，請再試一次。');
@@ -499,12 +500,15 @@ async function start() {
   restoreSession();
   wire();
   await obLoad();
+  swSetup();
+  const snap = await snapLoad();   // 先顯示上次存在這台裝置的資料，網路讀到再換新的
+  if (snap?.data && !S.base) { S.base = snap.data; S.snapRev = snap.data.rev; applyPending(); render(); }
   try {
     await loadKeys();
     syncSlot(true);
     await loadData(true);
     notice(S.rawFallback ? 'GitHub 暫時限制訪客讀取次數，畫面可能慢幾分鐘才更新；登入管理後即時同步。' : '');
-  } catch (e) { notice(msgOf(e), true); }
+  } catch (e) { if (S.base && netErr(e)) { S.offline = true; notice(''); } else notice(msgOf(e), true); }
   render();
   readHash();
   runLaunchAction();
@@ -519,7 +523,41 @@ async function poll(force) {
   if (!force && Date.now() - S.lastPoll < every) return;
   S.lastPoll = Date.now();
   if (S.session && (force || Date.now() - (S.keysAt || 0) > 60000)) { S.keysAt = Date.now(); try { await loadKeys(); syncSlot(); } catch {} }
-  try { if (await loadData(false)) render(); else renderSync(); } catch {}
+  try { if (await loadData(false)) render(); else renderSync(); } catch (e) { if (netErr(e) && !S.offline) { S.offline = true; renderSync(); } }
+}
+/* ---------- 離線讀取：網頁本身由 sw.js 存在這台裝置；酒款資料每次同步後存一份，沒網路時顯示上次同步的 ---------- */
+const netErr = e => !!e && (e.offline || e instanceof TypeError || e.name === 'AbortError' || !navigator.onLine);
+const SNAP_CACHE = 'cellar-data', SNAP_KEY = 'snapshot.json';
+async function snapLoad() {
+  try { if (!('caches' in window)) return null; const r = await (await caches.open(SNAP_CACHE)).match(SNAP_KEY); return r ? await r.json() : null; } catch { return null; }
+}
+async function snapSave() {
+  const d = S.base; if (!('caches' in window) || !d?.rev) return;
+  try {
+    if (S.snapRev !== d.rev) { await (await caches.open(SNAP_CACHE)).put(SNAP_KEY, new Response(JSON.stringify({data: d}), {headers: {'Content-Type': 'application/json'}})); S.snapRev = d.rev; }
+    localStorage.setItem('cellarSnapAt', S.syncedAt || now());
+  } catch {}
+}
+function swSetup() {
+  if (!('serviceWorker' in navigator) || !isSecureContext) return;
+  navigator.serviceWorker.register('sw.js').catch(() => {});
+  addEventListener('online', () => poll(true));
+  addEventListener('offline', () => { S.offline = true; renderSync(); });
+}
+// 有網路時：網頁檔案與全部縮圖存到這台裝置（已存過的會略過）。資料有變才重新通知
+let swSentRev = null;
+function swPrefetch() {
+  if (!('serviceWorker' in navigator) || !isSecureContext || !navigator.onLine || !S.base || swSentRev === S.base.rev) return;
+  swSentRev = S.base.rev;
+  navigator.serviceWorker.ready.then(reg => {
+    const same = u => { try { const x = new URL(u, location.href); return x.origin === location.origin ? x.href : null; } catch { return null; } };
+    const icons = ['basket-icon.png', 'basket.png', 'icon-192.png', 'logo.svg'].map(f => `icons/${f}?v=${APP_VER}`);
+    const shell = [new URL('./', location.href).href, ...[...document.querySelectorAll('script[src], link[href], img[src]')].map(el => el.getAttribute('src') || el.getAttribute('href')).concat(icons).map(same).filter(Boolean),
+      ...[...document.querySelectorAll('link[rel=stylesheet][href^="https://fonts.googleapis.com"]')].map(el => el.href)];
+    const imgs = new Set();
+    for (const w of Object.values(S.base.wines || {})) { if (w.thumb) imgs.add(fileUrl(w.thumb)); for (const p of w.photos || []) if (p.thumb) imgs.add(fileUrl(p.thumb)); }
+    reg.active?.postMessage({type: 'prefetch', shell, imgs: [...imgs].filter(u => /^https:/.test(u))});
+  }).catch(() => {});
 }
 const remembered = () => { try { return !!localStorage.getItem('cellarSession'); } catch { return false; } };
 /* 這台裝置在裝置設定裡的狀態：被刪除就登出；身分被工程人員改了就套用新身分 */
@@ -564,6 +602,17 @@ function renderSync() {
   const el = $('sync');
   el.classList.toggle('pending', !!S.outbox.length);
   if (S.outbox.length) { el.classList.remove('live', 'stale'); const n = obCount(); $('syncText').textContent = n ? `${n} 筆等待上傳` : '照片等待上傳'; el.title = S.obErr ? `上次失敗：${S.obErr}。點一下重試` : '沒有網路時先存在這台裝置，連上網路會自動上傳。點一下立即重試'; return; }
+  if (S.offline) {
+    let at = ''; try { at = localStorage.getItem('cellarSnapAt') || ''; } catch {}
+    const d = at ? new Date(at) : null;
+    el.classList.remove('live'); el.classList.add('stale');
+    $('syncText').textContent = d ? `離線・${d.getMonth() + 1}/${d.getDate()} ${d.toLocaleTimeString('zh-TW', {hour12: false, hour: '2-digit', minute: '2-digit'})} 的資料` : '離線';
+    el.title = '目前沒有網路，顯示上次同步存在這台裝置的資料；連上網路會自動更新';
+    const m = `目前沒有網路：顯示${d ? ` ${d.getMonth() + 1}/${d.getDate()} ${d.toLocaleTimeString('zh-TW', {hour12: false, hour: '2-digit', minute: '2-digit'})} ` : '上次'}同步存在這台裝置的資料，連上網路會自動更新。`;
+    if ($('notice').hidden || S.offNote) { S.offNote = m; notice(m); }
+    return;
+  }
+  if (S.offNote) { if ($('notice').textContent === S.offNote) notice(''); S.offNote = ''; }
   const every = (S.session ? CFG.pollSecondsEditor : CFG.pollSecondsViewer) * 1000;
   const age = S.syncedAt ? Date.now() - new Date(S.syncedAt).getTime() : Infinity;
   el.classList.toggle('live', age < every * 2 + 10000);
@@ -1001,7 +1050,7 @@ function renderDrawer() {
   const ed = canEdit(), use = canUse(), t = total(w), archived = w.status === 'archived';
   const facts = `<div><dt>酒種</dt><dd>${colorName(w)}</dd></div>` + [['wineryRegion', '酒莊／產區'], ['origin', '產地'], ['volume', '容量'], ['source', '來源'], ['referencePrice', '參考價格'], ['entryDate', '入庫日期'], ['drinkWindow', '適飲期']]
     .map(([k, l]) => k === 'drinkWindow' ? drinkWinHtml(w) : `<div><dt>${l}</dt><dd>${k === 'referencePrice' ? fmtPrice(w[k]) : esc(w[k] || '—')}</dd></div>`).join('');
-  const locs = (w.locations || []).map(l => l.cabinet === BOX ? `<div class="dw-loc bx-loc"><span class="where"><img class="bx-ico" src="icons/basket-icon.png?v=20261210c" alt="">取出待放 <small>${esc([[l.boxAt ? fmtDate(l.boxAt.slice(0, 10)) : '', l.boxBy && nameOf(l.boxBy), '取出'].filter(Boolean).join(' '), l.shelf].join('・'))}</small></span><span class="n">${l.quantity}</span></div>` : `<div class="dw-loc ${S.filter?.cabinet === l.cabinet && (!S.filter.shelf || S.filter.shelf === l.shelf) ? 'here' : ''}"><span class="where">${esc(l.cabinet)} <small>· ${esc(l.shelf)}</small></span><span class="n">${l.quantity}</span></div>`).join('');
+  const locs = (w.locations || []).map(l => l.cabinet === BOX ? `<div class="dw-loc bx-loc"><span class="where"><img class="bx-ico" src="icons/basket-icon.png?v=20261210d" alt="">取出待放 <small>${esc([[l.boxAt ? fmtDate(l.boxAt.slice(0, 10)) : '', l.boxBy && nameOf(l.boxBy), '取出'].filter(Boolean).join(' '), l.shelf].join('・'))}</small></span><span class="n">${l.quantity}</span></div>` : `<div class="dw-loc ${S.filter?.cabinet === l.cabinet && (!S.filter.shelf || S.filter.shelf === l.shelf) ? 'here' : ''}"><span class="where">${esc(l.cabinet)} <small>· ${esc(l.shelf)}</small></span><span class="n">${l.quantity}</span></div>`).join('');
   // 同一款酒重畫時（例如背景同步到新資料）：內容沒變就不重畫；有變也保留照片位置、捲動位置與展開中的適飲評估
   const was = S.drawerShown === S.drawer, prevSl = $('drawerBody').querySelector('.slides'), keep = was && prevSl ? prevSl.scrollLeft : 0;
   const asWasOpen = was && !!$('drawerBody').querySelector('.as-card.open'), tops = was ? [$('drawer').scrollTop, $('drawerBody').scrollTop] : null;
