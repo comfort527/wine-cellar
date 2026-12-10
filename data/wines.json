@@ -10295,10 +10295,39 @@
    ],
    "photo": "images/W240-1796609614669.jpg",
    "thumb": "images/W240-1796609614669-t.jpg"
+  },
+  "W241": {
+   "wineName": "Château La Mission Haut-Brion",
+   "wineryRegion": "Château La Mission Haut-Brion歐布里雍教會堡★/Pessac-Léognan (Grand Cru Classé de Graves)",
+   "vintage": "217",
+   "entryDate": "",
+   "drinkWindow": "",
+   "grapeNotes": "2026.5誠品",
+   "origin": "France",
+   "volume": "750ml",
+   "source": "購",
+   "color": "red",
+   "referencePrice": "NT$ 10,875",
+   "locations": [
+    {
+     "cabinet": "7樓CAF",
+     "shelf": "整櫃",
+     "quantity": 1
+    }
+   ],
+   "photo": "",
+   "thumb": "",
+   "photos": [],
+   "status": "active",
+   "createdAt": "2026-12-10T01:45:54.483Z",
+   "createdBy": "芝琦",
+   "updatedAt": "2026-12-10T01:45:54.483Z",
+   "updatedBy": "芝琦",
+   "revision": 1
   }
  },
- "rev": 1004,
- "updatedAt": "2026-12-10T01:43:40.920Z",
+ "rev": 1005,
+ "updatedAt": "2026-12-10T01:45:54.483Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
