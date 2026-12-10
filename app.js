@@ -162,7 +162,7 @@ const PHL_MQ = '(orientation:landscape) and (max-height:500px) and (max-width:10
 const PHONE_MQ = '(max-width:760px) and (orientation:portrait), (max-width:760px) and (min-height:501px)'; // 手機直式
 const SPLIT_MQ = '(min-width:761px) and (max-width:1180px) and (min-height:600px) and (orientation:landscape), (min-width:761px) and (max-width:1400px) and (min-height:600px) and (pointer:coarse) and (orientation:landscape)';
 /* 版本檢查：手機或瀏覽器可能留著舊的 style.css，新程式配舊樣式會讓酒櫃畫不出來。不一致就重新載入樣式。 */
-const APP_VER = '20261208b';
+const APP_VER = '20261210a';
 (function ensureCss() {
   const cur = getComputedStyle(document.documentElement).getPropertyValue('--ver').replace(/["'\s]/g, '');
   if (cur === APP_VER) return;
@@ -542,6 +542,12 @@ addEventListener('hashchange', readHash);
 
 /* ---------- 畫面 ---------- */
 const countryOf = w => (w.origin || '').split(/[,，/]/)[0].trim() || '未填產地';
+// 產地逗號後面的產區（France,Burg → Burg）；常見縮寫顯示中文，其他照原文
+const regionOf = w => (w.origin || '').split(/[,，/]/).slice(1).map(s => s.trim()).find(Boolean) || '';
+const REGION_ZH = {burg: '勃根地', burgundy: '勃根地', bourgogne: '勃根地', bdx: '波爾多', bordeaux: '波爾多', beaujo: '薄酒萊', beaujolais: '薄酒萊', 'rhône': '隆河', rhone: '隆河', nr: '北隆河', sr: '南隆河',
+  champagne: '香檳', alsace: '阿爾薩斯', loire: '羅亞爾河', 'nappa valley': '納帕谷', 'napa valley': '納帕谷', napa: '納帕谷', sonoma: '索諾瑪', piedmont: '皮蒙', piemonte: '皮蒙', tuscany: '托斯卡尼', toscana: '托斯卡尼'};
+const regionName = r => r ? REGION_ZH[r.toLowerCase()] || r : '未細分';
+const originOk = w => { const f = S.filter; return !f?.origin || countryOf(w) === f.origin && (f.region == null || regionOf(w) === f.region); };
 const shelfNo = s => { const m = /\d+/.exec(s || ''); return m ? Number(m[0]) : 999; };
 // 編輯表單有選酒種就照選的；沒選過的舊資料才看酒名與備註的關鍵字判斷（只分紅、白）
 /* 酒種：[代號, 名稱, 酒櫃圖瓶底的 class]。存在 w.color；沒選過的舊資料只看關鍵字分紅、白 */
@@ -846,11 +852,11 @@ function sortWines(rows) {
 }
 function renderList(list, stagger) {
   $('filterBar').hidden = !S.filter;
-  if (S.filter) $('filterText').textContent = S.filter.kind ? `只顯示${kindName(S.filter.kind)}` : S.filter.origin ? `只顯示產地：${S.filter.origin}` : `只顯示 ${S.filter.cabinet}${S.filter.shelf ? ' · ' + S.filter.shelf : ''}`;
+  if (S.filter) $('filterText').textContent = S.filter.kind ? `只顯示${kindName(S.filter.kind)}` : S.filter.origin ? `只顯示產地：${S.filter.origin}${S.filter.region != null ? ' · ' + regionName(S.filter.region) : ''}` : `只顯示 ${S.filter.cabinet}${S.filter.shelf ? ' · ' + S.filter.shelf : ''}`;
   const q = S.search.trim().toLowerCase();
   const base = list.filter(w => {
     if (S.filter?.kind && kindOf(w) !== S.filter.kind) return false;
-    if (S.filter?.origin && countryOf(w) !== S.filter.origin) return false;
+    if (!originOk(w)) return false;
     if (S.filter?.cabinet && !(w.locations || []).some(l => l.quantity > 0 && l.cabinet === S.filter.cabinet && (!S.filter.shelf || l.shelf === S.filter.shelf))) return false;
     if (!q) return true;
     return [w.wineId, ...FIELDS.map(f => w[f[0]]), ...(w.locations || []).map(l => l.cabinet + ' ' + l.shelf)].join(' ').toLowerCase().includes(q);
@@ -902,7 +908,7 @@ function pastMatches(q) {
     if (it.kind === 'cellar') {
       const w = it.w;
       if (S.filter?.kind && kindOf(w) !== S.filter.kind) continue;
-      if (S.filter?.origin && countryOf(w) !== S.filter.origin) continue;
+      if (!originOk(w)) continue;
       if (![w.wineId, ...FIELDS.map(f => w[f[0]])].join(' ').toLowerCase().includes(q)) continue;
     } else if (![it.name, it.vintage, ...it.events.map(e => [e.note, e.who, e.source].join(' '))].join(' ').toLowerCase().includes(q)) continue;
     out.push(it);
@@ -993,7 +999,7 @@ function renderDrawer() {
   const ed = canEdit(), use = canUse(), t = total(w), archived = w.status === 'archived';
   const facts = `<div><dt>酒種</dt><dd>${colorName(w)}</dd></div>` + [['wineryRegion', '酒莊／產區'], ['origin', '產地'], ['volume', '容量'], ['source', '來源'], ['referencePrice', '參考價格'], ['entryDate', '入庫日期'], ['drinkWindow', '適飲期']]
     .map(([k, l]) => k === 'drinkWindow' ? drinkWinHtml(w) : `<div><dt>${l}</dt><dd>${k === 'referencePrice' ? fmtPrice(w[k]) : esc(w[k] || '—')}</dd></div>`).join('');
-  const locs = (w.locations || []).map(l => l.cabinet === BOX ? `<div class="dw-loc bx-loc"><span class="where"><img class="bx-ico" src="icons/basket-icon.png?v=20261208b" alt="">取出待放 <small>${esc([[l.boxAt ? fmtDate(l.boxAt.slice(0, 10)) : '', l.boxBy && nameOf(l.boxBy), '取出'].filter(Boolean).join(' '), l.shelf].join('・'))}</small></span><span class="n">${l.quantity}</span></div>` : `<div class="dw-loc ${S.filter?.cabinet === l.cabinet && (!S.filter.shelf || S.filter.shelf === l.shelf) ? 'here' : ''}"><span class="where">${esc(l.cabinet)} <small>· ${esc(l.shelf)}</small></span><span class="n">${l.quantity}</span></div>`).join('');
+  const locs = (w.locations || []).map(l => l.cabinet === BOX ? `<div class="dw-loc bx-loc"><span class="where"><img class="bx-ico" src="icons/basket-icon.png?v=20261210a" alt="">取出待放 <small>${esc([[l.boxAt ? fmtDate(l.boxAt.slice(0, 10)) : '', l.boxBy && nameOf(l.boxBy), '取出'].filter(Boolean).join(' '), l.shelf].join('・'))}</small></span><span class="n">${l.quantity}</span></div>` : `<div class="dw-loc ${S.filter?.cabinet === l.cabinet && (!S.filter.shelf || S.filter.shelf === l.shelf) ? 'here' : ''}"><span class="where">${esc(l.cabinet)} <small>· ${esc(l.shelf)}</small></span><span class="n">${l.quantity}</span></div>`).join('');
   // 同一款酒重畫時（例如背景同步到新資料）：內容沒變就不重畫；有變也保留照片位置、捲動位置與展開中的適飲評估
   const was = S.drawerShown === S.drawer, prevSl = $('drawerBody').querySelector('.slides'), keep = was && prevSl ? prevSl.scrollLeft : 0;
   const asWasOpen = was && !!$('drawerBody').querySelector('.as-card.open'), tops = was ? [$('drawer').scrollTop, $('drawerBody').scrollTop] : null;
@@ -1180,9 +1186,11 @@ function wire() {
     $('kindModal').close(); closeDrawer(); render(); toLedger();
   });
   $('originList').addEventListener('click', e => {
+    const t = e.target.closest('[data-og]');
+    if (t) { const g = t.parentElement, open = !g.classList.contains('open'); g.classList.toggle('open', open); t.setAttribute('aria-expanded', open); g.querySelector('.og-subs').hidden = !open; return; }
     const b = e.target.closest('[data-origin]'); if (!b) return;
     exitSearch(false);
-    S.filter = b.dataset.origin ? {origin: b.dataset.origin} : null; S.search = ''; $('search').value = '';
+    S.filter = b.dataset.origin ? {origin: b.dataset.origin, ...(b.dataset.region != null ? {region: b.dataset.region} : {})} : null; S.search = ''; $('search').value = '';
     $('originModal').close(); render(); toLedger();
   });
   $('sortSel').addEventListener('change', e => { S.sort = e.target.value; try { localStorage.setItem('cellarSort', S.sort); } catch {} render(); });
@@ -1440,11 +1448,25 @@ function openKinds() {
 }
 function openOrigins() {
   const groups = new Map();
-  for (const w of active()) { const c = countryOf(w), g = groups.get(c) || {wines: 0, bottles: 0}; g.wines++; g.bottles += total(w); groups.set(c, g); }
+  for (const w of active()) {
+    const c = countryOf(w), g = groups.get(c) || {wines: 0, bottles: 0, r: new Map()}; g.wines++; g.bottles += total(w);
+    const r = regionOf(w), x = g.r.get(r) || {wines: 0, bottles: 0}; x.wines++; x.bottles += total(w); g.r.set(r, x); groups.set(c, g);
+  }
   const rows = [...groups].sort((a, b) => (a[0] === '未填產地') - (b[0] === '未填產地') || b[1].bottles - a[1].bottles || a[0].localeCompare(b[0]));
-  const cur = S.filter?.origin;
-  $('originList').innerHTML = `<button class="origin ${cur ? '' : 'on'}" data-origin=""><b>全部產地</b><span>${active().length} 款</span><span>${active().reduce((a, w) => a + total(w), 0)} 瓶</span></button>` +
-    rows.map(([c, g]) => `<button class="origin ${cur === c ? 'on' : ''}" data-origin="${esc(c)}"><b>${esc(c)}</b><span>${g.wines} 款</span><span>${g.bottles} 瓶</span></button>`).join('');
+  const cur = S.filter?.origin, curR = S.filter?.region;
+  const cnt = g => `<span>${g.wines} 款</span><span>${g.bottles} 瓶</span>`;
+  // 有細分產區的國家：點國家展開／收合，裡面選「全部」、各產區或未細分；預設收合（目前篩選的那國展開）
+  $('originList').innerHTML = `<button class="origin ${cur ? '' : 'on'}" data-origin=""><b>全部產地</b>${cnt({wines: active().length, bottles: active().reduce((a, w) => a + total(w), 0)})}</button>` +
+    rows.map(([c, g]) => {
+      const rs = [...g.r].filter(([r]) => r).sort((a, b) => b[1].bottles - a[1].bottles || a[0].localeCompare(b[0]));
+      if (!rs.length) return `<button class="origin ${cur === c ? 'on' : ''}" data-origin="${esc(c)}"><b>${esc(c)}</b>${cnt(g)}</button>`;
+      const open = cur === c, none = g.r.get('');
+      const sub = (r, x, label) => `<button class="origin sub ${r === '' ? 'none' : ''} ${cur === c && curR === r ? 'on' : ''}" data-origin="${esc(c)}" data-region="${esc(r)}"><b>${label}</b>${cnt(x)}</button>`;
+      return `<div class="og ${open ? 'open' : ''}"><button class="origin og-top ${cur === c ? 'in' : ''}" data-og aria-expanded="${open}"><b>${esc(c)}<i class="og-car" aria-hidden="true"></i></b>${cnt(g)}</button><div class="og-subs" ${open ? '' : 'hidden'}>` +
+        `<button class="origin sub ${cur === c && curR == null ? 'on' : ''}" data-origin="${esc(c)}"><b>全部 ${esc(c)}</b>${cnt(g)}</button>` +
+        rs.map(([r, x]) => sub(r, x, REGION_ZH[r.toLowerCase()] ? `${esc(regionName(r))}<small>${esc(r)}</small>` : esc(r))).join('') +
+        (none ? sub('', none, '未細分') : '') + '</div></div>';
+    }).join('');
   showDialog('originModal');
 }
 function setView(v) { S.view = v; try { localStorage.setItem('cellarView', v); } catch {} render(); }
