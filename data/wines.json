@@ -10349,19 +10349,24 @@
      "quantity": 1
     }
    ],
-   "photo": "",
-   "thumb": "",
-   "photos": [],
+   "photo": "images/W242-1796867935897.jpg",
+   "thumb": "images/W242-1796867935897-t.jpg",
+   "photos": [
+    {
+     "photo": "images/W242-1796867935897.jpg",
+     "thumb": "images/W242-1796867935897-t.jpg"
+    }
+   ],
    "status": "active",
    "createdAt": "2026-12-10T01:58:36.685Z",
    "createdBy": "芝琦",
-   "updatedAt": "2026-12-10T01:58:36.685Z",
+   "updatedAt": "2026-12-10T01:58:58.503Z",
    "updatedBy": "芝琦",
-   "revision": 1
+   "revision": 2
   }
  },
- "rev": 1009,
- "updatedAt": "2026-12-10T01:58:36.686Z",
+ "rev": 1010,
+ "updatedAt": "2026-12-10T01:58:58.503Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
