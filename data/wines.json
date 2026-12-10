@@ -8497,17 +8497,17 @@
    "referencePrice": 3600,
    "locations": [
     {
-     "cabinet": "行館小酒冰箱",
-     "shelf": "第5層",
+     "cabinet": "行館大酒冰箱",
+     "shelf": "第7層",
      "quantity": 1
     }
    ],
    "status": "active",
    "createdAt": "2026-12-05T13:44:33.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-05T15:29:25.129Z",
+   "updatedAt": "2026-12-10T09:47:55.403Z",
    "updatedBy": "芝琦",
-   "revision": 5,
+   "revision": 6,
    "assess": {
     "text": "結論：波爾多成熟老酒。1996年左岸波爾多表現極佳，這款酒目前帶有經典的煙燻、雪松、黑醋栗與石墨氣息依舊清晰，表現沉穩，單寧絲滑，還能再戰10年。。",
     "verdict": "now",
@@ -8522,7 +8522,24 @@
     }
    ],
    "photo": "images/W196-1796484536520.jpg",
-   "thumb": "images/W196-1796484536520-t.jpg"
+   "thumb": "images/W196-1796484536520-t.jpg",
+   "moves": [
+    {
+     "date": "2026-12-10",
+     "qty": 1,
+     "from": {
+      "cabinet": "行館小酒冰箱",
+      "shelf": "第5層"
+     },
+     "to": {
+      "cabinet": "行館大酒冰箱",
+      "shelf": "第7層"
+     },
+     "note": "",
+     "by": "芝琦",
+     "at": "2026-12-10T09:47:55.403Z"
+    }
+   ]
   },
   "W197": {
    "wineName": "Nuits-Saint-Georges 1er Cru Clos Saint-Marc",
@@ -10598,8 +10615,8 @@
    "revision": 4
   }
  },
- "rev": 1032,
- "updatedAt": "2026-12-10T09:47:14.402Z",
+ "rev": 1033,
+ "updatedAt": "2026-12-10T09:47:55.403Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
@@ -10683,7 +10700,8 @@
   "1073b017-1b80-4623-854a-b21a6e8f4ec9",
   "30f75f08-2622-4583-8f70-b9db0bfb94c3",
   "84504086-4805-461b-b8dd-88be88a5e53c",
-  "f1429aa9-bf34-49c6-9b20-ba2a4800a25c"
+  "f1429aa9-bf34-49c6-9b20-ba2a4800a25c",
+  "e3966cfa-6a8b-44f5-860d-b768014a4b62"
  ],
  "auditHidden": [
   "51d87ec0bde7de23989673806c3ed9a26164ec0b",
