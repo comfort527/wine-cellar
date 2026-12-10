@@ -1041,17 +1041,12 @@
     {
      "cabinet": "8樓右LB",
      "shelf": "第2層",
-     "quantity": 7
+     "quantity": 9
     },
     {
      "cabinet": "8樓右LB",
      "shelf": "第3層",
      "quantity": 5
-    },
-    {
-     "cabinet": "7樓SUB",
-     "shelf": "第4層",
-     "quantity": 2
     },
     {
      "cabinet": "行館大酒冰箱",
@@ -1062,10 +1057,10 @@
    "origin": "France",
    "photo": "images/W024-1794286899564.jpg",
    "referencePrice": 1485,
-   "revision": 11,
+   "revision": 12,
    "source": "購",
    "status": "active",
-   "updatedAt": "2026-12-10T03:14:56.122Z",
+   "updatedAt": "2026-12-10T10:25:22.169Z",
    "updatedBy": "芝琦",
    "vintage": "2022",
    "volume": "750ml",
@@ -1095,6 +1090,23 @@
      "note": "入庫",
      "by": "芝琦",
      "at": "2026-12-05T01:29:45.420Z"
+    }
+   ],
+   "moves": [
+    {
+     "date": "2026-12-10",
+     "qty": 2,
+     "from": {
+      "cabinet": "7樓SUB",
+      "shelf": "第4層"
+     },
+     "to": {
+      "cabinet": "8樓右LB",
+      "shelf": "第2層"
+     },
+     "note": "",
+     "by": "芝琦",
+     "at": "2026-12-10T10:25:22.169Z"
     }
    ]
   },
@@ -10965,8 +10977,8 @@
    "revision": 4
   }
  },
- "rev": 1038,
- "updatedAt": "2026-12-10T09:54:25.000Z",
+ "rev": 1039,
+ "updatedAt": "2026-12-10T10:25:22.169Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
@@ -11055,7 +11067,8 @@
   "6876b42f-9d92-46ba-b832-94f955b48598",
   "210aa973-5687-4614-88b0-28de8842b243",
   "e71855b2-f039-4a77-b6c1-86f15ad10e41",
-  "e7f65d9d-d783-4c54-b8c3-d6d6195bd68d"
+  "e7f65d9d-d783-4c54-b8c3-d6d6195bd68d",
+  "bd2e97ce-6492-4008-b8f7-f9a3e03196b0"
  ],
  "auditHidden": [
   "51d87ec0bde7de23989673806c3ed9a26164ec0b",
