@@ -10329,10 +10329,39 @@
    "updatedAt": "2026-12-10T01:54:31.010Z",
    "updatedBy": "芝琦",
    "revision": 4
+  },
+  "W242": {
+   "wineName": "Château Duhart-Milon",
+   "wineryRegion": "Château Duhart-Milon",
+   "vintage": "2009",
+   "entryDate": "",
+   "drinkWindow": "",
+   "grapeNotes": "2026.5誠品75折購1",
+   "origin": "France",
+   "volume": "750ml",
+   "source": "購",
+   "color": "red",
+   "referencePrice": "NT$ 10,500",
+   "locations": [
+    {
+     "cabinet": "7樓CAF",
+     "shelf": "整櫃",
+     "quantity": 1
+    }
+   ],
+   "photo": "",
+   "thumb": "",
+   "photos": [],
+   "status": "active",
+   "createdAt": "2026-12-10T01:58:36.685Z",
+   "createdBy": "芝琦",
+   "updatedAt": "2026-12-10T01:58:36.685Z",
+   "updatedBy": "芝琦",
+   "revision": 1
   }
  },
- "rev": 1008,
- "updatedAt": "2026-12-10T01:54:31.010Z",
+ "rev": 1009,
+ "updatedAt": "2026-12-10T01:58:36.686Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
