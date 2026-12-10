@@ -3729,7 +3729,8 @@
      "by": "芝琦",
      "at": "2026-12-10T01:36:25.942Z"
     }
-   ]
+   ],
+   "priority": 1
   },
   "W090": {
    "wineName": "Morey-St-Denis 1er Cru 'Les Chaffots'",
@@ -10285,7 +10286,7 @@
    "thumb": "images/W240-1796609614669-t.jpg"
   }
  },
- "rev": 996,
+ "rev": 997,
  "updatedAt": "2026-12-10T01:36:25.942Z",
  "pending": [],
  "capacity": {
