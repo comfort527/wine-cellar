@@ -8322,17 +8322,17 @@
    "referencePrice": 3870,
    "locations": [
     {
-     "cabinet": "行館小酒冰箱",
-     "shelf": "第5層",
+     "cabinet": "行館大酒冰箱",
+     "shelf": "第7層",
      "quantity": 1
     }
    ],
    "status": "active",
    "createdAt": "2026-12-05T13:44:33.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-05T15:29:44.986Z",
+   "updatedAt": "2026-12-10T09:46:28.973Z",
    "updatedBy": "芝琦",
-   "revision": 2,
+   "revision": 3,
    "assess": {
     "text": "結論：已適飲。Serafin的風格紮實有力，1999年款優雅細緻，目前帶有草本、老皮革與成熟紅莓香，口感細緻，已達單寧柔潤的成熟期，可於近年內享用。",
     "verdict": "now",
@@ -8347,7 +8347,24 @@
     }
    ],
    "photo": "images/W193-1796484582764.jpg",
-   "thumb": "images/W193-1796484582764-t.jpg"
+   "thumb": "images/W193-1796484582764-t.jpg",
+   "moves": [
+    {
+     "date": "2026-12-10",
+     "qty": 1,
+     "from": {
+      "cabinet": "行館小酒冰箱",
+      "shelf": "第5層"
+     },
+     "to": {
+      "cabinet": "行館大酒冰箱",
+      "shelf": "第7層"
+     },
+     "note": "",
+     "by": "芝琦",
+     "at": "2026-12-10T09:46:28.973Z"
+    }
+   ]
   },
   "W194": {
    "wineName": "Gevrey-Chambertin",
@@ -10547,8 +10564,8 @@
    "revision": 4
   }
  },
- "rev": 1029,
- "updatedAt": "2026-12-10T09:46:05.525Z",
+ "rev": 1030,
+ "updatedAt": "2026-12-10T09:46:28.973Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
@@ -10629,7 +10646,8 @@
   "94c2802d-8548-4d2a-9311-0ad008504ca7",
   "4bd47695-a7ff-417f-b49a-beb1895ec300",
   "7804ee22-3a79-4b3d-81e1-e358012471b2",
-  "1073b017-1b80-4623-854a-b21a6e8f4ec9"
+  "1073b017-1b80-4623-854a-b21a6e8f4ec9",
+  "30f75f08-2622-4583-8f70-b9db0bfb94c3"
  ],
  "auditHidden": [
   "51d87ec0bde7de23989673806c3ed9a26164ec0b",
