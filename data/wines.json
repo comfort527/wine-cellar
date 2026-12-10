@@ -2250,17 +2250,17 @@
     {
      "cabinet": "7樓CAF",
      "shelf": "整櫃",
-     "quantity": 2
+     "quantity": 1
     }
    ],
    "origin": "Spain",
    "photo": "images/W056-1794535168974.jpg",
    "referencePrice": 1704,
-   "revision": 7,
+   "revision": 8,
    "source": "贈",
    "status": "active",
-   "updatedAt": "2026-12-04T15:50:57.000Z",
-   "updatedBy": "Claude",
+   "updatedAt": "2026-12-10T01:39:36.588Z",
+   "updatedBy": "芝琦",
    "vintage": "2016",
    "volume": "750ml",
    "wineName": "Pam de Nas",
@@ -10297,8 +10297,8 @@
    "thumb": "images/W240-1796609614669-t.jpg"
   }
  },
- "rev": 999,
- "updatedAt": "2026-12-10T01:39:06.093Z",
+ "rev": 1000,
+ "updatedAt": "2026-12-10T01:39:36.588Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
