@@ -1,4 +1,4 @@
-/* 離線讀取（v20261210d）
+/* 離線讀取（v20261210e）
    - 網頁本身（同網域的檔案）：有網路就拿最新的並存一份；沒網路或太慢就用存的
    - 字型（Google Fonts）：先用存的，背景更新
    - 照片（Cloudflare／GitHub 的 images/）：檔名不會變，存過就直接用；縮圖由網頁通知後全部預存，大圖看過才存
@@ -39,7 +39,7 @@ async function shell(r, u) {
   }
 }
 async function swr(r, name) {
-  const c = await caches.open(name), m = await c.match(r);
+  const c = await caches.open(name), m = await c.match(r, {ignoreVary: true}) || await c.match(r.url, {ignoreVary: true});
   const net = fetch(r).then(res => { if (res.ok || res.type === 'opaque') c.put(r, res.clone()); return res; });
   if (m) { net.catch(() => {}); return m; }
   return net;
@@ -51,12 +51,16 @@ async function img(url) {
   return res;
 }
 
-// 網頁通知：把網頁檔案與全部縮圖存起來（已存過的略過，同時 4 張）
+// 網頁通知：把網頁檔案、全部縮圖、已下載的字型存起來（已存過的略過，同時 4 張）
 self.addEventListener('message', e => {
   const m = e.data || {};
-  if (m.type === 'prefetch') e.waitUntil(prefetch(m.shell || [], m.imgs || []));
+  if (m.type === 'prefetch') e.waitUntil(prefetch(m.shell || [], m.imgs || [], m.fonts || []));
 });
-async function prefetch(shellUrls, imgs) {
+async function prefetch(shellUrls, imgs, fonts) {
+  const fc = await caches.open(FONT);
+  for (const u of fonts) {
+    try { if (await fc.match(u, {ignoreVary: true})) continue; const css = /googleapis/.test(u); const res = await fetch(u, css ? {} : {mode: 'cors', credentials: 'omit'}); if (res.ok) await fc.put(u, res); } catch {}
+  }
   const sc = await caches.open(SHELL);
   for (const u of shellUrls) {
     try { if (await sc.match(u)) continue; const res = await fetch(u); if (res.ok && res.type === 'basic') await put(sc, u, res); } catch {}
