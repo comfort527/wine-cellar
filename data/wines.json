@@ -9571,16 +9571,16 @@
    "locations": [
     {
      "cabinet": "行館大酒冰箱",
-     "shelf": "第4層",
+     "shelf": "某一層",
      "quantity": 1
     }
    ],
    "status": "active",
    "createdAt": "2026-12-06T16:42:34.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-07T15:56:29.918Z",
+   "updatedAt": "2026-12-10T09:42:06.581Z",
    "updatedBy": "芝琦",
-   "revision": 4,
+   "revision": 5,
    "photos": [
     {
      "photo": "images/W220-1796608075160.jpg",
@@ -9595,7 +9595,24 @@
     "source": "Gemini（gemini-robotics-er-2-preview）",
     "by": "芝琦",
     "at": "2026-12-07T15:56:29.918Z"
-   }
+   },
+   "moves": [
+    {
+     "date": "2026-12-10",
+     "qty": 1,
+     "from": {
+      "cabinet": "行館大酒冰箱",
+      "shelf": "第4層"
+     },
+     "to": {
+      "cabinet": "行館大酒冰箱",
+      "shelf": "某一層"
+     },
+     "note": "",
+     "by": "芝琦",
+     "at": "2026-12-10T09:42:06.581Z"
+    }
+   ]
   },
   "W221": {
    "wineName": "Anthonij Rupert Syrah",
@@ -10513,8 +10530,8 @@
    "revision": 4
   }
  },
- "rev": 1027,
- "updatedAt": "2026-12-10T09:41:47.337Z",
+ "rev": 1028,
+ "updatedAt": "2026-12-10T09:42:06.581Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
@@ -10593,7 +10610,8 @@
   "915d59ff-cbf4-411a-aa8f-4520a8140534",
   "5f58c3b0-ee59-4671-b75b-1b77fb4701ee",
   "94c2802d-8548-4d2a-9311-0ad008504ca7",
-  "4bd47695-a7ff-417f-b49a-beb1895ec300"
+  "4bd47695-a7ff-417f-b49a-beb1895ec300",
+  "7804ee22-3a79-4b3d-81e1-e358012471b2"
  ],
  "auditHidden": [
   "51d87ec0bde7de23989673806c3ed9a26164ec0b",
