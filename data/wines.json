@@ -9432,15 +9432,20 @@
     {
      "cabinet": "行館大酒冰箱",
      "shelf": "第4層",
-     "quantity": 4
+     "quantity": 3
+    },
+    {
+     "cabinet": "行館大酒冰箱",
+     "shelf": "某一層",
+     "quantity": 1
     }
    ],
    "status": "active",
    "createdAt": "2026-12-06T16:42:34.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-08T02:33:31.061Z",
+   "updatedAt": "2026-12-10T09:40:43.800Z",
    "updatedBy": "芝琦",
-   "revision": 4,
+   "revision": 5,
    "photos": [
     {
      "photo": "images/W218-1796607837778.jpg",
@@ -9460,7 +9465,24 @@
     "by": "芝琦",
     "at": "2026-12-08T02:33:31.061Z"
    },
-   "priority": 4
+   "priority": 4,
+   "moves": [
+    {
+     "date": "2026-12-10",
+     "qty": 1,
+     "from": {
+      "cabinet": "行館大酒冰箱",
+      "shelf": "第4層"
+     },
+     "to": {
+      "cabinet": "行館大酒冰箱",
+      "shelf": "某一層"
+     },
+     "note": "",
+     "by": "芝琦",
+     "at": "2026-12-10T09:40:43.800Z"
+    }
+   ]
   },
   "W219": {
    "wineName": "Riesling Alsace Grand Cru 'Altenberg de Wolxheim",
@@ -10464,8 +10486,8 @@
    "revision": 4
   }
  },
- "rev": 1024,
- "updatedAt": "2026-12-10T09:40:11.019Z",
+ "rev": 1025,
+ "updatedAt": "2026-12-10T09:40:43.800Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
@@ -10541,7 +10563,8 @@
   "f93c4c89-e2e9-4219-b750-c5f3f7029aaf",
   "d79141f1-67d9-4e8c-a5de-f455c3e44c07",
   "531a64d5-4685-4bf2-b856-726d4cc68fb8",
-  "915d59ff-cbf4-411a-aa8f-4520a8140534"
+  "915d59ff-cbf4-411a-aa8f-4520a8140534",
+  "5f58c3b0-ee59-4671-b75b-1b77fb4701ee"
  ],
  "auditHidden": [
   "51d87ec0bde7de23989673806c3ed9a26164ec0b",
