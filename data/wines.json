@@ -9364,16 +9364,16 @@
    "locations": [
     {
      "cabinet": "行館大酒冰箱",
-     "shelf": "第4層",
+     "shelf": "某一層",
      "quantity": 1
     }
    ],
    "status": "active",
    "createdAt": "2026-12-06T16:42:34.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-07T01:43:13.613Z",
+   "updatedAt": "2026-12-10T09:40:11.019Z",
    "updatedBy": "芝琦",
-   "revision": 4,
+   "revision": 5,
    "assess": {
     "text": "結論：建議近期喝\n\n酒評與依據\n未找到精確2003權威窗口；Pinot Noir老年份應以瓶況優先。\n\n適飲階段\n建議適飲期：現在-2027\n2026 最佳飲用區間：現在-2026\n\n證據信心：低",
     "verdict": "past",
@@ -9397,7 +9397,24 @@
    ],
    "photo": "images/W217-1796607783685.jpg",
    "thumb": "images/W217-1796607783685-t.jpg",
-   "priority": 4
+   "priority": 4,
+   "moves": [
+    {
+     "date": "2026-12-10",
+     "qty": 1,
+     "from": {
+      "cabinet": "行館大酒冰箱",
+      "shelf": "第4層"
+     },
+     "to": {
+      "cabinet": "行館大酒冰箱",
+      "shelf": "某一層"
+     },
+     "note": "",
+     "by": "芝琦",
+     "at": "2026-12-10T09:40:11.019Z"
+    }
+   ]
   },
   "W218": {
    "wineName": "Château L’Hermitage",
@@ -10447,8 +10464,8 @@
    "revision": 4
   }
  },
- "rev": 1023,
- "updatedAt": "2026-12-10T09:39:38.230Z",
+ "rev": 1024,
+ "updatedAt": "2026-12-10T09:40:11.019Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
@@ -10523,7 +10540,8 @@
   "3ed5029b-7b89-4d23-983d-bee55f02dd34",
   "f93c4c89-e2e9-4219-b750-c5f3f7029aaf",
   "d79141f1-67d9-4e8c-a5de-f455c3e44c07",
-  "531a64d5-4685-4bf2-b856-726d4cc68fb8"
+  "531a64d5-4685-4bf2-b856-726d4cc68fb8",
+  "915d59ff-cbf4-411a-aa8f-4520a8140534"
  ],
  "auditHidden": [
   "51d87ec0bde7de23989673806c3ed9a26164ec0b",
