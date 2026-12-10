@@ -9509,16 +9509,16 @@
    "locations": [
     {
      "cabinet": "行館大酒冰箱",
-     "shelf": "第4層",
+     "shelf": "某一層",
      "quantity": 1
     }
    ],
    "status": "active",
    "createdAt": "2026-12-06T16:42:34.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-07T01:46:25.743Z",
+   "updatedAt": "2026-12-10T09:41:47.337Z",
    "updatedBy": "芝琦",
-   "revision": 7,
+   "revision": 8,
    "assess": {
     "text": "結論：可喝；依保存狀態決定\n\n酒評與依據\n未找到精確酒款窗口；Alsace Grand Cru Riesling酸度支撐，保守中長期估算。\n\n適飲階段\n建議適飲期：2016-2030\n2026 最佳飲用區間：2026-2029\n\n證據信心：低",
     "verdict": "now",
@@ -9537,7 +9537,24 @@
     }
    ],
    "photo": "images/W219-1796607979530.jpg",
-   "thumb": "images/W219-1796607979530-t.jpg"
+   "thumb": "images/W219-1796607979530-t.jpg",
+   "moves": [
+    {
+     "date": "2026-12-10",
+     "qty": 1,
+     "from": {
+      "cabinet": "行館大酒冰箱",
+      "shelf": "第4層"
+     },
+     "to": {
+      "cabinet": "行館大酒冰箱",
+      "shelf": "某一層"
+     },
+     "note": "",
+     "by": "芝琦",
+     "at": "2026-12-10T09:41:47.337Z"
+    }
+   ]
   },
   "W220": {
    "wineName": "Château Grand-Puy-Lacoste",
@@ -10496,8 +10513,8 @@
    "revision": 4
   }
  },
- "rev": 1026,
- "updatedAt": "2026-12-10T09:41:25.848Z",
+ "rev": 1027,
+ "updatedAt": "2026-12-10T09:41:47.337Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
@@ -10575,7 +10592,8 @@
   "531a64d5-4685-4bf2-b856-726d4cc68fb8",
   "915d59ff-cbf4-411a-aa8f-4520a8140534",
   "5f58c3b0-ee59-4671-b75b-1b77fb4701ee",
-  "94c2802d-8548-4d2a-9311-0ad008504ca7"
+  "94c2802d-8548-4d2a-9311-0ad008504ca7",
+  "4bd47695-a7ff-417f-b49a-beb1895ec300"
  ],
  "auditHidden": [
   "51d87ec0bde7de23989673806c3ed9a26164ec0b",
