@@ -10302,7 +10302,7 @@
    "vintage": "2017",
    "entryDate": "",
    "drinkWindow": "",
-   "grapeNotes": "2026.5誠品",
+   "grapeNotes": "2026.5誠品75折購1",
    "origin": "France",
    "volume": "750ml",
    "source": "購",
@@ -10326,13 +10326,13 @@
    "status": "active",
    "createdAt": "2026-12-10T01:45:54.483Z",
    "createdBy": "芝琦",
-   "updatedAt": "2026-12-10T01:46:32.538Z",
+   "updatedAt": "2026-12-10T01:54:31.010Z",
    "updatedBy": "芝琦",
-   "revision": 3
+   "revision": 4
   }
  },
- "rev": 1007,
- "updatedAt": "2026-12-10T01:46:32.538Z",
+ "rev": 1008,
+ "updatedAt": "2026-12-10T01:54:31.010Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
