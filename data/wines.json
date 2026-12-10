@@ -1061,15 +1061,15 @@
    "origin": "France",
    "photo": "images/W024-1794286899564.jpg",
    "referencePrice": 1485,
-   "revision": 10,
+   "revision": 11,
    "source": "購",
    "status": "active",
-   "updatedAt": "2026-12-08T02:59:54.906Z",
+   "updatedAt": "2026-12-10T03:14:56.122Z",
    "updatedBy": "芝琦",
    "vintage": "2022",
    "volume": "750ml",
    "wineName": "Le Clos",
-   "wineryRegion": "Clos Venturi",
+   "wineryRegion": "Clos Venturi/Corse",
    "photos": [
     {
      "photo": "images/W024-1794286899564.jpg",
@@ -10365,8 +10365,8 @@
    "revision": 4
   }
  },
- "rev": 1016,
- "updatedAt": "2026-12-10T03:00:34.229Z",
+ "rev": 1017,
+ "updatedAt": "2026-12-10T03:14:56.122Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
