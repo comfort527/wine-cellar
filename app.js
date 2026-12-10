@@ -162,7 +162,7 @@ const PHL_MQ = '(orientation:landscape) and (max-height:500px) and (max-width:10
 const PHONE_MQ = '(max-width:760px) and (orientation:portrait), (max-width:760px) and (min-height:501px)'; // 手機直式
 const SPLIT_MQ = '(min-width:761px) and (max-width:1180px) and (min-height:600px) and (orientation:landscape), (min-width:761px) and (max-width:1400px) and (min-height:600px) and (pointer:coarse) and (orientation:landscape)';
 /* 版本檢查：手機或瀏覽器可能留著舊的 style.css，新程式配舊樣式會讓酒櫃畫不出來。不一致就重新載入樣式。 */
-const APP_VER = '20261210b';
+const APP_VER = '20261210c';
 (function ensureCss() {
   const cur = getComputedStyle(document.documentElement).getPropertyValue('--ver').replace(/["'\s]/g, '');
   if (cur === APP_VER) return;
@@ -541,6 +541,8 @@ function readHash() {
 addEventListener('hashchange', readHash);
 
 /* ---------- 畫面 ---------- */
+// 搜尋用：去掉變音符號（é→e、ô→o、ç→c…）、œ→oe、æ→ae、彎引號→直引號、不分大小寫，所以打 Rhone 找得到 Rhône
+const fold = v => String(v || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').normalize('NFC').replace(/œ/g, 'oe').replace(/Œ/g, 'OE').replace(/æ/g, 'ae').replace(/Æ/g, 'AE').replace(/ß/g, 'ss').replace(/[‘’`´]/g, "'").toLowerCase().replace(/\s+/g, ' ').trim();
 const countryOf = w => (w.origin || '').split(/[,，/]/)[0].trim() || '未填產地';
 // 產地逗號後面的產區（France,Burg → Burg）；常見縮寫顯示中文，其他照原文
 const regionOf = w => (w.origin || '').split(/[,，/]/).slice(1).map(s => s.trim()).find(Boolean) || '';
@@ -853,13 +855,13 @@ function sortWines(rows) {
 function renderList(list, stagger) {
   $('filterBar').hidden = !S.filter;
   if (S.filter) $('filterText').textContent = S.filter.kind ? `只顯示${kindName(S.filter.kind)}` : S.filter.origin ? `只顯示產地：${S.filter.origin}${S.filter.region != null ? ' · ' + regionName(S.filter.region) : ''}` : `只顯示 ${S.filter.cabinet}${S.filter.shelf ? ' · ' + S.filter.shelf : ''}`;
-  const q = S.search.trim().toLowerCase();
+  const q = fold(S.search);
   const base = list.filter(w => {
     if (S.filter?.kind && kindOf(w) !== S.filter.kind) return false;
     if (!originOk(w)) return false;
     if (S.filter?.cabinet && !(w.locations || []).some(l => l.quantity > 0 && l.cabinet === S.filter.cabinet && (!S.filter.shelf || l.shelf === S.filter.shelf))) return false;
     if (!q) return true;
-    return [w.wineId, ...FIELDS.map(f => w[f[0]]), ...(w.locations || []).map(l => l.cabinet + ' ' + l.shelf)].join(' ').toLowerCase().includes(q);
+    return fold([w.wineId, ...FIELDS.map(f => w[f[0]]), ...(w.locations || []).map(l => l.cabinet + ' ' + l.shelf)].join(' ')).includes(q);
   });
   renderVf(base);
   const rows = sortWines(S.vf ? base.filter(w => vfOf(w) === S.vf) : base);
@@ -909,8 +911,8 @@ function pastMatches(q) {
       const w = it.w;
       if (S.filter?.kind && kindOf(w) !== S.filter.kind) continue;
       if (!originOk(w)) continue;
-      if (![w.wineId, ...FIELDS.map(f => w[f[0]])].join(' ').toLowerCase().includes(q)) continue;
-    } else if (![it.name, it.vintage, ...it.events.map(e => [e.note, e.who, e.source].join(' '))].join(' ').toLowerCase().includes(q)) continue;
+      if (!fold([w.wineId, ...FIELDS.map(f => w[f[0]])].join(' ')).includes(q)) continue;
+    } else if (!fold([it.name, it.vintage, ...it.events.map(e => [e.note, e.who, e.source].join(' '))].join(' ')).includes(q)) continue;
     out.push(it);
   }
   return out;
@@ -999,7 +1001,7 @@ function renderDrawer() {
   const ed = canEdit(), use = canUse(), t = total(w), archived = w.status === 'archived';
   const facts = `<div><dt>酒種</dt><dd>${colorName(w)}</dd></div>` + [['wineryRegion', '酒莊／產區'], ['origin', '產地'], ['volume', '容量'], ['source', '來源'], ['referencePrice', '參考價格'], ['entryDate', '入庫日期'], ['drinkWindow', '適飲期']]
     .map(([k, l]) => k === 'drinkWindow' ? drinkWinHtml(w) : `<div><dt>${l}</dt><dd>${k === 'referencePrice' ? fmtPrice(w[k]) : esc(w[k] || '—')}</dd></div>`).join('');
-  const locs = (w.locations || []).map(l => l.cabinet === BOX ? `<div class="dw-loc bx-loc"><span class="where"><img class="bx-ico" src="icons/basket-icon.png?v=20261210b" alt="">取出待放 <small>${esc([[l.boxAt ? fmtDate(l.boxAt.slice(0, 10)) : '', l.boxBy && nameOf(l.boxBy), '取出'].filter(Boolean).join(' '), l.shelf].join('・'))}</small></span><span class="n">${l.quantity}</span></div>` : `<div class="dw-loc ${S.filter?.cabinet === l.cabinet && (!S.filter.shelf || S.filter.shelf === l.shelf) ? 'here' : ''}"><span class="where">${esc(l.cabinet)} <small>· ${esc(l.shelf)}</small></span><span class="n">${l.quantity}</span></div>`).join('');
+  const locs = (w.locations || []).map(l => l.cabinet === BOX ? `<div class="dw-loc bx-loc"><span class="where"><img class="bx-ico" src="icons/basket-icon.png?v=20261210c" alt="">取出待放 <small>${esc([[l.boxAt ? fmtDate(l.boxAt.slice(0, 10)) : '', l.boxBy && nameOf(l.boxBy), '取出'].filter(Boolean).join(' '), l.shelf].join('・'))}</small></span><span class="n">${l.quantity}</span></div>` : `<div class="dw-loc ${S.filter?.cabinet === l.cabinet && (!S.filter.shelf || S.filter.shelf === l.shelf) ? 'here' : ''}"><span class="where">${esc(l.cabinet)} <small>· ${esc(l.shelf)}</small></span><span class="n">${l.quantity}</span></div>`).join('');
   // 同一款酒重畫時（例如背景同步到新資料）：內容沒變就不重畫；有變也保留照片位置、捲動位置與展開中的適飲評估
   const was = S.drawerShown === S.drawer, prevSl = $('drawerBody').querySelector('.slides'), keep = was && prevSl ? prevSl.scrollLeft : 0;
   const asWasOpen = was && !!$('drawerBody').querySelector('.as-card.open'), tops = was ? [$('drawer').scrollTop, $('drawerBody').scrollTop] : null;
@@ -3200,12 +3202,12 @@ function switchJTab(t) {
 function renderJTab() { if (S.jt === 'search') renderJSearch(); }
 const setChips = (id, pick) => document.querySelectorAll(`#${id} button`).forEach(b => { const on = pick(b); b.classList.toggle('on', on); b.setAttribute('aria-pressed', on); });
 function renderJSearch() {
-  const f = S.js, q = normKey(f.q), t = today();
+  const f = S.js, q = fold(f.q), t = today();
   setChips('js_type', b => b.dataset.v === f.type); setChips('js_when', b => b.hasAttribute('data-hi') ? f.hi : b.dataset.v === f.when);
   const d3 = new Date(); d3.setMonth(d3.getMonth() - 3);
   const since = f.when === 'year' ? t.slice(0, 4) + '-01-01' : f.when === '3m' ? `${d3.getFullYear()}-${String(d3.getMonth() + 1).padStart(2, '0')}-${String(d3.getDate()).padStart(2, '0')}` : '';
   const list = drinkEvents().filter(e => (!since || e.date >= since) && (!f.type || (f.type === 'ext' ? e.kind === 'ext' : e.type === f.type)) && (!f.hi || e.rating >= 4)
-    && (!q || normKey([e.name, e.vintage, e.winery, e.type, e.note, e.who, e.where, e.kind === 'ext' ? '非酒窖' : '酒窖'].join(' ')).includes(q)));
+    && (!q || fold([e.name, e.vintage, e.winery, e.type, e.note, e.who, e.where, e.kind === 'ext' ? '非酒窖' : '酒窖'].join(' ')).includes(q)));
   $('js_sum').innerHTML = list.length ? `找到 <b>${list.length}</b> 筆・共 <b>${sumQty(list)}</b> 瓶${f.type === '送禮' ? '（送出）' : ''}` : '';
   let html = '', month = '';
   for (const e of list) {
@@ -3241,11 +3243,11 @@ function memLine(it, noAvg) {
 }
 const stockBadge = it => it.kind === 'ext' ? '<span class="stock none">不在酒窖</span>' : it.stock > 0 ? `<span class="stock">庫存 ${it.stock} 瓶</span>` : '<span class="stock none">已喝完</span>';
 function renderMem() {
-  const f = S.jm, q = normKey(f.q);
+  const f = S.jm, q = fold(f.q);
   setChips('jm_group', b => b.dataset.v === f.group);
   const ld = it => it.last ? it.last.date + it.last.at : '';
   const list = memItems().filter(it => (f.group !== 'gone' || !(it.kind === 'cellar' && it.stock > 0))
-    && (!q || normKey([it.name, it.vintage, it.winery, it.origin].join(' ')).includes(q)));
+    && (!q || fold([it.name, it.vintage, it.winery, it.origin].join(' ')).includes(q)));
   // 最近喝的排前面；沒喝過的排最後，依名稱
   list.sort((a, b) => ld(b).localeCompare(ld(a)) || a.name.localeCompare(b.name, 'en') || String(a.vintage).localeCompare(String(b.vintage)));
   $('jm_sum').innerHTML = `所有登錄過的酒（酒窖的、喝完的、別人帶來的）都在這裡，${q || f.group !== 'recent' ? '符合' : '共'} <b>${list.length}</b> 款`;
