@@ -9907,21 +9907,21 @@
    "locations": [
     {
      "cabinet": "行館大酒冰箱",
-     "shelf": "某一層",
-     "quantity": 3
+     "shelf": "第3層",
+     "quantity": 1
     },
     {
      "cabinet": "行館大酒冰箱",
-     "shelf": "第3層",
-     "quantity": 1
+     "shelf": "最下層",
+     "quantity": 3
     }
    ],
    "status": "active",
    "createdAt": "2026-12-06T16:42:34.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-11T04:27:23.986Z",
+   "updatedAt": "2026-12-11T04:29:39.502Z",
    "updatedBy": "芝琦",
-   "revision": 7,
+   "revision": 8,
    "photos": [
     {
      "photo": "images/W218-1796607837778.jpg",
@@ -9987,6 +9987,21 @@
      "note": "",
      "by": "芝琦",
      "at": "2026-12-11T04:27:23.986Z"
+    },
+    {
+     "date": "2026-12-10",
+     "qty": 3,
+     "from": {
+      "cabinet": "行館大酒冰箱",
+      "shelf": "某一層"
+     },
+     "to": {
+      "cabinet": "行館大酒冰箱",
+      "shelf": "最下層"
+     },
+     "note": "",
+     "by": "芝琦",
+     "at": "2026-12-11T04:29:39.502Z"
     }
    ]
   },
@@ -11026,8 +11041,8 @@
    "revision": 4
   }
  },
- "rev": 1042,
- "updatedAt": "2026-12-11T04:27:23.986Z",
+ "rev": 1043,
+ "updatedAt": "2026-12-11T04:29:39.502Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
@@ -11120,7 +11135,8 @@
   "bd2e97ce-6492-4008-b8f7-f9a3e03196b0",
   "5bbc990a-01da-409e-9658-c8f47cc5cd66",
   "5049aa14-1583-42fb-ab22-dd2cccd9d0a0",
-  "d1fc8d8e-af95-46ad-a0d5-17a42d00761a"
+  "d1fc8d8e-af95-46ad-a0d5-17a42d00761a",
+  "083dd092-6e49-4700-b50e-9f53f1926c7b"
  ],
  "auditHidden": [
   "51d87ec0bde7de23989673806c3ed9a26164ec0b",
