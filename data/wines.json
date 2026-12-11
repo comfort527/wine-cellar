@@ -9925,16 +9925,16 @@
    "locations": [
     {
      "cabinet": "行館大酒冰箱",
-     "shelf": "某一層",
+     "shelf": "第5層",
      "quantity": 1
     }
    ],
    "status": "active",
    "createdAt": "2026-12-06T16:42:34.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-10T09:40:11.019Z",
+   "updatedAt": "2026-12-11T05:30:27.079Z",
    "updatedBy": "芝琦",
-   "revision": 5,
+   "revision": 6,
    "assess": {
     "text": "結論：建議近期喝\n\n酒評與依據\n未找到精確2003權威窗口；Pinot Noir老年份應以瓶況優先。\n\n適飲階段\n建議適飲期：現在-2027\n2026 最佳飲用區間：現在-2026\n\n證據信心：低",
     "verdict": "past",
@@ -9974,6 +9974,21 @@
      "note": "",
      "by": "芝琦",
      "at": "2026-12-10T09:40:11.019Z"
+    },
+    {
+     "date": "2026-12-10",
+     "qty": 1,
+     "from": {
+      "cabinet": "行館大酒冰箱",
+      "shelf": "某一層"
+     },
+     "to": {
+      "cabinet": "行館大酒冰箱",
+      "shelf": "第5層"
+     },
+     "note": "",
+     "by": "芝琦",
+     "at": "2026-12-11T05:30:27.079Z"
     }
    ]
   },
@@ -11141,8 +11156,8 @@
    "revision": 4
   }
  },
- "rev": 1049,
- "updatedAt": "2026-12-11T05:27:26.197Z",
+ "rev": 1050,
+ "updatedAt": "2026-12-11T05:30:27.079Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
@@ -11242,7 +11257,8 @@
   "b5722fb0-a468-450d-8da2-f935f1ad60e8",
   "728b37f5-b24b-47dd-b905-49f774e7d464",
   "896a4cf8-9169-424b-b374-69d6fa028445",
-  "b4886f97-7f84-4cbc-aaae-0e162caff18c"
+  "b4886f97-7f84-4cbc-aaae-0e162caff18c",
+  "a965927b-41ad-4b0b-9d8f-02ae8edbda10"
  ],
  "auditHidden": [
   "51d87ec0bde7de23989673806c3ed9a26164ec0b",
