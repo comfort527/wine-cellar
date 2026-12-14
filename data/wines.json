@@ -2597,16 +2597,16 @@
     {
      "cabinet": "7樓SUB",
      "shelf": "第1層",
-     "quantity": 4
+     "quantity": 3
     }
    ],
    "origin": "Germany",
    "photo": "images/W062-1794712010167.jpg",
    "referencePrice": 2060,
-   "revision": 11,
+   "revision": 12,
    "source": "贈",
    "status": "active",
-   "updatedAt": "2026-12-08T04:40:34.766Z",
+   "updatedAt": "2026-12-14T14:06:01.062Z",
    "updatedBy": "芝琦",
    "vintage": "2023",
    "volume": "750ml",
@@ -2626,7 +2626,19 @@
     "source": "Claude Opus",
     "by": "芝琦",
     "at": "2026-12-08T04:39:53.896Z"
-   }
+   },
+   "outs": [
+    {
+     "date": "2026-12-14",
+     "type": "聚餐",
+     "reason": "幕僚餐會",
+     "qty": 1,
+     "cabinet": "7樓SUB",
+     "shelf": "第1層",
+     "by": "芝琦",
+     "at": "2026-12-14T14:06:01.062Z"
+    }
+   ]
   },
   "W063": {
    "createdAt": "",
@@ -11234,8 +11246,8 @@
    "revision": 4
   }
  },
- "rev": 1058,
- "updatedAt": "2026-12-14T14:04:44.575Z",
+ "rev": 1059,
+ "updatedAt": "2026-12-14T14:06:01.062Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
@@ -11342,7 +11354,8 @@
   "59f191b8-eaac-4cee-ae55-675fd83d7713",
   "5cf88f44-ea57-4ba3-99d0-1d857e69d4d5",
   "6eb42379-4299-48cb-9b44-9a36a4b4c16d",
-  "872ae7d4-ced0-4512-b8f3-3d993e24569b"
+  "872ae7d4-ced0-4512-b8f3-3d993e24569b",
+  "33915ba2-b473-4b18-83c3-4deaa228a3ca"
  ],
  "auditHidden": [
   "51d87ec0bde7de23989673806c3ed9a26164ec0b",
