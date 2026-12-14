@@ -1244,7 +1244,7 @@
     {
      "cabinet": "7樓CAF",
      "shelf": "整櫃",
-     "quantity": 2
+     "quantity": 1
     },
     {
      "cabinet": "行館大酒冰箱",
@@ -1255,10 +1255,10 @@
    "origin": "Italy",
    "photo": "images/W029-1794287528467.jpg",
    "referencePrice": 1750,
-   "revision": 10,
+   "revision": 11,
    "source": "購",
    "status": "active",
-   "updatedAt": "2026-12-07T01:17:53.468Z",
+   "updatedAt": "2026-12-14T14:04:44.575Z",
    "updatedBy": "芝琦",
    "vintage": "NV",
    "volume": "750ml",
@@ -1293,6 +1293,16 @@
      "shelf": "第2層",
      "by": "芝琦",
      "at": "2026-11-24T12:41:59.668Z"
+    },
+    {
+     "date": "2026-12-14",
+     "type": "聚餐",
+     "reason": "幕僚餐會",
+     "qty": 1,
+     "cabinet": "7樓CAF",
+     "shelf": "整櫃",
+     "by": "芝琦",
+     "at": "2026-12-14T14:04:44.575Z"
     }
    ],
    "ins": [
@@ -11224,8 +11234,8 @@
    "revision": 4
   }
  },
- "rev": 1057,
- "updatedAt": "2026-12-14T14:03:53.537Z",
+ "rev": 1058,
+ "updatedAt": "2026-12-14T14:04:44.575Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
@@ -11331,7 +11341,8 @@
   "4b7c8232-1583-473a-9a0e-07607a2ee07a",
   "59f191b8-eaac-4cee-ae55-675fd83d7713",
   "5cf88f44-ea57-4ba3-99d0-1d857e69d4d5",
-  "6eb42379-4299-48cb-9b44-9a36a4b4c16d"
+  "6eb42379-4299-48cb-9b44-9a36a4b4c16d",
+  "872ae7d4-ced0-4512-b8f3-3d993e24569b"
  ],
  "auditHidden": [
   "51d87ec0bde7de23989673806c3ed9a26164ec0b",
