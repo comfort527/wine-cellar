@@ -974,10 +974,10 @@
    "origin": "Australia",
    "photo": "images/W022-1794321425033.jpg",
    "referencePrice": 2880,
-   "revision": 5,
+   "revision": 6,
    "source": "",
    "status": "active",
-   "updatedAt": "2026-12-06T16:42:34.000Z",
+   "updatedAt": "2026-12-15T05:10:54.000Z",
    "updatedBy": "Claude",
    "vintage": "2015",
    "volume": "750ml",
@@ -997,7 +997,8 @@
     "source": "Claude Opus",
     "by": "Claude",
     "at": "2026-12-04T15:50:49.000Z"
-   }
+   },
+   "grapes": "Grenache"
   },
   "W023": {
    "createdAt": "",
@@ -1585,10 +1586,10 @@
    "origin": "Turkey",
    "photo": "images/W035-1794707360401.jpg",
    "referencePrice": 900,
-   "revision": 4,
+   "revision": 5,
    "source": "贈",
    "status": "active",
-   "updatedAt": "2026-12-06T16:42:34.000Z",
+   "updatedAt": "2026-12-15T05:10:54.000Z",
    "updatedBy": "Claude",
    "vintage": "2021",
    "volume": "750ml",
@@ -1607,7 +1608,8 @@
     "source": "Claude Opus",
     "by": "Claude",
     "at": "2026-12-04T15:50:49.000Z"
-   }
+   },
+   "grapes": "Cabernet Sauvignon"
   },
   "W037": {
    "createdAt": "",
@@ -2421,10 +2423,10 @@
    "origin": "Spain",
    "photo": "images/W058-1794708654882.jpg",
    "referencePrice": "NT$ 1245",
-   "revision": 14,
+   "revision": 15,
    "source": "贈",
    "status": "active",
-   "updatedAt": "2026-12-15T04:22:35.000Z",
+   "updatedAt": "2026-12-15T05:10:54.000Z",
    "updatedBy": "Claude",
    "vintage": "2022",
    "volume": "750ml",
@@ -2457,7 +2459,8 @@
      "by": "芝琦",
      "at": "2026-12-15T04:12:21.516Z"
     }
-   ]
+   ],
+   "grapes": "Garnacha Blanca、Macabeo"
   },
   "W059": {
    "createdAt": "",
@@ -2833,7 +2836,7 @@
    "entryDate": "",
    "origin": "United States",
    "drinkWindow": "",
-   "grapeNotes": "Cabernet Sauvignon",
+   "grapeNotes": "",
    "volume": "750ml",
    "source": "",
    "color": "sweet",
@@ -2864,16 +2867,17 @@
    "status": "active",
    "createdAt": "2026-11-15T03:21:10.283Z",
    "createdBy": "芝琦",
-   "updatedAt": "2026-11-24T11:25:31.000Z",
+   "updatedAt": "2026-12-15T05:10:54.000Z",
    "updatedBy": "Claude",
-   "revision": 5,
+   "revision": 6,
    "assess": {
     "text": "這支 2018 Koenig 卡本內蘇維濃冰酒已經進入成熟期，現在正好喝。冰酒雖然比一般白酒耐放，但這種紅葡萄冰酒的新鮮莓果香會慢慢變淡，建議未來 2–4 年內喝完，不用再刻意久放。\n\n年份背景\n2018 年對愛達荷州的葡萄來說是「反彈」的一年。前一年（2017）冬天嚴寒，產量跌到只剩約 400 噸；2017–18 年冬天溫和，2018 年生長季天氣接近完美，很多果農產量高於平常，採收期拉得長，果味明亮、酸度和單寧平衡。同一家酒莊的 2018 年麗絲玲冰酒，在 2019 年愛達荷葡萄酒競賽全票拿下全場最佳，酒莊說是因為 2018 年產量大、品質好（那是另一支酒，但可以看出這個年份的冰酒表現不錯）。這支卡本內冰酒查不到專業酒評分數或得獎紀錄。\n酒標上標示採收時糖度 35°Brix、殘糖 12%（以重量計，約每公升 120 多克）、酒精 12.5%。這個糖度在冰酒裡屬於偏低的一端，加拿大頂級冰酒的殘糖常在每公升 200 克以上，所以這支的風格比較輕盈、沒那麼甜膩。\n[Idaho Farm Bureau 2018 收成報告](https://www.idahofb.org/news-room/posts/idaho-s-2018-wine-grape-crop-bounces-back/)\n[HeraldNet（2019 愛達荷葡萄酒競賽）](https://www.heraldnet.com/2019/09/13/northwest-wine-koenig-vineyards-wins-idaho-wine-competition/)\n\n適飲階段\n階段\t估計時間\n年輕期（鮮草莓、覆盆子、櫻桃香，酸度活潑）\t2019–2022\n成熟期（轉為糖漬莓果、櫻桃酒、太妃糖香，目前在這個階段）\t2023–2028\n緩慢下坡（果香變淡、甜味變得比較平）\t2029–2032\n過了高峰\t2033 年以後\n這個時間表是推估的，查不到這支酒的專業適飲建議。一般說法是冰酒大約能穩定保存 10 年左右，之後慢慢下滑；麗絲玲冰酒最耐放，紅葡萄冰酒通常短一些。例如加拿大 Inniskillin 的品麗珠冰酒，酒評給的適飲期大約是上市後 8–10 年。這支已經 8 年，糖度又偏低，所以建議不要再放太久。\n[Wine Folly](https://winefolly.com/deep-dive/ice-wine-youre-so-fine/)\n[The Globe and Mail](https://www.theglobeandmail.com/life/food-and-wine/wine/does-icewine-have-a-similar-shelf-life-to-white-wine/article16242314/)\n[Natalie MacLean](https://www.nataliemaclean.com/winepicks/wine-reviews/inniskillin-niagara-estate-cabernet-franc-icewine-2023/351124)\n\n酒莊定位\n從酒標可以確認，這是 Koenig Vineyards 的 2018 卡本內蘇維濃冰酒，產區是美國愛達荷州的 Snake River Valley。登錄資料寫容量 750ml，但外盒標示 375ML，冰酒通常也是裝 375ml 的小瓶，建議確認瓶身後把容量改過來。另外，外盒寫酒精 10.5%、酒標寫 12.5%，外盒可能是其他年份共用的，以酒標為準。\nKoenig Vineyards 位於愛達荷州 Caldwell 的 Sunnyslope 一帶，1995 年由 Greg Koenig 創立，他的兄弟 Andy Koenig 另外經營 Koenig 蒸餾廠。2019 年左右酒莊賣給 Nederend 夫婦，Greg 又留下來擔任兩年釀酒師，所以這支 2018 年份應該是在 Greg 手上釀的（這點是推估）。酒莊的冰酒是讓葡萄在樹上自然結凍，氣溫降到約零下 8°C 以下（通常在 11 月底或 12 月）才用手採收，不是人工冷凍。用卡本內蘇維濃做冰酒在全世界很少見，因為大多數種卡本內的產區冬天不夠冷。Snake River Valley 是愛達荷州第一個美國葡萄酒產區（AVA），2007 年設立，範圍橫跨愛達荷西南部和奧勒岡東部。\n[愛達荷葡萄酒協會](https://blog.idahowines.org/ice-wines-are-winters-hottest-drink)\n[Koenig Distillery](https://koenig-distillery.squarespace.com/about-us)\n[Snake River Valley AVA](https://en.wikipedia.org/wiki/Snake_River_Valley_AVA)\n\n開瓶建議\n醒酒：不需要醒酒，開瓶直接倒。\n溫度：8–10°C，冰涼喝。放冰箱冷藏後直接倒，太冰會讓甜味和香氣都收起來。\n酒杯：用小的甜酒杯或白酒杯，每人倒 50–60ml 就夠了。\n搭配：黑巧克力、莓果塔、起司蛋糕、提拉米蘇、藍紋起司、鵝肝都很搭。甜點的甜度不要比酒更高，不然酒會變得酸、淡。也可以飯後直接當甜點喝。\n保存剩酒：塞回瓶塞放冰箱，大約可以保存 1 週。\n\n開瓶前先檢查\n液面：液面應該在瓶頸。冰酒糖分高，如果明顯偏低，代表可能漏酒或受熱。\n瓶塞：看瓶口有沒有凸起、滲出黏黏的糖漿痕跡。有的話代表曾經受熱。\n酒色：照片中是深玫瑰紅帶一點橘銅色，屬於正常的熟成。如果整體變成暗褐色，就可能過熟或氧化。\n瓶底沉澱：放久的冰酒瓶底可能有少量結晶或沉澱，天然無害，倒酒時慢慢倒就好。\n保存環境：這支放在冰箱裡，冰酒放冰箱沒問題，記得避光、不要讓溫度反覆變化。",
     "verdict": "now",
     "source": "Claude Opus",
     "by": "Claude",
     "at": "2026-11-24T11:25:31.000Z"
-   }
+   },
+   "grapes": "Cabernet Sauvignon"
   },
   "W067": {
    "wineName": "INSIGNIA",
@@ -9428,9 +9432,9 @@
    "status": "active",
    "createdAt": "2026-12-06T16:42:34.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-08T04:14:26.339Z",
-   "updatedBy": "芝琦",
-   "revision": 9,
+   "updatedAt": "2026-12-15T05:10:54.000Z",
+   "updatedBy": "Claude",
+   "revision": 10,
    "assess": {
     "text": "結論：這支 2012 年的珍藏卡本內蘇維濃距今已 14 年，已達到適飲期的尾聲。建議您優先飲用，不宜繼續收藏，以免果香完全退散。\n\n年份背景\n2012 年對加州產區來說是一個非常優秀且生長穩定的年份，氣候溫暖而少起伏，最終帶來了產量極佳的豐收 [1.2]。雖然正標主寫 Cabernet Sauvignon，這支來自 Sierra Foothills 的 Estate Grown Reserve 是由 80% 卡本內蘇維濃（Cabernet Sauvignon）、11% 梅洛（Merlot）及 9% 卡本內弗朗（Cabernet Franc）混釀而成，酒精濃度為 14.5% [1.1, 1.4]。葡萄經人工挑選後發酵，隨後移入地底岩洞中的小橡木桶內陳釀 20 個月，造就厚實且細緻的酒體 [1.4]。\n[Wine-Searcher](https://www.wine-searcher.com)\n\n專業酒評\nSara d'Amato：90 分，中等酒體，肉感且結構優良。帶有花香與香草香氣，口感甜美中帶有絕佳的和諧 [1.5]。\nWine Enthusiast：91 分，果香與香氣豐富集中，單寧結構緊密 [1.4]。\nLos Angeles International Wine Competition：銅牌，表現優良 [1.4]。\n[WineAlign](https://www.winealign.com)\n\n適飲階段\n階段\t估計時間\n適飲期起點\t2016\n高原期\t2018–2024\n適飲期終點\t2026–2028\n說明：本款珍藏級卡本內蘇維濃在裝瓶後 3 到 5 年開始釋放潛力，2018 至 2024 年間為其香氣與單寧發展最均衡的黃金高峰期。至 2026 年底已屬適飲期尾聲，應儘速飲用。\n\n酒莊定位\nIronstone Vineyards（鐵石酒莊）由 Kautz 家族於 1948 年創立，是加州 Sierra Foothills 和 Lodi 地區非常知名且具代表性的家族酒莊 [1.4]。其「Reserve」珍藏系列屬於酒莊的高階產品線 [1.4]，採用高海拔單一葡萄園或精選地塊的優質葡萄釀造 [1.7]。酒莊的風格強調優雅、豐富但口感圓潤，並帶有該產區特有的礦物質感 [1.7]。雖然該珍藏系列具備中長期的陳年潛力，但並不屬於可儲放數十年的超耐久風格。\n[Quintessential Wines](https://www.quintessentialwines.com)\n\n開瓶建議\n醒酒：建議開瓶後在醒酒器中靜置 30 至 45 分鐘，以喚醒沉睡的果香與舒展單寧。\n溫度：適飲溫度為 16–18°C，略低於室溫，可帶來更佳的平衡感 [1.4]。\n搭配：適合搭配烤牛排、羊排、燉牛肉、義式肉醬麵或陳年硬起司 [1.1]。\n\n開瓶前先檢查\n液面：若瓶立起時液面明顯低於瓶肩，代表可能有些微漏液或氧化，需盡快開瓶。\n軟木塞：此酒款已陳年 14 年，軟木塞可能已變脆，建議使用雙叉老酒開瓶器（Ah-So）以防斷塞。\n酒色：倒出時可觀察邊緣是否呈現棕紅色或橘紅色，此為老酒正常現象，若完全失去紫色或紅寶石色，代表酒款可能已過度氧化。\n\n資料來源\n[winealign.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEPxbIF6E68c06Qk6cVdag1jl2N0WVHBMgEmZZbzhP9Wle1X4xFBVGQRAa-x73AZH6W1HF4XfJreDBF0uD9JedZNE0wy5KwEFNMm3uK1Fl4_tsV2170nYMIeRgIXY3vXB5O55TU4w69oAwRiUtolrY0QIf2eii3TqhXumXu7iPGI1v5TmxMY1pC0HUgqm4UIO58H7njNuqh)\n[winealign.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF7guPcV3GiGP7TMo6G_Bxly1BZy6mfmotfuNythFKzU563svet9flP_pYrYlIz6i_7TyWt62rQfue1pbLNpyWwVXFrLqW4u-UtTpYTNb2B3me5tIVsCFC_X47mCkbOCp7z44udzVNllP27pXXhdsQqhAhYa19Az5ZYExhVjLX8Xt2JEO52rl64hUBEB5fGaFkyLxk0W2Iv)\n[douongnhapkhau.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEd6T0ebIYUt8EmQf4Nvp6C6XJpmbpBOF2qPGKP0r0Z-u9p8rF5aIV6subsfceaYCJCxLBN1BzBizuZ-zW8ViAV6LRwpJ5ZtejQvVW8jILs9JkvQ0ysB6Z8tLeeNDezFg9sQagTg2Z75x3o3fZ3RIPnS6BJrMP7rZENad6Wz9FT113bEYjhH6435uNCfw==)",
     "verdict": "past",
@@ -9450,7 +9454,8 @@
    ],
    "photo": "images/W203-1796606512494.jpg",
    "thumb": "images/W203-1796606512494-t.jpg",
-   "priority": 3
+   "priority": 3,
+   "grapes": "Cabernet Sauvignon"
   },
   "W204": {
    "wineName": "Meursault Perrieres",
@@ -9541,9 +9546,9 @@
    "status": "active",
    "createdAt": "2026-12-06T16:42:34.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-07T01:23:34.512Z",
-   "updatedBy": "芝琦",
-   "revision": 2,
+   "updatedAt": "2026-12-15T05:10:54.000Z",
+   "updatedBy": "Claude",
+   "revision": 3,
    "assess": {
     "text": "結論：這類 Round Hill 加州卡本內屬日常型酒款，通常適合年輕時飲用。\n\n適飲階段\n2026 最佳飲用區間：現在",
     "verdict": "past",
@@ -9559,7 +9564,8 @@
    ],
    "photo": "images/W205-1796606612984.jpg",
    "thumb": "images/W205-1796606612984-t.jpg",
-   "priority": 4
+   "priority": 4,
+   "grapes": "Cabernet Sauvignon"
   },
   "W206": {
    "wineName": "M.P.H.S.",
@@ -9674,9 +9680,9 @@
    "status": "active",
    "createdAt": "2026-12-06T16:42:34.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-07T01:27:42.489Z",
-   "updatedBy": "芝琦",
-   "revision": 4,
+   "updatedAt": "2026-12-15T05:10:54.000Z",
+   "updatedBy": "Claude",
+   "revision": 5,
    "assess": {
     "text": "結論：現在喝最佳\n\n酒評與依據\nFalstaff 92（2025）稱已可接近飲用、和諧；屬較易飲風格。\n\n適飲階段\n建議適飲期：2025-2030\n2026 最佳飲用區間：2026-2029\n\n證據信心：高",
     "verdict": "now",
@@ -9695,7 +9701,8 @@
     }
    ],
    "photo": "images/W208-1796606744726.jpg",
-   "thumb": "images/W208-1796606744726-t.jpg"
+   "thumb": "images/W208-1796606744726-t.jpg",
+   "grapes": "Cabernet Sauvignon"
   },
   "W209": {
    "wineName": "Siepi",
@@ -9815,9 +9822,9 @@
    "status": "active",
    "createdAt": "2026-12-06T16:42:34.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-08T04:17:11.007Z",
-   "updatedBy": "芝琦",
-   "revision": 5,
+   "updatedAt": "2026-12-15T05:10:54.000Z",
+   "updatedBy": "Claude",
+   "revision": 6,
    "assess": {
     "text": "結論：這支酒距今已有10年，屬於主打新鮮果味、日常即飲風格的加州卡本內，目前已步入衰退期，建議優先開瓶飲用，不宜繼續陳放。\n\n年份背景\n2016年對北加州（包含門多西諾郡與洛迪產區）而言是一個非常優秀的年份。在歷經數年乾旱後，該年迎來了充足的雨水，溫暖的夏季與涼爽的夜晚，使葡萄得以均勻且緩慢地熟成，展現出良好的酸度與濃郁的風味。這款2016年份的卡本內蘇維濃融合了 76% 卡本內蘇維濃、16% 小希拉與 8% 美樂，並於 60 加侖的中性橡木桶中熟成，以保留多汁的黑櫻桃、李子等成熟水果香氣，避免過重的木桶風味蓋過葡萄酒本身的風味。\n[iCheers愛酒窩](https://www.icheers.tw/wine_detail.html?product_id=14823)\n[Wine.com](https://www.wine.com/product/il-cuore-the-heart-cabernet-sauvignon-2016/528399)\n\n專業酒評\n此年份這款特定酒款沒有主流專業酒評家（如 Robert Parker、Wine Spectator 或 Wine Enthusiast）的正式評分與評語。以下根據其大眾定位推估：\n主流專業酒評：查無評分，此款日常定位酒款未被各大專業酒評列入正式評測。\n\n適飲階段\n階段\t估計時間\n上升期\t2018–2020\n高峰期\t2020–2023\n平穩期\t2023–2025\n衰退期\t2025年之後\n此表格主要是根據這款酒的日常定位與釀造方式推估而來。該酒使用中性橡木桶且混入了美樂，主打即飲且果香豐富的親民路線，並不具備長期陳年的單寧架構。因此黃金適飲期落在上市後 3 至 5 年內（2020 至 2023 年左右）。至今 2026 年底，此酒已逐漸走下坡，新鮮果香會轉變為燉煮果乾或醬香，應儘早開瓶享用。\n\n酒莊定位\n心之酒莊（Il Cuore Wine Cellars）是美國加州門多西諾郡的日常親民品牌，其釀造哲學在於以中性桶熟成提供均衡、低木桶影響且充滿新鮮果香的日常餐酒。適合即開即飲，並非設計用來進行十年以上的長期陳年。\n[Casemates](https://casemates.com/forum/topics/il-cuore-the-heart-cabernet-sauvignon)\n\n開瓶建議\n醒酒：不需要過多醒酒，開瓶即可飲用。否則老化的果香在空氣中會迅速消散。\n溫度：建議適飲溫度為 16 至 18°C。\n搭配：適合搭配漢堡、烤肉、披薩與中式熱炒等日常料理。\n\n開瓶前先檢查\n液面：2016年份至今已有約10年，應注意瓶內液面是否低於瓶肩（Shoulder）。若液面過低，可能有氧化與漏液的風險。\n軟木塞：此日常餐酒的木塞不適合放置10年，需注意木塞是否有因過乾萎縮或被酒液完全浸透的現象。\n酒色：開瓶倒入杯中觀察，若酒色從紫紅色轉變為明顯的磚紅色或茶褐色，且邊緣泛黃，代表已深度氧化。\n\n資料來源\n[casemates.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHL4M3Lripj5WhbdkpOMIt-aqqcN_ClZCMOPtZol6KgGfs3vUtQ9tfW1qKUBlUFLqchCalUhwqDVFFnjUjOyl3OMTB942KRvy3Ob5TScEup8WVq0Ol9VdsN08rm-1FZ5rZXL4-GNmdcgrjnJdms8CMxQmI3S3SQyH5bGIhFgIZl4vjjnA==)\n[icheers.tw](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG8WG_E_BCWoAYPWRU688kVD3G8fwMCU8UNljLw8qmjPq5LenMfQXNSUxDOypFnodWTx4TZTIuru3TCCRHGSUK7PxmPUV7IYpU9inOrF9TehufYpO32l42MaVct7NLzYTcfBvxTMkeSeu8JrZCK2_adpxG-F14lhgJ2_3E=)",
     "verdict": "past",
@@ -9837,7 +9844,8 @@
    ],
    "photo": "images/W211-1796606988950.jpg",
    "thumb": "images/W211-1796606988950-t.jpg",
-   "priority": 4
+   "priority": 4,
+   "grapes": "76% Cabernet Sauvignon、16% Petite Sirah、8% Merlot"
   },
   "W212": {
    "wineName": "Premium Reserve Limited Edition",
@@ -9906,9 +9914,9 @@
    "status": "active",
    "createdAt": "2026-12-06T16:42:34.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-07T06:30:26.229Z",
-   "updatedBy": "芝琦",
-   "revision": 4,
+   "updatedAt": "2026-12-15T05:10:54.000Z",
+   "updatedBy": "Claude",
+   "revision": 5,
    "assess": {
     "text": "結論：優先喝\n\n適飲階段\n建議適飲期：2017-2026\n2026 最佳飲用區間：現在-2026\n\n證據信心：低",
     "verdict": "past",
@@ -9924,7 +9932,8 @@
    ],
    "photo": "images/W213-1796607284249.jpg",
    "thumb": "images/W213-1796607284249-t.jpg",
-   "priority": 4
+   "priority": 4,
+   "grapes": "Merlot"
   },
   "W214": {
    "wineName": "Siepi",
@@ -9989,9 +9998,9 @@
    "status": "active",
    "createdAt": "2026-12-06T16:42:34.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-07T01:40:30.373Z",
-   "updatedBy": "芝琦",
-   "revision": 10,
+   "updatedAt": "2026-12-15T05:10:54.000Z",
+   "updatedBy": "Claude",
+   "revision": 11,
    "assess": {
     "text": "結論：建議近期喝\n\n酒評與依據\n未找到精確2003 tasting window；2003年份與Pinot Noir已23年，保守建議。\n\n適飲階段\n建議適飲期：現在-2027\n2026 最佳飲用區間：現在-2026\n\n證據信心：低",
     "verdict": "past",
@@ -10007,7 +10016,8 @@
    ],
    "photo": "images/W215-1796607629001.jpg",
    "thumb": "images/W215-1796607629001-t.jpg",
-   "priority": 3
+   "priority": 3,
+   "grapes": "Pinot Noir"
   },
   "W216": {
    "wineName": "Remírez de Ganuza Reserva 2005",
@@ -10077,9 +10087,9 @@
    "status": "active",
    "createdAt": "2026-12-06T16:42:34.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-11T05:30:27.079Z",
-   "updatedBy": "芝琦",
-   "revision": 6,
+   "updatedAt": "2026-12-15T05:10:54.000Z",
+   "updatedBy": "Claude",
+   "revision": 7,
    "assess": {
     "text": "結論：建議近期喝\n\n酒評與依據\n未找到精確2003權威窗口；Pinot Noir老年份應以瓶況優先。\n\n適飲階段\n建議適飲期：現在-2027\n2026 最佳飲用區間：現在-2026\n\n證據信心：低",
     "verdict": "past",
@@ -10135,7 +10145,8 @@
      "by": "芝琦",
      "at": "2026-12-11T05:30:27.079Z"
     }
-   ]
+   ],
+   "grapes": "Pinot Noir"
   },
   "W218": {
    "wineName": "Château L’Hermitage",
@@ -10143,7 +10154,7 @@
    "vintage": "2000",
    "entryDate": "",
    "drinkWindow": "現在",
-   "grapeNotes": "約 70% Merlot、30% Cabernet Franc",
+   "grapeNotes": "",
    "origin": "France",
    "volume": "750ml",
    "source": "",
@@ -10164,9 +10175,9 @@
    "status": "active",
    "createdAt": "2026-12-06T16:42:34.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-11T04:29:39.502Z",
-   "updatedBy": "芝琦",
-   "revision": 8,
+   "updatedAt": "2026-12-15T05:10:54.000Z",
+   "updatedBy": "Claude",
+   "revision": 9,
    "photos": [
     {
      "photo": "images/W218-1796607837778.jpg",
@@ -10248,7 +10259,8 @@
      "by": "芝琦",
      "at": "2026-12-11T04:29:39.502Z"
     }
-   ]
+   ],
+   "grapes": "約 70% Merlot、30% Cabernet Franc"
   },
   "W219": {
    "wineName": "Riesling Alsace Grand Cru 'Altenberg de Wolxheim",
@@ -10272,9 +10284,9 @@
    "status": "active",
    "createdAt": "2026-12-06T16:42:34.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-11T05:34:45.090Z",
-   "updatedBy": "芝琦",
-   "revision": 9,
+   "updatedAt": "2026-12-15T05:10:54.000Z",
+   "updatedBy": "Claude",
+   "revision": 10,
    "assess": {
     "text": "結論：可喝；依保存狀態決定\n\n酒評與依據\n未找到精確酒款窗口；Alsace Grand Cru Riesling酸度支撐，保守中長期估算。\n\n適飲階段\n建議適飲期：2016-2030\n2026 最佳飲用區間：2026-2029\n\n證據信心：低",
     "verdict": "now",
@@ -10325,7 +10337,8 @@
      "by": "芝琦",
      "at": "2026-12-11T05:34:45.090Z"
     }
-   ]
+   ],
+   "grapes": "Riesling"
   },
   "W220": {
    "wineName": "Château Grand-Puy-Lacoste",
@@ -10333,7 +10346,7 @@
    "vintage": "2017",
    "entryDate": "",
    "drinkWindow": "現在-2038",
-   "grapeNotes": "Cabernet Sauvignon 80%、Merlot 20%",
+   "grapeNotes": "",
    "origin": "France",
    "volume": "750ml",
    "source": "",
@@ -10349,9 +10362,9 @@
    "status": "active",
    "createdAt": "2026-12-06T16:42:34.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-11T04:30:54.800Z",
-   "updatedBy": "芝琦",
-   "revision": 6,
+   "updatedAt": "2026-12-15T05:10:54.000Z",
+   "updatedBy": "Claude",
+   "revision": 7,
    "photos": [
     {
      "photo": "images/W220-1796608075160.jpg",
@@ -10398,7 +10411,8 @@
      "by": "芝琦",
      "at": "2026-12-11T04:30:54.800Z"
     }
-   ]
+   ],
+   "grapes": "Cabernet Sauvignon 80%、Merlot 20%"
   },
   "W221": {
    "wineName": "Anthonij Rupert Syrah",
@@ -10422,9 +10436,9 @@
    "status": "active",
    "createdAt": "2026-12-06T16:42:34.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-08T03:58:47.524Z",
-   "updatedBy": "芝琦",
-   "revision": 4,
+   "updatedAt": "2026-12-15T05:10:54.000Z",
+   "updatedBy": "Claude",
+   "revision": 5,
    "assess": {
     "text": "結論：這支酒目前已經進入黃金適飲期的尾聲，建議優先飲用以享受其最完美的風味，不宜再繼續長期陳放。\n\n年份背景\n南非 Franschhoek 產區的 2015 年份是一個非常成功的偉大年份。這一年份的生長季初期冬季溫和，春季溫暖乾燥，使得葡萄生長非常健康。而 2 月份氣溫較往年低，夜晚的低溫有助於果實著色並聚集成濃郁且複雜的風味，是該產區近年來表現最佳的年份之一。\n這支酒是由 100% Syrah 釀製，採自 Franschhoek 的 L'Ormarins 葡萄園，以傳統的 echalas (樁式引枝) 系統種植。發酵在不鏽鋼槽中進行，隨後移至 225 公升法國橡木桶中完成乳酸發酵，並在法國橡木桶中陳釀 18 至 20 個月（其中加入了少部分新橡木桶），增添了複雜度。\n[Anthonij Rupert Wyne](https://www.anthonijrupert.com)\n\n專業酒評\nTim Atkin：89分，適飲期推估為 2022 至 2026 年。\nJames Suckling：分數未公開，香氣帶有黑莓、樹皮、泥土、乾草本和丁香氣息，中等至飽滿酒體，單寧絲滑，圓潤且具有乳質地，建議現在飲用或繼續存放。\nVinous：分數未公開，適飲期推估為 2021 至 2027 年。\n[Wine-Searcher](https://www.wine-searcher.com)\n\n適飲階段\n階段\t估計時間\n年輕適飲期\t2018–2021\n黃金適飲期\t2021–2026\n衰退期\t2027之後\n\n此適飲期主要是根據專業酒評 Tim Atkin (2022-2026) 與 Vinous (2021-2027) 的適飲預測，並結合 2023、2024 年多份社群品飲記錄推估而得。結果顯示這款 2015 年份的 Syrah 目前正處於黃金適飲期的最尾聲。現在開瓶飲用能完美展現其已經柔化細緻的單寧，以及黑色熟果與辛香料的和諧風味；若再繼續存放，果香將可能逐漸流失並開始衰退。\n\n酒莊定位\nAnthonij Rupert Wyne 坐落於南非 Franschhoek 地區 L'Ormarins 莊園，是南非最頂尖、最具代表性的精英酒莊之一。酒莊以釀造高品質、優雅、精緻且具備極佳陳年潛力的單一品種和混釀酒款聞名。其 Syrah 風格優雅細緻，常帶有細微的肉質、白胡椒、黑莓以及經法國桶陳年帶來的橡木桶複雜氣息，既有新世界的豐富果香，又保留了隆河產區的古典與深邃。\n\n開瓶建議\n醒酒：建議醒酒約 30 至 45 分鐘，讓其陳年近十年後的黑胡椒、皮革、泥土與橡木桶香氣充分釋放。\n溫度：最適飲用溫度為 16–18°C。\n搭配：適合搭配炭烤羊排、燉牛肋排、黑胡椒牛排、煙燻野味，或是風味濃郁的中式醬汁料理。\n\n開瓶前先檢查\n液面：若瓶內酒液高度正常，並無明顯低於瓶頸以下，代表軟木塞密封與保存狀況良好。\n軟木塞：因酒齡已約十年，軟木塞可能較為脆弱，建議使用老酒器（如夾式開瓶器）或緩慢起出，並檢查是否已有漏液浸染現象。\n酒色：倒出後應呈現邊緣帶有略顯磚紅或赭石色的深紅紫色。若顏色呈現完全混濁的深褐色，可能代表保存不當或過度氧化。\n\n資料來源\n[anthonijrupert.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHd20WWGG_ka_U6QimTf82hcVwbZ38YYi9gAdzP34DmD0r2byc_5bfEG5zGE1BGDdQjciqy9pilPdsCNuRp0sl05p6vk3Uowaoj1_LKR_k0qYHJfvuW4cNiptGOqiP240Vu)\n[wine.co.za](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF2g_Y-qKFv4oRhcWOMqCkZIy5HwxYyQN9jIzpHMQ0eaVhiD48F6CeHpCxwbMyEI4p9srr4T-qhMJxWfyyh_Q1hOsO_xg3dt1Rr0DD9KnNtB7goXTZOizCj0UEKqU4izc7l3en3KVWMTW4=)\n[wine-searcher.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGM7gVn3DMfLWVRFMYkcP0C1A8LXPc8-GS3qE8K-q7ZA23kSttaai0edCE9Y3lvkd3xvyFgo1lDOJ909hgzmiwCpdDCk_jLDX6j4uxBpy8DLlMs_yArWS5_G_fcM0vo6iDdQpH1IaDQeSOlEnVU45pGTf1nZK-pNwBRI1H6IpiNwSjk_sVPj6Csy29CE1A4_lJubmGzcid51l1wKNYPO1UnnOsLBtNNhafB)\n[cellartracker.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG9ycn7g03lsOypa6uy9pt2_oZrORH3LVDXxNp8e523QYgbTjNyZfdIzF5HwEC5ouE2RgiFevVzY8VVU7ejM-WlFhV-EQFx3uXcunrolIL27IvfbSN29Rb9J_iUP7SeBJw7ght7mYp3Rm3AoOSLjlA=)\n[vinous.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHknptfI9UcI0sPS2InRBnB4f7erPmYRiGZdUmUQH4maSNDbIirMEVWV7Ah7uOYpF2RQhyRUHbXDrLDvGhsJMgphjNK2vpyTYUp0RiLaVyZ6CFVs_75M4CmSeYRbOHVPlvh4Lp3a4EeLghof7jfZ6108U8KjZsnawQM4nQSo53nANvbfw==)\n[theoakroom.co.za](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGY0hpQdSxMHdyxUrU22vYBH_PQPR4LwNseWOjd8a0lLDlaY5o-G0OKJeAsDVDHFubtMjV9hRaM7GfsyOtHogYBatiO1DaBLsOBvtSnJykjUd7JI4jWUhZMHZLtedaj4AyhZ7KQMJChwwrxN6QwW4QK8thp1hu68AQTcQTz0AUqI4pPoqi03s4fCiV3)",
     "verdict": "past",
@@ -10444,7 +10458,8 @@
    ],
    "photo": "images/W221-1796608417764.jpg",
    "thumb": "images/W221-1796608417764-t.jpg",
-   "priority": 4
+   "priority": 4,
+   "grapes": "Syrah"
   },
   "W222": {
    "wineName": "Puligny-Montrachet 1er Cru 'Champ-Gain'",
@@ -10468,9 +10483,9 @@
    "status": "active",
    "createdAt": "2026-12-06T16:42:34.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-08T03:08:13.799Z",
-   "updatedBy": "芝琦",
-   "revision": 3,
+   "updatedAt": "2026-12-15T05:10:54.000Z",
+   "updatedBy": "Claude",
+   "revision": 4,
    "assess": {
     "text": "結論：這支酒目前已經16歲，正值適飲期尾端並已走向衰退期，布根地白酒有提早氧化的風險，強烈建議在近期內優先飲用，不宜再繼續存放。\n\n年份背景\n2010年是布根地白酒非常經典且品質優異的年份。該年份春季寒冷、夏季較為涼爽且多雨，並在九月中旬發生了冰雹，導致產量大幅減少，但也讓留下的葡萄風味更為濃縮集中。這個年份釀造的白酒帶有極佳的酸度與優雅的礦物感。這款一級園白酒由 100% 霞多麗（Chardonnay）葡萄釀造，通常在法國橡木桶中進行發酵與陳年。\n[Bourgogne Wines](https://www.bourgogne-wines.com)\n\n專業酒評\nThe Underground Wine Letter：推薦等級 Recommended Plus，呈現中等金色，散發出鳳梨與梨子的香氣，入口滑順、帶有隱約的鹹感與些許甜美感，餘韻中等至偏長。\n由於此款一級園白酒為極限量的微型酒商精品，多數主流酒評如 Robert Parker 等並無留存公開評分，此處提供少數專業媒體的品飲紀錄。\n[The Underground Wine Letter](https://www.undergroundwineletter.com)\n\n適飲階段\n階段\t估計時間\n年輕期（果香活力）\t2013–2016\n黃金適飲期（複雜平衡）\t2016–2024\n衰退期（強烈建議優先飲用）\t2025–2027\n\n這款 Puligny-Montrachet 一級園白酒通常具有 8 至 12 年的優秀陳年潛力。雖然 2010 年份優異的酸度使其在理想保存條件下得以延續到 2024 年左右，但如今已到了 2026 年底，酒中的新鮮果香應已轉化為複雜的乾果、堅果與蜂蜜等成熟風味。考慮到布根地白酒常面臨提早氧化（Premature Oxidation）的風險，此時已非繼續保存的安全期，建議應儘速開瓶飲用。\n\n酒莊定位\nOlivier Bernstein 是近年來在布根地聲名鵲起、被譽為超級巨星的精品微型酒商（micro-negociant），於 2007 年創立。酒莊主要收購極具潛力的特級園（Grand Cru）與一級園（Premier Cru）葡萄進行釀造。其風格以精準、優雅、展現風土特色著稱。雖然酒莊以 Côte de Nuits 的特級園紅酒聞名，但其少量釀造的 Côte de Beaune 一級園白酒同樣展現了高超的木桶整合能力與細緻的酸度結構。\n[Wine Anorak](https://www.wineanorak.com)\n[Benchmark Wine Group](https://www.benchmarkwinegroup.com)\n\n開瓶建議\n醒酒：不需過度醒酒，開瓶後直接在杯中細細品嚐其隨溫度升起展現的香氣層次即可。\n溫度：建議維持在 10–12°C 飲用，避免溫度過高使酒精感凸顯或酸度顯得鬆散。\n搭配：適合搭配奶油醬汁海鮮、烤龍蝦、香煎干貝或精緻的家禽類料理。\n\n開瓶前先檢查\n項目：說明\n液面：檢查瓶內酒液高度，若液面距離軟木塞過低（例如超過 3 公分），可能表示有些微滲漏或瓶蓋密封度不佳，需更留意是否已提早衰退。\n軟木塞：注意軟木塞是否有發霉或向上凸起的現象。\n酒色：此酒已陳年多年，健康的狀況下應呈現美麗的深金色。若倒出後呈現深紅褐色、混濁或散發強烈的指甲油、醬油等氧化異味，則酒可能已經過度氧化。\n\n資料來源\n[undergroundwineletter.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFPOv5JUHo9phBfGcxz-jsWXgitOsS5wtoE5dNTfdrlKuzn5zCtwgDcH8AVf-Qp3cuu2rc0TATa0Yucy80hsN0IXAysoxSr8SKFzv2drpyWKDi5K65-RNQ-sNYhkDyjEBJG74pXdTvAQnT9FFDx63OJ3-HxZtDecNBQytEtADRINhqN0dQ0eGY=)",
     "verdict": "past",
@@ -10486,7 +10501,8 @@
    ],
    "photo": "images/W222-1796608449978.jpg",
    "thumb": "images/W222-1796608449978-t.jpg",
-   "priority": 4
+   "priority": 4,
+   "grapes": "Chardonnay"
   },
   "W223": {
    "wineName": "Favorite Pic Saint-Loup",
@@ -10510,9 +10526,9 @@
    "status": "active",
    "createdAt": "2026-12-06T16:42:34.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-07T01:54:28.728Z",
-   "updatedBy": "芝琦",
-   "revision": 2,
+   "updatedAt": "2026-12-15T05:10:54.000Z",
+   "updatedBy": "Claude",
+   "revision": 3,
    "assess": {
     "text": "結論：成熟期，建議喝\n\n酒評與依據\n論壇實喝1998 Favorite：16/20級評價，80% Syrah/20% Grenache，成熟果味與木質。\n\n適飲階段\n建議適飲期：現在-2028\n2026 最佳飲用區間：現在-2026\n\n證據信心：中高",
     "verdict": "past",
@@ -10528,7 +10544,8 @@
    ],
    "photo": "images/W223-1796608467318.jpg",
    "thumb": "images/W223-1796608467318-t.jpg",
-   "priority": 4
+   "priority": 4,
+   "grapes": "80% Syrah、20% Grenache"
   },
   "W224": {
    "wineName": "Marmann-Schneider Riesling Kabinett Feinherb Schweicher Annaberg",
@@ -10552,9 +10569,9 @@
    "status": "active",
    "createdAt": "2026-12-06T16:42:34.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-08T03:11:31.365Z",
-   "updatedBy": "芝琦",
-   "revision": 8,
+   "updatedAt": "2026-12-15T05:10:54.000Z",
+   "updatedBy": "Claude",
+   "revision": 9,
    "assess": {
     "text": "結論：這支2010年份的摩澤爾半乾雷司令珍藏白酒至今已有16年酒齡，已超越預估的高峰期，建議您「優先飲用」以防果香與酸度進一步衰退。\n\n年份背景\n2010年對德國摩澤爾（Mosel）產區而言，被稱為「酸度大考驗年份」（The Acid Test Vintage）。該年份因春季寒冷導致座果率極低，加上八月降雨引發部分貴腐菌，整體產量大幅減少。然而十月的暖陽讓殘存的雷司令葡萄展現了極高的糖度與令人驚驚嘆的濃郁度，並伴隨著極高的尖銳酸度，非常適合釀造兼具陳年實力的珍藏（Kabinett）級別。此酒款由100%雷司令釀造，採半乾型（Feinherb）風格，展現了高酸與甜美的完美平衡。\n[Mosel Fine Wines](https://www.moselfinewines.com)\n[Landed Wine Atlas](https://landedwineapp.com)\n\n專業酒評\n查不到此年份與酒款的專業品飲紀錄。\n\n適飲階段\n階段\t估計時間\n發展期\t2011–2015\n高峰期\t2015–2025\n衰退期\t2026 之後\n\n此適飲推估基於2010年份的高酸度與集中果香，使這款半乾型珍藏白酒具備15年左右的陳年潛力。至2026年，此酒已步入衰退期，建議不要再繼續存放，應儘速開瓶享用。\n\n酒莊定位\nMarmann-Schneider（馬曼-施奈德家族酒莊）是摩澤爾（Mosel）產區的一家傳統精品家族酒莊，由Dirk Marmann與Rita Schneider兩大家族的酒莊合併而成，其家族釀酒歷史最早可追溯至1688年。酒莊約有三分之二的葡萄園種植雷司令。其酒款「Schweicher Annaberg」產自當地的歷史名園，這是一片朝正南方的陡峭坡地，土壤結合了二疊紀的紅色泥質砂岩、紅片岩與灰瓦岩，賦予這裡的雷司令豐沛的礦物質感與力量。酒莊走傳統、高性價比的風格，其釀製特級田酒款同樣極具特色與風土代表性。\n[Wikipedia](https://de.wikipedia.org/wiki/Schweicher_Annaberg)\n[Houlberg's Vinblog](https://houlberg.it)\n\n開瓶建議\n醒酒：不需特別醒酒，開瓶後直接杯中觀察發展即可。\n溫度：適宜在 8–10 °C 飲用，溫度不宜過高以維持殘存酸度的清爽感。\n搭配：適合搭配微辣的東南亞料理、香煎豬里肌、帶有煙燻感的海鮮或中等熟度的起司。\n\n開瓶前先檢查\n液面：觀察液面高度，若低於瓶頸以下可能代表保存過程有漏氧。\n軟木塞：此酒齡的軟木塞可能已脆弱，建議使用老酒專用的 Ah-So 雙片開瓶器，避免斷塞。\n酒色：正常狀態應呈深金黃至琥珀色，若呈現深暗褐色且混濁，可能代表已過度氧化。\n\n資料來源\n[vivino.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFCaujMeMC5lf5d80Z9utFSOES78kbWlUhHpXetSFxDLyWo8WfpcGkNZQ9j4bA5XyD9WvM-xmSh_RENhnr9kUnaew_EYHjyD4kjiM5AfkmRiNl-DvGa3kOT1Ytgxymyc_1TuRz6B6VArbHfg7gVzUc=)\n[houlberg.it](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFN_WVe2gzN9_fJ8aF4RIgXMwKZtOIuiipo1HgjcK4FCEKlh3nhLeMCKmzVrWff9vPgiQUXVzGo5ykhZ_QEuDBJp9gr3GYyuw2FDi9zcw06CTNTEX0bZ8g=)\n[vivino.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQENCz52Bj4FtPEi6tc_4MCh7_awECDhXEP2PH4w3TqVY--ihntCRnFFM7yMsDuNeczglmGfr9rcnmjN-WAeOEitlax3MC4T4whkOm7KRpzKbE26AsW5pN78gcc8IJIGDZo7SLx71LLdYJl-gHV4QDEOBZrRN0g3OTN4uUSgARDRxV9Vq0GncVzcENoub6-MBV2HqkET3OAA)\n[vivino.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGvgYjct5X11IdZ7JB71NgaImF3OXja5ejP2PKfvrAt163hrdBHtA-YEjucYmaqow2Lo1TuD50ikK-e_1yy0pnxVkbVhfBcMAKkhbUOv5VgWaOrGel_SXjqQkJIIsTLM4eukdYowTn-xzzITP0EDcw=)\n[wikipedia.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHUvr37jPO93J-ZeGrWqLatZyohfE4cyws0UKDg8uy1ZOC9K4Nu5ma1IYDiNrzPZK7zhBszcCkW8xPb8Qn7sOo9la1NmT721ZlpEZsCS3UtO3DEbQmeBGKUNDX4370c4phCO8hiTS69nRUutw==)\n[weingut-werner.de](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGlUr3CEVpI7LOzpWL5ihtkb8dmAUZSXdRI13YVtD91RTdUh5P16MIYvEXtdixerETfjxsZ_Uwzqn4lV_uEQY_hInuHddnmP38juHIbTr7PlYwjPkJF81bHGAiAC4SUt8C06yeTkl8jGXV-AknNqehOVro=)",
     "verdict": "past",
@@ -10570,7 +10587,8 @@
    ],
    "photo": "images/W224-1796608539891.jpg",
    "thumb": "images/W224-1796608539891-t.jpg",
-   "priority": 4
+   "priority": 4,
+   "grapes": "Riesling"
   },
   "W225": {
    "wineName": "Cuvée des Enchanteleurs Brut Champagne",
@@ -10678,9 +10696,9 @@
    "status": "active",
    "createdAt": "2026-12-06T16:42:34.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-07T02:06:00.232Z",
-   "updatedBy": "芝琦",
-   "revision": 2,
+   "updatedAt": "2026-12-15T05:10:54.000Z",
+   "updatedBy": "Claude",
+   "revision": 3,
    "assess": {
     "text": "結論：現在喝\n\n酒評與依據\n酒莊：2012高日照、低產量、38% Chardonnay/59% Pinot Noir/3% Meunier；稱2012為great vintage。\n\n適飲階段\n建議適飲期：2018-2028\n2026 最佳飲用區間：2026-2028\n\n證據信心：高",
     "verdict": "now",
@@ -10696,7 +10714,8 @@
    ],
    "photo": "images/W227-1796609158292.jpg",
    "thumb": "images/W227-1796609158292-t.jpg",
-   "priority": 2
+   "priority": 2,
+   "grapes": "59% Pinot Noir、38% Chardonnay、3% Meunier"
   },
   "W228": {
    "wineName": "MUSANN BLANC木杉白酒",
@@ -10804,9 +10823,9 @@
    "status": "active",
    "createdAt": "2026-12-06T16:42:34.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-07T02:07:12.579Z",
-   "updatedBy": "芝琦",
-   "revision": 2,
+   "updatedAt": "2026-12-15T05:10:54.000Z",
+   "updatedBy": "Claude",
+   "revision": 3,
    "assess": {
     "text": "結論：以新鮮度為主，近期喝\n\n酒評與依據\n酒莊：Chardonnay/Aligoté，18個月酒泥，強調鮮度與礦物感；NV不適合長期囤。\n\n適飲階段\n建議適飲期：上市後約1-3年\n2026 最佳飲用區間：2026-2027\n\n證據信心：高",
     "verdict": "now",
@@ -10822,7 +10841,8 @@
    ],
    "photo": "images/W230-1796609230210.jpg",
    "thumb": "images/W230-1796609230210-t.jpg",
-   "priority": 4
+   "priority": 4,
+   "grapes": "Chardonnay、Aligoté"
   },
   "W231": {
    "wineName": "ALPS Musée du Vin 善光寺竜眼 Ryugan",
@@ -10888,9 +10908,9 @@
    "status": "active",
    "createdAt": "2026-12-06T16:42:34.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-08T02:20:23.290Z",
-   "updatedBy": "芝琦",
-   "revision": 3,
+   "updatedAt": "2026-12-15T05:10:54.000Z",
+   "updatedBy": "Claude",
+   "revision": 4,
    "assess": {
     "text": "結論：這支酒目前正處於其黃金適飲高峰期，建議可以盡快開瓶飲用，以享受其兼具清新酸度與橡木桶熟成層次的最佳平衡狀態。\n\n年份背景\n2021年份在Priorat產區是個氣候條件均衡且品質優越的經典年份，釀造出的酒款擁有迷人的酸度與集中的香氣。這款2021年份的Abracadabra由70%的白葛那希（Garnacha Blanca）與30%的馬卡貝奧（Macabeo）混調而成。葡萄選自樹齡超過40年的老藤，生長在產區代表性的licorella（片岩）土壤中。釀造上，酒液在法國橡木桶中發酵，並在不鏽鋼桶中與死酵母（酒泥）進行4至5個月的熟成與規律攪桶，最後裝瓶熟成10個月，賦予其豐厚的油脂感與複雜度 [1.12, 1.14]。\n[Vinomada](https://vinomada.es)\n\n專業酒評\nGuía Peñín：90分，呈現明亮的黃色調，香氣散發熟果、香料、核果與乾燥花香 [1.8, 1.11]。\nJames Suckling：90分，具有良好的口感廣度與細緻礦物感 [1.11]。\n[Oskar Davidsen](https://oskar-davidsen.dk)\n\n適飲階段\n階段\t估計時間\n上升期\t2022–2023\n高峰期\t2024–2029\n衰退期\t2030+\n\n這款白酒因為老藤帶來的高集中度、適度的橡木桶發酵和酒泥接觸熟成，擁有比一般普通白酒更長的生命力 [1.2, 1.14]。其最佳適飲高峰推估為裝瓶出廠後的3到8年（即2024年至2029年） [1.14, 1.15]。2026年底的當下正好坐落在其成熟度與複雜度最佳表現的平穩高峰期，是開瓶的黃金時機。\n[Vinomada](https://vinomada.es)\n\n酒莊定位\nTrossos del Priorat是一家位於西班牙Priorat產區Gratallops的精品家族酒莊，擁有約22公頃完全實行有機耕作的葡萄園 [1.5, 1.15]。酒莊的理念是尊重當地脆弱的生態系統，致力釀製能純粹表達Priorat風土特徵且自然優雅的酒款 [1.4]。雖然Priorat產區主要以雄渾、高酒精度的紅酒聞名，但他們出產的白酒因揉合了老藤的深度與恰到好處的桶陳技巧，呈現出立體、飽滿且充滿礦物感的新穎風格 [1.2, 1.4, 1.5]。\n\n開瓶建議\n醒酒：不需長時間醒酒，開瓶後稍微在杯中呼吸15分鐘即可。\n溫度：建議適飲溫度為10–14 °C，不宜冰鎮過度以避免封鎖飽滿的奶油、乾果與橡木桶香氣 [1.14]。\n搭配：適合搭配油封鴨、香煎鵝肝、烤雞、地中海烤魚或油脂豐富的海鮮 [1.5, 1.12]。\n\n開瓶前先檢查\n液面：應位於瓶頸的正常安全高度。\n軟木塞：檢查頂部與瓶口是否乾淨，無滲漏或嚴重發霉痕跡。\n酒色：應呈現明亮乾淨的亮黃色帶些微金色光澤，如果呈現暗沉的黃褐色，則表示已有過度氧化的風險 [1.12]。\n\n資料來源\n[odilehemmen.nl](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHRf14PXzc-aDZNga1J5rUnWc2v8WYDEp60gKCHbfU-_h8htI5qn1KkqbxrxfmSCZ_gocf0w3phoWfCeaw9jqbbCvRZASbkyggrSsMYbCyrCHEZq_MxbXD0cFrYCv5Xv4ybkgtJrchoQCN3CwY-KInk8LMLGy8yx2sstkqIEgvBzfVqxQ==)\n[pibernat.es](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFpl7XflnYAbJ6fNLTcFEtIrgBWHSmU7mU3zCknKvP29opPAmNkgeYcU5vERkGUi1BmBVQJQ8o2OVrtSQfxtcqdjHh8lPblxuUpxhric3S6EGr-WIFkh90xby8ZSP9GX6iB3a_Nwrzsk82yyxrgGZA=)\n[anfors-imperial.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH8aWIDZydjQT6r2e7-drvM1PcgRkRcAhq4f-BzTxiM2RbO3E1qrXOuYcnkkOn3Bi4BREMWK3g5A-sTT_-5QmeNkVMMSsARJp31MbVpgCPpG-3JwL4aCCaqMvEQOoLjGXT9JvWCqAHUmiOroJiSoha1HF1RagFnRvZzZnndo95cS0Hl1cd1Xc29inmwNNx4xbvf)\n[vinomada.es](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFV5SI1Qlqb46VMZqcuYAhZbSm_W1FYayPsS362i5_iaw9xuqUcB33bUGqiU5CKr0LkBwBEXHzA6Cu97uzM96Jmj84ZJCJqNZfIVzrud0oD82297LZMLj1lOAo9lNi2JQWyxjiYrEEZ89uRdl6B_eL8zYNUhp3abmzEx31iuBqJVhcgyPUh0Qo35g_hfvHtQ3y7)",
     "verdict": "now",
@@ -10905,7 +10925,8 @@
     }
    ],
    "photo": "images/W232-1796609308071.jpg",
-   "thumb": "images/W232-1796609308071-t.jpg"
+   "thumb": "images/W232-1796609308071-t.jpg",
+   "grapes": "Garnacha Blanca、Macabeo"
   },
   "W233": {
    "wineName": "Chablis Grand Cru Les Clos",
@@ -11316,8 +11337,8 @@
    "revision": 4
   }
  },
- "rev": 1067,
- "updatedAt": "2026-12-15T04:22:35.000Z",
+ "rev": 1068,
+ "updatedAt": "2026-12-15T05:10:54.000Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
