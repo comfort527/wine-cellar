@@ -10143,19 +10143,17 @@
      "quantity": 1
     },
     {
-     "cabinet": "取出待放",
-     "shelf": "原 行館大酒冰箱 第3層",
-     "quantity": 1,
-     "boxAt": "2026-12-15",
-     "boxBy": "芝琦"
+     "cabinet": "7樓CAF",
+     "shelf": "整櫃",
+     "quantity": 1
     }
    ],
    "status": "active",
    "createdAt": "2026-12-06T16:42:34.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-15T05:17:03.314Z",
+   "updatedAt": "2026-12-15T08:45:14.893Z",
    "updatedBy": "芝琦",
-   "revision": 6,
+   "revision": 7,
    "assess": {
     "text": "結論：優先喝\n\n適飲階段\n建議適飲期：2017-2026\n2026 最佳飲用區間：現在-2026\n\n證據信心：低",
     "verdict": "past",
@@ -10188,6 +10186,21 @@
      "note": "",
      "by": "芝琦",
      "at": "2026-12-15T05:17:03.314Z"
+    },
+    {
+     "date": "2026-12-15",
+     "qty": 1,
+     "from": {
+      "cabinet": "取出待放",
+      "shelf": "原 行館大酒冰箱 第3層"
+     },
+     "to": {
+      "cabinet": "7樓CAF",
+      "shelf": "整櫃"
+     },
+     "note": "",
+     "by": "芝琦",
+     "at": "2026-12-15T08:45:14.893Z"
     }
    ]
   },
@@ -11608,8 +11621,8 @@
    "grapes": "Cabernet Sauvignon、Merlot"
   }
  },
- "rev": 1077,
- "updatedAt": "2026-12-15T08:45:11.219Z",
+ "rev": 1078,
+ "updatedAt": "2026-12-15T08:45:14.893Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
@@ -11728,7 +11741,8 @@
   "821a63fe-b207-4dfc-8bab-ee97231eb929",
   "e16db84f-4471-4088-b15b-aab0cf3649a2",
   "fd973301-29be-47d4-8505-cb98eab8caad",
-  "9cd545bf-e43a-4b7e-8cde-8d90a022a583"
+  "9cd545bf-e43a-4b7e-8cde-8d90a022a583",
+  "ed6a8296-2fe7-4449-a705-0f0734e97f2e"
  ],
  "auditHidden": [
   "51d87ec0bde7de23989673806c3ed9a26164ec0b",
