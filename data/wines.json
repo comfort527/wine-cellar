@@ -1669,17 +1669,17 @@
     {
      "cabinet": "行館大酒冰箱",
      "shelf": "最下層",
-     "quantity": 6
+     "quantity": 5
     }
    ],
    "origin": "Spain",
    "photo": "images/W038-1794287601736.jpg",
    "referencePrice": 930,
-   "revision": 7,
+   "revision": 8,
    "source": "贈",
    "status": "active",
-   "updatedAt": "2026-12-06T16:42:34.000Z",
-   "updatedBy": "Claude",
+   "updatedAt": "2026-12-15T04:15:02.720Z",
+   "updatedBy": "芝琦",
    "vintage": "2013",
    "volume": "750ml",
    "wineName": "Selección Especial/RIOJA",
@@ -1699,7 +1699,19 @@
     "by": "廖炎鴻",
     "at": "2026-11-24T12:37:40.584Z"
    },
-   "priority": 4
+   "priority": 4,
+   "outs": [
+    {
+     "date": "2026-12-15",
+     "type": "送禮",
+     "reason": "豆油媽",
+     "qty": 1,
+     "cabinet": "行館大酒冰箱",
+     "shelf": "最下層",
+     "by": "芝琦",
+     "at": "2026-12-15T04:15:02.720Z"
+    }
+   ]
   },
   "W040": {
    "createdAt": "",
@@ -11302,8 +11314,8 @@
    "revision": 4
   }
  },
- "rev": 1064,
- "updatedAt": "2026-12-15T04:14:28.063Z",
+ "rev": 1065,
+ "updatedAt": "2026-12-15T04:15:02.720Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
@@ -11416,7 +11428,8 @@
   "5e146a22-1ab2-42f8-a503-ab15a87119f0",
   "2d6bffdc-8e7b-4af0-b3c6-5addbd3afad1",
   "9ffc33f6-b611-4fdd-b84a-358574f2031a",
-  "18c8d5cb-a766-414a-a100-bd954762c024"
+  "18c8d5cb-a766-414a-a100-bd954762c024",
+  "4b8dcd1d-8b67-4c62-baee-49fa9acddfde"
  ],
  "auditHidden": [
   "51d87ec0bde7de23989673806c3ed9a26164ec0b",
