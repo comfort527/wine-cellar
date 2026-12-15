@@ -2331,7 +2331,8 @@
     "by": "廖炎鴻",
     "at": "2026-11-24T12:39:00.000Z"
    },
-   "grapes": "Garnacha、Cariñena"
+   "grapes": "Garnacha、Cariñena",
+   "priority": 2
   },
   "W056": {
    "createdAt": "",
@@ -11570,7 +11571,7 @@
    "grapes": "Cabernet Sauvignon、Merlot"
   }
  },
- "rev": 1074,
+ "rev": 1075,
  "updatedAt": "2026-12-15T05:32:13.478Z",
  "pending": [],
  "capacity": {
