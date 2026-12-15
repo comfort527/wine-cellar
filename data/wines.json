@@ -2102,22 +2102,29 @@
     },
     {
      "cabinet": "8樓右LB",
-     "quantity": 2,
+     "quantity": 1,
      "shelf": "第3層"
     },
     {
      "cabinet": "行館大酒冰箱",
      "shelf": "第3層",
      "quantity": 2
+    },
+    {
+     "cabinet": "取出待放",
+     "shelf": "原 8樓右LB 第3層",
+     "quantity": 1,
+     "boxAt": "2026-12-15",
+     "boxBy": "芝琦"
     }
    ],
    "origin": "South Africa",
    "photo": "images/W049-1794286963760.jpg",
    "referencePrice": 1830,
-   "revision": 6,
+   "revision": 7,
    "source": "購",
    "status": "active",
-   "updatedAt": "2026-12-15T04:11:57.487Z",
+   "updatedAt": "2026-12-15T08:41:29.348Z",
    "updatedBy": "芝琦",
    "vintage": "2020",
    "volume": "750ml",
@@ -2151,6 +2158,23 @@
      "shelf": "第3層",
      "by": "芝琦",
      "at": "2026-12-15T04:11:57.487Z"
+    }
+   ],
+   "moves": [
+    {
+     "date": "2026-12-15",
+     "qty": 1,
+     "from": {
+      "cabinet": "8樓右LB",
+      "shelf": "第3層"
+     },
+     "to": {
+      "cabinet": "取出待放",
+      "shelf": "原 8樓右LB 第3層"
+     },
+     "note": "",
+     "by": "芝琦",
+     "at": "2026-12-15T08:41:29.348Z"
     }
    ]
   },
@@ -11571,8 +11595,8 @@
    "grapes": "Cabernet Sauvignon、Merlot"
   }
  },
- "rev": 1075,
- "updatedAt": "2026-12-15T05:32:13.478Z",
+ "rev": 1076,
+ "updatedAt": "2026-12-15T08:41:29.348Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
@@ -11689,7 +11713,8 @@
   "4b8dcd1d-8b67-4c62-baee-49fa9acddfde",
   "f2e986ca-a27d-4d77-8892-baf8c131fc06",
   "821a63fe-b207-4dfc-8bab-ee97231eb929",
-  "e16db84f-4471-4088-b15b-aab0cf3649a2"
+  "e16db84f-4471-4088-b15b-aab0cf3649a2",
+  "fd973301-29be-47d4-8505-cb98eab8caad"
  ],
  "auditHidden": [
   "51d87ec0bde7de23989673806c3ed9a26164ec0b",
