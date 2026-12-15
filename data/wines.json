@@ -2410,7 +2410,7 @@
     {
      "cabinet": "8樓右LB",
      "shelf": "第7層",
-     "quantity": 0
+     "quantity": 1
     },
     {
      "cabinet": "行館大酒冰箱",
@@ -2421,11 +2421,11 @@
    "origin": "Spain",
    "photo": "images/W058-1794708654882.jpg",
    "referencePrice": "NT$ 1245",
-   "revision": 13,
+   "revision": 14,
    "source": "贈",
    "status": "active",
-   "updatedAt": "2026-12-15T04:12:21.516Z",
-   "updatedBy": "芝琦",
+   "updatedAt": "2026-12-15T04:22:35.000Z",
+   "updatedBy": "Claude",
    "vintage": "2022",
    "volume": "750ml",
    "wineName": "Abracadabra",
@@ -2447,16 +2447,6 @@
    "color": "white",
    "priority": 2,
    "outs": [
-    {
-     "date": "2026-12-15",
-     "type": "送禮",
-     "reason": "豆油媽",
-     "qty": 1,
-     "cabinet": "8樓右LB",
-     "shelf": "第7層",
-     "by": "芝琦",
-     "at": "2026-12-15T04:11:36.019Z"
-    },
     {
      "date": "2026-12-15",
      "type": "送禮",
@@ -11326,8 +11316,8 @@
    "revision": 4
   }
  },
- "rev": 1066,
- "updatedAt": "2026-12-15T04:15:20.739Z",
+ "rev": 1067,
+ "updatedAt": "2026-12-15T04:22:35.000Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
@@ -11460,6 +11450,7 @@
   "c64fa4ed90402cb8edb51418bc0f749d3c191929",
   "71268e0a871528e8901f31f4036ac952a498ac5a",
   "036e8a987733a0e1d8e28d390a3d24d49688b5b5",
-  "85135889140674c97edf4473dadf6517bcbbc175"
+  "85135889140674c97edf4473dadf6517bcbbc175",
+  "53c5f93180bf5c035bd0bbc8c4c3de68a47cd6a1"
  ]
 }
