@@ -2557,16 +2557,16 @@
     {
      "cabinet": "行館大酒冰箱",
      "shelf": "最下層",
-     "quantity": 6
+     "quantity": 5
     }
    ],
    "origin": "Italy",
    "photo": "images/W060-1795238372512.jpg",
    "referencePrice": 825,
-   "revision": 10,
+   "revision": 11,
    "source": "購",
    "status": "active",
-   "updatedAt": "2026-12-08T03:48:14.262Z",
+   "updatedAt": "2026-12-15T04:15:20.739Z",
    "updatedBy": "芝琦",
    "vintage": "2020",
    "volume": "750ml",
@@ -2586,7 +2586,19 @@
     "source": "Excel 行館大酒冰箱 適飲期研究版 202612",
     "by": "Claude",
     "at": "2026-12-06T16:42:34.000Z"
-   }
+   },
+   "outs": [
+    {
+     "date": "2026-12-15",
+     "type": "送禮",
+     "reason": "豆油媽",
+     "qty": 1,
+     "cabinet": "行館大酒冰箱",
+     "shelf": "最下層",
+     "by": "芝琦",
+     "at": "2026-12-15T04:15:20.739Z"
+    }
+   ]
   },
   "W061": {
    "createdAt": "",
@@ -11314,8 +11326,8 @@
    "revision": 4
   }
  },
- "rev": 1065,
- "updatedAt": "2026-12-15T04:15:02.720Z",
+ "rev": 1066,
+ "updatedAt": "2026-12-15T04:15:20.739Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
@@ -11429,7 +11441,8 @@
   "2d6bffdc-8e7b-4af0-b3c6-5addbd3afad1",
   "9ffc33f6-b611-4fdd-b84a-358574f2031a",
   "18c8d5cb-a766-414a-a100-bd954762c024",
-  "4b8dcd1d-8b67-4c62-baee-49fa9acddfde"
+  "4b8dcd1d-8b67-4c62-baee-49fa9acddfde",
+  "f2e986ca-a27d-4d77-8892-baf8c131fc06"
  ],
  "auditHidden": [
   "51d87ec0bde7de23989673806c3ed9a26164ec0b",
