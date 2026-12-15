@@ -2403,16 +2403,16 @@
     {
      "cabinet": "行館大酒冰箱",
      "shelf": "第6層",
-     "quantity": 6
+     "quantity": 5
     }
    ],
    "origin": "Spain",
    "photo": "images/W058-1794708654882.jpg",
    "referencePrice": "NT$ 1245",
-   "revision": 12,
+   "revision": 13,
    "source": "贈",
    "status": "active",
-   "updatedAt": "2026-12-15T04:11:36.019Z",
+   "updatedAt": "2026-12-15T04:12:21.516Z",
    "updatedBy": "芝琦",
    "vintage": "2022",
    "volume": "750ml",
@@ -2444,6 +2444,16 @@
      "shelf": "第7層",
      "by": "芝琦",
      "at": "2026-12-15T04:11:36.019Z"
+    },
+    {
+     "date": "2026-12-15",
+     "type": "送禮",
+     "reason": "豆油媽",
+     "qty": 1,
+     "cabinet": "行館大酒冰箱",
+     "shelf": "第6層",
+     "by": "芝琦",
+     "at": "2026-12-15T04:12:21.516Z"
     }
    ]
   },
@@ -11280,8 +11290,8 @@
    "revision": 4
   }
  },
- "rev": 1062,
- "updatedAt": "2026-12-15T04:11:57.487Z",
+ "rev": 1063,
+ "updatedAt": "2026-12-15T04:12:21.516Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
@@ -11392,7 +11402,8 @@
   "33915ba2-b473-4b18-83c3-4deaa228a3ca",
   "7cb36047-b9c1-4c8d-935e-b11f43814a9e",
   "5e146a22-1ab2-42f8-a503-ab15a87119f0",
-  "2d6bffdc-8e7b-4af0-b3c6-5addbd3afad1"
+  "2d6bffdc-8e7b-4af0-b3c6-5addbd3afad1",
+  "9ffc33f6-b611-4fdd-b84a-358574f2031a"
  ],
  "auditHidden": [
   "51d87ec0bde7de23989673806c3ed9a26164ec0b",
