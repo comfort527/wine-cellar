@@ -93,19 +93,19 @@
    "grapeNotes": "甜酒/貴腐酒",
    "locations": [
     {
-     "cabinet": "8樓右LB",
-     "shelf": "第2層",
+     "cabinet": "7樓CAF",
+     "shelf": "整櫃",
      "quantity": 1
     }
    ],
    "origin": "Hungary",
    "photo": "images/W002-1794230932584.jpg",
    "referencePrice": 720,
-   "revision": 5,
+   "revision": 6,
    "source": "",
    "status": "active",
-   "updatedAt": "2026-12-15T05:22:54.000Z",
-   "updatedBy": "Claude",
+   "updatedAt": "2026-12-17T13:31:40.266Z",
+   "updatedBy": "芝琦",
    "vintage": "2006",
    "volume": "500ml",
    "wineName": "Tokaji Aszú 3 Puttonyos",
@@ -119,7 +119,24 @@
     "by": "Claude",
     "at": "2026-12-04T15:30:05.000Z"
    },
-   "grapes": "Furmint、Hárslevelű"
+   "grapes": "Furmint、Hárslevelű",
+   "moves": [
+    {
+     "date": "2026-12-17",
+     "qty": 1,
+     "from": {
+      "cabinet": "8樓右LB",
+      "shelf": "第2層"
+     },
+     "to": {
+      "cabinet": "7樓CAF",
+      "shelf": "整櫃"
+     },
+     "note": "",
+     "by": "芝琦",
+     "at": "2026-12-17T13:31:40.266Z"
+    }
+   ]
   },
   "W003": {
    "createdAt": "",
@@ -11668,8 +11685,8 @@
    }
   }
  },
- "rev": 1084,
- "updatedAt": "2026-12-17T11:27:14.378Z",
+ "rev": 1085,
+ "updatedAt": "2026-12-17T13:31:40.266Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
@@ -11792,7 +11809,8 @@
   "ed6a8296-2fe7-4449-a705-0f0734e97f2e",
   "62d42f5b-34f7-46f5-9e1d-567fb8de352b",
   "423b8c37-0752-4e9d-9cc9-586b98352b9e",
-  "66e25cf3-63cd-419e-a5e2-2925f7ebc13e"
+  "66e25cf3-63cd-419e-a5e2-2925f7ebc13e",
+  "1ce5564a-ab56-487f-994f-b04ff864cb52"
  ],
  "auditHidden": [
   "51d87ec0bde7de23989673806c3ed9a26164ec0b",
