@@ -11729,10 +11729,45 @@
     "by": "Claude",
     "at": "2026-12-17T03:31:53.000Z"
    }
+  },
+  "W243": {
+   "wineName": "Villa Maria Cellar Selection Sauvignon Blanc",
+   "wineryRegion": "Villa Maria/Marlborough",
+   "vintage": "2025",
+   "entryDate": "",
+   "drinkWindow": "",
+   "grapes": "Sauvignon Blanc",
+   "grapeNotes": "好市多",
+   "origin": "New Zealand",
+   "volume": "750ml",
+   "source": "購",
+   "color": "white",
+   "referencePrice": "315",
+   "locations": [
+    {
+     "cabinet": "8樓外冰箱",
+     "shelf": "最下層",
+     "quantity": 3
+    }
+   ],
+   "photo": "images/new-1797525603873.jpg",
+   "thumb": "images/new-1797525603873-t.jpg",
+   "photos": [
+    {
+     "photo": "images/new-1797525603873.jpg",
+     "thumb": "images/new-1797525603873-t.jpg"
+    }
+   ],
+   "status": "active",
+   "createdAt": "2026-12-17T16:40:09.146Z",
+   "createdBy": "芝琦",
+   "updatedAt": "2026-12-17T16:40:09.146Z",
+   "updatedBy": "芝琦",
+   "revision": 1
   }
  },
- "rev": 1091,
- "updatedAt": "2026-12-17T16:09:11.216Z",
+ "rev": 1092,
+ "updatedAt": "2026-12-17T16:40:09.146Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
