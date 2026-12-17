@@ -11833,7 +11833,7 @@
    "locations": [
     {
      "cabinet": "8樓常溫",
-     "shelf": "整櫃",
+     "shelf": "地上箱子",
      "quantity": 1
     }
    ],
@@ -11848,13 +11848,13 @@
    "status": "active",
    "createdAt": "2026-12-17T16:49:57.004Z",
    "createdBy": "芝琦",
-   "updatedAt": "2026-12-17T16:49:57.004Z",
+   "updatedAt": "2026-12-17T16:50:50.424Z",
    "updatedBy": "芝琦",
-   "revision": 1
+   "revision": 2
   }
  },
- "rev": 1100,
- "updatedAt": "2026-12-17T16:50:32.471Z",
+ "rev": 1101,
+ "updatedAt": "2026-12-17T16:50:50.424Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
