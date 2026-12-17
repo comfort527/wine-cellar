@@ -2659,16 +2659,21 @@
      "cabinet": "行館大酒冰箱",
      "shelf": "最下層",
      "quantity": 5
+    },
+    {
+     "cabinet": "7樓CAF",
+     "shelf": "整櫃",
+     "quantity": 1
     }
    ],
    "origin": "Italy",
    "photo": "images/W060-1795238372512.jpg",
    "referencePrice": 825,
-   "revision": 12,
+   "revision": 13,
    "source": "購",
    "status": "active",
-   "updatedAt": "2026-12-15T05:22:54.000Z",
-   "updatedBy": "Claude",
+   "updatedAt": "2026-12-17T15:59:13.203Z",
+   "updatedBy": "芝琦",
    "vintage": "2020",
    "volume": "750ml",
    "wineName": "VITICCIO CHIANTI CLASSICO 55(金鑰匙)",
@@ -11714,8 +11719,8 @@
    }
   }
  },
- "rev": 1087,
- "updatedAt": "2026-12-17T15:58:20.073Z",
+ "rev": 1088,
+ "updatedAt": "2026-12-17T15:59:13.203Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
