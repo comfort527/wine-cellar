@@ -11870,6 +11870,11 @@
      "cabinet": "8樓常溫",
      "shelf": "地上箱子",
      "quantity": 10
+    },
+    {
+     "cabinet": "7樓CAF",
+     "shelf": "整櫃",
+     "quantity": 1
     }
    ],
    "photo": "images/new-1797526463883.jpg",
@@ -11887,13 +11892,24 @@
    "status": "active",
    "createdAt": "2026-12-17T16:54:33.312Z",
    "createdBy": "芝琦",
-   "updatedAt": "2026-12-17T16:54:33.312Z",
+   "updatedAt": "2026-12-17T16:54:57.475Z",
    "updatedBy": "芝琦",
-   "revision": 1
+   "revision": 2,
+   "ins": [
+    {
+     "date": "2026-12-18",
+     "qty": 1,
+     "cabinet": "7樓CAF",
+     "shelf": "整櫃",
+     "note": "入庫",
+     "by": "芝琦",
+     "at": "2026-12-17T16:54:57.475Z"
+    }
+   ]
   }
  },
- "rev": 1102,
- "updatedAt": "2026-12-17T16:54:33.312Z",
+ "rev": 1103,
+ "updatedAt": "2026-12-17T16:54:57.475Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
