@@ -11874,7 +11874,7 @@
     {
      "cabinet": "7樓CAF",
      "shelf": "整櫃",
-     "quantity": 1
+     "quantity": 0
     }
    ],
    "photo": "images/new-1797526463883.jpg",
@@ -11892,9 +11892,9 @@
    "status": "active",
    "createdAt": "2026-12-17T16:54:33.312Z",
    "createdBy": "芝琦",
-   "updatedAt": "2026-12-17T16:54:57.475Z",
+   "updatedAt": "2026-12-17T16:56:30.072Z",
    "updatedBy": "芝琦",
-   "revision": 2,
+   "revision": 3,
    "ins": [
     {
      "date": "2026-12-18",
@@ -11905,11 +11905,23 @@
      "by": "芝琦",
      "at": "2026-12-17T16:54:57.475Z"
     }
+   ],
+   "outs": [
+    {
+     "date": "2026-12-15",
+     "type": "自飲",
+     "reason": "",
+     "qty": 1,
+     "cabinet": "7樓CAF",
+     "shelf": "整櫃",
+     "by": "芝琦",
+     "at": "2026-12-17T16:56:30.072Z"
+    }
    ]
   }
  },
- "rev": 1103,
- "updatedAt": "2026-12-17T16:54:57.475Z",
+ "rev": 1104,
+ "updatedAt": "2026-12-17T16:56:30.072Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
@@ -12036,7 +12048,8 @@
   "1ce5564a-ab56-487f-994f-b04ff864cb52",
   "91e61995-de26-4c11-bf56-ba5980931488",
   "2d36774c-cccf-4bca-be07-8f757c64de41",
-  "43f945af-7df0-4fa8-8f12-00ff13acf3b7"
+  "43f945af-7df0-4fa8-8f12-00ff13acf3b7",
+  "8474c90d-ec1b-436a-9a7e-98ada2510e61"
  ],
  "auditHidden": [
   "51d87ec0bde7de23989673806c3ed9a26164ec0b",
