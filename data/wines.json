@@ -9340,17 +9340,17 @@
    "referencePrice": 3600,
    "locations": [
     {
-     "cabinet": "行館大酒冰箱",
-     "shelf": "第7層",
+     "cabinet": "7樓CAF",
+     "shelf": "整櫃",
      "quantity": 1
     }
    ],
    "status": "active",
    "createdAt": "2026-12-05T13:44:33.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-15T05:22:54.000Z",
-   "updatedBy": "Claude",
-   "revision": 7,
+   "updatedAt": "2026-12-17T15:53:17.376Z",
+   "updatedBy": "芝琦",
+   "revision": 8,
    "assess": {
     "text": "結論：波爾多成熟老酒。1996年左岸波爾多表現極佳，這款酒目前帶有經典的煙燻、雪松、黑醋栗與石墨氣息依舊清晰，表現沉穩，單寧絲滑，還能再戰10年。。",
     "verdict": "now",
@@ -9381,6 +9381,21 @@
      "note": "",
      "by": "芝琦",
      "at": "2026-12-10T09:47:55.403Z"
+    },
+    {
+     "date": "2026-12-10",
+     "qty": 1,
+     "from": {
+      "cabinet": "行館大酒冰箱",
+      "shelf": "第7層"
+     },
+     "to": {
+      "cabinet": "7樓CAF",
+      "shelf": "整櫃"
+     },
+     "note": "",
+     "by": "芝琦",
+     "at": "2026-12-17T15:53:17.376Z"
     }
    ],
    "grapes": "Cabernet Sauvignon、Merlot、Cabernet Franc"
@@ -11685,8 +11700,8 @@
    }
   }
  },
- "rev": 1085,
- "updatedAt": "2026-12-17T13:31:40.266Z",
+ "rev": 1086,
+ "updatedAt": "2026-12-17T15:53:17.376Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
@@ -11810,7 +11825,8 @@
   "62d42f5b-34f7-46f5-9e1d-567fb8de352b",
   "423b8c37-0752-4e9d-9cc9-586b98352b9e",
   "66e25cf3-63cd-419e-a5e2-2925f7ebc13e",
-  "1ce5564a-ab56-487f-994f-b04ff864cb52"
+  "1ce5564a-ab56-487f-994f-b04ff864cb52",
+  "91e61995-de26-4c11-bf56-ba5980931488"
  ],
  "auditHidden": [
   "51d87ec0bde7de23989673806c3ed9a26164ec0b",
