@@ -11851,10 +11851,49 @@
    "updatedAt": "2026-12-17T16:50:50.424Z",
    "updatedBy": "芝琦",
    "revision": 2
+  },
+  "W246": {
+   "wineName": "Villa Pani Barolo",
+   "wineryRegion": "Villa Pani/Barolo",
+   "vintage": "2020",
+   "entryDate": "",
+   "drinkWindow": "",
+   "grapes": "Nebbiolo",
+   "grapeNotes": "好市多",
+   "origin": "Italy",
+   "volume": "750ml",
+   "source": "購",
+   "color": "red",
+   "referencePrice": "689",
+   "locations": [
+    {
+     "cabinet": "8樓常溫",
+     "shelf": "地上箱子",
+     "quantity": 10
+    }
+   ],
+   "photo": "images/new-1797526463883.jpg",
+   "thumb": "images/new-1797526463883-t.jpg",
+   "photos": [
+    {
+     "photo": "images/new-1797526463883.jpg",
+     "thumb": "images/new-1797526463883-t.jpg"
+    },
+    {
+     "photo": "images/new-1797526468125.jpg",
+     "thumb": "images/new-1797526468125-t.jpg"
+    }
+   ],
+   "status": "active",
+   "createdAt": "2026-12-17T16:54:33.312Z",
+   "createdBy": "芝琦",
+   "updatedAt": "2026-12-17T16:54:33.312Z",
+   "updatedBy": "芝琦",
+   "revision": 1
   }
  },
- "rev": 1101,
- "updatedAt": "2026-12-17T16:50:50.424Z",
+ "rev": 1102,
+ "updatedAt": "2026-12-17T16:54:33.312Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
