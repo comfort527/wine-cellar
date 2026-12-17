@@ -11815,10 +11815,45 @@
     "at": "2026-12-17T16:46:18.472Z"
    },
    "priority": 1
+  },
+  "W245": {
+   "wineName": "Kirkland Signature Toscana",
+   "wineryRegion": "Kirkland Signature/Toscana",
+   "vintage": "2023",
+   "entryDate": "",
+   "drinkWindow": "",
+   "grapes": "",
+   "grapeNotes": "好市多自有品牌",
+   "origin": "Italy",
+   "volume": "750ml",
+   "source": "購",
+   "color": "red",
+   "referencePrice": "549",
+   "locations": [
+    {
+     "cabinet": "8樓常溫",
+     "shelf": "整櫃",
+     "quantity": 1
+    }
+   ],
+   "photo": "images/new-1797526191269.jpg",
+   "thumb": "images/new-1797526191269-t.jpg",
+   "photos": [
+    {
+     "photo": "images/new-1797526191269.jpg",
+     "thumb": "images/new-1797526191269-t.jpg"
+    }
+   ],
+   "status": "active",
+   "createdAt": "2026-12-17T16:49:57.004Z",
+   "createdBy": "芝琦",
+   "updatedAt": "2026-12-17T16:49:57.004Z",
+   "updatedBy": "芝琦",
+   "revision": 1
   }
  },
- "rev": 1098,
- "updatedAt": "2026-12-17T16:46:18.472Z",
+ "rev": 1099,
+ "updatedAt": "2026-12-17T16:49:57.004Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
