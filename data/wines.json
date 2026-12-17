@@ -2663,16 +2663,16 @@
     {
      "cabinet": "7樓CAF",
      "shelf": "整櫃",
-     "quantity": 1
+     "quantity": 0
     }
    ],
    "origin": "Italy",
    "photo": "images/W060-1795238372512.jpg",
    "referencePrice": 825,
-   "revision": 13,
+   "revision": 14,
    "source": "購",
    "status": "active",
-   "updatedAt": "2026-12-17T15:59:13.203Z",
+   "updatedAt": "2026-12-17T15:59:28.793Z",
    "updatedBy": "芝琦",
    "vintage": "2020",
    "volume": "750ml",
@@ -2703,6 +2703,16 @@
      "shelf": "最下層",
      "by": "芝琦",
      "at": "2026-12-15T04:15:20.739Z"
+    },
+    {
+     "date": "2026-12-10",
+     "type": "自飲",
+     "reason": "",
+     "qty": 1,
+     "cabinet": "7樓CAF",
+     "shelf": "整櫃",
+     "by": "芝琦",
+     "at": "2026-12-17T15:59:28.793Z"
     }
    ],
    "grapes": "Sangiovese"
@@ -11719,8 +11729,8 @@
    }
   }
  },
- "rev": 1088,
- "updatedAt": "2026-12-17T15:59:13.203Z",
+ "rev": 1089,
+ "updatedAt": "2026-12-17T15:59:28.793Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
@@ -11846,7 +11856,8 @@
   "66e25cf3-63cd-419e-a5e2-2925f7ebc13e",
   "1ce5564a-ab56-487f-994f-b04ff864cb52",
   "91e61995-de26-4c11-bf56-ba5980931488",
-  "2d36774c-cccf-4bca-be07-8f757c64de41"
+  "2d36774c-cccf-4bca-be07-8f757c64de41",
+  "43f945af-7df0-4fa8-8f12-00ff13acf3b7"
  ],
  "auditHidden": [
   "51d87ec0bde7de23989673806c3ed9a26164ec0b",
