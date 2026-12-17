@@ -11771,10 +11771,45 @@
     "by": "芝琦",
     "at": "2026-12-17T16:42:30.792Z"
    }
+  },
+  "W244": {
+   "wineName": "Hunter’s Marlborough Sauvignon Blanc",
+   "wineryRegion": "Hunter’s Wines/Marlborough",
+   "vintage": "2025",
+   "entryDate": "",
+   "drinkWindow": "",
+   "grapes": "Sauvignon Blanc",
+   "grapeNotes": "大潤發",
+   "origin": "New Zealand",
+   "volume": "750ml",
+   "source": "購",
+   "color": "white",
+   "referencePrice": "480",
+   "locations": [
+    {
+     "cabinet": "8樓外冰箱",
+     "shelf": "最下層",
+     "quantity": 1
+    }
+   ],
+   "photo": "images/new-1797525915734.jpg",
+   "thumb": "images/new-1797525915734-t.jpg",
+   "photos": [
+    {
+     "photo": "images/new-1797525915734.jpg",
+     "thumb": "images/new-1797525915734-t.jpg"
+    }
+   ],
+   "status": "active",
+   "createdAt": "2026-12-17T16:45:20.316Z",
+   "createdBy": "芝琦",
+   "updatedAt": "2026-12-17T16:45:20.316Z",
+   "updatedBy": "芝琦",
+   "revision": 1
   }
  },
- "rev": 1094,
- "updatedAt": "2026-12-17T16:42:30.792Z",
+ "rev": 1095,
+ "updatedAt": "2026-12-17T16:45:20.316Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
