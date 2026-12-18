@@ -53,7 +53,10 @@
     {
      "cabinet": "8樓右LB",
      "quantity": 1,
-     "shelf": "第1層"
+     "shelf": "第1層",
+     "bottles": [
+      1
+     ]
     }
    ],
    "origin": "Italy",
@@ -98,7 +101,10 @@
     {
      "cabinet": "7樓CAF",
      "shelf": "整櫃",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      2
+     ]
     }
    ],
    "origin": "Hungary",
@@ -151,7 +157,10 @@
     {
      "cabinet": "8樓右LB",
      "quantity": 1,
-     "shelf": "第8層"
+     "shelf": "第8層",
+     "bottles": [
+      3
+     ]
     }
    ],
    "origin": "France",
@@ -196,7 +205,10 @@
     {
      "cabinet": "8樓右LB",
      "quantity": 1,
-     "shelf": "第8層"
+     "shelf": "第8層",
+     "bottles": [
+      4
+     ]
     }
    ],
    "origin": "France",
@@ -241,7 +253,13 @@
     {
      "cabinet": "8樓右LB",
      "quantity": 4,
-     "shelf": "第5層"
+     "shelf": "第5層",
+     "bottles": [
+      5,
+      6,
+      7,
+      8
+     ]
     }
    ],
    "origin": "United States",
@@ -286,7 +304,10 @@
     {
      "cabinet": "8樓右LB",
      "quantity": 1,
-     "shelf": "第3層"
+     "shelf": "第3層",
+     "bottles": [
+      9
+     ]
     }
    ],
    "origin": "France",
@@ -327,7 +348,10 @@
     {
      "cabinet": "8樓右LB",
      "quantity": 1,
-     "shelf": "第8層"
+     "shelf": "第8層",
+     "bottles": [
+      10
+     ]
     }
    ],
    "origin": "France",
@@ -368,12 +392,21 @@
     {
      "cabinet": "8樓右LB",
      "shelf": "第1層",
-     "quantity": 4
+     "quantity": 4,
+     "bottles": [
+      11,
+      12,
+      13,
+      14
+     ]
     },
     {
      "cabinet": "行館大酒冰箱",
      "shelf": "第3層",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      15
+     ]
     }
    ],
    "origin": "France,Bdx",
@@ -419,7 +452,10 @@
     {
      "cabinet": "8樓右LB",
      "quantity": 1,
-     "shelf": "第3層"
+     "shelf": "第3層",
+     "bottles": [
+      16
+     ]
     }
    ],
    "origin": "France",
@@ -460,7 +496,10 @@
     {
      "cabinet": "8樓右LB",
      "quantity": 1,
-     "shelf": "第3層"
+     "shelf": "第3層",
+     "bottles": [
+      17
+     ]
     }
    ],
    "origin": "France",
@@ -505,7 +544,10 @@
     {
      "cabinet": "8樓右LB",
      "quantity": 1,
-     "shelf": "第3層"
+     "shelf": "第3層",
+     "bottles": [
+      18
+     ]
     }
    ],
    "origin": "France",
@@ -546,7 +588,10 @@
     {
      "cabinet": "8樓右LB",
      "quantity": 1,
-     "shelf": "第8層"
+     "shelf": "第8層",
+     "bottles": [
+      19
+     ]
     }
    ],
    "origin": "France",
@@ -587,7 +632,10 @@
     {
      "cabinet": "8樓右LB",
      "shelf": "第1層",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      20
+     ]
     }
    ],
    "origin": "France",
@@ -621,7 +669,10 @@
     {
      "cabinet": "8樓右LB",
      "shelf": "第3層",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      21
+     ]
     }
    ],
    "origin": "France",
@@ -663,7 +714,10 @@
     {
      "cabinet": "8樓右LB",
      "quantity": 1,
-     "shelf": "第3層"
+     "shelf": "第3層",
+     "bottles": [
+      22
+     ]
     }
    ],
    "origin": "France",
@@ -704,17 +758,28 @@
     {
      "cabinet": "8樓右LB",
      "quantity": 1,
-     "shelf": "第1層"
+     "shelf": "第1層",
+     "bottles": [
+      23
+     ]
     },
     {
      "cabinet": "7樓CAF",
      "shelf": "整櫃",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      24
+     ]
     },
     {
      "cabinet": "行館大酒冰箱",
      "shelf": "第1層",
-     "quantity": 3
+     "quantity": 3,
+     "bottles": [
+      25,
+      26,
+      27
+     ]
     }
    ],
    "origin": "France",
@@ -791,7 +856,10 @@
     {
      "cabinet": "8樓右LB",
      "quantity": 1,
-     "shelf": "第8層"
+     "shelf": "第8層",
+     "bottles": [
+      28
+     ]
     }
    ],
    "origin": "France",
@@ -832,7 +900,10 @@
     {
      "cabinet": "8樓右LB",
      "quantity": 1,
-     "shelf": "第3層"
+     "shelf": "第3層",
+     "bottles": [
+      29
+     ]
     }
    ],
    "origin": "France",
@@ -873,7 +944,10 @@
     {
      "cabinet": "8樓右LB",
      "quantity": 1,
-     "shelf": "第8層"
+     "shelf": "第8層",
+     "bottles": [
+      30
+     ]
     }
    ],
    "origin": "France",
@@ -915,7 +989,15 @@
     {
      "cabinet": "8樓右LB",
      "shelf": "第4層",
-     "quantity": 6
+     "quantity": 6,
+     "bottles": [
+      31,
+      32,
+      33,
+      34,
+      35,
+      36
+     ]
     }
    ],
    "origin": "France",
@@ -960,7 +1042,13 @@
     {
      "cabinet": "8樓右LB",
      "quantity": 4,
-     "shelf": "第7層"
+     "shelf": "第7層",
+     "bottles": [
+      37,
+      38,
+      39,
+      40
+     ]
     }
    ],
    "origin": "France",
@@ -1001,12 +1089,19 @@
     {
      "cabinet": "8樓右LB",
      "shelf": "第3層",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      41
+     ]
     },
     {
      "cabinet": "行館大酒冰箱",
      "shelf": "第2層",
-     "quantity": 2
+     "quantity": 2,
+     "bottles": [
+      42,
+      43
+     ]
     }
    ],
    "origin": "Australia",
@@ -1048,7 +1143,10 @@
     {
      "cabinet": "8樓右LB",
      "quantity": 1,
-     "shelf": "第3層"
+     "shelf": "第3層",
+     "bottles": [
+      44
+     ]
     }
    ],
    "origin": "France",
@@ -1089,17 +1187,39 @@
     {
      "cabinet": "8樓右LB",
      "shelf": "第2層",
-     "quantity": 9
+     "quantity": 9,
+     "bottles": [
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53
+     ]
     },
     {
      "cabinet": "8樓右LB",
      "shelf": "第3層",
-     "quantity": 5
+     "quantity": 5,
+     "bottles": [
+      54,
+      55,
+      56,
+      57,
+      58
+     ]
     },
     {
      "cabinet": "行館大酒冰箱",
      "shelf": "第7層",
-     "quantity": 2
+     "quantity": 2,
+     "bottles": [
+      59,
+      60
+     ]
     }
    ],
    "origin": "France",
@@ -1168,7 +1288,10 @@
     {
      "cabinet": "8樓右LB",
      "quantity": 1,
-     "shelf": "第1層"
+     "shelf": "第1層",
+     "bottles": [
+      61
+     ]
     }
    ],
    "origin": "Chile",
@@ -1203,7 +1326,10 @@
     {
      "cabinet": "8樓右LB",
      "quantity": 1,
-     "shelf": "第3層"
+     "shelf": "第3層",
+     "bottles": [
+      62
+     ]
     }
    ],
    "origin": "France",
@@ -1244,7 +1370,10 @@
     {
      "cabinet": "8樓右LB",
      "quantity": 1,
-     "shelf": "第8層"
+     "shelf": "第8層",
+     "bottles": [
+      63
+     ]
     }
    ],
    "origin": "Chile",
@@ -1286,22 +1415,38 @@
     {
      "cabinet": "8樓右LB",
      "shelf": "第4層",
-     "quantity": 3
+     "quantity": 3,
+     "bottles": [
+      66,
+      67,
+      68
+     ]
     },
     {
      "cabinet": "8樓右LB",
      "shelf": "第2層",
-     "quantity": 2
+     "quantity": 2,
+     "bottles": [
+      64,
+      65
+     ]
     },
     {
      "cabinet": "7樓CAF",
      "shelf": "整櫃",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      69
+     ]
     },
     {
      "cabinet": "行館大酒冰箱",
      "shelf": "第1層",
-     "quantity": 2
+     "quantity": 2,
+     "bottles": [
+      70,
+      71
+     ]
     }
    ],
    "origin": "Italy",
@@ -1467,7 +1612,10 @@
     {
      "cabinet": "8樓右LB",
      "shelf": "第8層",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      72
+     ]
     }
    ],
    "origin": "Italy",
@@ -1509,7 +1657,11 @@
     {
      "cabinet": "8樓右LB",
      "shelf": "第8層",
-     "quantity": 2
+     "quantity": 2,
+     "bottles": [
+      73,
+      74
+     ]
     }
    ],
    "origin": "France",
@@ -1551,7 +1703,10 @@
     {
      "cabinet": "8樓右LB",
      "quantity": 1,
-     "shelf": "第1層"
+     "shelf": "第1層",
+     "bottles": [
+      75
+     ]
     }
    ],
    "origin": "United States",
@@ -1586,7 +1741,10 @@
     {
      "cabinet": "8樓右LB",
      "shelf": "第1層",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      76
+     ]
     }
    ],
    "origin": "United States",
@@ -1622,12 +1780,18 @@
     {
      "cabinet": "8樓右LB",
      "quantity": 1,
-     "shelf": "第7層"
+     "shelf": "第7層",
+     "bottles": [
+      77
+     ]
     },
     {
      "cabinet": "行館大酒冰箱",
      "shelf": "第1層",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      78
+     ]
     }
    ],
    "origin": "Turkey",
@@ -1668,7 +1832,10 @@
     {
      "cabinet": "8樓右LB",
      "quantity": 1,
-     "shelf": "第8層"
+     "shelf": "第8層",
+     "bottles": [
+      79
+     ]
     }
    ],
    "origin": "France",
@@ -1709,17 +1876,33 @@
     {
      "cabinet": "8樓右LB",
      "shelf": "第4層",
-     "quantity": 3
+     "quantity": 3,
+     "bottles": [
+      80,
+      81,
+      82
+     ]
     },
     {
      "cabinet": "8樓右LB",
      "shelf": "第7層",
-     "quantity": 2
+     "quantity": 2,
+     "bottles": [
+      83,
+      84
+     ]
     },
     {
      "cabinet": "行館大酒冰箱",
      "shelf": "最下層",
-     "quantity": 5
+     "quantity": 5,
+     "bottles": [
+      85,
+      86,
+      87,
+      88,
+      89
+     ]
     }
    ],
    "origin": "Spain",
@@ -1774,12 +1957,28 @@
     {
      "cabinet": "8樓右LB",
      "quantity": 10,
-     "shelf": "第7層"
+     "shelf": "第7層",
+     "bottles": [
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99
+     ]
     },
     {
      "cabinet": "7樓CAF",
      "shelf": "整櫃",
-     "quantity": 2
+     "quantity": 2,
+     "bottles": [
+      100,
+      101
+     ]
     }
    ],
    "origin": "Italy",
@@ -1843,7 +2042,10 @@
     {
      "cabinet": "8樓右LB",
      "quantity": 1,
-     "shelf": "第7層"
+     "shelf": "第7層",
+     "bottles": [
+      102
+     ]
     }
    ],
    "origin": "Italy",
@@ -1884,17 +2086,28 @@
     {
      "cabinet": "8樓右LB",
      "quantity": 1,
-     "shelf": "第5層"
+     "shelf": "第5層",
+     "bottles": [
+      103
+     ]
     },
     {
      "cabinet": "8樓右LB",
      "quantity": 1,
-     "shelf": "第7層"
+     "shelf": "第7層",
+     "bottles": [
+      104
+     ]
     },
     {
      "cabinet": "行館大酒冰箱",
      "shelf": "最下層",
-     "quantity": 3
+     "quantity": 3,
+     "bottles": [
+      105,
+      106,
+      107
+     ]
     }
    ],
    "origin": "Italy",
@@ -1939,12 +2152,27 @@
     {
      "cabinet": "8樓右LB",
      "shelf": "第5層",
-     "quantity": 9
+     "quantity": 9,
+     "bottles": [
+      108,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115,
+      116
+     ]
     },
     {
      "cabinet": "8樓右LB",
      "shelf": "第7層",
-     "quantity": 2
+     "quantity": 2,
+     "bottles": [
+      117,
+      118
+     ]
     }
    ],
    "origin": "Italy",
@@ -1986,12 +2214,20 @@
     {
      "cabinet": "8樓右LB",
      "quantity": 3,
-     "shelf": "第7層"
+     "shelf": "第7層",
+     "bottles": [
+      119,
+      120,
+      121
+     ]
     },
     {
      "cabinet": "行館大酒冰箱",
      "shelf": "最下層",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      122
+     ]
     }
    ],
    "origin": "Italy",
@@ -2036,7 +2272,10 @@
     {
      "cabinet": "8樓右LB",
      "quantity": 1,
-     "shelf": "第7層"
+     "shelf": "第7層",
+     "bottles": [
+      123
+     ]
     }
    ],
    "origin": "Italy",
@@ -2077,7 +2316,10 @@
     {
      "cabinet": "8樓右LB",
      "quantity": 1,
-     "shelf": "第7層"
+     "shelf": "第7層",
+     "bottles": [
+      124
+     ]
     }
    ],
    "origin": "Italy",
@@ -2118,7 +2360,13 @@
     {
      "cabinet": "8樓右LB",
      "quantity": 4,
-     "shelf": "第2層"
+     "shelf": "第2層",
+     "bottles": [
+      125,
+      126,
+      127,
+      128
+     ]
     },
     {
      "cabinet": "8樓右LB",
@@ -2128,12 +2376,19 @@
     {
      "cabinet": "行館大酒冰箱",
      "shelf": "第3層",
-     "quantity": 2
+     "quantity": 2,
+     "bottles": [
+      130,
+      131
+     ]
     },
     {
      "cabinet": "7樓CAF",
      "shelf": "整櫃",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      129
+     ]
     }
    ],
    "origin": "South Africa",
@@ -2233,7 +2488,10 @@
     {
      "cabinet": "8樓右LB",
      "shelf": "第6層",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      132
+     ]
     }
    ],
    "origin": "Spain",
@@ -2276,12 +2534,20 @@
     {
      "cabinet": "8樓右LB",
      "shelf": "第4層",
-     "quantity": 3
+     "quantity": 3,
+     "bottles": [
+      133,
+      134,
+      135
+     ]
     },
     {
      "cabinet": "行館大酒冰箱",
      "shelf": "最下層",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      136
+     ]
     }
    ],
    "origin": "France",
@@ -2328,7 +2594,12 @@
     {
      "cabinet": "8樓右LB",
      "quantity": 3,
-     "shelf": "第2層"
+     "shelf": "第2層",
+     "bottles": [
+      137,
+      138,
+      139
+     ]
     }
    ],
    "origin": "South Africa",
@@ -2370,7 +2641,14 @@
     {
      "cabinet": "8樓右LB",
      "shelf": "第6層",
-     "quantity": 5
+     "quantity": 5,
+     "bottles": [
+      140,
+      141,
+      142,
+      143,
+      144
+     ]
     }
    ],
    "origin": "Spain",
@@ -2413,12 +2691,21 @@
     {
      "cabinet": "8樓右LB",
      "shelf": "第6層",
-     "quantity": 4
+     "quantity": 4,
+     "bottles": [
+      145,
+      146,
+      147,
+      148
+     ]
     },
     {
      "cabinet": "7樓CAF",
      "shelf": "整櫃",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      149
+     ]
     }
    ],
    "origin": "Spain",
@@ -2483,7 +2770,10 @@
     {
      "cabinet": "8樓右LB",
      "quantity": 1,
-     "shelf": "第6層"
+     "shelf": "第6層",
+     "bottles": [
+      150
+     ]
     }
    ],
    "origin": "Spain",
@@ -2524,12 +2814,22 @@
     {
      "cabinet": "8樓右LB",
      "shelf": "第7層",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      151
+     ]
     },
     {
      "cabinet": "行館大酒冰箱",
      "shelf": "第6層",
-     "quantity": 5
+     "quantity": 5,
+     "bottles": [
+      152,
+      153,
+      154,
+      155,
+      156
+     ]
     }
    ],
    "origin": "Spain",
@@ -2584,12 +2884,20 @@
     {
      "cabinet": "8樓右LB",
      "shelf": "第1層",
-     "quantity": 3
+     "quantity": 3,
+     "bottles": [
+      157,
+      158,
+      159
+     ]
     },
     {
      "cabinet": "7樓CAF",
      "shelf": "整櫃",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      160
+     ]
     }
    ],
    "origin": "France",
@@ -2663,7 +2971,14 @@
     {
      "cabinet": "行館大酒冰箱",
      "shelf": "最下層",
-     "quantity": 5
+     "quantity": 5,
+     "bottles": [
+      161,
+      162,
+      163,
+      164,
+      165
+     ]
     },
     {
      "cabinet": "7樓CAF",
@@ -2732,12 +3047,20 @@
     {
      "cabinet": "8樓外冰箱",
      "shelf": "最下層",
-     "quantity": 3
+     "quantity": 3,
+     "bottles": [
+      167,
+      168,
+      169
+     ]
     },
     {
      "cabinet": "8樓右LB",
      "shelf": "第3層",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      166
+     ]
     }
    ],
    "origin": "Germany",
@@ -2783,12 +3106,21 @@
     {
      "cabinet": "8樓外冰箱",
      "shelf": "最下層",
-     "quantity": 2
+     "quantity": 2,
+     "bottles": [
+      170,
+      171
+     ]
     },
     {
      "cabinet": "7樓SUB",
      "shelf": "第1層",
-     "quantity": 3
+     "quantity": 3,
+     "bottles": [
+      172,
+      173,
+      174
+     ]
     }
    ],
    "origin": "Germany",
@@ -2842,7 +3174,10 @@
     {
      "cabinet": "8樓外冰箱",
      "shelf": "最下層",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      175
+     ]
     }
    ],
    "origin": "France",
@@ -2884,7 +3219,11 @@
     {
      "cabinet": "8樓外冰箱",
      "shelf": "最下層",
-     "quantity": 2
+     "quantity": 2,
+     "bottles": [
+      176,
+      177
+     ]
     }
    ],
    "origin": "Australia",
@@ -2933,7 +3272,10 @@
     {
      "cabinet": "8樓右LB",
      "shelf": "第8層",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      178
+     ]
     }
    ],
    "photo": "images/new-1794710064404.jpg",
@@ -2979,7 +3321,10 @@
     {
      "cabinet": "8樓外冰箱",
      "shelf": "最下層",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      179
+     ]
     }
    ],
    "photo": "images/new-1794712855032.jpg",
@@ -3029,7 +3374,11 @@
     {
      "cabinet": "7樓SUB",
      "shelf": "第1層",
-     "quantity": 2
+     "quantity": 2,
+     "bottles": [
+      180,
+      181
+     ]
     }
    ],
    "photo": "images/W067-1795329525498.jpg",
@@ -3071,7 +3420,10 @@
     {
      "cabinet": "7樓SUB",
      "shelf": "第2層",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      182
+     ]
     }
    ],
    "photo": "images/pending-1795329817574.jpg",
@@ -3113,7 +3465,11 @@
     {
      "cabinet": "7樓SUB",
      "shelf": "第1層",
-     "quantity": 2
+     "quantity": 2,
+     "bottles": [
+      183,
+      184
+     ]
     }
    ],
    "photo": "images/pending-1795329752313.jpg",
@@ -3155,7 +3511,11 @@
     {
      "cabinet": "7樓SUB",
      "shelf": "第2層",
-     "quantity": 2
+     "quantity": 2,
+     "bottles": [
+      185,
+      186
+     ]
     }
    ],
    "photo": "images/W070-1795330380826.jpg",
@@ -3197,12 +3557,22 @@
     {
      "cabinet": "7樓SUB",
      "shelf": "第2層",
-     "quantity": 5
+     "quantity": 5,
+     "bottles": [
+      187,
+      188,
+      189,
+      190,
+      191
+     ]
     },
     {
      "cabinet": "7樓SUB",
      "shelf": "第3層",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      192
+     ]
     }
    ],
    "photo": "images/pending-1795330659280.jpg",
@@ -3244,7 +3614,10 @@
     {
      "cabinet": "7樓SUB",
      "shelf": "第2層",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      193
+     ]
     }
    ],
    "photo": "images/W072-1795331465417.jpg",
@@ -3286,7 +3659,11 @@
     {
      "cabinet": "7樓SUB",
      "shelf": "第3層",
-     "quantity": 2
+     "quantity": 2,
+     "bottles": [
+      194,
+      195
+     ]
     }
    ],
    "photo": "images/W073-1795410650353.jpg",
@@ -3328,12 +3705,18 @@
     {
      "cabinet": "7樓SUB",
      "shelf": "第3層",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      196
+     ]
     },
     {
      "cabinet": "行館大酒冰箱",
      "shelf": "第1層",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      197
+     ]
     }
    ],
    "photo": "images/W074-1796484389057.jpg",
@@ -3411,7 +3794,10 @@
     {
      "cabinet": "7樓SUB",
      "shelf": "第3層",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      198
+     ]
     }
    ],
    "photo": "images/W075-1795412748571.jpg",
@@ -3457,7 +3843,10 @@
     {
      "cabinet": "7樓SUB",
      "shelf": "第3層",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      199
+     ]
     }
    ],
    "photo": "images/new-1795412814437.jpg",
@@ -3499,7 +3888,11 @@
     {
      "cabinet": "7樓SUB",
      "shelf": "第3層",
-     "quantity": 2
+     "quantity": 2,
+     "bottles": [
+      200,
+      201
+     ]
     }
    ],
    "photo": "images/W077-1795413028314.jpg",
@@ -3541,7 +3934,10 @@
     {
      "cabinet": "7樓SUB",
      "shelf": "第3層",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      202
+     ]
     }
    ],
    "photo": "images/W078-1795413169952.jpg",
@@ -3583,7 +3979,10 @@
     {
      "cabinet": "7樓SUB",
      "shelf": "第3層",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      203
+     ]
     }
    ],
    "photo": "images/W079-1795413434336.jpg",
@@ -3625,7 +4024,10 @@
     {
      "cabinet": "7樓SUB",
      "shelf": "第1層",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      204
+     ]
     }
    ],
    "photo": "images/W080-1796304669715.jpg",
@@ -3667,7 +4069,10 @@
     {
      "cabinet": "7樓SUB",
      "shelf": "第1層",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      205
+     ]
     }
    ],
    "photo": "images/W081-1796304756830.jpg",
@@ -3709,7 +4114,11 @@
     {
      "cabinet": "7樓SUB",
      "shelf": "第4層",
-     "quantity": 2
+     "quantity": 2,
+     "bottles": [
+      206,
+      207
+     ]
     }
    ],
    "photo": "images/W082-1796346091471.jpg",
@@ -3755,7 +4164,10 @@
     {
      "cabinet": "7樓SUB",
      "shelf": "第4層",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      208
+     ]
     }
    ],
    "photo": "images/W084-1796346352791.jpg",
@@ -3797,12 +4209,18 @@
     {
      "cabinet": "7樓SUB",
      "shelf": "第4層",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      209
+     ]
     },
     {
      "cabinet": "行館大酒冰箱",
      "shelf": "第7層",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      210
+     ]
     }
    ],
    "photo": "images/W085-1796346422631.jpg",
@@ -3866,7 +4284,10 @@
     {
      "cabinet": "7樓SUB",
      "shelf": "第4層",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      211
+     ]
     }
    ],
    "photo": "images/W086-1796346492123.jpg",
@@ -3908,7 +4329,11 @@
     {
      "cabinet": "行館大酒冰箱",
      "shelf": "第7層",
-     "quantity": 2
+     "quantity": 2,
+     "bottles": [
+      212,
+      213
+     ]
     }
    ],
    "photo": "images/W087-1796346591685.jpg",
@@ -3987,7 +4412,10 @@
     {
      "cabinet": "7樓SUB",
      "shelf": "第5層",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      214
+     ]
     }
    ],
    "photo": "images/W088-1796346813473.jpg",
@@ -4029,12 +4457,18 @@
     {
      "cabinet": "7樓SUB",
      "shelf": "第5層",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      216
+     ]
     },
     {
      "cabinet": "7樓CAF",
      "shelf": "整櫃",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      215
+     ]
     }
    ],
    "photo": "images/W089-1796346942857.jpg",
@@ -4087,7 +4521,10 @@
     {
      "cabinet": "7樓SUB",
      "shelf": "第5層",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      217
+     ]
     }
    ],
    "photo": "images/W090-1796346970090.jpg",
@@ -4130,7 +4567,10 @@
     {
      "cabinet": "7樓SUB",
      "shelf": "第5層",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      218
+     ]
     }
    ],
    "photo": "images/W091-1796346998973.jpg",
@@ -4173,12 +4613,18 @@
     {
      "cabinet": "7樓SUB",
      "shelf": "第5層",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      220
+     ]
     },
     {
      "cabinet": "7樓SUB",
      "shelf": "第4層",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      219
+     ]
     }
    ],
    "photo": "images/W092-1796346737928.jpg",
@@ -4220,7 +4666,10 @@
     {
      "cabinet": "7樓SUB",
      "shelf": "第5層",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      221
+     ]
     }
    ],
    "photo": "images/W093-1796346848275.jpg",
@@ -4263,7 +4712,10 @@
     {
      "cabinet": "7樓SUB",
      "shelf": "第5層",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      222
+     ]
     }
    ],
    "photo": "images/W094-1796347025563.jpg",
@@ -4305,7 +4757,10 @@
     {
      "cabinet": "7樓SUB",
      "shelf": "第5層",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      223
+     ]
     }
    ],
    "photo": "images/W095-1796347060370.jpg",
@@ -4351,7 +4806,10 @@
     {
      "cabinet": "7樓SUB",
      "shelf": "第6層",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      224
+     ]
     }
    ],
    "photo": "images/W096-1796347471060.jpg",
@@ -4393,7 +4851,10 @@
     {
      "cabinet": "7樓SUB",
      "shelf": "第6層",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      225
+     ]
     }
    ],
    "photo": "images/W097-1796347443284.jpg",
@@ -4435,7 +4896,10 @@
     {
      "cabinet": "7樓SUB",
      "shelf": "第6層",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      226
+     ]
     }
    ],
    "photo": "images/W098-1796347420580.jpg",
@@ -4478,7 +4942,10 @@
     {
      "cabinet": "7樓SUB",
      "shelf": "第6層",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      227
+     ]
     }
    ],
    "photo": "images/W099-1796347396418.jpg",
@@ -4520,12 +4987,18 @@
     {
      "cabinet": "7樓SUB",
      "shelf": "第6層",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      229
+     ]
     },
     {
      "cabinet": "7樓CAF",
      "shelf": "整櫃",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      228
+     ]
     }
    ],
    "photo": "images/W100-1796347361731.jpg",
@@ -4649,7 +5122,10 @@
     {
      "cabinet": "7樓SUB",
      "shelf": "第6層",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      230
+     ]
     }
    ],
    "photo": "images/W101-1796347331880.jpg",
@@ -4692,7 +5168,10 @@
     {
      "cabinet": "7樓SUB",
      "shelf": "第6層",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      231
+     ]
     }
    ],
    "photo": "images/W102-1796347245266.jpg",
@@ -4734,7 +5213,10 @@
     {
      "cabinet": "7樓SUB",
      "shelf": "第7層",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      232
+     ]
     }
    ],
    "photo": "images/W103-1796347782080.jpg",
@@ -4776,7 +5258,10 @@
     {
      "cabinet": "7樓SUB",
      "shelf": "第7層",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      233
+     ]
     }
    ],
    "photo": "images/W104-1796348143034.jpg",
@@ -4818,7 +5303,10 @@
     {
      "cabinet": "7樓SUB",
      "shelf": "第7層",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      234
+     ]
     }
    ],
    "photo": "images/W105-1796347971677.jpg",
@@ -4860,7 +5348,10 @@
     {
      "cabinet": "7樓SUB",
      "shelf": "第7層",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      235
+     ]
     }
    ],
    "photo": "images/W106-1796347943283.jpg",
@@ -4903,7 +5394,11 @@
     {
      "cabinet": "7樓SUB",
      "shelf": "第7層",
-     "quantity": 2
+     "quantity": 2,
+     "bottles": [
+      236,
+      237
+     ]
     }
    ],
    "photo": "images/W107-1796347661969.jpg",
@@ -4945,7 +5440,10 @@
     {
      "cabinet": "7樓SUB",
      "shelf": "第7層",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      238
+     ]
     }
    ],
    "photo": "images/W108-1796348189421.jpg",
@@ -4987,7 +5485,11 @@
     {
      "cabinet": "7樓SUB",
      "shelf": "第7層",
-     "quantity": 2
+     "quantity": 2,
+     "bottles": [
+      239,
+      240
+     ]
     }
    ],
    "photo": "images/W109-1796348015883.jpg",
@@ -5030,7 +5532,10 @@
     {
      "cabinet": "7樓SUB",
      "shelf": "第7層",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      241
+     ]
     }
    ],
    "photo": "images/W110-1796348219453.jpg",
@@ -5072,12 +5577,19 @@
     {
      "cabinet": "7樓SUB",
      "shelf": "第8層",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      242
+     ]
     },
     {
      "cabinet": "7樓SUB",
      "shelf": "第14層",
-     "quantity": 2
+     "quantity": 2,
+     "bottles": [
+      243,
+      244
+     ]
     }
    ],
    "photo": "images/W111-1796391120749.jpg",
@@ -5123,7 +5635,10 @@
     {
      "cabinet": "7樓SUB",
      "shelf": "第8層",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      245
+     ]
     },
     {
      "cabinet": "行館大酒冰箱",
@@ -5204,12 +5719,21 @@
     {
      "cabinet": "7樓SUB",
      "shelf": "第8層",
-     "quantity": 3
+     "quantity": 3,
+     "bottles": [
+      246,
+      247,
+      248
+     ]
     },
     {
      "cabinet": "7樓SUB",
      "shelf": "第14層",
-     "quantity": 2
+     "quantity": 2,
+     "bottles": [
+      249,
+      250
+     ]
     }
    ],
    "photo": "images/W113-1796391184931.jpg",
@@ -5255,7 +5779,10 @@
     {
      "cabinet": "7樓SUB",
      "shelf": "第8層",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      251
+     ]
     }
    ],
    "photo": "images/W114-1796348636367.jpg",
@@ -5297,7 +5824,10 @@
     {
      "cabinet": "7樓SUB",
      "shelf": "第8層",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      252
+     ]
     }
    ],
    "photo": "images/W115-1796348586851.jpg",
@@ -5339,7 +5869,10 @@
     {
      "cabinet": "7樓SUB",
      "shelf": "第8層",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      253
+     ]
     }
    ],
    "photo": "images/W116-1796348475100.jpg",
@@ -5381,7 +5914,10 @@
     {
      "cabinet": "7樓SUB",
      "shelf": "第8層",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      254
+     ]
     }
    ],
    "photo": "images/W117-1796348443814.jpg",
@@ -5423,7 +5959,10 @@
     {
      "cabinet": "7樓SUB",
      "shelf": "第8層",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      255
+     ]
     }
    ],
    "photo": "images/W118-1796348417056.jpg",
@@ -5465,7 +6004,10 @@
     {
      "cabinet": "7樓SUB",
      "shelf": "第9層",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      256
+     ]
     }
    ],
    "photo": "images/W119-1796351753404.jpg",
@@ -5507,7 +6049,10 @@
     {
      "cabinet": "7樓SUB",
      "shelf": "第9層",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      257
+     ]
     }
    ],
    "photo": "images/W120-1796351839267.jpg",
@@ -5549,7 +6094,10 @@
     {
      "cabinet": "7樓SUB",
      "shelf": "第9層",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      258
+     ]
     }
    ],
    "photo": "images/W121-1796351911614.jpg",
@@ -5591,7 +6139,10 @@
     {
      "cabinet": "7樓SUB",
      "shelf": "第9層",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      259
+     ]
     }
    ],
    "photo": "images/W122-1796351954869.jpg",
@@ -5641,7 +6192,11 @@
     {
      "cabinet": "7樓SUB",
      "shelf": "第9層",
-     "quantity": 2
+     "quantity": 2,
+     "bottles": [
+      260,
+      261
+     ]
     }
    ],
    "photo": "images/W123-1796357042738.jpg",
@@ -5687,7 +6242,11 @@
     {
      "cabinet": "7樓SUB",
      "shelf": "第9層",
-     "quantity": 2
+     "quantity": 2,
+     "bottles": [
+      262,
+      263
+     ]
     }
    ],
    "photo": "images/W124-1796357245466.jpg",
@@ -5730,17 +6289,27 @@
     {
      "cabinet": "7樓SUB",
      "shelf": "第9層",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      264
+     ]
     },
     {
      "cabinet": "7樓SUB",
      "shelf": "第10層",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      265
+     ]
     },
     {
      "cabinet": "行館大酒冰箱",
      "shelf": "第3層",
-     "quantity": 2
+     "quantity": 2,
+     "bottles": [
+      266,
+      267
+     ]
     }
    ],
    "photo": "images/W125-1796359845951.jpg",
@@ -5798,7 +6367,10 @@
     {
      "cabinet": "7樓SUB",
      "shelf": "第9層",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      268
+     ]
     }
    ],
    "photo": "images/W126-1796359818413.jpg",
@@ -5840,7 +6412,11 @@
     {
      "cabinet": "7樓SUB",
      "shelf": "第10層",
-     "quantity": 2
+     "quantity": 2,
+     "bottles": [
+      269,
+      270
+     ]
     }
    ],
    "photo": "images/W127-1796359996172.jpg",
@@ -5882,7 +6458,10 @@
     {
      "cabinet": "7樓SUB",
      "shelf": "第10層",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      271
+     ]
     }
    ],
    "photo": "images/W128-1796360052448.jpg",
@@ -5924,7 +6503,10 @@
     {
      "cabinet": "7樓SUB",
      "shelf": "第10層",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      272
+     ]
     }
    ],
    "photo": "images/W129-1796360090621.jpg",
@@ -5966,12 +6548,18 @@
     {
      "cabinet": "7樓SUB",
      "shelf": "第10層",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      274
+     ]
     },
     {
      "cabinet": "7樓SUB",
      "shelf": "第4層",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      273
+     ]
     }
    ],
    "photo": "images/W130-1796360246515.jpg",
@@ -6025,7 +6613,10 @@
     {
      "cabinet": "7樓SUB",
      "shelf": "第10層",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      275
+     ]
     }
    ],
    "photo": "images/W131-1796383947133.jpg",
@@ -6066,7 +6657,10 @@
     {
      "cabinet": "7樓SUB",
      "shelf": "第10層",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      276
+     ]
     }
    ],
    "photo": "images/W132-1796384010644.jpg",
@@ -6165,7 +6759,10 @@
     {
      "cabinet": "7樓SUB",
      "shelf": "第10層",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      277
+     ]
     }
    ],
    "photo": "images/W134-1796384235261.jpg",
@@ -6207,7 +6804,10 @@
     {
      "cabinet": "7樓SUB",
      "shelf": "第10層",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      278
+     ]
     }
    ],
    "photo": "images/W135-1796384285448.jpg",
@@ -6249,7 +6849,10 @@
     {
      "cabinet": "7樓SUB",
      "shelf": "第11層",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      279
+     ]
     }
    ],
    "photo": "images/W136-1796385447441.jpg",
@@ -6292,7 +6895,10 @@
     {
      "cabinet": "7樓SUB",
      "shelf": "第11層",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      280
+     ]
     }
    ],
    "photo": "images/W137-1796385421170.jpg",
@@ -6334,17 +6940,27 @@
     {
      "cabinet": "7樓SUB",
      "shelf": "第11層",
-     "quantity": 2
+     "quantity": 2,
+     "bottles": [
+      281,
+      282
+     ]
     },
     {
      "cabinet": "行館大酒冰箱",
      "shelf": "第3層",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      283
+     ]
     },
     {
      "cabinet": "行館大酒冰箱",
      "shelf": "第7層",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      284
+     ]
     }
    ],
    "photo": "images/W138-1796385844800.jpg",
@@ -6520,12 +7136,18 @@
     {
      "cabinet": "7樓SUB",
      "shelf": "第11層",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      285
+     ]
     },
     {
      "cabinet": "行館大酒冰箱",
      "shelf": "第4層",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      286
+     ]
     }
    ],
    "photo": "images/W140-1796386526093.jpg",
@@ -6588,7 +7210,10 @@
     {
      "cabinet": "7樓SUB",
      "shelf": "第11層",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      287
+     ]
     }
    ],
    "photo": "images/W141-1796386560180.jpg",
@@ -6630,7 +7255,10 @@
     {
      "cabinet": "7樓SUB",
      "shelf": "第11層",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      288
+     ]
     }
    ],
    "photo": "images/W142-1796386691828.jpg",
@@ -6673,7 +7301,10 @@
     {
      "cabinet": "7樓SUB",
      "shelf": "第11層",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      289
+     ]
     }
    ],
    "photo": "images/W143-1796386746519.jpg",
@@ -6715,7 +7346,10 @@
     {
      "cabinet": "7樓SUB",
      "shelf": "第11層",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      290
+     ]
     }
    ],
    "photo": "images/W144-1796389073345.jpg",
@@ -6757,7 +7391,10 @@
     {
      "cabinet": "7樓SUB",
      "shelf": "第12層",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      291
+     ]
     }
    ],
    "photo": "images/W145-1796389238607.jpg",
@@ -6803,7 +7440,10 @@
     {
      "cabinet": "7樓SUB",
      "shelf": "第12層",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      292
+     ]
     }
    ],
    "photo": "images/W146-1796389265837.jpg",
@@ -6850,7 +7490,10 @@
     {
      "cabinet": "7樓SUB",
      "shelf": "第12層",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      293
+     ]
     }
    ],
    "photo": "images/W147-1796389291642.jpg",
@@ -6892,7 +7535,10 @@
     {
      "cabinet": "7樓SUB",
      "shelf": "第12層",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      294
+     ]
     }
    ],
    "photo": "images/W148-1796389366180.jpg",
@@ -6934,7 +7580,10 @@
     {
      "cabinet": "7樓SUB",
      "shelf": "第12層",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      295
+     ]
     }
    ],
    "photo": "images/W149-1796389391099.jpg",
@@ -6976,7 +7625,10 @@
     {
      "cabinet": "7樓SUB",
      "shelf": "第12層",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      296
+     ]
     }
    ],
    "photo": "images/W150-1796389449936.jpg",
@@ -7022,7 +7674,10 @@
     {
      "cabinet": "7樓SUB",
      "shelf": "第12層",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      297
+     ]
     }
    ],
    "photo": "images/W151-1796389515942.jpg",
@@ -7068,7 +7723,11 @@
     {
      "cabinet": "7樓SUB",
      "shelf": "第12層",
-     "quantity": 2
+     "quantity": 2,
+     "bottles": [
+      298,
+      299
+     ]
     }
    ],
    "photo": "images/W152-1796389731052.jpg",
@@ -7114,7 +7773,10 @@
     {
      "cabinet": "7樓SUB",
      "shelf": "第13層",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      300
+     ]
     }
    ],
    "photo": "images/W153-1796389775238.jpg",
@@ -7156,7 +7818,10 @@
     {
      "cabinet": "7樓SUB",
      "shelf": "第13層",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      301
+     ]
     }
    ],
    "photo": "images/W154-1796389882277.jpg",
@@ -7198,7 +7863,10 @@
     {
      "cabinet": "7樓SUB",
      "shelf": "第13層",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      302
+     ]
     }
    ],
    "photo": "images/W155-1796389940287.jpg",
@@ -7240,7 +7908,11 @@
     {
      "cabinet": "7樓SUB",
      "shelf": "第13層",
-     "quantity": 2
+     "quantity": 2,
+     "bottles": [
+      303,
+      304
+     ]
     }
    ],
    "photo": "images/W156-1796390616545.jpg",
@@ -7324,7 +7996,10 @@
     {
      "cabinet": "7樓SUB",
      "shelf": "第13層",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      305
+     ]
     }
    ],
    "photo": "images/W157-1796390723566.jpg",
@@ -7367,7 +8042,10 @@
     {
      "cabinet": "7樓SUB",
      "shelf": "第13層",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      306
+     ]
     }
    ],
    "photo": "images/W158-1796390774022.jpg",
@@ -7409,7 +8087,10 @@
     {
      "cabinet": "7樓SUB",
      "shelf": "第13層",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      307
+     ]
     }
    ],
    "photo": "images/W159-1796390849980.jpg",
@@ -7451,7 +8132,10 @@
     {
      "cabinet": "7樓SUB",
      "shelf": "第13層",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      308
+     ]
     }
    ],
    "photo": "images/W160-1796390892894.jpg",
@@ -7493,7 +8177,10 @@
     {
      "cabinet": "7樓SUB",
      "shelf": "第13層",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      309
+     ]
     }
    ],
    "photo": "images/W161-1796390932223.jpg",
@@ -7535,7 +8222,11 @@
     {
      "cabinet": "7樓SUB",
      "shelf": "第14層",
-     "quantity": 2
+     "quantity": 2,
+     "bottles": [
+      310,
+      311
+     ]
     }
    ],
    "photo": "images/W162-1796390987667.jpg",
@@ -7577,7 +8268,11 @@
     {
      "cabinet": "7樓SUB",
      "shelf": "第14層",
-     "quantity": 2
+     "quantity": 2,
+     "bottles": [
+      312,
+      313
+     ]
     }
    ],
    "photo": "images/W163-1796391013559.jpg",
@@ -7619,7 +8314,10 @@
     {
      "cabinet": "7樓SUB",
      "shelf": "第14層",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      314
+     ]
     }
    ],
    "photo": "images/W164-1796391046290.jpg",
@@ -7661,7 +8359,10 @@
     {
      "cabinet": "7樓SUB",
      "shelf": "第14層",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      315
+     ]
     }
    ],
    "photo": "images/W165-1796391060096.jpg",
@@ -7703,7 +8404,11 @@
     {
      "cabinet": "7樓SUB",
      "shelf": "第15層",
-     "quantity": 2
+     "quantity": 2,
+     "bottles": [
+      316,
+      317
+     ]
     }
    ],
    "photo": "images/W166-1796391262548.jpg",
@@ -7749,7 +8454,10 @@
     {
      "cabinet": "7樓SUB",
      "shelf": "第15層",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      318
+     ]
     }
    ],
    "photo": "images/W167-1796391291589.jpg",
@@ -7791,7 +8499,10 @@
     {
      "cabinet": "7樓SUB",
      "shelf": "第15層",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      319
+     ]
     }
    ],
    "photo": "images/W168-1796391306471.jpg",
@@ -7833,12 +8544,19 @@
     {
      "cabinet": "7樓SUB",
      "shelf": "第15層",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      322
+     ]
     },
     {
      "cabinet": "7樓SUB",
      "shelf": "第8層",
-     "quantity": 2
+     "quantity": 2,
+     "bottles": [
+      320,
+      321
+     ]
     }
    ],
    "photo": "images/W169-1796391339647.jpg",
@@ -7955,7 +8673,10 @@
     {
      "cabinet": "7樓SUB",
      "shelf": "第15層",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      323
+     ]
     }
    ],
    "photo": "images/W170-1796391366947.jpg",
@@ -7997,7 +8718,10 @@
     {
      "cabinet": "7樓SUB",
      "shelf": "第15層",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      324
+     ]
     }
    ],
    "photo": "images/W171-1796391391749.jpg",
@@ -8039,7 +8763,11 @@
     {
      "cabinet": "7樓SUB",
      "shelf": "第15層",
-     "quantity": 2
+     "quantity": 2,
+     "bottles": [
+      325,
+      326
+     ]
     }
    ],
    "photo": "images/W172-1796391491619.jpg",
@@ -8081,7 +8809,10 @@
     {
      "cabinet": "7樓SUB",
      "shelf": "第15層",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      327
+     ]
     }
    ],
    "photo": "images/W173-1796391412941.jpg",
@@ -8127,7 +8858,10 @@
     {
      "cabinet": "7樓SUB",
      "shelf": "第4層",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      328
+     ]
     }
    ],
    "photo": "images/W174-1796431145328.jpg",
@@ -8170,7 +8904,10 @@
     {
      "cabinet": "7樓SUB",
      "shelf": "第2層",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      329
+     ]
     }
    ],
    "photo": "images/new-1796470638417.jpg",
@@ -8213,7 +8950,10 @@
     {
      "cabinet": "7樓SUB",
      "shelf": "第5層",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      330
+     ]
     }
    ],
    "photo": "images/new-1796471729658.jpg",
@@ -8255,7 +8995,10 @@
     {
      "cabinet": "7樓SUB",
      "shelf": "第12層",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      331
+     ]
     }
    ],
    "photo": "images/new-1796473010118.jpg",
@@ -8297,7 +9040,10 @@
     {
      "cabinet": "行館大酒冰箱",
      "shelf": "第4層",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      332
+     ]
     }
    ],
    "status": "active",
@@ -8356,7 +9102,10 @@
     {
      "cabinet": "行館大酒冰箱",
      "shelf": "第4層",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      333
+     ]
     }
    ],
    "status": "active",
@@ -8415,7 +9164,10 @@
     {
      "cabinet": "行館大酒冰箱",
      "shelf": "第4層",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      334
+     ]
     }
    ],
    "status": "active",
@@ -8474,7 +9226,10 @@
     {
      "cabinet": "行館大酒冰箱",
      "shelf": "第4層",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      335
+     ]
     }
    ],
    "status": "active",
@@ -8533,7 +9288,10 @@
     {
      "cabinet": "行館大酒冰箱",
      "shelf": "第4層",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      336
+     ]
     }
    ],
    "status": "active",
@@ -8592,7 +9350,10 @@
     {
      "cabinet": "行館大酒冰箱",
      "shelf": "第4層",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      337
+     ]
     }
    ],
    "status": "active",
@@ -8651,7 +9412,10 @@
     {
      "cabinet": "行館大酒冰箱",
      "shelf": "第4層",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      338
+     ]
     }
    ],
    "status": "active",
@@ -8710,7 +9474,10 @@
     {
      "cabinet": "行館大酒冰箱",
      "shelf": "第4層",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      339
+     ]
     }
    ],
    "status": "active",
@@ -8769,7 +9536,10 @@
     {
      "cabinet": "行館大酒冰箱",
      "shelf": "第4層",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      340
+     ]
     }
    ],
    "status": "active",
@@ -8828,7 +9598,10 @@
     {
      "cabinet": "行館大酒冰箱",
      "shelf": "第4層",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      341
+     ]
     }
    ],
    "status": "active",
@@ -8887,7 +9660,10 @@
     {
      "cabinet": "行館大酒冰箱",
      "shelf": "第4層",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      342
+     ]
     }
    ],
    "status": "active",
@@ -8946,7 +9722,10 @@
     {
      "cabinet": "行館大酒冰箱",
      "shelf": "第4層",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      343
+     ]
     }
    ],
    "status": "active",
@@ -9005,7 +9784,10 @@
     {
      "cabinet": "行館大酒冰箱",
      "shelf": "第4層",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      344
+     ]
     }
    ],
    "status": "active",
@@ -9065,7 +9847,10 @@
     {
      "cabinet": "行館大酒冰箱",
      "shelf": "第4層",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      345
+     ]
     }
    ],
    "status": "active",
@@ -9125,7 +9910,10 @@
     {
      "cabinet": "行館大酒冰箱",
      "shelf": "第4層",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      346
+     ]
     }
    ],
    "status": "active",
@@ -9184,7 +9972,10 @@
     {
      "cabinet": "行館大酒冰箱",
      "shelf": "第7層",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      347
+     ]
     }
    ],
    "status": "active",
@@ -9243,7 +10034,10 @@
     {
      "cabinet": "行館大酒冰箱",
      "shelf": "第7層",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      348
+     ]
     }
    ],
    "status": "active",
@@ -9303,7 +10097,10 @@
     {
      "cabinet": "行館大酒冰箱",
      "shelf": "第7層",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      349
+     ]
     }
    ],
    "status": "active",
@@ -9450,7 +10247,10 @@
     {
      "cabinet": "行館大酒冰箱",
      "shelf": "第7層",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      350
+     ]
     }
    ],
    "status": "active",
@@ -9509,7 +10309,13 @@
     {
      "cabinet": "行館大酒冰箱",
      "shelf": "第1層",
-     "quantity": 4
+     "quantity": 4,
+     "bottles": [
+      351,
+      352,
+      353,
+      354
+     ]
     }
    ],
    "status": "active",
@@ -9567,7 +10373,10 @@
     {
      "cabinet": "行館大酒冰箱",
      "shelf": "第1層",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      355
+     ]
     }
    ],
    "status": "active",
@@ -9609,7 +10418,10 @@
     {
      "cabinet": "行館大酒冰箱",
      "shelf": "第1層",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      356
+     ]
     }
    ],
    "status": "active",
@@ -9652,7 +10464,10 @@
     {
      "cabinet": "行館大酒冰箱",
      "shelf": "第1層",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      357
+     ]
     }
    ],
    "status": "active",
@@ -9698,7 +10513,10 @@
     {
      "cabinet": "行館大酒冰箱",
      "shelf": "第2層",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      358
+     ]
     }
    ],
    "status": "active",
@@ -9744,7 +10562,10 @@
     {
      "cabinet": "行館大酒冰箱",
      "shelf": "第2層",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      359
+     ]
     }
    ],
    "status": "active",
@@ -9791,7 +10612,11 @@
     {
      "cabinet": "7樓CAF",
      "shelf": "整櫃",
-     "quantity": 2
+     "quantity": 2,
+     "bottles": [
+      360,
+      361
+     ]
     }
    ],
    "status": "active",
@@ -9859,7 +10684,10 @@
     {
      "cabinet": "行館大酒冰箱",
      "shelf": "第2層",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      362
+     ]
     }
    ],
    "status": "active",
@@ -9902,7 +10730,10 @@
     {
      "cabinet": "行館大酒冰箱",
      "shelf": "第2層",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      363
+     ]
     }
    ],
    "status": "active",
@@ -9947,7 +10778,10 @@
     {
      "cabinet": "行館大酒冰箱",
      "shelf": "第2層",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      364
+     ]
     }
    ],
    "status": "active",
@@ -9993,7 +10827,10 @@
     {
      "cabinet": "行館大酒冰箱",
      "shelf": "第2層",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      365
+     ]
     }
    ],
    "status": "active",
@@ -10039,12 +10876,18 @@
     {
      "cabinet": "行館大酒冰箱",
      "shelf": "第2層",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      366
+     ]
     },
     {
      "cabinet": "行館大酒冰箱",
      "shelf": "第3層",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      367
+     ]
     }
    ],
    "status": "active",
@@ -10090,7 +10933,10 @@
     {
      "cabinet": "行館大酒冰箱",
      "shelf": "第2層",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      368
+     ]
     }
    ],
    "status": "active",
@@ -10137,7 +10983,10 @@
     {
      "cabinet": "行館大酒冰箱",
      "shelf": "第2層",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      369
+     ]
     }
    ],
    "status": "active",
@@ -10184,7 +11033,10 @@
     {
      "cabinet": "行館大酒冰箱",
      "shelf": "第2層",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      370
+     ]
     }
    ],
    "status": "active",
@@ -10229,7 +11081,10 @@
     {
      "cabinet": "7樓CAF",
      "shelf": "整櫃",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      371
+     ]
     }
    ],
    "status": "active",
@@ -10331,7 +11186,10 @@
     {
      "cabinet": "行館大酒冰箱",
      "shelf": "第3層",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      372
+     ]
     }
    ],
    "status": "active",
@@ -10373,7 +11231,10 @@
     {
      "cabinet": "行館大酒冰箱",
      "shelf": "第3層",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      373
+     ]
     }
    ],
    "status": "active",
@@ -10416,7 +11277,10 @@
     {
      "cabinet": "行館大酒冰箱",
      "shelf": "第3層",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      374
+     ]
     }
    ],
    "status": "active",
@@ -10463,7 +11327,10 @@
     {
      "cabinet": "行館大酒冰箱",
      "shelf": "第5層",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      375
+     ]
     }
    ],
    "status": "active",
@@ -10546,12 +11413,20 @@
     {
      "cabinet": "行館大酒冰箱",
      "shelf": "第3層",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      376
+     ]
     },
     {
      "cabinet": "行館大酒冰箱",
      "shelf": "最下層",
-     "quantity": 3
+     "quantity": 3,
+     "bottles": [
+      377,
+      378,
+      379
+     ]
     }
    ],
    "status": "active",
@@ -10660,7 +11535,10 @@
     {
      "cabinet": "行館大酒冰箱",
      "shelf": "第6層",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      380
+     ]
     }
    ],
    "status": "active",
@@ -10738,7 +11616,10 @@
     {
      "cabinet": "行館大酒冰箱",
      "shelf": "最下層",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      381
+     ]
     }
    ],
    "status": "active",
@@ -10812,7 +11693,10 @@
     {
      "cabinet": "行館大酒冰箱",
      "shelf": "第5層",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      382
+     ]
     }
    ],
    "status": "active",
@@ -10859,7 +11743,10 @@
     {
      "cabinet": "行館大酒冰箱",
      "shelf": "第5層",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      383
+     ]
     }
    ],
    "status": "active",
@@ -10902,7 +11789,10 @@
     {
      "cabinet": "行館大酒冰箱",
      "shelf": "第5層",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      384
+     ]
     }
    ],
    "status": "active",
@@ -10945,7 +11835,10 @@
     {
      "cabinet": "行館大酒冰箱",
      "shelf": "第5層",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      385
+     ]
     }
    ],
    "status": "active",
@@ -10988,7 +11881,10 @@
     {
      "cabinet": "行館大酒冰箱",
      "shelf": "第5層",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      386
+     ]
     }
    ],
    "status": "active",
@@ -11031,7 +11927,10 @@
     {
      "cabinet": "行館大酒冰箱",
      "shelf": "第5層",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      387
+     ]
     }
    ],
    "status": "active",
@@ -11074,7 +11973,10 @@
     {
      "cabinet": "行館大酒冰箱",
      "shelf": "第5層",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      388
+     ]
     }
    ],
    "status": "active",
@@ -11117,7 +12019,11 @@
     {
      "cabinet": "行館大酒冰箱",
      "shelf": "第5層",
-     "quantity": 2
+     "quantity": 2,
+     "bottles": [
+      389,
+      390
+     ]
     }
    ],
    "status": "active",
@@ -11159,7 +12065,10 @@
     {
      "cabinet": "行館大酒冰箱",
      "shelf": "第5層",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      391
+     ]
     }
    ],
    "status": "active",
@@ -11202,7 +12111,10 @@
     {
      "cabinet": "行館大酒冰箱",
      "shelf": "第5層",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      392
+     ]
     }
    ],
    "status": "active",
@@ -11245,7 +12157,10 @@
     {
      "cabinet": "行館大酒冰箱",
      "shelf": "第6層",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      393
+     ]
     }
    ],
    "status": "active",
@@ -11288,7 +12203,11 @@
     {
      "cabinet": "行館大酒冰箱",
      "shelf": "第6層",
-     "quantity": 2
+     "quantity": 2,
+     "bottles": [
+      394,
+      395
+     ]
     }
    ],
    "status": "active",
@@ -11330,7 +12249,10 @@
     {
      "cabinet": "行館大酒冰箱",
      "shelf": "第6層",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      396
+     ]
     }
    ],
    "status": "active",
@@ -11373,7 +12295,11 @@
     {
      "cabinet": "行館大酒冰箱",
      "shelf": "第6層",
-     "quantity": 2
+     "quantity": 2,
+     "bottles": [
+      397,
+      398
+     ]
     }
    ],
    "status": "active",
@@ -11416,7 +12342,11 @@
     {
      "cabinet": "行館大酒冰箱",
      "shelf": "第6層",
-     "quantity": 2
+     "quantity": 2,
+     "bottles": [
+      399,
+      400
+     ]
     }
    ],
    "status": "active",
@@ -11459,7 +12389,11 @@
     {
      "cabinet": "行館大酒冰箱",
      "shelf": "第6層",
-     "quantity": 2
+     "quantity": 2,
+     "bottles": [
+      401,
+      402
+     ]
     }
    ],
    "status": "active",
@@ -11500,7 +12434,13 @@
     {
      "cabinet": "行館大酒冰箱",
      "shelf": "第7層",
-     "quantity": 4
+     "quantity": 4,
+     "bottles": [
+      403,
+      404,
+      405,
+      406
+     ]
     }
    ],
    "status": "active",
@@ -11550,7 +12490,10 @@
     {
      "cabinet": "行館大酒冰箱",
      "shelf": "第7層",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      407
+     ]
     }
    ],
    "status": "active",
@@ -11592,7 +12535,10 @@
     {
      "cabinet": "行館大酒冰箱",
      "shelf": "第7層",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      408
+     ]
     }
    ],
    "status": "active",
@@ -11635,7 +12581,12 @@
     {
      "cabinet": "行館大酒冰箱",
      "shelf": "最下層",
-     "quantity": 3
+     "quantity": 3,
+     "bottles": [
+      409,
+      410,
+      411
+     ]
     }
    ],
    "status": "active",
@@ -11677,7 +12628,10 @@
     {
      "cabinet": "7樓CAF",
      "shelf": "整櫃",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      412
+     ]
     }
    ],
    "photo": "images/W241-1796867173472.jpg",
@@ -11719,7 +12673,10 @@
     {
      "cabinet": "7樓CAF",
      "shelf": "整櫃",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      413
+     ]
     }
    ],
    "photo": "images/W242-1796867941252.jpg",
@@ -11762,7 +12719,12 @@
     {
      "cabinet": "8樓外冰箱",
      "shelf": "最下層",
-     "quantity": 3
+     "quantity": 3,
+     "bottles": [
+      414,
+      415,
+      416
+     ]
     }
    ],
    "photo": "images/new-1797525603873.jpg",
@@ -11805,7 +12767,10 @@
     {
      "cabinet": "8樓外冰箱",
      "shelf": "最下層",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      417
+     ]
     }
    ],
    "photo": "images/new-1797525915734.jpg",
@@ -11848,7 +12813,10 @@
     {
      "cabinet": "8樓常溫",
      "shelf": "地上箱子",
-     "quantity": 1
+     "quantity": 1,
+     "bottles": [
+      418
+     ]
     }
    ],
    "photo": "images/new-1797526191269.jpg",
@@ -11883,7 +12851,19 @@
     {
      "cabinet": "8樓常溫",
      "shelf": "地上箱子",
-     "quantity": 10
+     "quantity": 10,
+     "bottles": [
+      419,
+      420,
+      421,
+      422,
+      423,
+      424,
+      425,
+      426,
+      427,
+      428
+     ]
     },
     {
      "cabinet": "7樓CAF",
@@ -11934,8 +12914,8 @@
    ]
   }
  },
- "rev": 1107,
- "updatedAt": "2026-12-18T01:12:27.731Z",
+ "rev": 1108,
+ "updatedAt": "2026-12-18T10:13:21.000Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
@@ -12084,5 +13064,6 @@
   "036e8a987733a0e1d8e28d390a3d24d49688b5b5",
   "85135889140674c97edf4473dadf6517bcbbc175",
   "53c5f93180bf5c035bd0bbc8c4c3de68a47cd6a1"
- ]
+ ],
+ "nextBottle": 429
 }
