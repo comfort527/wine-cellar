@@ -12954,9 +12954,16 @@
    "status": "active",
    "createdAt": "2026-12-18T15:11:05.593Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-18T15:11:05.593Z",
+   "updatedAt": "2026-12-18T15:23:41.639Z",
    "updatedBy": "Claude",
-   "revision": 1
+   "revision": 2,
+   "assess": {
+    "text": "結論：這瓶是不標年份的法國一般氣泡酒（Vin mousseux de qualité，不是香檳），買來就該喝，不會越放越好；不知道是什麼時候買的，建議盡早開來喝掉。\n\n年份背景\n這款酒還沒有照片，無法核對酒標。\n這支酒沒有標年份（NV），是把不同批次的基酒調和後做成的氣泡酒。登錄的酒莊是 Château d'Hugues（隆河南部 Uchaux 的酒莊），但網路上找不到這家酒莊出過叫「Élise」的白中白氣泡酒，資料可能有誤（例如酒莊名稱登錄錯了，或是酒商代工、只掛品牌）。目前無法確認是哪一支酒。\n「Vin mousseux de qualité（優質氣泡酒）」是法國一般氣泡酒的等級，不屬於香檳或 Crémant 這些有產區規範的類別。這類酒以清爽果香為主、價位平易，設計上是上市後 1 到 2 年內喝。\n「Blanc de Blancs（白中白）」是只用白葡萄釀，常見是夏多內，這瓶實際用什麼品種不清楚。\n[Hachette：Château d'Hugues 酒莊介紹](https://www.hachette-vins.com/guide-vins/producteurs/2392/chateau-d-hugues)\n\n專業酒評\n沒有找到這支酒的任何公開評分或酒評。網路上只找到名字相近的別款酒，例如加拿大 LCBO 販售、產自羅亞爾河的 Élysée Blanc de Blancs Brut，無法確認是同一支，所以不採用。\n\n適飲階段\n階段\t估計時間\n高峰期（上市後 1 到 2 年）\t2023–2025\n平穩到慢慢下滑（現在，氣泡和果香會變弱）\t2026–2027\n走下坡\t2028 以後\n這類不標年份的一般氣泡酒沒有陳年潛力，上市後 1 到 2 年最好喝。因為不知道這瓶的上市和購入時間，這裡假設大約是 2023 到 2024 年上市；如果其實是最近才買的，每個階段可以往後挪 1 到 2 年。以上是推估，實際狀況會受保存條件影響。\n\n酒莊定位\nChâteau d'Hugues 位在隆河谷地南部的 Uchaux，以隆河丘（Côtes du Rhône）紅酒為主，酒莊名稱來自 17 世紀末蓋的城堡，2017 年起由 Grégory Payan 經營。查到的資料都沒有提到這家酒莊做氣泡酒。這瓶酒的定位應該是日常、聚會用的平價氣泡酒，不是收藏型的酒。\n[Provence-Alpes-Côte d'Azur 旅遊網：Château d'Hugues](https://provence-alpes-cotedazur.com/que-faire/vin-et-gastronomie/toutes-les-activites-vin-et-gastronomie/chateau-dhugues-uchaux-fr-2876363/)\n\n開瓶建議\n醒酒：不需要醒酒，開瓶直接倒。\n溫度：6 到 8°C。開瓶前放冰箱冷藏 3 小時以上，或放進加冰水的冰桶 20 到 30 分鐘。\n酒杯：鬱金香型的白酒杯或香檳杯。\n搭配：開胃小點、炸物（鹽酥雞、天婦羅）、生蠔、海鮮沙拉、清蒸魚、白切雞。\n份量：750ml 大約 6 杯，適合 4 到 6 人；氣泡酒開了最好當天喝完。\n\n開瓶前先檢查\n液面：氣泡酒裝得很滿，液面應該在瓶頸；明顯偏低可能是漏氣。\n瓶封與軟木塞：鋁箔下不應該有酒漬或黏膩；蘑菇頭木塞不應該往外凸或乾縮。開瓶時用布蓋住瓶口，握住木塞、轉動瓶身慢慢放氣，不要讓木塞彈出來。\n酒色：應該是淡金黃色；如果偏深金或帶琥珀色，表示已經氧化或放太久。\n沉澱：這類氣泡酒出廠前已經除渣，正常不應該有沉澱；如果混濁要留意。\n保存紀錄：登錄資料沒有購入來源和時間，只註明是法國優質氣泡酒、不是香檳，之前的存放狀況不清楚。氣泡酒怕熱怕光，如果曾放在室溫下，風味會掉得比較快。",
+    "verdict": "past",
+    "source": "Claude Opus",
+    "by": "Claude",
+    "at": "2026-12-18T15:23:41.639Z"
+   }
   },
   "W248": {
    "wineName": "Le Chemin de Croix",
@@ -12984,9 +12991,16 @@
    "status": "active",
    "createdAt": "2026-12-18T15:11:05.593Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-18T15:11:05.593Z",
+   "updatedAt": "2026-12-18T15:23:41.639Z",
    "updatedBy": "Claude",
-   "revision": 1
+   "revision": 2,
+   "assess": {
+    "text": "結論：這支 2020 年科西嘉的老藤 Sciaccarellu 紅酒今年 6 歲，正進入好喝的階段，現在開很合適；也可以再放 3 到 4 年。\n\n年份背景\n這款酒還沒有照片，無法核對酒標。\n登錄資料的產區寫成 Heathcote（澳洲），應該是誤植；Clos Venturi 在法國科西嘉島，這支是 Vin de Corse 法定產區的紅酒。\n2020 年科西嘉的生長季炎熱乾燥，葡萄熟度好，酒的果味成熟、酒體比較飽滿。\nLe Chemin de Croix 是酒莊產量很少的特別款，用約 55 年老藤的 Sciaccarellu（科西嘉原生紅葡萄）釀成，葡萄園是朝東南的砂岩梯田，酒精度約 14%。Sciaccarellu 顏色偏淺，帶紅色漿果、香料和花香，單寧細緻。\n[iDealwine：Le Chemin de Croix 2020](https://idealwine.com/en/buy-a-wine/2508052-2-bottles-Vin-de-Corse-Le-Chemin-de-Croix-Clos-Venturi-2020-Red)\n\n專業酒評\n沒有找到這支 2020 年的公開評分或專業酒評。英國進口商 Liberty Wines 有這款酒的介紹，但列的是 2022 年份；iDealwine 有 2020 年份的拍賣和販售紀錄，可以確認這個年份確實存在。\n[Liberty Wines：Clos Venturi Le Chemin de Croix](https://www.libertywines.co.uk/our-portfolio/VE309-le-chemin-de-croix)\n\n適飲階段\n階段\t估計時間\n年輕期（果味鮮、單寧還緊）\t2022–2024\n高峰期（現在）\t2025–2030\n平穩到慢慢下滑（以陳年香氣為主）\t2031–2034\n走下坡\t2035 以後\n找不到酒評家給的適飲期，這張表是根據品種、老藤和年份推估的：Sciaccarellu 單寧細緻，通常不需要放很久，但老藤加上炎熱的年份讓酒的結構比較紮實，所以高峰期抓 2025–2030。以上是推估，實際狀況會受保存條件影響。\n\n酒莊定位\nClos Venturi 屬於 Venturi 家族。家族在 1980 年代買下科西嘉中部的 Domaine Vico，2005 年把最好的地塊獨立出來成立 Clos Venturi，2006 年起用生物動力法耕作，2020 年取得 Demeter 認證。酒莊以科西嘉原生品種為主，是近年科西嘉很受注目的酒莊，Le Chemin de Croix 是其中最稀少的酒款之一。\n[Cellarhand：About Clos Venturi](https://cellarhand.com.au/producers/clos-venturi/)\n\n開瓶建議\n醒酒：開瓶後倒進醒酒瓶醒 30 分鐘到 1 小時。\n溫度：15 到 16°C。台灣室溫偏高，開瓶前可以先放冰箱 30 分鐘。\n酒杯：勃根地杯（大肚杯）。\n搭配：香草烤雞、烤豬肉、羊肉串、臘腸、三杯雞、紅燒豬腳、地中海料理、熟成羊奶起司。\n份量：750ml 大約 6 杯，適合 4 到 6 人。\n比較：酒窖裡還有同酒莊的 Le Clos 2022 和 Le Clos 白酒 2020。建議先喝 Le Clos 白酒 2020（白酒已進入尾段，該優先喝），再喝這支 Le Chemin de Croix 2020；Le Clos 2022 最年輕，可以留到最後。\n\n開瓶前先檢查\n液面：6 年的酒，液面應該在瓶頸；如果落到瓶肩要留意。\n瓶封與軟木塞：瓶封下不應該有酒漬滲出或黏膩；軟木塞不應該往外凸。\n酒色：Sciaccarellu 本來顏色就偏淺，應該是寶石紅到石榴紅；如果明顯偏棕，可能曾經過熱。\n沉澱：這個酒齡可能有少量沉澱，倒酒時慢慢倒即可。\n保存紀錄：登錄資料沒有購入來源和時間，之前的存放狀況不清楚；如果一直放在酒櫃，狀況應該不錯。",
+    "verdict": "now",
+    "source": "Claude Opus",
+    "by": "Claude",
+    "at": "2026-12-18T15:23:41.639Z"
+   }
   },
   "W249": {
    "wineName": "Jasper Hill Georgia’s Paddock Shiraz 2024",
@@ -13014,9 +13028,16 @@
    "status": "active",
    "createdAt": "2026-12-18T15:11:05.593Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-18T15:11:05.593Z",
+   "updatedAt": "2026-12-18T15:23:41.639Z",
    "updatedBy": "Claude",
-   "revision": 1
+   "revision": 2,
+   "assess": {
+    "text": "結論：這支 2024 年 Jasper Hill Georgia's Paddock Shiraz 才 2 歲，還非常年輕，建議再放 6 年以上；現在開也能喝，但會很濃、單寧很緊，有點可惜。\n\n年份背景\n這款酒還沒有照片，無法核對酒標。\n這支是澳洲維多利亞州 Heathcote 產區 Jasper Hill 的招牌酒，100% 希哈（Shiraz）。零售商標示酒精度 15.5%，軟木塞封瓶。\n2024 年份：零售商的介紹形容這個年份的酒果味純淨、結構精準、比較收斂；Halliday 的品酒人提到葡萄藤已經約 50 歲，2024 和 2025 年的酒更看得出老藤的平衡和複雜度。沒有找到 Heathcote 2024 年份的完整年份報告。\n[Kent Street Cellars：Georgia's Paddock Shiraz 2024](https://kentstreetcellars.com.au/products/jasper-hill-georgias-paddock-shiraz-2024)\n[Halliday Wine Companion：Jasper Hill new release](https://winecompanion.com.au/articles/news/jasper-hill-new-release)\n\n專業酒評\n以下分數來自零售商轉載與搜尋摘要，沒能打開原文核對。\nJames Suckling（品評者 Ryan Montgomery，2025 年 8 月）：99 分，零售商說列入 2025 年 James Suckling 澳洲百大第 3 名，另列入 2025 年世界百大第 29 名。\nJeni Port（Halliday Wine Companion）：97 分。\n零售商都說這支酒適合長期陳放，但沒有找到酒評家給的明確適飲期。\n[Different Drop：2024 Georgia's Paddock Shiraz](https://www.differentdrop.com/products/2024-jasper-hill-georgias-paddock-shiraz)\n[Prince Wine Store：Jasper Hill 2024 新酒](https://princewinestore.com.au/productline/currentoffers/jasperhills2024vintagereleases.html)\n[James Suckling：Jasper Hill Georgia's Paddock Shiraz](https://www.jamessuckling.com/tasting-notes/317410/jasper-hill-shiraz-heathcote-georgias-paddock)\n\n適飲階段\n階段\t估計時間\n年輕期（現在，果味濃、單寧緊）\t2026–2030\n開始成熟（單寧變柔、香氣打開）\t2031–2032\n高峰期\t2033–2042\n平穩到慢慢下滑（以陳年香氣為主）\t2043–2050\n走下坡\t2051 以後\n沒有找到 2024 年份的建議適飲期，這張表是根據酒莊風格推估的：Georgia's Paddock 酒體濃、酒精度高、結構紮實，好年份通常要 8 到 10 年才進入高峰，可以放 20 年以上；兩位酒評家都給很高的分數，表示酒的底子好。以上是推估，實際狀況會受保存條件影響。\n\n酒莊定位\nJasper Hill 由 Ron 和 Elva Laughton 在 1975 年創立，位在 Heathcote，葡萄園不灌溉、自然農法耕作，種在寒武紀綠岩風化的紅土上。Georgia's Paddock 以他們的女兒命名，約 12 公頃，每公頃產量只有約 3 噸。Jasper Hill 是澳洲最具代表性的希哈酒莊之一，酒風濃郁但不失細緻，是澳洲收藏家的常備款。\n\n開瓶建議\n醒酒：如果現在就要開，至少醒 2 小時；放到高峰期再開，醒 1 小時即可。\n溫度：16 到 18°C。酒精度高，太溫會覺得酒精味重，開瓶前可以先放冰箱 30 分鐘。\n酒杯：大的波爾多杯或希哈杯。\n搭配：炭烤牛排、烤羊排、黑胡椒牛柳、紅燒牛腩、滷牛腱、陳年切達起司。\n份量：750ml 大約 6 杯，適合 4 到 6 人；酒精度高，每人可以倒少一點。\n\n開瓶前先檢查\n液面：年輕的酒液面應該在瓶頸；如果已經落到瓶肩，可能漏氣或曾受熱。\n瓶封與軟木塞：瓶封下不應該有酒漬滲出或黏膩；軟木塞不應該往外凸。\n酒色：應該是很深的紫黑色；如果才 2 年就偏棕，可能曾經過熱。\n沉澱：這麼年輕通常沒有沉澱。\n保存紀錄：登錄資料只有「2026.12 估算價」，沒有購入來源和時間的紀錄，之前的存放狀況不清楚。要長期陳放，請放在恆溫酒櫃（12 到 15°C）、橫放、避光。",
+    "verdict": "hold",
+    "source": "Claude Opus",
+    "by": "Claude",
+    "at": "2026-12-18T15:23:41.639Z"
+   }
   },
   "W250": {
    "wineName": "Le Clos(White Wine)",
@@ -13044,9 +13065,16 @@
    "status": "active",
    "createdAt": "2026-12-18T15:11:05.593Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-18T15:11:05.593Z",
+   "updatedAt": "2026-12-18T15:23:41.639Z",
    "updatedBy": "Claude",
-   "revision": 1
+   "revision": 2,
+   "assess": {
+    "text": "結論：這支 2020 年科西嘉 Vermentino 白酒今年 6 歲，已過高峰、進入尾段，建議優先開來喝，不要再久放。\n\n年份背景\n這款酒還沒有照片，無法核對酒標。\n這支是 Clos Venturi 的 Le Clos 白酒（Vin de Corse），用約 45 年樹齡的 Vermentinu（科西嘉對 Vermentino 的叫法）釀成。這款酒風格偏飽滿，帶成熟的柑橘、白桃和地中海香草氣味，尾韻有鹹味和礦物感。\n2020 年科西嘉炎熱乾燥，白酒熟度高、酒體較飽滿，酸度相對沒那麼尖銳，比較適合在年輕到中年時喝。\n沒有找到 2020 年份的技術資料；鄰近年份（2021、2022）的資料寫的是 100% Vermentinu，裝瓶前只輕微過濾。\n[Lebendige Weine：Le Clos Blanc 2021](https://www.lebendigeweine.de/en/clos-venturi-le-clos-blanc-aoc-2021-clos-venturi/)\n\n專業酒評\n沒有找到這支 2020 年 Le Clos 白酒的公開評分。進口商和零售商對其他年份的描述可以當風格參考：2021 年「香氣奔放，成熟果味加上地中海香草」，2023 年「帶鹹味的強度和明顯的橘子果味」。\n[Liberty Wines：Clos Venturi Le Clos Blanc](https://www.libertywines.co.uk/our-portfolio/VE304-le-clos-blanc)\n\n適飲階段\n階段\t估計時間\n年輕期（果味新鮮、酸度明亮）\t2021–2022\n高峰期\t2023–2025\n平穩到慢慢下滑（現在，香氣轉為蜂蜜、堅果）\t2026–2028\n走下坡\t2029 以後\n找不到酒評家給的適飲期，這張表是根據品種、年份和酒莊風格推估的：Vermentino 大多在 2 到 5 年內最好喝，Clos Venturi 用老藤、酒體較飽滿，可以多放幾年，但 2020 年偏熱、酸度較低，不適合久放。以上是推估，實際狀況會受保存條件影響。\n\n酒莊定位\nClos Venturi 屬於 Venturi 家族，2005 年從家族的 Domaine Vico 中挑出最好的地塊獨立成立，2006 年起用生物動力法耕作，2020 年取得 Demeter 認證，以科西嘉原生品種為主，是近年科西嘉很受注目的酒莊。Le Clos 是酒莊的主力酒款，白酒的釀法和 Domaine Vico 相同。\n[Cellarhand：About Clos Venturi](https://cellarhand.com.au/producers/clos-venturi/)\n\n開瓶建議\n醒酒：不用醒酒，倒在杯中放 10 分鐘，香氣會更打開。\n溫度：10 到 12°C。放冰箱 2 小時，拿出來放 10 分鐘再倒。\n酒杯：中型白酒杯。\n搭配：清蒸魚、蒜炒蝦、海鮮義大利麵、烤小卷、鹽烤香魚、地中海香草料理、羊奶起司。\n份量：750ml 大約 6 杯，適合 4 到 6 人。\n比較：酒窖裡還有同酒莊的 Le Clos 2022 和 Le Chemin de Croix 2020。三支裡這支白酒最該先喝；Le Chemin de Croix 2020 正值高峰，可以接著喝；Le Clos 2022 最年輕，可以留到最後。\n\n開瓶前先檢查\n液面：6 年的白酒，液面應該在瓶頸；如果落到瓶肩，可能已經氧化。\n瓶封與軟木塞：瓶封下不應該有酒漬滲出或黏膩；軟木塞不應該往外凸。\n酒色：應該是金黃色；如果已經轉成深金或琥珀色，表示氧化，香氣可能已經走下坡。\n沉澱：白酒有時會出現透明的酒石結晶，對身體無害，不影響品質。\n保存紀錄：這瓶是駐法代表送的禮（登錄註記「駐法代表」），送禮時間不清楚，之前的存放狀況也不清楚；如果一直放在酒櫃，狀況應該不錯。",
+    "verdict": "past",
+    "source": "Claude Opus",
+    "by": "Claude",
+    "at": "2026-12-18T15:23:41.639Z"
+   }
   },
   "W251": {
    "wineName": "Nuits-Saint-Georges 1er Cru Clos des Porrets Saint-Georges",
@@ -13074,9 +13102,16 @@
    "status": "active",
    "createdAt": "2026-12-18T15:11:05.593Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-18T15:11:05.593Z",
+   "updatedAt": "2026-12-18T15:23:41.639Z",
    "updatedBy": "Claude",
-   "revision": 1
+   "revision": 2,
+   "assess": {
+    "text": "結論：這支 2013 年 Henri Gouges 的 Clos des Porrets Saint-Georges 一級園今年 13 歲，已經進入高峰期，現在開很好；也還可以再放 5 年左右。\n\n年份背景\n這款酒還沒有照片，無法核對酒標。\nClos des Porrets Saint-Georges 是 Gouges 獨家擁有的一級園（monopole），位在夜聖喬治（Nuits-Saint-Georges）南側，100% 黑皮諾。\n2013 年在勃根地是困難的年份：春天又冷又濕、開花不順、產量少、採收晚。酒普遍顏色較淺、線條清瘦、酸度清爽、香氣細緻。Gouges 家族的 Gregory Gouges 也形容這一年又冷又潮濕。這類年份通常比結構厚重的年份早一點好喝。\n[Burgundy Report：Henri Gouges 2013](https://www.burgundy-report.com/11-2014-burgundy-report-extra/henri-gouges-2013/)\n\n專業酒評\n以下分數和評語來自零售商轉載與搜尋摘要，沒能打開原文核對。\nNeal Martin（Vinous，2018 年 4 月，在 Gouges 回顧品酒會品嘗）：92 分。\nBurgfest 盲飲評語（J.J. Buckley 轉載）：香氣迷人，有清亮的紅櫻桃和壓碎草莓果味，是一支做得很好、線條分明的夜聖喬治，會比同年份的 Les Pruliers 早一點進入適飲。\n另一則品飲紀錄形容單寧絲滑、口感柔順協調，剛開瓶時有一點還原氣味。\n沒有找到這支 2013 年的建議適飲期。同一塊園的 2012 年份可以當參考：Neal Martin 給 91 分，建議 2019–2032（這是不同年份）。\n[J.J. Buckley：2013 Gouges Clos des Porrets St-Georges](https://www.jjbuckley.com/wine/2013-domaine-henri-gouges-nuits-st-georges-clos-des-porrets-st-georges/2013-770-750/)\n[Uncorked：2013 Henri Gouges Clos des Porrets](https://uncorked.co.uk/wine-list/2013-henri-gouges-nuits-clos-des-porrets-gouor13a)\n[Vinfolio：2012 Gouges Les Porrets St-Georges](https://www.vinfolio.com/product/612ec280010000000002f88e/2012-nuits-st-georges-les-porrets-st-georges-henri-gouges)\n\n適飲階段\n階段\t估計時間\n年輕期（單寧緊、香氣封閉）\t2016–2020\n開始成熟（香氣打開）\t2021–2023\n高峰期（現在）\t2024–2031\n平穩到慢慢下滑（以陳年香氣為主）\t2032–2036\n走下坡\t2037 以後\n這張表是參考同一塊園 2012 年份的適飲期（2019–2032）推估的。Gouges 的酒結構紮實、需要時間，但 2013 年酒體較輕、品飲紀錄也說會比較早好喝，所以高峰期抓 2024–2031。以上是推估，實際狀況會受保存條件影響。\n\n酒莊定位\nDomaine Henri Gouges 是夜聖喬治最具代表性的酒莊之一，也是勃根地最早一批自己裝瓶的酒莊。酒風以結構紮實、單寧堅實、需要時間陳放聞名，年輕時常顯得嚴肅。在酒莊的幾塊一級園裡，Clos des Porrets 屬於比較柔順、較早好喝的一塊，價位也比 Les Saint-Georges、Vaucrains 親民。\n\n開瓶建議\n醒酒：開瓶後醒 30 到 45 分鐘；也可以直接倒在杯裡慢慢喝，看香氣變化。\n溫度：15 到 16°C。開瓶前可以先放冰箱 30 到 40 分鐘。\n酒杯：勃根地杯（大肚杯）。\n搭配：烤鴨、油封鴨、香煎鴨胸、紅酒燉牛肉、蘑菇料理、烤雞、滷味、Comté 等硬質起司。\n份量：750ml 大約 6 杯，適合 4 到 6 人。\n\n開瓶前先檢查\n液面：13 年的勃根地，液面在瓶頸底部都算正常；落到瓶肩要留意。\n瓶封與軟木塞：瓶封下不應該有酒漬滲出或黏膩；軟木塞不應該往外凸。木塞可能較軟，建議用兩段式開瓶器慢慢拔。\n酒色：應該是石榴紅，杯緣帶一點橙色；如果整體偏棕，可能曾經過熱。\n沉澱：這個酒齡可能有少量沉澱。開瓶前一天把酒瓶直立放好，倒酒時慢慢倒。\n保存紀錄：登錄資料只有「2026.12 估算價」，沒有購入來源和時間的紀錄，之前的存放狀況不清楚；如果一直放在酒櫃，狀況應該不錯。",
+    "verdict": "now",
+    "source": "Claude Opus",
+    "by": "Claude",
+    "at": "2026-12-18T15:23:41.639Z"
+   }
   },
   "W252": {
    "wineName": "Yangarra High Sands Grenache",
@@ -13104,9 +13139,16 @@
    "status": "active",
    "createdAt": "2026-12-18T15:11:05.593Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-18T15:11:05.593Z",
+   "updatedAt": "2026-12-18T15:23:41.639Z",
    "updatedBy": "Claude",
-   "revision": 1
+   "revision": 2,
+   "assess": {
+    "text": "結論：這支 2016 年 Yangarra High Sands 格那希是 Halliday 2020 年版的「年度最佳酒款」，今年 10 歲，正值高峰期，現在開很好，也還可以再放 5 年左右。\n\n年份背景\n這款酒還沒有照片，無法核對酒標。\n這支是南澳麥克拉倫谷（McLaren Vale）Yangarra Estate 的頂級單一園格那希（Grenache），100% 格那希，用旋蓋封瓶。葡萄來自酒莊地勢最高處的老藤灌木式葡萄，種在很深的砂土上，所以叫 High Sands。\n沒有找到麥克拉倫谷 2016 年份的詳細年份報告；這支酒獲選 Halliday 年度最佳酒款，表示這個年份在這塊園表現很好。\n[Wine Industry Advisor：Yangarra High Sands Grenache 獲 Halliday 年度最佳酒款](https://wineindustryadvisor.com/2019/08/08/yangarra-high-sands-grenache-wine-of-the-year)\n\n專業酒評\n以下分數來自搜尋摘要和零售商、拍賣網站的轉載，沒能逐一打開原文核對。\nJames Halliday（Halliday Wine Companion 2020 年版，2019 年 8 月公布）：99 分，獲選年度最佳酒款（Wine of the Year）。\nJames Suckling：97 分（拍賣網站轉載）。\nAnthony Gismondi（Gismondi on Wine）：96 分，形容香氣芬芳、純淨，口感滑順。\n[United Cellars：Yangarra High Sands Grenache 2016](https://www.unitedcellars.com/au/catalog/product/view/id/6918/s/yangarra-1-high-sands-1-grenache-2016/)\n[WineBid：2016 Yangarra High Sands Grenache](https://www.winebid.com/BuyWine/Item/Auction/1530596/2016-Yangarra-Estate-High-Sands-Grenache-Screwcap)\n[Gismondi on Wine：Yangarra High Sands Grenache 2016](https://gismondionwine.com/tasting-notes/201908/yangarra-high-sands-grenache-2016?note=30416)\n[James Suckling：Yangarra High Sands 2016](https://www.jamessuckling.com/tasting-notes/113521/yangarra-grenache-mclaren-vale-high-sands-2016)\n\n適飲階段\n階段\t估計時間\n年輕期（果味濃、結構緊）\t2018–2021\n高峰期（現在）\t2022–2031\n平穩到慢慢下滑（以陳年香氣為主）\t2032–2036\n走下坡\t2037 以後\n沒有找到酒評家給的建議適飲期，這張表是根據酒款等級、品種和封瓶方式推估的：頂級老藤格那希結構好，旋蓋封瓶氧化慢、瓶況穩定，10 年左右正好喝，還能維持好幾年。格那希的果味比卡本內早熟，不建議放超過 20 年。以上是推估，實際狀況會受保存條件影響。\n\n酒莊定位\nYangarra Estate 位在麥克拉倫谷的 Blewitt Springs，2000 年起屬於美國 Jackson Family Wines，採生物動力法耕作，釀酒師 Peter Fraser 曾獲 Halliday 年度釀酒師。酒莊以格那希和隆河品種聞名，2024 年版又以 Old Vine Grenache 2021 第二次拿下 Halliday 年度最佳酒款，是澳洲頂尖的格那希酒莊。\n[Halliday Wine Companion：2024 Wine of the Year](https://winecompanion.com.au/resources/awards/2024-winners/2024-major-winners/wine-of-the-year-2024)\n\n開瓶建議\n醒酒：開瓶後醒 30 分鐘到 1 小時。\n溫度：15 到 17°C。台灣室溫偏高，開瓶前可以先放冰箱 30 分鐘。\n酒杯：勃根地杯（大肚杯）。\n搭配：烤羊排、炭烤豬五花、叉燒、紅燒肉、烤鴨、香料烤雞。\n份量：750ml 大約 6 杯，適合 4 到 6 人。\n\n開瓶前先檢查\n液面：旋蓋密封好，液面應該在瓶頸；如果明顯偏低，可能蓋子曾受損漏氣。\n瓶封與軟木塞：這支是旋蓋，不用開瓶器。檢查蓋子有沒有變形、凹陷、生鏽或滲酒的痕跡。\n酒色：格那希顏色本來就偏淺，寶石紅到石榴紅、杯緣帶一點橙色都正常；整體偏棕要留意。\n沉澱：這個酒齡可能有少量沉澱，倒酒時慢慢倒即可。\n保存紀錄：這瓶是 2020 年 12 月澳洲辦事處送的禮（登錄註記「2020.12 Australian office」），在酒窖約 6 年；如果一直放在酒櫃，狀況應該不錯。",
+    "verdict": "now",
+    "source": "Claude Opus",
+    "by": "Claude",
+    "at": "2026-12-18T15:23:41.639Z"
+   }
   },
   "W253": {
    "wineName": "Marques de Griñon Emeritvs 2014",
@@ -13134,9 +13176,16 @@
    "status": "active",
    "createdAt": "2026-12-18T15:11:05.593Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-18T15:11:05.593Z",
+   "updatedAt": "2026-12-18T15:23:41.639Z",
    "updatedBy": "Claude",
-   "revision": 1
+   "revision": 2,
+   "assess": {
+    "text": "結論：這支 2014 年 Marqués de Griñón 的 Emeritus 今年 12 歲，正處於高峰期，現在開很合適；可以再放兩三年，但不建議放太久。\n\n年份背景\n這款酒還沒有照片，無法核對酒標。登錄的酒名寫作 Emeritvs，是 Emeritus 的拉丁式拼法。\n這支酒來自西班牙托雷多（Toledo）的 Dominio de Valdepusa，這裡是西班牙第一個「Vino de Pago」（單一酒莊法定產區）。Emeritus 是酒莊的頂級混調，用卡本內蘇維翁、希哈、小維鐸（Petit Verdot）混調，在法國橡木桶培養約 20 個月到兩年（依年份不同）。沒有找到 2014 年份的混調比例。\n沒有找到 Valdepusa 2014 年份的年份報告。\n\n專業酒評\n沒有找到這支 2014 年的公開評分。James Suckling 網站有這支酒的品飲紀錄頁面，但搜尋看不到分數和內容；西班牙零售商的頁面也沒有列分數。\n其他年份只能當參考，不是這支酒的分數：Club Oenologique 給 2013 年 92 分；Decanter 給 2008 年一款 Dominio de Valdepusa 的酒 92 分（不確定是哪一款）。\n[James Suckling：Emeritus 2014](https://www.jamessuckling.com/tasting-notes/227396/marques-de-grinon-dominio-de-valdepusa-emeritus-2014)\n[Vinos Cutanda：Marqués de Griñón Emeritus 2014](https://www.vinoscutanda.com/en/domain-wines-valdepusa/16-marques-de-grinon-emeritus-2014.html)\n\n適飲階段\n階段\t估計時間\n年輕期（單寧緊、橡木味明顯）\t2017–2020\n開始成熟（單寧變柔、香氣打開）\t2021–2022\n高峰期（現在）\t2023–2028\n平穩到慢慢下滑（以陳年香氣為主）\t2029–2032\n走下坡\t2033 以後\n沒有找到這個年份的評分或適飲期，這張表是根據酒款風格推估的：卡本內、希哈、小維鐸的混調加上兩年左右的橡木桶，結構不錯，但產區炎熱、風格偏成熟果味，所以高峰期抓 2023–2028，估計比較保守。以上是推估，實際狀況會受保存條件影響。\n\n酒莊定位\nMarqués de Griñón 是已故的 Carlos Falcó 創立的酒莊。他在 1974 年就在自家莊園種下卡本內蘇維翁，也是西班牙最早種希哈和小維鐸的人，是西班牙現代葡萄酒的先驅之一。Dominio de Valdepusa 後來成為西班牙第一個單一酒莊法定產區，Emeritus 是酒莊的旗艦酒，屬於中高價位的國際風格混調。\n[Jancis Robinson：Marqués de Griñón](https://www.jancisrobinson.com/producers/marques-de-grinon)\n\n開瓶建議\n醒酒：開瓶後倒進醒酒瓶醒 45 分鐘到 1 小時。\n溫度：16 到 18°C。台灣室溫偏高，開瓶前可以先放冰箱 20 到 30 分鐘。\n酒杯：大的波爾多杯。\n搭配：炭烤牛排、烤羊排、伊比利豬、紅燒牛腩、滷牛腱、Manchego 等熟成起司。\n份量：750ml 大約 6 杯，適合 4 到 6 人。\n\n開瓶前先檢查\n液面：12 年的酒，液面在瓶頸底部都算正常；落到瓶肩要留意。\n瓶封與軟木塞：瓶封下不應該有酒漬滲出或黏膩；軟木塞不應該往外凸。\n酒色：應該是深石榴紅，杯緣帶一點磚紅；如果整體偏棕，可能曾經過熱或氧化。\n沉澱：這個酒齡可能已有沉澱。開瓶前一天把酒瓶直立放好，倒酒時慢慢倒，最後一點留在瓶裡。\n保存紀錄：登錄資料只有「2026.12 估算價」，沒有購入來源和時間的紀錄，之前的存放狀況不清楚；如果一直放在酒櫃，狀況應該不錯。",
+    "verdict": "now",
+    "source": "Claude Opus",
+    "by": "Claude",
+    "at": "2026-12-18T15:23:41.639Z"
+   }
   },
   "W254": {
    "wineName": "Hilltop Cabernet Sauvignon",
@@ -13164,9 +13213,16 @@
    "status": "active",
    "createdAt": "2026-12-18T15:11:05.593Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-18T15:11:05.593Z",
+   "updatedAt": "2026-12-18T15:23:41.639Z",
    "updatedBy": "Claude",
-   "revision": 1
+   "revision": 2,
+   "assess": {
+    "text": "結論：這支 2009 年 J. Lohr Hilltop 卡本內蘇維翁今年 17 歲，已經過了高峰，屬於尾段，建議優先開來喝，不要再放。\n\n年份背景\n這款酒還沒有照片，無法核對酒標。\nHilltop 是 J. Lohr「Vineyard Series」單一園系列的卡本內蘇維翁，葡萄來自加州中部海岸帕索羅布爾斯（Paso Robles）西邊海拔較高的自有葡萄園。\n2009 年帕索羅布爾斯的條件不算輕鬆：已經是連續第三年乾旱，雨量只有正常的六成左右；4 月 8 到 10 日的春霜讓產區超過一半的葡萄園受害，產量偏低；8 月底到 9 月初又有接近 43°C 的熱浪，糖度衝得快；10 月 13 日還有一場大暴雨。整體來說果味成熟、濃郁，但酒的結構不算是為長期陳放而生。\n這個年份的混調比例沒有查到；這個系列一般以卡本內蘇維翁為主（9 成以上），在法國橡木桶陳年約 18 個月（以 2013 年份的資料為參考，2009 年可能不同）。\n[Tablas Creek：2009 Harvest Evaluation and Recap](https://blog.tablascreek.com/2009/11/harvest-2009-evaluation-and-recap/)\n[Vinous：New Wines from California's Central Coast（2011 年 11 月）](https://v1.vinous.com/articles/new-wines-from-california-s-central-coast-nov-2011)\n\n專業酒評\n以下分數來自零售商與酒評網站的轉載，沒有逐一打開原文核對。\nNatalie MacLean（2012 年 12 月）：93 分，建議適飲期 2012–2016；描述有摩卡、濃縮咖啡、黑莓、黑李的香氣，酒體飽滿、口感圓滑。\nWineAlign：89 分（完整評語需要登入，沒有看到）。\nWine Spectator、Wine Advocate、Wine Enthusiast 對這個年份 Hilltop 的分數沒有查到。\n[Natalie MacLean：J. Lohr Hilltop Vineyard Cabernet Sauvignon 2009](https://www.nataliemaclean.com/wine-reviews/j-lohr-hilltop-vineyard-cabernet-sauvignon-2009/110905)\n[WineAlign：J. Lohr Hilltop Vineyard Cabernet Sauvignon 2009](https://www.winealign.com/wines/27149)\n\n適飲階段\n階段\t估計時間\n年輕期（果味濃、單寧緊）\t2012–2014\n高峰期\t2015–2020\n平穩到慢慢下滑（以陳年香氣為主）\t2021–2027\n走下坡\t2028 以後\n這張表是根據 Natalie MacLean 當年給的適飲期 2012–2016 往後推估的。Hilltop 是帕索羅布爾斯的中價位單一園酒，風格果味豐厚、熟度高，一般在 10 到 15 年內最好喝；2009 年又是乾旱、熱浪的年份，酸度和結構不算特別強。到了 17 歲，最好的時候應該已經過了，現在處在平穩到慢慢下滑的尾段，再放只會更弱。以上是推估，如果一直放在恆溫酒櫃，狀況可能比表上好一點。\n\n酒莊定位\nJ. Lohr 是 Jerry Lohr 在 1970 年代創立的加州家族酒廠，在帕索羅布爾斯、蒙特雷和納帕都有葡萄園，以品質穩定、價格實在出名。Hilltop 屬於中上階的單一園系列，定位在日常款 Seven Oaks 之上、頂級款 Signature 之下，市價大約 35 到 50 美元。它是好喝、討喜的加州卡本內，不是以數十年陳年為目標的酒。\n\n開瓶建議\n醒酒：不建議長時間醒酒。開瓶後先倒一點試喝，如果香氣封閉，可以在杯中慢慢搖，或醒 15 到 30 分鐘就好；老酒醒太久香氣容易散掉。\n溫度：16 到 18°C。台灣室溫偏高，開瓶前可以先放冰箱 20 到 30 分鐘。\n酒杯：大的波爾多杯。\n搭配：烤牛排、紅燒牛肉、滷味拼盤、蔥爆牛肉、煙燻鴨胸、切達或高達起司。\n份量：750ml 大約 6 杯，適合 4 到 6 人。最好當天喝完，老酒開瓶後隔天通常會明顯變弱。\n\n開瓶前先檢查\n液面：17 年的酒，液面在瓶頸底部到瓶肩上緣算正常；落到瓶肩中段以下，酒可能已經明顯氧化。\n瓶封與軟木塞：瓶封下不應該有酒漬滲出或黏膩；軟木塞不應該往外凸。老木塞可能變軟易斷，建議用兩段式開瓶器慢慢拔。\n酒色：應該是石榴紅，杯緣帶磚紅；如果整體偏棕、聞起來有醬油、雪莉酒或煮過的果醬味，表示已經過了。\n沉澱：可能有沉澱。開瓶前一天把酒瓶直立放好，倒酒時慢慢倒，最後一點留在瓶裡。\n保存紀錄：系統裡沒有記錄這瓶的來源和購買時間，之前的存放狀況不清楚；這也是建議早點開的原因之一。",
+    "verdict": "past",
+    "source": "Claude Opus",
+    "by": "Claude",
+    "at": "2026-12-18T15:23:41.639Z"
+   }
   },
   "W255": {
    "wineName": "Mas La Plana 2018",
@@ -13194,9 +13250,16 @@
    "status": "active",
    "createdAt": "2026-12-18T15:11:05.593Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-18T15:11:05.593Z",
+   "updatedAt": "2026-12-18T15:23:41.639Z",
    "updatedBy": "Claude",
-   "revision": 1
+   "revision": 2,
+   "assess": {
+    "text": "結論：這支 2018 年 Torres Mas La Plana 今年 8 歲，結構還很年輕，現在開可以喝但有點可惜，再放 1 到 2 年更好，之後可以好好喝上十年左右。\n\n年份背景\n這款酒還沒有照片，無法核對酒標。\nMas La Plana 是西班牙 Torres 家族的旗艦卡本內蘇維翁，100% 卡本內蘇維翁，來自加泰隆尼亞佩內德斯（Penedès）的 Mas La Plana 莊園，葡萄樹種植於 1964 到 1979 年之間，海拔約 225 公尺，礫石、砂和黏土土壤。2018 年份是較涼爽、較晚採收的年份，在法國橡木桶陳年約 18 個月（新桶比例各來源說法不一，約六成多）。\n涼爽晚收的年份通常酸度較好、香氣較細緻，比熱年更耐放。\n[Wine.com：Familia Torres Mas La Plana Cabernet Sauvignon 2018](https://m.wine.com/product/familia-torres-mas-la-plana-cabernet-sauvignon-2018/1186221)\n[Torres 官網：Mas La Plana](https://www.torres.es/en/wines/mas-la-plana)\n\n專業酒評\n以下分數來自零售商與酒評網站的轉載，沒有逐一打開原文核對。\nJames Suckling（2022 年 8 月）：94 分，描述有雪茄、菸草、雪松、辣味巧克力、黑莓、烘烤香料、橄欖和可可粉的氣味。\nWine Advocate：93 分。\nWine Spectator：91 分。\nWine Anorak（Jamie Goode，2025 年 5 月）：認為這支酒還相當年輕，建議再放幾年才能看出它的實力。\n這個年份沒有找到酒評家給的明確適飲期。\n[James Suckling：Torres Penedès Mas La Plana 2018](https://www.jamessuckling.com/tasting-notes/192965/torres-penedes-mas-la-plana-2018)\n[Wilson Daniels：Mas La Plana 2018 評分彙整](https://wilsondaniels.com/?p=64635)\n[Wine Anorak：Torres Mas La Plana 2018](https://wineanorak.com/2025/05/03/highlights-torres-mas-la-plana-2018-penedes-spain/)\n\n適飲階段\n階段\t估計時間\n年輕期（果味濃、單寧緊）\t2021–2025\n開始成熟（單寧變柔、香氣打開）\t2026–2027\n高峰期\t2028–2038\n平穩到慢慢下滑（以陳年香氣為主）\t2039–2045\n走下坡\t2046 以後\n這張表沒有酒評家的適飲期可以直接參考，是根據幾點推估的：2025 年 Wine Anorak 還說它很年輕、要再放；Mas La Plana 是以陳年潛力出名的酒款，老年份放 20 年以上仍然好喝；2018 年又是涼爽晚收的年份。所以高峰期抓 2028–2038。以上是推估，實際狀況會受保存條件影響。\n\n酒莊定位\nTorres 是西班牙最有名的家族酒廠之一，已經傳到第五代。Mas La Plana（舊名 Gran Coronas Black Label）1970 年首釀，這個首釀年份在 1979 年巴黎 Gault-Millau 的盲飲比賽中勝過多款波爾多名莊，讓西班牙卡本內一戰成名。現在是 Torres 的頂級代表作之一，風格是成熟黑色水果加上雪松、菸草、香料，單寧紮實，耐放。\n\n開瓶建議\n醒酒：如果現在開，建議醒酒 1.5 到 2 小時；放到 2028 年以後再開，醒 1 小時左右就好。\n溫度：16 到 18°C。台灣室溫偏高，開瓶前可以先放冰箱 20 到 30 分鐘。\n酒杯：大的波爾多杯。\n搭配：炭烤牛排、烤羊排、西班牙伊比利火腿、紅燒牛腩、黑胡椒牛柳、陳年曼切戈起司。\n份量：750ml 大約 6 杯，適合 4 到 6 人。\n\n開瓶前先檢查\n液面：8 年的酒，液面應該在瓶頸，離軟木塞很近；如果已經掉到瓶肩，代表保存條件可能有問題。\n瓶封與軟木塞：瓶封下不應該有酒漬滲出或黏膩；軟木塞不應該往外凸。\n酒色：應該是深紫紅到深寶石紅，邊緣不應該明顯偏棕。\n沉澱：這個酒齡通常還沒什麼沉澱，可能有少量酒石結晶，屬正常。\n保存紀錄：系統裡沒有記錄這瓶的來源和購買時間，之前的存放狀況不清楚；現在放在 7 樓 CAF 酒櫃，繼續放在恆溫環境即可。",
+    "verdict": "hold",
+    "source": "Claude Opus",
+    "by": "Claude",
+    "at": "2026-12-18T15:23:41.639Z"
+   }
   },
   "W256": {
    "wineName": "2023 Rutherford Estate Family Reserve Cabernet Sauvignon",
@@ -13226,9 +13289,16 @@
    "status": "active",
    "createdAt": "2026-12-18T15:11:05.593Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-18T15:11:05.593Z",
+   "updatedAt": "2026-12-18T15:23:41.639Z",
    "updatedBy": "Claude",
-   "revision": 1
+   "revision": 2,
+   "assess": {
+    "text": "結論：這支 2023 年 Del Dotto Rutherford Estate Family Reserve 卡本內今年才 3 歲，還很年輕，建議再放；大約 2030 年以後最好喝。\n\n年份背景\n這款酒還沒有照片，無法核對酒標。\n這是 Del Dotto 單一園「Family Reserve」系列的卡本內蘇維翁，葡萄來自拉塞福（Rutherford）的自家園。這塊園是 Dave Del Dotto 1988 年買下的第一塊葡萄園，位在拉塞福台地（Rutherford Bench），沙質壤土。酒莊說這塊園正在重新種植，近幾年產量非常少。2023 年旗艦混調 The Beast 裡也用了 6% 這塊園的葡萄。\n這個年份的技術資料（橡木桶、酒精度）沒有查到；Del Dotto 同一款酒常有不同橡木桶的版本，沒有照片無法確認是哪一種。\n2023 年是納帕近十年來生長季最長、最涼爽的年份之一：冬天雨水充足，卡本內蘇維翁的萌芽晚到 4 月中（平常是 3 月底），整個夏天沒有破壞性的熱浪，採收比平常晚了將近一個月。酒普遍酸度好、單寧細緻、結構完整，被酒評家看成非常耐放的年份；James Suckling 稱它是「正在形成的傳奇年份」，Decanter 也給了很高評價。不過「世紀年份」的說法也帶有產區宣傳的成分，各酒莊表現仍有差別。\n[Decanter：Napa Valley Cabernet Sauvignon 2023: A star-studded crop for the ages](https://www.decanter.com/learn/california-vintage-guide/napa-valley-cabernet-sauvignon-2023-a-star-studded-crop-for-the-ages)\n[Wine Spectator：Back With a Bang: 2023 California Cabernet](https://www.winespectator.com/articles/california-cabernet-sauvignon-napa-2023-tasting-report-wine-111526)\n[Del Dotto：Rutherford Estate 單一園介紹](https://www.deldottovineyards.com/?p=2022)\n\n專業酒評\n這個 2023 年份沒有找到公開的專業酒評分數或適飲期（Wine Advocate、Wine Spectator、James Suckling、Jeb Dunnuck 等都沒查到）。Del Dotto 產量小、主要賣給會員和訪客，主流酒評家評得不多。\n所以下面的適飲期是根據年份、葡萄園和酒莊風格推估的。\n\n適飲階段\n階段\t估計時間\n年輕期（果味濃、單寧緊、橡木味明顯）\t2025–2029\n高峰期\t2030–2040\n平穩到慢慢下滑（以陳年香氣為主）\t2041–2046\n走下坡\t2047 以後\n這款酒沒有查到酒評家的適飲期，是根據年份和風格推估的：2023 年是涼爽、結構好的耐放年份；拉塞福台地的卡本內以紮實的單寧著稱；Del Dotto 風格成熟濃郁，年輕時就能喝，但單一園的 Family Reserve 一般放 7 到 15 年最好。以上是推估，信心中等偏低。\n\n酒莊定位\nDel Dotto 是 Dave 和 Yolanda Del Dotto 夫婦經營的納帕家族酒莊，1988 年買下拉塞福（Rutherford）的第一塊葡萄園起家，1997 年修復納帕市區 1880 年代的老酒窖開始用洞穴陳年，2007 年在聖海倫娜開了威尼斯風格的新酒莊和酒窖。酒莊以「橡木桶實驗」出名，試過 50 種以上不同產地和製桶廠的橡木桶，同一塊園的酒常會用不同的桶分開裝瓶。風格是成熟、濃郁、橡木味明顯的納帕卡本內，年輕時就很豐滿好入口，量少，多數直接賣給會員和到訪客人，所以主流酒評家評得不多。\n\n開瓶建議\n醒酒：現在開的話，建議醒酒 2 到 3 小時，或前一天先開瓶倒一杯出來；年輕的納帕卡本內單寧和橡木味需要時間打開。進入高峰期後醒 1 小時左右就好。\n溫度：16 到 18°C。台灣室溫偏高，開瓶前可以先放冰箱 30 分鐘；酒精度偏高的納帕酒，溫度太高會顯得酒精味重。\n酒杯：大的波爾多杯。\n搭配：炭烤肋眼牛排、烤羊排、BBQ 豬肋排、紅燒牛腩、黑胡椒牛柳、東坡肉、熟成切達起司。\n份量：750ml 大約 6 杯，適合 4 到 6 人。\n比較：酒窖裡共有 6 款 Del Dotto 卡本內（W256–W261）。建議開瓶順序：W258 Vineyard 887（酒莊形容果味豐潤、單寧最好入口）→ W256 Rutherford Estate → W259 Villa Del Lago → W257 St. Helena Mountain（酒莊說是最濃烈的一款）→ W260 The Beast 2023（旗艦混調，結構最大）→ W261 The Beast 2024（最年輕，最後喝）。這支排第 2。這個順序是根據酒莊對各園風格的描述推估的，不是酒評家的意見；也可以同時開兩三支並排比較不同葡萄園的差別。\n\n開瓶前先檢查\n液面：3 年的酒，液面應該在瓶頸，離軟木塞很近；如果低於瓶頸，可能運送中受熱或漏酒。\n瓶封與軟木塞：瓶封下不應該有酒漬滲出或黏膩；軟木塞不應該往外凸。這批酒剛從美國運回來，要特別看有沒有受熱的痕跡。\n酒色：應該是很深的紫紅色，幾乎不透光；邊緣不應該有棕色。\n沉澱：這個酒齡通常還沒有沉澱，可能有少量酒石結晶，屬正常。\n保存紀錄：2026 年 10 月在美國購入，每瓶約 USD 250，目前有 3 瓶。剛經過長途運輸，建議到貨後在酒櫃靜置至少幾週再開（到現在大約兩個月，應該已經穩定）。有多瓶的話，可以每隔幾年開一瓶觀察變化。",
+    "verdict": "hold",
+    "source": "Claude Opus",
+    "by": "Claude",
+    "at": "2026-12-18T15:23:41.639Z"
+   }
   },
   "W257": {
    "wineName": "2023 St. Helena Mountain Family Reserve Cabernet Sauvignon",
@@ -13258,9 +13328,16 @@
    "status": "active",
    "createdAt": "2026-12-18T15:11:05.593Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-18T15:11:05.593Z",
+   "updatedAt": "2026-12-18T15:23:41.639Z",
    "updatedBy": "Claude",
-   "revision": 1
+   "revision": 2,
+   "assess": {
+    "text": "結論：這支 2023 年 Del Dotto St. Helena Mountain Family Reserve 卡本內今年才 3 歲，還很年輕，酒莊說它是最濃烈的一款，建議再放；大約 2031 年以後最好喝。\n\n年份背景\n這款酒還沒有照片，無法核對酒標。\n這是 Del Dotto 單一園「Family Reserve」系列的卡本內蘇維翁，100% 來自聖海倫娜（St. Helena）西側、靠著馬雅卡瑪斯山（Mayacamas）的 St. Helena Mountain 園。名字雖然有「Mountain」，其實是在谷地上，大約 12 英畝的卡本內，深厚、排水好的沙質壤土。酒莊形容這塊園出的酒是他們酒款中最濃烈的之一，也是旗艦 The Beast 的骨幹：2023 年 The Beast 有 48% 來自這塊園。\n這個年份的技術資料（橡木桶、酒精度）沒有查到；Del Dotto 同一款酒常有不同橡木桶的版本，沒有照片無法確認是哪一種。\n2023 年是納帕近十年來生長季最長、最涼爽的年份之一：冬天雨水充足，卡本內蘇維翁的萌芽晚到 4 月中（平常是 3 月底），整個夏天沒有破壞性的熱浪，採收比平常晚了將近一個月。酒普遍酸度好、單寧細緻、結構完整，被酒評家看成非常耐放的年份；James Suckling 稱它是「正在形成的傳奇年份」，Decanter 也給了很高評價。不過「世紀年份」的說法也帶有產區宣傳的成分，各酒莊表現仍有差別。\n[Decanter：Napa Valley Cabernet Sauvignon 2023: A star-studded crop for the ages](https://www.decanter.com/learn/california-vintage-guide/napa-valley-cabernet-sauvignon-2023-a-star-studded-crop-for-the-ages)\n[Wine Spectator：Back With a Bang: 2023 California Cabernet](https://www.winespectator.com/articles/california-cabernet-sauvignon-napa-2023-tasting-report-wine-111526)\n[Del Dotto：St. Helena Mountain 單一園介紹](https://www.deldottovineyards.com/?p=1955)\n[Del Dotto：2019 St. Helena Mountain Family Reserve 技術資料](https://www.deldottovineyards.com/wp-content/uploads/2025/07/DDV-2019-St.-Helena-Mtn.-Estate-Family-Reserve-Specs.pdf)\n\n專業酒評\n這個 2023 年份沒有找到公開的專業酒評分數或適飲期（Wine Advocate、Wine Spectator、James Suckling、Jeb Dunnuck 等都沒查到）。Del Dotto 產量小、主要賣給會員和訪客，主流酒評家評得不多。\n所以下面的適飲期是根據年份、葡萄園和酒莊風格推估的。\n\n適飲階段\n階段\t估計時間\n年輕期（果味濃、單寧緊、橡木味明顯）\t2025–2030\n高峰期\t2031–2042\n平穩到慢慢下滑（以陳年香氣為主）\t2043–2048\n走下坡\t2049 以後\n這款酒沒有查到酒評家的適飲期，是根據年份和風格推估的：2023 年是涼爽、結構好的耐放年份；這塊園是 The Beast 的骨幹，酒莊說它最濃烈，單寧和濃度需要多一點時間融合，所以高峰期比同系列的 Vineyard 887 和 Rutherford Estate 晚一點。以上是推估，信心中等偏低。\n\n酒莊定位\nDel Dotto 是 Dave 和 Yolanda Del Dotto 夫婦經營的納帕家族酒莊，1988 年買下拉塞福（Rutherford）的第一塊葡萄園起家，1997 年修復納帕市區 1880 年代的老酒窖開始用洞穴陳年，2007 年在聖海倫娜開了威尼斯風格的新酒莊和酒窖。酒莊以「橡木桶實驗」出名，試過 50 種以上不同產地和製桶廠的橡木桶，同一塊園的酒常會用不同的桶分開裝瓶。風格是成熟、濃郁、橡木味明顯的納帕卡本內，年輕時就很豐滿好入口，量少，多數直接賣給會員和到訪客人，所以主流酒評家評得不多。\n\n開瓶建議\n醒酒：現在開的話，建議醒酒 2.5 到 3 小時，或前一天先開瓶倒一杯出來；年輕的納帕卡本內單寧和橡木味需要時間打開。進入高峰期後醒 1 小時左右就好。\n溫度：16 到 18°C。台灣室溫偏高，開瓶前可以先放冰箱 30 分鐘；酒精度偏高的納帕酒，溫度太高會顯得酒精味重。\n酒杯：大的波爾多杯。\n搭配：炭烤肋眼牛排、烤羊排、BBQ 豬肋排、紅燒牛腩、黑胡椒牛柳、東坡肉、熟成切達起司。\n份量：750ml 大約 6 杯，適合 4 到 6 人。\n比較：酒窖裡共有 6 款 Del Dotto 卡本內（W256–W261）。建議開瓶順序：W258 Vineyard 887（酒莊形容果味豐潤、單寧最好入口）→ W256 Rutherford Estate → W259 Villa Del Lago → W257 St. Helena Mountain（酒莊說是最濃烈的一款）→ W260 The Beast 2023（旗艦混調，結構最大）→ W261 The Beast 2024（最年輕，最後喝）。這支排第 4。這個順序是根據酒莊對各園風格的描述推估的，不是酒評家的意見；也可以同時開兩三支並排比較不同葡萄園的差別。\n\n開瓶前先檢查\n液面：3 年的酒，液面應該在瓶頸，離軟木塞很近；如果低於瓶頸，可能運送中受熱或漏酒。\n瓶封與軟木塞：瓶封下不應該有酒漬滲出或黏膩；軟木塞不應該往外凸。這批酒剛從美國運回來，要特別看有沒有受熱的痕跡。\n酒色：應該是很深的紫紅色，幾乎不透光；邊緣不應該有棕色。\n沉澱：這個酒齡通常還沒有沉澱，可能有少量酒石結晶，屬正常。\n保存紀錄：2026 年 10 月在美國購入，每瓶約 USD 250，目前有 3 瓶。剛經過長途運輸，建議到貨後在酒櫃靜置至少幾週再開（到現在大約兩個月，應該已經穩定）。有多瓶的話，可以每隔幾年開一瓶觀察變化。",
+    "verdict": "hold",
+    "source": "Claude Opus",
+    "by": "Claude",
+    "at": "2026-12-18T15:23:41.639Z"
+   }
   },
   "W258": {
    "wineName": "2023 Vineyard 887 Family Reserve Cabernet Sauvignon",
@@ -13289,9 +13366,16 @@
    "status": "active",
    "createdAt": "2026-12-18T15:11:05.593Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-18T15:11:05.593Z",
+   "updatedAt": "2026-12-18T15:23:41.639Z",
    "updatedBy": "Claude",
-   "revision": 1
+   "revision": 2,
+   "assess": {
+    "text": "結論：這支 2023 年 Del Dotto Vineyard 887 Family Reserve 卡本內今年才 3 歲，還年輕，建議再放；它是這批 Del Dotto 裡最柔順的一款，大約 2029 年以後就很好喝。\n\n年份背景\n這款酒還沒有照片，無法核對酒標。\n這是 Del Dotto 單一園「Family Reserve」系列的卡本內蘇維翁，來自聖海倫娜（St. Helena）產區南端、谷地西側的 Vineyard 887，大約 9 英畝的卡本內，2000 年種植，深厚的沙質壤土。酒莊形容它有聖海倫娜典型的豐潤莓果味，單寧比較好入口。2023 年旗艦混調 The Beast 裡有 13% 來自這塊園。\n這個年份的技術資料（橡木桶、酒精度）沒有查到；Del Dotto 同一款酒常有不同橡木桶的版本，沒有照片無法確認是哪一種。\n2023 年是納帕近十年來生長季最長、最涼爽的年份之一：冬天雨水充足，卡本內蘇維翁的萌芽晚到 4 月中（平常是 3 月底），整個夏天沒有破壞性的熱浪，採收比平常晚了將近一個月。酒普遍酸度好、單寧細緻、結構完整，被酒評家看成非常耐放的年份；James Suckling 稱它是「正在形成的傳奇年份」，Decanter 也給了很高評價。不過「世紀年份」的說法也帶有產區宣傳的成分，各酒莊表現仍有差別。\n[Decanter：Napa Valley Cabernet Sauvignon 2023: A star-studded crop for the ages](https://www.decanter.com/learn/california-vintage-guide/napa-valley-cabernet-sauvignon-2023-a-star-studded-crop-for-the-ages)\n[Wine Spectator：Back With a Bang: 2023 California Cabernet](https://www.winespectator.com/articles/california-cabernet-sauvignon-napa-2023-tasting-report-wine-111526)\n[Del Dotto：Vineyard 887 單一園介紹](https://www.deldottovineyards.com/vineyard-887-st-helena-appellation-single-vineyard)\n\n專業酒評\n這個 2023 年份沒有找到公開的專業酒評分數或適飲期（Wine Advocate、Wine Spectator、James Suckling、Jeb Dunnuck 等都沒查到）。Del Dotto 產量小、主要賣給會員和訪客，主流酒評家評得不多。\n所以下面的適飲期是根據年份、葡萄園和酒莊風格推估的。\n\n適飲階段\n階段\t估計時間\n年輕期（果味濃、單寧緊、橡木味明顯）\t2025–2028\n高峰期\t2029–2038\n平穩到慢慢下滑（以陳年香氣為主）\t2039–2044\n走下坡\t2045 以後\n這款酒沒有查到酒評家的適飲期，是根據年份和風格推估的：2023 年是涼爽、結構好的耐放年份；酒莊形容 Vineyard 887 果味豐潤、單寧好入口，所以高峰期抓得比同系列其他幾款早一點。以上是推估，信心中等偏低。\n\n酒莊定位\nDel Dotto 是 Dave 和 Yolanda Del Dotto 夫婦經營的納帕家族酒莊，1988 年買下拉塞福（Rutherford）的第一塊葡萄園起家，1997 年修復納帕市區 1880 年代的老酒窖開始用洞穴陳年，2007 年在聖海倫娜開了威尼斯風格的新酒莊和酒窖。酒莊以「橡木桶實驗」出名，試過 50 種以上不同產地和製桶廠的橡木桶，同一塊園的酒常會用不同的桶分開裝瓶。風格是成熟、濃郁、橡木味明顯的納帕卡本內，年輕時就很豐滿好入口，量少，多數直接賣給會員和到訪客人，所以主流酒評家評得不多。\n酒莊自己說，Vineyard 887 從 2012 年份起拿過 Robert Parker 96 到 98 分（這是酒莊的說法，指的是其他年份），而且常是預購最先賣完的一款。\n\n開瓶建議\n醒酒：現在開的話，建議醒酒 2 小時左右，或前一天先開瓶倒一杯出來；年輕的納帕卡本內單寧和橡木味需要時間打開。進入高峰期後醒 1 小時左右就好。\n溫度：16 到 18°C。台灣室溫偏高，開瓶前可以先放冰箱 30 分鐘；酒精度偏高的納帕酒，溫度太高會顯得酒精味重。\n酒杯：大的波爾多杯。\n搭配：炭烤肋眼牛排、烤羊排、BBQ 豬肋排、紅燒牛腩、黑胡椒牛柳、東坡肉、熟成切達起司。\n份量：750ml 大約 6 杯，適合 4 到 6 人。\n比較：酒窖裡共有 6 款 Del Dotto 卡本內（W256–W261）。建議開瓶順序：W258 Vineyard 887（酒莊形容果味豐潤、單寧最好入口）→ W256 Rutherford Estate → W259 Villa Del Lago → W257 St. Helena Mountain（酒莊說是最濃烈的一款）→ W260 The Beast 2023（旗艦混調，結構最大）→ W261 The Beast 2024（最年輕，最後喝）。這支排第 1。這個順序是根據酒莊對各園風格的描述推估的，不是酒評家的意見；也可以同時開兩三支並排比較不同葡萄園的差別。\n\n開瓶前先檢查\n液面：3 年的酒，液面應該在瓶頸，離軟木塞很近；如果低於瓶頸，可能運送中受熱或漏酒。\n瓶封與軟木塞：瓶封下不應該有酒漬滲出或黏膩；軟木塞不應該往外凸。這批酒剛從美國運回來，要特別看有沒有受熱的痕跡。\n酒色：應該是很深的紫紅色，幾乎不透光；邊緣不應該有棕色。\n沉澱：這個酒齡通常還沒有沉澱，可能有少量酒石結晶，屬正常。\n保存紀錄：2026 年 10 月在美國購入，每瓶約 USD 250，目前有 2 瓶。剛經過長途運輸，建議到貨後在酒櫃靜置至少幾週再開（到現在大約兩個月，應該已經穩定）。有多瓶的話，可以每隔幾年開一瓶觀察變化。",
+    "verdict": "hold",
+    "source": "Claude Opus",
+    "by": "Claude",
+    "at": "2026-12-18T15:23:41.639Z"
+   }
   },
   "W259": {
    "wineName": "2023 Villa Del Lago Cabernet Sauvignon",
@@ -13320,9 +13404,16 @@
    "status": "active",
    "createdAt": "2026-12-18T15:11:05.593Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-18T15:11:05.593Z",
+   "updatedAt": "2026-12-18T15:23:41.639Z",
    "updatedBy": "Claude",
-   "revision": 1
+   "revision": 2,
+   "assess": {
+    "text": "結論：這支 2023 年 Del Dotto Villa Del Lago 卡本內今年才 3 歲，還很年輕，建議再放；大約 2030 年以後最好喝。\n\n年份背景\n這款酒還沒有照片，無法核對酒標。\n這是 Del Dotto 的單一園卡本內蘇維翁，來自 Villa Del Lago 園。根據酒莊 2022 年份的技術資料，這塊園在普里查德山（Pritchard Hill）朝西的山坡上，酒款別名「The Beauty」，酒莊形容它優雅、細緻、均衡；2023 年份的技術資料沒有查到。2023 年旗艦混調 The Beast 裡有 5% 來自這塊園。\n它和 The Beast 同價位（購入價 USD 350），是這批裡價位較高的單一園酒。\n2023 年是納帕近十年來生長季最長、最涼爽的年份之一：冬天雨水充足，卡本內蘇維翁的萌芽晚到 4 月中（平常是 3 月底），整個夏天沒有破壞性的熱浪，採收比平常晚了將近一個月。酒普遍酸度好、單寧細緻、結構完整，被酒評家看成非常耐放的年份；James Suckling 稱它是「正在形成的傳奇年份」，Decanter 也給了很高評價。不過「世紀年份」的說法也帶有產區宣傳的成分，各酒莊表現仍有差別。\n[Decanter：Napa Valley Cabernet Sauvignon 2023: A star-studded crop for the ages](https://www.decanter.com/learn/california-vintage-guide/napa-valley-cabernet-sauvignon-2023-a-star-studded-crop-for-the-ages)\n[Wine Spectator：Back With a Bang: 2023 California Cabernet](https://www.winespectator.com/articles/california-cabernet-sauvignon-napa-2023-tasting-report-wine-111526)\n[Del Dotto：2022 Villa Del Lago Cabernet Sauvignon 技術資料](https://www.deldottovineyards.com/wp-content/uploads/2025/06/DDV-2022-Villa-Del-Lago-Cabernet-Sauvignon-Specs.pdf)\n\n專業酒評\n這個 2023 年份沒有找到公開的專業酒評分數或適飲期（Wine Advocate、Wine Spectator、James Suckling、Jeb Dunnuck 等都沒查到）。Del Dotto 產量小、主要賣給會員和訪客，主流酒評家評得不多。\n所以下面的適飲期是根據年份、葡萄園和酒莊風格推估的。\n\n適飲階段\n階段\t估計時間\n年輕期（果味濃、單寧緊、橡木味明顯）\t2025–2029\n高峰期\t2030–2041\n平穩到慢慢下滑（以陳年香氣為主）\t2042–2047\n走下坡\t2048 以後\n這款酒沒有查到酒評家的適飲期，是根據年份和風格推估的：2023 年是涼爽、結構好的耐放年份；普里查德山是山坡園，山坡卡本內的單寧通常比谷地紮實、更耐放，但酒莊形容這款走優雅路線，所以高峰期抓在谷地單一園和 St. Helena Mountain 之間。以上是推估，信心中等偏低。\n\n酒莊定位\nDel Dotto 是 Dave 和 Yolanda Del Dotto 夫婦經營的納帕家族酒莊，1988 年買下拉塞福（Rutherford）的第一塊葡萄園起家，1997 年修復納帕市區 1880 年代的老酒窖開始用洞穴陳年，2007 年在聖海倫娜開了威尼斯風格的新酒莊和酒窖。酒莊以「橡木桶實驗」出名，試過 50 種以上不同產地和製桶廠的橡木桶，同一塊園的酒常會用不同的桶分開裝瓶。風格是成熟、濃郁、橡木味明顯的納帕卡本內，年輕時就很豐滿好入口，量少，多數直接賣給會員和到訪客人，所以主流酒評家評得不多。\n\n開瓶建議\n醒酒：現在開的話，建議醒酒 2 到 3 小時，或前一天先開瓶倒一杯出來；年輕的納帕卡本內單寧和橡木味需要時間打開。進入高峰期後醒 1 小時左右就好。\n溫度：16 到 18°C。台灣室溫偏高，開瓶前可以先放冰箱 30 分鐘；酒精度偏高的納帕酒，溫度太高會顯得酒精味重。\n酒杯：大的波爾多杯。\n搭配：炭烤肋眼牛排、烤羊排、BBQ 豬肋排、紅燒牛腩、黑胡椒牛柳、東坡肉、熟成切達起司。\n份量：750ml 大約 6 杯，適合 4 到 6 人。\n比較：酒窖裡共有 6 款 Del Dotto 卡本內（W256–W261）。建議開瓶順序：W258 Vineyard 887（酒莊形容果味豐潤、單寧最好入口）→ W256 Rutherford Estate → W259 Villa Del Lago → W257 St. Helena Mountain（酒莊說是最濃烈的一款）→ W260 The Beast 2023（旗艦混調，結構最大）→ W261 The Beast 2024（最年輕，最後喝）。這支排第 3。這個順序是根據酒莊對各園風格的描述推估的，不是酒評家的意見；也可以同時開兩三支並排比較不同葡萄園的差別。\n\n開瓶前先檢查\n液面：3 年的酒，液面應該在瓶頸，離軟木塞很近；如果低於瓶頸，可能運送中受熱或漏酒。\n瓶封與軟木塞：瓶封下不應該有酒漬滲出或黏膩；軟木塞不應該往外凸。這批酒剛從美國運回來，要特別看有沒有受熱的痕跡。\n酒色：應該是很深的紫紅色，幾乎不透光；邊緣不應該有棕色。\n沉澱：這個酒齡通常還沒有沉澱，可能有少量酒石結晶，屬正常。\n保存紀錄：2026 年 10 月在美國購入，每瓶約 USD 350，目前有 2 瓶。剛經過長途運輸，建議到貨後在酒櫃靜置至少幾週再開（到現在大約兩個月，應該已經穩定）。有多瓶的話，可以每隔幾年開一瓶觀察變化。",
+    "verdict": "hold",
+    "source": "Claude Opus",
+    "by": "Claude",
+    "at": "2026-12-18T15:23:41.639Z"
+   }
   },
   "W260": {
    "wineName": "2023 The Beast Cabernet Sauvignon",
@@ -13351,9 +13442,16 @@
    "status": "active",
    "createdAt": "2026-12-18T15:11:05.593Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-18T15:11:05.593Z",
+   "updatedAt": "2026-12-18T15:23:41.639Z",
    "updatedBy": "Claude",
-   "revision": 1
+   "revision": 2,
+   "assess": {
+    "text": "結論：這支 2023 年 Del Dotto The Beast 是酒莊的旗艦卡本內，今年才 3 歲，結構最大，一定要再放；大約 2032 年以後最好喝。\n\n年份背景\n這款酒還沒有照片，無法核對酒標。\nThe Beast 是 Del Dotto 的旗艦卡本內，2023 年份是 100% 卡本內蘇維翁，混合酒莊各塊自有園：48% St. Helena Mountain、23% Oakville、13% Vineyard 887、6% Rutherford、5% Villa Del Lago、5% Howell Mountain。酒莊另外有一個在桶中多放 24 個月（總共 42 個月）的延長陳年版本；沒有照片，無法確認這瓶是一般版還是延長陳年版。\n2023 年是納帕近十年來生長季最長、最涼爽的年份之一：冬天雨水充足，卡本內蘇維翁的萌芽晚到 4 月中（平常是 3 月底），整個夏天沒有破壞性的熱浪，採收比平常晚了將近一個月。酒普遍酸度好、單寧細緻、結構完整，被酒評家看成非常耐放的年份；James Suckling 稱它是「正在形成的傳奇年份」，Decanter 也給了很高評價。不過「世紀年份」的說法也帶有產區宣傳的成分，各酒莊表現仍有差別。\n[Decanter：Napa Valley Cabernet Sauvignon 2023: A star-studded crop for the ages](https://www.decanter.com/learn/california-vintage-guide/napa-valley-cabernet-sauvignon-2023-a-star-studded-crop-for-the-ages)\n[Wine Spectator：Back With a Bang: 2023 California Cabernet](https://www.winespectator.com/articles/california-cabernet-sauvignon-napa-2023-tasting-report-wine-111526)\n[Del Dotto：2023 The Beast Cabernet Sauvignon 技術資料](https://www.deldottovineyards.com/wp-content/uploads/2025/09/DDV-2023-The-Beast-Cabernet-Sauvignon-Specs.pdf)\n[Del Dotto：The Beast Cabernet Sauvignon 介紹](https://www.deldottovineyards.com/?p=2028)\n\n專業酒評\n這個 2023 年份沒有找到公開的專業酒評分數或適飲期（Wine Advocate、Wine Spectator、James Suckling、Jeb Dunnuck 等都沒查到）。Del Dotto 產量小、主要賣給會員和訪客，主流酒評家評得不多。\n所以下面的適飲期是根據年份、葡萄園和酒莊風格推估的。\n\n適飲階段\n階段\t估計時間\n年輕期（果味濃、單寧緊、橡木味明顯）\t2025–2031\n高峰期\t2032–2045\n平穩到慢慢下滑（以陳年香氣為主）\t2046–2052\n走下坡\t2053 以後\n這款酒沒有查到酒評家的適飲期，是根據年份和風格推估的：2023 年是涼爽、結構好的耐放年份；The Beast 是酒莊最濃、結構最大的旗艦酒，近一半來自最濃烈的 St. Helena Mountain 園，還加了山坡園（Howell Mountain、Pritchard Hill）的葡萄，所以高峰期抓得最晚、也最長。以上是推估，信心中等偏低。\n\n酒莊定位\nDel Dotto 是 Dave 和 Yolanda Del Dotto 夫婦經營的納帕家族酒莊，1988 年買下拉塞福（Rutherford）的第一塊葡萄園起家，1997 年修復納帕市區 1880 年代的老酒窖開始用洞穴陳年，2007 年在聖海倫娜開了威尼斯風格的新酒莊和酒窖。酒莊以「橡木桶實驗」出名，試過 50 種以上不同產地和製桶廠的橡木桶，同一塊園的酒常會用不同的桶分開裝瓶。風格是成熟、濃郁、橡木味明顯的納帕卡本內，年輕時就很豐滿好入口，量少，多數直接賣給會員和到訪客人，所以主流酒評家評得不多。\n酒莊自己說 The Beast 拿過多次 100 分（這是酒莊的說法，指的是其他年份），是 Del Dotto 最具代表性、價位最高的酒款之一。\n\n開瓶建議\n醒酒：現在開的話，建議醒酒 3 小時左右，或前一天先開瓶倒一杯出來；年輕的納帕卡本內單寧和橡木味需要時間打開。進入高峰期後醒 1 小時左右就好。\n溫度：16 到 18°C。台灣室溫偏高，開瓶前可以先放冰箱 30 分鐘；酒精度偏高的納帕酒，溫度太高會顯得酒精味重。\n酒杯：大的波爾多杯。\n搭配：炭烤肋眼牛排、烤羊排、BBQ 豬肋排、紅燒牛腩、黑胡椒牛柳、東坡肉、熟成切達起司。\n份量：750ml 大約 6 杯，適合 4 到 6 人。\n比較：酒窖裡共有 6 款 Del Dotto 卡本內（W256–W261）。建議開瓶順序：W258 Vineyard 887（酒莊形容果味豐潤、單寧最好入口）→ W256 Rutherford Estate → W259 Villa Del Lago → W257 St. Helena Mountain（酒莊說是最濃烈的一款）→ W260 The Beast 2023（旗艦混調，結構最大）→ W261 The Beast 2024（最年輕，最後喝）。這支排第 5。這個順序是根據酒莊對各園風格的描述推估的，不是酒評家的意見；也可以同時開兩三支並排比較不同葡萄園的差別。\n\n開瓶前先檢查\n液面：3 年的酒，液面應該在瓶頸，離軟木塞很近；如果低於瓶頸，可能運送中受熱或漏酒。\n瓶封與軟木塞：瓶封下不應該有酒漬滲出或黏膩；軟木塞不應該往外凸。這批酒剛從美國運回來，要特別看有沒有受熱的痕跡。\n酒色：應該是很深的紫紅色，幾乎不透光；邊緣不應該有棕色。\n沉澱：這個酒齡通常還沒有沉澱，可能有少量酒石結晶，屬正常。\n保存紀錄：2026 年 10 月在美國購入，每瓶約 USD 350，目前有 2 瓶。剛經過長途運輸，建議到貨後在酒櫃靜置至少幾週再開（到現在大約兩個月，應該已經穩定）。有多瓶的話，可以每隔幾年開一瓶觀察變化。",
+    "verdict": "hold",
+    "source": "Claude Opus",
+    "by": "Claude",
+    "at": "2026-12-18T15:23:41.639Z"
+   }
   },
   "W261": {
    "wineName": "2024 The Beast Cabernet Sauvignon",
@@ -13381,9 +13479,16 @@
    "status": "active",
    "createdAt": "2026-12-18T15:11:05.593Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-18T15:11:05.593Z",
+   "updatedAt": "2026-12-18T15:23:41.639Z",
    "updatedBy": "Claude",
-   "revision": 1
+   "revision": 2,
+   "assess": {
+    "text": "結論：這支 2024 年 Del Dotto The Beast 今年才 2 歲，剛上市不久，還在年輕期，建議再放 3 到 4 年再開；現在開會覺得橡木和果味很重、單寧偏緊。\n\n年份背景\n這款酒還沒有照片，無法核對酒標。\n2024 年納帕冬天雨量充足，葡萄藤底子好；生長季遇到好幾波熱浪，有農友統計超過 100°F 的天數有 38 到 40 天（2023 年只有 8 到 10 天），採收比往年早。酒莊與產區普遍形容是「經典年份」，卡本內蘇維翁熟度高、果味濃，單寧細緻，酸度也還不錯。不過 2024 的酒才剛陸續上市，完整的年份評價還要再等一兩年。\nThe Beast 是 Del Dotto 的旗艦卡本內，100% 卡本內蘇維翁，從酒莊自有的 St. Helena、Rutherford、Oakville、Howell Mountain、Pritchard Hill 等園區挑最好的桶調配。酒莊官網 750ml 定價 350 美元，只賣給 VIP 會員。酒莊的品飲描述是黑巧克力、黑莓果醬、烘焙香料、香草，口中有黑櫻桃、焦糖和橡木香料，屬於濃郁、桶味明顯的風格。\n[Del Dotto 官網：2024 The Beast Cabernet Sauvignon 750ml](https://www.deldottovineyards.com/product/2024-the-beast-cabernet-sauvignon-750ml/)\n[Del Dotto 官網：The Beast 系列](https://www.deldottovineyards.com/collection/the-beast/)\n[Vinography：The 2024 Vintage in Napa Through The Lens of Premiere Napa Valley](https://www.vinography.com/2026/03/the-2024-vintage-in-napa-through-the-lens-of-premiere-napa-valley)\n[ABC7：Napa Valley winemakers rate 2024 harvest](https://abc7news.com/post/napa-valley-winemakers-rate-2024-harvest/15465939/)\n[Wine Folly Napa Guide：Del Dotto Vineyards](https://napa.guides.winefolly.com/wineries/del-dotto-vineyards)\n\n專業酒評\n以下資訊來自搜尋結果與零售商、酒莊網頁的轉載，沒有逐一打開原文核對。\n沒有找到 2024 年 The Beast 已公開的專業酒評分數。\n酒莊官網說 The Beast 曾多次拿到 100 分，但沒有寫是哪位酒評家、哪個年份，屬於酒莊自己的宣傳，無法核對。\n零售網站上看到的 96 分、93 分等分數，標示不清是哪個年份或哪個評分來源，這裡不採用。\n以下的適飲期是根據年份、酒莊風格和這類濃郁納帕卡本內的一般表現推估。\n\n適飲階段\n階段\t估計時間\n年輕期（果味濃、橡木和單寧明顯）\t2026–2032\n高峰期\t2033–2046\n平穩到慢慢下滑（以陳年香氣為主）\t2047–2053\n走下坡\t2054 以後\n這張表是推估的：2024 年熟度高、結構紮實，The Beast 又是酒莊挑最好的桶做的旗艦酒，酒莊自己的描述就有烤香草、橡木香料，年輕時桶味會比較明顯。2023 年的 The Beast（W260）高峰期抓 2032–2045，這支晚一年份、結構相近，所以往後順延一年，抓 2033–2046。因為沒有專業酒評的適飲期可參考，實際狀況要靠開瓶時判斷，也會受保存條件影響。\n\n酒莊定位\nDel Dotto Vineyards 是納帕的家族酒莊，由 Dave 和 Yolanda Del Dotto 夫婦經營，1988 年在 Rutherford 買下第一塊葡萄園，1990 年代初開始釀酒。酒莊以地下酒窖、從桶中直接試飲的導覽聞名，2007 年在 Rutherford 和 St. Helena 交界蓋了威尼斯宮殿風格的新酒莊和酒窖。酒款風格濃郁、果味豐沛、橡木味明顯，價格屬於納帕高價位。The Beast 是旗艦，下面還有 Family Reserve 單一園系列（例如 St. Helena Mountain、Vineyard 887、Rutherford Estate）和 Villa Del Lago 等酒款。\n\n開瓶建議\n醒酒：如果要現在開，建議醒酒 2 到 3 小時；放到 2033 年後再開，醒 1 到 1.5 小時就夠。\n溫度：16 到 18°C。台灣室溫偏高，開瓶前可以先放冰箱 20 到 30 分鐘。\n酒杯：大的波爾多杯。\n搭配：炭烤肋眼或戰斧牛排、燒烤羊排、紅燒牛腩、黑胡椒牛柳、熟成硬質起司。\n份量：750ml 大約 6 杯，適合 4 到 6 人。\n比較：酒窖裡共有 6 款 Del Dotto 卡本內（W256–W261）。建議開瓶順序：W258 Vineyard 887（酒莊形容果味豐潤、單寧最好入口）→ W256 Rutherford Estate → W259 Villa Del Lago → W257 St. Helena Mountain（酒莊說是最濃烈的一款）→ W260 The Beast 2023（旗艦混調，結構最大）→ W261 The Beast 2024（最年輕，最後喝）。這支排第 6。兩支 The Beast 如果想做垂直比較，可以等到 2033 年後一起開。\n\n開瓶前先檢查\n液面：新酒的液面應該在瓶頸，離軟木塞很近；明顯偏低就不正常。\n瓶封與軟木塞：瓶封下不應該有酒漬滲出或黏膩；軟木塞不應該往外凸。\n酒色：應該是很深的紫黑色到深寶石紅；如果已經偏磚紅或偏棕，可能曾經過熱。\n沉澱：這麼年輕的酒通常還沒有沉澱，可能有少量酒石結晶，不影響品質。\n保存紀錄：紀錄寫「2026.10舊金山Chanile」，看起來是 2026 年 10 月在舊金山收到、由 Chanile 送的禮物（送禮人姓名是依紀錄推測）；從美國帶回台灣的途中如果曾放在高溫環境（例如車上、行李艙），要留意。之後一直放在 7 樓 CAF 酒櫃，狀況應該不錯。",
+    "verdict": "hold",
+    "source": "Claude Opus",
+    "by": "Claude",
+    "at": "2026-12-18T15:23:41.639Z"
+   }
   },
   "W262": {
    "wineName": "2022 Backus Cabernet Sauvignon",
@@ -13413,9 +13518,16 @@
    "status": "active",
    "createdAt": "2026-12-18T15:11:05.593Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-18T15:11:05.593Z",
+   "updatedAt": "2026-12-18T15:23:41.639Z",
    "updatedBy": "Claude",
-   "revision": 1
+   "revision": 2,
+   "assess": {
+    "text": "結論：這支 2022 年 Joseph Phelps Backus 今年才 4 歲，是濃郁、結構很大的單一園卡本內，現在還太年輕，建議再放 3 到 5 年；酒窖有 3 瓶，可以 2029 年前後先開一瓶看看。\n\n年份背景\n這款酒還沒有照片，無法核對酒標。\n2022 年納帕是兩極的年份：生長季大致順利，但 9 月初遇到破紀錄的熱浪，9 月 6 日納帕測到 114°F（約 46°C），持續了一個多星期。熱浪前就採收、或撐過熱浪再採的葡萄表現好，熱浪期間搶收的就參差不齊。Wine Spectator 認為這是很難釀出好酒的年份，但頂尖酒莊還是有很好的作品，所以要看個別酒款。\n這支 Backus 來自 Oakville 東側山坡的 Backus 單一葡萄園，混調是 84% 卡本內蘇維翁、9% 馬爾貝克、7% 小維多，在 100% 新法國橡木桶陳年 24 個月（以上依零售商 K&L 的介紹）。零售商形容它酒體飽滿、濃縮度高、單寧拋光細緻、尾韻長。\n[K&L Wines：2022 Joseph Phelps \"Backus\" Oakville Cabernet Sauvignon](https://www.klwines.com/products/details/2034344)\n[Jancis Robinson：2022 Napa Cabernet](https://www.jancisrobinson.com/articles/2022-napa-cabernet)\n[Farr Vintners：Napa 2022 – the bold and the brave](https://frw.co.uk/editorial/napa-2022-vintage-report)\n[Decanter：California 2022 harvest variable but quality predictions high](https://www.decanter.com/wine-news/california-2022-harvest-variable-but-quality-predictions-high-492634)\n\n專業酒評\n以下分數來自零售商與搜尋結果的轉載，沒有逐一打開原文核對。\nRobert Parker's Wine Advocate（2025 年 10 月）：96 分。\nVinous（Antonio Galloni，2025 年 11 月）：零售商頁面同時出現 95+ 分和 94 分兩種寫法，無法確定哪個是最終分數，大約在 94 到 95+ 之間。Galloni 形容這支 2022 Backus 是「非常巨大、濃密的酒」。\n沒有找到這支酒的官方建議適飲期；同一酒莊 2022 Insignia 的適飲期屬於另一款酒，這裡不借用。\n[CellarTracker：2022 Joseph Phelps Cabernet Sauvignon Backus Vineyard](https://www.cellartracker.com/wine.asp?iWine=4877026)\n\n適飲階段\n階段\t估計時間\n年輕期（果味濃、單寧緊、新橡木味明顯）\t2025–2029\n高峰期\t2030–2040\n平穩到慢慢下滑（以陳年香氣為主）\t2041–2047\n走下坡\t2048 以後\n這張表是推估的：沒有找到酒評家給的適飲期，所以是依照酒評的描述（巨大、濃密、100% 新桶 24 個月）、Backus 一向耐陳放的名聲，以及 2022 年份偏熱、酒比較成熟濃郁的特性來推。這類頂級納帕單一園卡本內通常 8 到 10 年後才開始好喝，高峰可以維持十年左右，所以高峰期抓 2030–2040。實際狀況會受保存條件影響。\n\n酒莊定位\nJoseph Phelps 是納帕的代表性酒莊，1973 年創立，旗艦酒 Insignia 是納帕最早的波爾多式混調名酒之一，2021 年由 LVMH 集團收購。Backus 是酒莊在 Oakville 東側陡峭山坡上的單一葡萄園卡本內，產量小，以濃郁、結構強、耐陳放著稱，在酒莊裡地位接近 Insignia。\n\n開瓶建議\n醒酒：如果要現在開，建議醒酒 2 到 3 小時；2030 年後再開，醒 1 到 1.5 小時。\n溫度：16 到 18°C。台灣室溫偏高，開瓶前可以先放冰箱 20 到 30 分鐘。\n酒杯：大的波爾多杯。\n搭配：炭烤肋眼或戰斧牛排、烤羊排、紅燒牛腩、醬燒牛小排、熟成硬質起司。\n份量：750ml 大約 6 杯，適合 4 到 6 人。酒窖共有 3 瓶，可以分 2029、2033、2038 年前後各開一瓶，看它怎麼變化。\n比較：酒窖裡另有 Insignia 2012、2019、2023（W065 Insignia 2021 是 Claire 借放的，不算在內）。建議先喝 Insignia 2012，再喝 2019；這支 Backus 2022 和 Insignia 2023 都還年輕，排在後面喝。\n\n開瓶前先檢查\n液面：這麼新的酒，液面應該在瓶頸、靠近軟木塞；明顯偏低就不正常。\n瓶封與軟木塞：瓶封下不應該有酒漬滲出或黏膩；軟木塞不應該往外凸。\n酒色：應該是很深的紫黑色到深寶石紅；如果偏磚紅或偏棕，可能曾經過熱。\n沉澱：年輕的酒通常還沒有沉澱，可能有少量酒石結晶，不影響品質。\n保存紀錄：紀錄寫「USD380,2026.10美國購3」，是 2026 年 10 月在美國買的 3 瓶，每瓶 380 美元。帶回台灣途中如果曾放在高溫環境（車上、行李艙）要留意；之後放在 7 樓 CAF 酒櫃，狀況應該不錯。",
+    "verdict": "hold",
+    "source": "Claude Opus",
+    "by": "Claude",
+    "at": "2026-12-18T15:23:41.639Z"
+   }
   },
   "W263": {
    "wineName": "Weightstone Blanc de Blancs Vintage Extra Brut 2022白中白傳統釀造氣泡酒",
@@ -13443,9 +13555,16 @@
    "status": "active",
    "createdAt": "2026-12-18T15:11:05.593Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-18T15:11:05.593Z",
+   "updatedAt": "2026-12-18T15:23:41.639Z",
    "updatedBy": "Claude",
-   "revision": 1
+   "revision": 2,
+   "assess": {
+    "text": "結論：這支 2022 年威石東白中白 Extra Brut 是台灣傳統法氣泡酒，現在正好喝，建議這兩三年內喝掉，不需要再放。\n\n年份背景\n這款酒還沒有照片，無法核對酒標。\n台灣沒有像歐美產區那樣公開的年份報告，所以沒辦法說 2022 年的天氣條件好不好。\n這款酒用傳統法（瓶中二次發酵、手工轉瓶，跟香檳同樣的做法）釀造。Extra Brut 是極不甜的等級，口感會很乾、酸度明亮。品種方面資料有出入：新加坡進口商 TWDC 的頁面寫 2020 和 2022 年是 100% 金香（Golden Muscat），葡萄藤平均約 60 年；但較早的報導寫的是金香加木杉（Musann Blanc）混調，比例約 66% 和 34%。可能不同年份的配方不同，這瓶要看酒標或背標才能確定。\n葡萄來自台中后里、彰化二林一帶的契作果農。\n[TWDC：Weightstone Blanc de Blancs Extra Brut 2020 / 2022](https://twdc.com.sg/product/weightstone-blanc-de-blancs-extra-brut/)\n[A Foodie World：Rewriting Wine 101: Weightstone](https://www.afoodieworld.com/blog/2021/03/02/rewriting-wine-101-taiwan-weightstone/)\n[88 Bamboo：Cultivating Taiwan's Impossible Wines（Weightstone）](https://88bamboo.co/blogs/brand-spotlights/cultivating-taiwans-impossible-wines-when-life-gives-rain-heat-and-typhoons-weightstone-turns-local-varieties-to-wine-miracles)\n\n專業酒評\n以下資訊來自搜尋結果與進口商頁面的轉載，沒有逐一打開原文核對。\n沒有找到這支 2022 年白中白 Extra Brut 的專業酒評分數。\n參考：進口商頁面提到 2020 年份的白中白得過 IWSA 金牌，但那是另一個年份，不是這瓶的評分。同酒莊的 2022 Gris de Noirs Extra Brut（黑后葡萄做的灰中黑氣泡酒）在 2026 年 Decanter 世界葡萄酒大賽拿到銅牌 86 分，也是另一款酒，只能當作酒莊水準的參考。\n[Decanter China：Weightstone, Gris De Noirs Extra Brut 2022（另一款酒）](https://www.decanterchina.com/en/wine-reviews/2026-dwwa-award-winning-chinese-wines-bronze-86-87-points/weightstone-gris-de-noirs-extra-brut-taiwan-china-2022)\n\n適飲階段\n階段\t估計時間\n高峰期（現在）\t2025–2028\n平穩到慢慢下滑（香氣變成熟、氣泡變細）\t2029–2031\n走下坡\t2032 以後\n這張表是推估的：沒有找到這款酒的專業適飲期。依照它的風格（極不甜、酸度高的年份傳統法氣泡酒）、金香品種果香奔放但不以長期陳年見長，以及台灣氣泡酒還缺乏長期陳年的實際紀錄，所以抓上市後三四年內最好喝。實際狀況要看除渣日期和保存條件。\n\n酒莊定位\n威石東（Weightstone）是台中大肚的酒莊，第一個年份是 2014 年，2016 年前後正式上市，用台灣本地的金香、木杉、黑后等品種釀酒，以傳統法氣泡酒最有名，是台灣精品葡萄酒的代表之一，在香港和新加坡也有進口商。\n\n開瓶建議\n醒酒：不需要醒酒，開瓶直接倒。\n溫度：6 到 8°C。開瓶前放冰箱冷藏至少 3 小時，或冰桶加冰加水泡 20 到 30 分鐘。\n酒杯：鬱金香杯或白酒杯，比細長的香檳杯更能聞到香氣。\n搭配：生蠔、生魚片、鹽酥蝦、炸物、清蒸海鮮、台式小卷、鹹酥雞，當餐前酒也很適合。\n份量：750ml 大約 6 杯，適合 4 到 6 人。\n比較：酒窖裡另有同酒莊的木杉白酒 2023（W228），兩款都適合趁年輕喝，可以一起開做比較；如果分開喝，先喝哪一支都可以。\n\n開瓶前先檢查\n液面：氣泡酒的液面應該在瓶頸上段，跟同款新酒差不多；明顯偏低要留意。\n瓶封與軟木塞：鋁箔下面的鐵絲網和蘑菇塞應該完整，沒有生鏽或酒漬滲出；軟木塞不應該往外凸或明顯鬆動。開瓶時一手壓住瓶塞、瓶口不要對人，慢慢轉瓶身讓氣體輕輕釋出。\n酒色：應該是淺金黃色帶綠光；如果顏色變深、偏琥珀色，可能曾經過熱或氧化。\n沉澱：傳統法氣泡酒除渣後應該清澈，不應該有沉澱或混濁。\n保存紀錄：紀錄寫「氣泡酒/王震緯」，是王震緯送的禮物，之前的存放狀況不清楚；之後放在 7 樓 CAF 酒櫃，狀況應該不錯。",
+    "verdict": "now",
+    "source": "Claude Opus",
+    "by": "Claude",
+    "at": "2026-12-18T15:23:41.639Z"
+   }
   },
   "W264": {
    "wineName": "Nuits-Saint-Georges 1er Cru Les Didiers – Cuvée Jacques Duret",
@@ -13473,9 +13592,16 @@
    "status": "active",
    "createdAt": "2026-12-18T15:11:05.593Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-18T15:11:05.593Z",
+   "updatedAt": "2026-12-18T15:23:41.639Z",
    "updatedBy": "Claude",
-   "revision": 1
+   "revision": 2,
+   "assess": {
+    "text": "結論：這支 2003 年 Hospices de Nuits 的 Nuits-Saint-Georges 一級園 Les Didiers 今年 23 歲，又是炎熱年份，估計已過高峰、在慢慢下滑，建議盡早開來喝，不要再久放。\n\n年份背景\n這款酒還沒有照片，無法核對酒標。\n2003 年是歐洲大熱浪的年份，勃根地夏天異常炎熱乾燥，葡萄提早成熟，8 月中下旬就開始採收，是百年來最早的採收之一。產量很少，葡萄皮厚、糖分高、酸度偏低，酒的風格成熟、濃郁，有時帶果醬感，跟典型的勃根地很不一樣，各酒莊表現差異很大。一般認為夜丘（Côte de Nuits）比伯恩丘表現好，黏土多、酒體結實的村莊比較撐得住。\nLes Didiers 是 Nuits-Saint-Georges 的一級園，整塊由 Hospices de Nuits（夜聖喬治濟貧院）擁有。Cuvée Jacques Duret 是其中一個以捐贈者命名的拍賣酒款，100% 黑皮諾。\n要特別注意：濟貧院的酒是在每年的慈善拍賣會上以「整桶」賣出，由得標的酒商或酒莊負責之後的培養和裝瓶，所以同一年份的同一款酒，可能有不同酒商裝瓶，品質也會不同。這瓶沒有照片，無法知道是哪一家裝瓶，這是這份評估最大的不確定。\n[Hospices de Nuits：Cuvée Jacques Duret](https://www.hospicesdenuits.com/node/182)\n[Jancis Robinson：Burgundy 2003 – a very rum vintage](https://www.jancisrobinson.com/de/articles/burgundy-2003-a-very-rum-vintage)\n[Wine with Seth：2003 Burgundy vintage](https://www.winewithseth.com/winewiki/2003-burgundy-vintage/)\n\n專業酒評\n以下資訊來自搜尋結果的轉載，沒有逐一打開原文核對。\n沒有找到這支 2003 年 Les Didiers Cuvée Jacques Duret 的專業酒評分數或建議適飲期。\n濟貧院官網對 Cuvée Jacques Duret 的一般描述是香氣濃郁、口感深沉複雜、餘韻長，但不是針對 2003 年份。\n參考：同一款酒 2005 年份在酒友論壇上的品飲紀錄，形容有櫻桃可樂、肉桂香料、濕土的氣味，屬於不同年份，只能當作風格參考。\n[Wine Berserkers：TN 2005 Jacques Duret Hospices de Nuits Les Didiers](https://www.wineberserkers.com/t/tn-2005-jaques-duret-hospice-de-nuits-nuit-st-george-les-didiers/161456)\n\n適飲階段\n階段\t估計時間\n年輕期（果味濃、單寧明顯）\t2006–2011\n高峰期\t2012–2020\n平穩到慢慢下滑（現在，以陳年香氣為主）\t2021–2028\n走下坡\t2029 以後\n這張表是推估的：沒有找到酒評家給的適飲期，所以依照年份、等級和風格來推。夜聖喬治一級園在一般年份大約 10 到 20 年最好喝；2003 年酸度低、成熟度高，年輕時就好喝，但酸度撐不了太久，所以採保守估計，認為高峰大約在 2012–2020，現在已經進入慢慢下滑的階段。如果裝瓶的是好酒商、保存又好，可能比表上耐放；反之可能已經疲弱。實際狀況會受裝瓶酒商和保存條件影響很大。\n\n酒莊定位\nHospices de Nuits-Saint-Georges 是夜聖喬治的濟貧院（慈善醫院），擁有約十多公頃葡萄園，大多是夜聖喬治的一級園。每年春天舉行慈善拍賣，以桶為單位賣出新酒，所得用於醫院和慈善事業，跟伯恩濟貧院的拍賣類似，但規模較小。酒款以捐贈者命名，品質不錯，價格通常比同等級的知名酒莊親民，但最後的品質很看裝瓶的酒商。\n\n開瓶建議\n醒酒：老勃根地很脆弱，不建議長時間醒酒。開瓶後先倒一點試試，如果有沉澱就慢慢倒進醒酒瓶把沉澱留下，倒好就喝，不要放超過 30 分鐘。\n溫度：15 到 17°C。台灣室溫偏高，開瓶前可以先放冰箱 20 到 30 分鐘。\n酒杯：大肚的勃根地杯。\n搭配：烤鴨、紅燒或滷的鴨肉、香菇料理、松露燉飯、烤雞、陳年起司（例如 Comté）。\n份量：750ml 大約 6 杯，適合 4 到 6 人。\n比較：酒窖裡沒有同酒莊的其他酒款。\n\n開瓶前先檢查\n液面：23 年的勃根地，液面在瓶頸下方 3 到 4 公分內都算正常（勃根地瓶型溜肩，看離瓶口的距離）；低於 5 公分以上要留意可能已氧化。\n瓶封與軟木塞：瓶封下不應該有酒漬滲出或黏膩；軟木塞不應該往外凸。老酒的木塞可能很軟或易碎，建議用兩段式開瓶器或 Ah-So 老酒開瓶器，慢慢拔。\n酒色：老黑皮諾顏色本來就淺，應該是石榴紅帶磚紅、橘色的杯緣；如果整體已經呈褐色、聞起來像醬油或雪莉酒，就是過了。\n沉澱：這個酒齡可能有沉澱。開瓶前一天把酒瓶直立放好，倒酒時慢慢倒，最後一點留在瓶裡。\n保存紀錄：紀錄只寫「2026.12估算價」，來源和取得時間都不清楚，之前的存放狀況不明；這也是建議盡早開、開瓶時仔細檢查的原因之一。",
+    "verdict": "past",
+    "source": "Claude Opus",
+    "by": "Claude",
+    "at": "2026-12-18T15:23:41.639Z"
+   }
   },
   "W265": {
    "wineName": "Château L’Hermitage 2003",
@@ -13503,9 +13629,16 @@
    "status": "active",
    "createdAt": "2026-12-18T15:11:05.593Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-18T15:11:05.593Z",
+   "updatedAt": "2026-12-18T15:23:41.639Z",
    "updatedBy": "Claude",
-   "revision": 1
+   "revision": 2,
+   "assess": {
+    "text": "結論：這支 2003 年 Château L'Hermitage 今年 23 歲，以美洛為主、又是炎熱年份，評論給的適飲期到 2017 年就結束了，現在應該已在走下坡，建議盡快開來喝。\n\n年份背景\n這款酒還沒有照片，無法核對酒標。\n2003 年是歐洲大熱浪的年份，波爾多 8 月極熱，之後又有雨和腐爛問題。右岸的美洛受害最大，聖愛美濃的石灰岩地塊因為保水較好，比較撐得住。普遍的看法是 2003 年是卡本內的年份、不是美洛的年份，大部分右岸美洛為主的酒建議早點喝掉，只有頂尖的石灰岩、黏土地酒莊還值得放。\nChâteau L'Hermitage 是 Château Matras 的頂級酒款（tête de cuvée），由 Gaboriaud-Bernard 家族釀造。產區是 Saint-Émilion Grand Cru AOC（這是產區名稱，不是列級酒莊）。一篇評論寫 2003 年是 65% 美洛、35% 卡本內弗朗，葡萄藤約 50 歲，葡萄園約 7.5 英畝，靠近 Angélus，只生產 830 箱；系統登錄的是約 70% 美洛、30% 卡本內弗朗，兩者略有出入，大致是美洛為主、搭配不少卡本內弗朗。\n[WineAlign：Château L'Hermitage 2003](https://www.winealign.com/wines/82887-Chateau-L'hermitage-2003)\n[Natalie MacLean：Château L'Hermitage 2003](https://www.nataliemaclean.com/wine-reviews/chateau-lhermitage-2003/223780)\n[Jancis Robinson：2003 Bordeaux – drink up](https://www.jancisrobinson.com/articles/2003-bordeaux-drink-up)\n[Jancis Robinson：Bordeaux 2003 – such mixed fortunes](https://www.jancisrobinson.com/articles/bordeaux-2003-such-mixed-fortunes)\n[iDealwine：Château Matras 2003](https://www.idealwine.com/en/buy-a-wine/B2096640-3721-1-bottle-Chateau-Matras-2003-Red)\n\n專業酒評\n以下資訊來自搜尋結果的轉載，沒有逐一打開原文核對。\nNatalie MacLean：90 分，形容有乾燥黑色水果、雪茄盒、菸草的氣味，已經成熟、在高峰；建議適飲期 2012–2017。\nNatalie MacLean 網站的酒友平均：89 分。\n另有評論提到果味已經開始消退。\nWineAlign 上有 John Szabo MS 的評論，但內容需要登入，無法看到分數。\n沒有找到 Robert Parker 或 Wine Spectator 對這支酒的評分。\n\n適飲階段\n階段\t估計時間\n高峰期\t2010–2017\n平穩到慢慢下滑（以陳年香氣為主）\t2018–2024\n走下坡（現在）\t2025 以後\n這張表主要根據 Natalie MacLean 給的適飲期 2012–2017，再加上 2003 年右岸美洛普遍建議早喝的看法推估。這是中價位的聖愛美濃，加上炎熱年份酸度偏低，現在 23 歲，估計已經過了最好的時候。卡本內弗朗比例不低、又靠近 Angélus 的好地塊，可能比一般 2003 右岸酒耐放一些，所以開瓶後還有可能是好喝的老酒，但不建議再放。實際狀況會受保存條件影響。\n\n酒莊定位\nChâteau Matras 是聖愛美濃的小酒莊，曾是列級酒莊，但在 2012 年的分級調整中被移出；據 iDealwine 的說法，2011 年由擁有 Château Canon 的 Wertheimer 家族買下，之後葡萄園併入 Canon。Château L'Hermitage 是 Gaboriaud-Bernard 家族當時用 Matras 最好的葡萄釀的頂級酒款，產量小，價格親民，屬於聖愛美濃的小眾酒款，不是名莊。\n\n開瓶建議\n醒酒：這個酒齡不建議長時間醒酒。開瓶後先倒一點試試，如果有沉澱就慢慢倒進醒酒瓶，留下沉澱，倒好就可以喝，不要放超過 30 分鐘。\n溫度：16 到 17°C。台灣室溫偏高，開瓶前可以先放冰箱 20 到 30 分鐘。\n酒杯：波爾多杯。\n搭配：烤鴨、紅燒肉、滷味、香菇燉雞、烤豬肋排、陳年起司。\n份量：750ml 大約 6 杯，適合 4 到 6 人。\n比較：酒窖裡沒有同酒莊的其他酒款。\n\n開瓶前先檢查\n液面：23 年的波爾多，液面在瓶頸底部到瓶肩上緣都算正常；明顯落到瓶肩中段以下要留意，很可能已經氧化。\n瓶封與軟木塞：瓶封下不應該有酒漬滲出或黏膩；軟木塞不應該往外凸。老酒的木塞可能很軟，建議用兩段式開瓶器或 Ah-So 老酒開瓶器，慢慢拔。\n酒色：應該是石榴紅帶明顯磚紅的杯緣；如果整體已經偏褐色，聞起來像醬油、雪莉酒或沒有果香，就是過了。\n沉澱：這個酒齡可能有沉澱。開瓶前一天把酒瓶直立放好，倒酒時慢慢倒，最後一點留在瓶裡。\n保存紀錄：系統標示是購買的，紀錄寫「2026.12估算價」，購買地點和時間沒有記錄，之前的存放狀況不清楚。",
+    "verdict": "past",
+    "source": "Claude Opus",
+    "by": "Claude",
+    "at": "2026-12-18T15:23:41.639Z"
+   }
   },
   "W266": {
    "wineName": "S.L.V. Cabernet Sauvignon",
@@ -13533,9 +13666,16 @@
    "status": "active",
    "createdAt": "2026-12-18T15:11:05.593Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-18T15:11:05.593Z",
+   "updatedAt": "2026-12-18T15:23:41.639Z",
    "updatedBy": "Claude",
-   "revision": 1
+   "revision": 2,
+   "assess": {
+    "text": "結論：這支 2012 年 Stag's Leap Wine Cellars S.L.V. 今年 14 歲，正值高峰期，現在開很好喝；還可以再放幾年，但建議 2030 年前喝掉。\n\n年份背景\n這款酒還沒有照片，無法核對酒標。\n2012 年納帕是公認的好年份：生長季溫和平穩，沒有極端熱浪，葡萄均勻成熟、產量也大，單寧成熟、顏色好。Decanter 提醒部分酒款有過熟的問題，要看酒莊；但整體評價很高。\nS.L.V. 是 Stag's Leap Wine Cellars 的自有單一園，位在納帕的 Stags Leap District 產區。要注意這家酒莊跟名字很像的 Stags' Leap Winery 是兩家不同的酒莊。\n[Napa Valley Vintners：2012 Vintage](https://www.napavintners.com/downloads/2012_Vintage.pdf)\n[Decanter：California 2012 vintage guide](https://www.decanter.com/learn/vintage-guides/california-vintage-guide/california-2012-vintage-guide-306977/)\n[Wine with Seth：2012 Napa Valley vintage](https://www.winewithseth.com/winewiki/2012-napa-valley-vintage/)\n\n專業酒評\n以下分數來自零售商與酒評網站的轉載，沒有逐一打開原文核對。\nRobert Parker（Wine Advocate，2015 年 12 月）：92 分，形容層次豐富、口感圓潤，帶李子和黑醋栗，尾韻長，走的是優雅細緻路線而不是厚重路線。\nVinous（2014 年 12 月）：91 分，形容果味精準、線條俐落、優雅。\nWine Spectator：91 分，形容有塵土、泥土感的乾燥莓果和香草氣味，尾韻長而集中。\nWine Enthusiast：91 分，說它兼具複雜度和優雅，帶草本、林下植物和菸草的氣味。\nCellarTracker 酒友平均：約 93 分（34 則品飲紀錄）。\n零售商 Wine.com 頁面寫「現在到 2028 年適飲」，但沒有清楚標示是哪位酒評家給的。\n[Berry Bros. & Rudd：2012 Stag's Leap Wine Cellars S.L.V.](https://www.bbr.com/products-20128115535-2012-stag-s-leap-wine-cellars-s-l-v-cabernet-sauvignon-napa-valley-california-usa)\n[Wine Enthusiast：Stag's Leap Wine Cellars 2012 S.L.V. Cabernet Sauvignon](https://www.wineenthusiast.com/buying-guide/stags-leap-wine-cellars-2012-slv-cabernet-sauvignon-napa-valley/)\n[Wine.com：Stag's Leap Wine Cellars S.L.V. Cabernet Sauvignon 2012](https://www.wine.com/product/stags-leap-wine-cellars-slv-cabernet-sauvignon-2012/141494)\n[K&L Wines：2012 Stag's Leap Wine Cellars SLV](https://www.klwines.com/products/details/1205600?i=1205600)\n[CellarTracker：2012 Stag's Leap Wine Cellars S.L.V.](https://www.cellartracker.com/wine.asp?iWine=2042610)\n\n適飲階段\n階段\t估計時間\n年輕期（果味濃、單寧緊）\t2015–2019\n開始成熟（單寧變柔、香氣打開）\t2020–2023\n高峰期（現在）\t2024–2029\n平穩到慢慢下滑（以陳年香氣為主）\t2030–2034\n走下坡\t2035 以後\n這張表是根據零售商標示的「現在到 2028 年」，加上酒評家一致形容它走優雅路線（不是厚重型）來推估的。S.L.V. 這塊園子以優雅、耐陳放出名，2012 年又是平穩的好年份，所以高峰期抓到 2029 年，之後還有幾年平穩期。以上是推估，實際狀況會受保存條件影響。\n\n酒莊定位\nStag's Leap Wine Cellars 是納帕的歷史名莊，S.L.V. 葡萄園的 1973 年卡本內在 1976 年「巴黎審判」盲飲中打敗波爾多名莊拿下紅酒第一名，讓納帕一戰成名。S.L.V. 和 Cask 23、Fay 是酒莊的頂級單一園系列，風格以優雅、平衡、帶草本和泥土氣息著稱，不走濃郁厚重路線。酒莊目前屬於義大利 Antinori 家族。\n\n開瓶建議\n醒酒：開瓶後倒進醒酒瓶醒 45 分鐘到 1 小時，讓香氣打開；如果有沉澱，順便把沉澱留在瓶裡。\n溫度：16 到 18°C。台灣室溫偏高，開瓶前可以先放冰箱 20 到 30 分鐘。\n酒杯：大的波爾多杯。\n搭配：炭烤牛排、烤羊排、紅燒牛腩、滷牛腱、香草烤雞、熟成硬質起司。\n份量：750ml 大約 6 杯，適合 4 到 6 人。\n比較：酒窖裡沒有同酒莊的其他酒款。\n\n開瓶前先檢查\n液面：14 年的納帕卡本內，液面在瓶頸底部算正常；落到瓶肩上緣以下要留意。\n瓶封與軟木塞：瓶封下不應該有酒漬滲出或黏膩；軟木塞不應該往外凸。\n酒色：應該是深石榴紅，杯緣開始帶一點磚紅；如果整體偏棕，可能曾經過熱或氧化。\n沉澱：這個酒齡可能已有一些沉澱。開瓶前一天把酒瓶直立放好，倒酒時慢慢倒，最後一點留在瓶裡。\n保存紀錄：系統沒有記錄來源、購買地點或時間，之前的存放狀況不清楚；如果一直放在酒櫃，狀況應該不錯。",
+    "verdict": "now",
+    "source": "Claude Opus",
+    "by": "Claude",
+    "at": "2026-12-18T15:23:41.639Z"
+   }
   },
   "W267": {
    "wineName": "Palermo Cabernet Sauvignon",
@@ -13563,9 +13703,16 @@
    "status": "active",
    "createdAt": "2026-12-18T15:11:05.593Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-18T15:11:05.593Z",
+   "updatedAt": "2026-12-18T15:23:41.639Z",
    "updatedBy": "Claude",
-   "revision": 1
+   "revision": 2,
+   "assess": {
+    "text": "結論：這支 2022 年 Orin Swift Palermo 是果味飽滿、上市就好喝的納帕卡本內，現在正好喝，建議這幾年內喝掉，不需要久放。\n\n年份背景\n這款酒還沒有照片，無法核對酒標。系統登錄的酒莊名稱寫成「Orin Awift」，應該是 Orin Swift 的筆誤；Orin Swift 的 Palermo 就是納帕卡本內，年份和價位也對得上，可以確認是這款酒。\n2022 年納帕生長季大致順利，但 9 月初遇到破紀錄的熱浪，9 月 6 日納帕測到 114°F（約 46°C）。熱浪前後採收的葡萄表現差異大，整體是熟度高、果味濃的年份，Wine Spectator 認為是很有挑戰的一年。\nPalermo 以卡本內蘇維翁為主，有經銷商寫 2022 年是 85% 卡本內蘇維翁，其餘品種沒有找到可靠資料（以前的年份曾混美洛、卡本內弗朗）。葡萄來自納帕多個產區。酒精度約 15.2%。橡木桶陳年的資料有出入（10 個月 35% 新桶，或 12 個月 31% 新桶），這裡不採用。\n酒莊的品飲描述是深石榴色，有黑醋栗、波森莓、接骨木莓、灌木叢和雪松的氣味，尾韻帶甘草、黑胡椒和八角。\n[Orin Swift：2022 Palermo Sell Sheet](https://www.orinswift.com/wp-content/uploads/2025/08/2022-Palermo-Sell-Sheet-DSP-Approved.pdf)\n[Wine.com：Orin Swift Cellars Palermo Cabernet Sauvignon 2022](https://www.wine.com/product/orin-swift-cellars-palermo-cabernet-sauvignon-2022/2068418)\n[Jancis Robinson：2022 Napa Cabernet](https://www.jancisrobinson.com/articles/2022-napa-cabernet)\n\n專業酒評\n以下分數來自零售商與搜尋結果的轉載，沒有逐一打開原文核對。\nWine Spectator：88 分（Total Wine 等零售商轉載，原文需付費）。\nCellarTracker 酒友平均：約 92 分（這是消費者評分，不是專業酒評）。\n沒有找到其他專業酒評家的分數或建議適飲期。\n[Total Wine：Orin Swift Cabernet Sauvignon Palermo 2022](https://www.totalwine.com/p/115981750-1)\n[CellarTracker：Orin Swift Palermo 2022](https://www.cellartracker.com/m/wines/4590243)\n\n適飲階段\n階段\t估計時間\n高峰期（現在）\t2025–2029\n平穩到慢慢下滑（果味變淡、開始出現陳年香氣）\t2030–2033\n走下坡\t2034 以後\n這張表是推估的：沒有找到酒評家給的適飲期。Palermo 屬於果味飽滿、酒精度高、上市就好喝的風格，Wine Spectator 88 分代表是不錯的日常好酒、不是長期陳年型，2022 年又是偏熱的年份，所以高峰期抓上市後的四五年。實際狀況會受保存條件影響。\n\n酒莊定位\nOrin Swift 是 Dave Phinney 在 1998 年創立的納帕酒莊，以搶眼的酒標設計和濃郁、果味奔放的風格出名，代表作是 The Prisoner（已轉賣）、Papillon、Mercury Head 等，2016 年賣給美國最大的酒業集團 E. & J. Gallo。Palermo 是酒莊的入門級納帕卡本內，美國售價約 65 美元，屬於中價位、好入口的酒。\n\n開瓶建議\n醒酒：開瓶後醒 30 分鐘到 1 小時，讓酒精感和橡木味比較融合。\n溫度：16 到 17°C。這支酒精度高，溫度太高會覺得酒精味重，開瓶前可以先放冰箱 30 分鐘。\n酒杯：大的波爾多杯。\n搭配：烤肉、炭烤牛排、漢堡、黑胡椒牛柳、三杯雞、燒烤豬肋排。\n份量：750ml 大約 6 杯，適合 4 到 6 人。\n比較：酒窖裡沒有同酒莊的其他酒款。\n\n開瓶前先檢查\n液面：新酒的液面應該在瓶頸、靠近軟木塞；明顯偏低就不正常。\n瓶封與軟木塞：瓶封下不應該有酒漬滲出或黏膩；軟木塞不應該往外凸。\n酒色：應該是深紫紅到深石榴紅；如果偏磚紅或偏棕，可能曾經過熱。\n沉澱：這麼年輕的酒通常還沒有沉澱，可能有少量酒石結晶，不影響品質。\n保存紀錄：紀錄寫「張瀚書」，是張瀚書送的禮物，之前的存放狀況不清楚；之後放在 7 樓 CAF 酒櫃，狀況應該不錯。",
+    "verdict": "now",
+    "source": "Claude Opus",
+    "by": "Claude",
+    "at": "2026-12-18T15:23:41.639Z"
+   }
   },
   "W268": {
    "wineName": "Château Clerc Milon",
@@ -13593,9 +13740,16 @@
    "status": "active",
    "createdAt": "2026-12-18T15:11:05.593Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-18T15:11:05.593Z",
+   "updatedAt": "2026-12-18T15:23:41.639Z",
    "updatedBy": "Claude",
-   "revision": 1
+   "revision": 2,
+   "assess": {
+    "text": "結論：這支 2017 年 Clerc Milon 今年 9 歲，剛進入高峰期，現在開已經好喝；也還可以再放 8 到 10 年，不用急。\n\n年份背景\n這款酒還沒有照片，無法核對酒標。\n2017 年波爾多 4 月 27 日遭遇大範圍霜害，不少產區減產；靠近吉隆特河的波雅克一般受影響較小，加上 5 月天氣溫暖，酒莊的果實品質大致保住。這個年份整體屬於中上，風格偏優雅、果味清爽，比 2015、2016 早熟好喝。\n這支酒的混調是 60% 卡本內蘇維翁、23% 美洛、14% 卡本內弗朗、2% 小維多、1% 卡門內爾（酒莊公布的數字；有一家零售商寫的比例不同）。\n[Millesima：Château Clerc Milon 2017](https://www.millesima-usa.com/chateau-clerc-milon-2017.html)\n[Wine.com：Chateau Clerc Milon 2017](https://www.wine.com/product/chateau-clerc-milon-2017/422661)\n\n專業酒評\n以下分數來自零售商與酒評網站的轉載，沒有逐一打開原文核對。\nWine Advocate（Lisa Perrotti-Brown）：94 分（有零售商寫 94+）。\nJames Suckling：93 分。\nJeb Dunnuck：93 分，建議適飲期 2025–2037。\nVert de Vin：16.5／20 分（約 93 分）。\nVinous：92 分。\nWine Spectator：建議適飲期 2025–2044（分數未核對）。\nFarr Vintners 標示的適飲期：2025–2038。\n[James Suckling：Clerc Milon 2017](https://www.jamessuckling.com/tasting-notes/125098/chateau-clerc-milon-pauillac-2017)\n[Berry Bros. & Rudd：2017 Clerc Milon](https://www.bbr.com/products-50284-2017-ch-clerc-milon-pauillac)\n[Vinovest：2017 Clerc Milon（含 Wine Spectator 適飲期）](https://www.vinovest.co/trade/france/bordeaux/chateau-clerc-milon-5eme-cru-classe-pauillac/2017)\n\n適飲階段\n階段\t估計時間\n年輕期（果味濃、單寧緊）\t2020–2023\n開始成熟（單寧變柔、香氣打開）\t2024–2025\n高峰期（現在）\t2026–2034\n平穩到慢慢下滑（以陳年香氣為主）\t2035–2040\n走下坡\t2041 以後\n這張表是根據幾位酒評家的適飲期推估的：Jeb Dunnuck 2025–2037、Farr Vintners 2025–2038、Wine Spectator 2025–2044。2017 年是比較早熟的年份，所以高峰期抓 2026–2034，比好年份短一些。以上是推估，實際狀況會受保存條件影響。\n\n酒莊定位\nClerc Milon 是 1855 年梅多克分級的五級酒莊，位在波雅克北邊，緊鄰一級酒莊木桐（Mouton Rothschild）和拉菲，1970 年起由木桐的羅斯柴爾德男爵家族經營。近十幾年品質進步很多，常被拿來當「平價版木桐風格」：黑醋栗、雪松、香料，結構紮實但不粗獷，一般年份可放 15 到 20 年。\n\n開瓶建議\n醒酒：開瓶後倒進醒酒瓶醒 1 小時左右，讓香氣打開。\n溫度：16 到 18°C。台灣室溫偏高，開瓶前可以先放冰箱 20 到 30 分鐘。\n酒杯：大的波爾多杯。\n搭配：炭烤牛排、香草烤羊排、紅燒牛肉、黑胡椒牛柳、熟成硬質起司。\n份量：750ml 大約 6 杯，適合 4 到 6 人。\n\n開瓶前先檢查\n液面：9 年的波爾多，液面應該在瓶頸底部；如果已經落到瓶肩，要留意保存狀況。\n瓶封與軟木塞：瓶封下不應該有酒漬滲出或黏膩；軟木塞不應該往外凸。\n酒色：應該還是深紫紅到深寶石紅；如果杯緣已明顯偏磚紅或偏棕，可能曾經過熱。\n沉澱：這個酒齡通常沉澱不多，開瓶前直立放幾個小時即可。\n保存紀錄：系統裡沒有這瓶的購入來源和日期，之前的存放狀況不清楚；目前放在 7 樓 CAF 整櫃，如果一直放在酒櫃，狀況應該不錯。",
+    "verdict": "now",
+    "source": "Claude Opus",
+    "by": "Claude",
+    "at": "2026-12-18T15:23:41.639Z"
+   }
   },
   "W269": {
    "wineName": "Château Clinet",
@@ -13623,9 +13777,9 @@
    "status": "active",
    "createdAt": "2026-12-18T15:11:05.593Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-18T15:11:05.593Z",
+   "updatedAt": "2026-12-18T15:23:41.639Z",
    "updatedBy": "Claude",
-   "revision": 1,
+   "revision": 2,
    "photo": "images/W247-1797605634818.jpg",
    "thumb": "images/W247-1797605634818-t.jpg",
    "photos": [
@@ -13633,7 +13787,14 @@
      "photo": "images/W247-1797605634818.jpg",
      "thumb": "images/W247-1797605634818-t.jpg"
     }
-   ]
+   ],
+   "assess": {
+    "text": "結論：這支 2001 年 Clinet 今年 25 歲，酒評家給的適飲期大多到 2020 年左右，現在已在尾段，建議優先安排喝掉，不要再久放。\n\n年份背景\n酒標照片尚未核對。\n注意：網路上很多 2001 年的資料是同在玻美侯的 L'Église-Clinet 或 Feytit-Clinet，那是不同的酒莊；以下只採用標明 Château Clinet 的資料。\n2001 年波爾多被 2000 年的光環蓋過，但右岸玻美侯的美洛表現不錯：生長季平順，9 月下旬有降雨，熟得早的美洛大多在雨前採收，酒的果味成熟、結構中等，比 2000 年早熟。\nClinet 以美洛為主，搭配少量卡本內蘇維翁和卡本內弗朗；2001 年的確切比例各來源說法不一（約 75% 到 85% 美洛），沒有找到酒莊公布的數字。\n[Jancis Robinson：2001 – the last affordable Bordeaux vintage](https://www.jancisrobinson.com/articles/2001-the-last-affordable-bordeaux-vintage)\n\n專業酒評\n以下分數來自零售商與酒評網站的轉載，沒有逐一打開原文核對。\nRobert Parker（Wine Advocate）：89 分，零售商轉載的適飲期寫到 2020 年；形容酒色深、帶黑莓與李子乾氣味。\nNeal Martin（Wine Journal，2013 年 7 月）：89 分。\nNeal Martin（Vinous，2019 年）：90 分（零售商頁面轉載）。\n沒有找到這款酒最近幾年的專業酒評或新的適飲期。\n[Wine Investment：Château Clinet 2001](https://www.wineinvestment.com/wine/bordeaux/pomerol/chateau-clinet/clinet/2001)\n[Hedonism：Clinet 2001](https://hedonism.co.uk/products/clinet-2001)\n[Best of Wines：Château Clinet 2001](https://bestofwines.com/wine/wine-producer/chateau-clinet/chateau-clinet-2001.htm)\n\n適飲階段\n階段\t估計時間\n年輕期（果味濃、單寧緊）\t2004–2008\n高峰期\t2009–2020\n平穩到慢慢下滑（現在，以陳年香氣為主）\t2021–2028\n走下坡\t2029 以後\n這張表是根據零售商轉載的 Parker 評語（適飲到 2020 年）和 Neal Martin 2013、2019 年的 89–90 分推估的。2001 年玻美侯屬於中等偏早熟的年份，分數在 90 分上下的酒，多半在 20 年左右過了高峰，之後靠陳年香氣撐住。現在大約在平穩到慢慢下滑的階段，建議這兩三年內喝。以上是推估，實際狀況會受保存條件影響。\n\n酒莊定位\nClinet 是玻美侯高地上的老牌酒莊。1989 年份曾經非常出名，之後一度起伏；1998 年前後由 Laborde 家族買下（各來源年份略有出入），現在由 Ronan Laborde 經營，近年品質穩定在玻美侯的前段班。風格是成熟飽滿的美洛，帶李子、黑櫻桃、松露和可可的氣味。\n[The Wine Cellar Insider：Château Clinet 酒莊介紹](https://www.thewinecellarinsider.com/bordeaux-wine-producer-profiles/bordeaux/pomerol/clinet/)\n\n開瓶建議\n醒酒：老酒不要醒太久。開瓶後先倒一點試試，如果香氣開放，直接倒杯喝；有沉澱的話，換瓶只為了濾掉沉澱，換完 15 到 30 分鐘內就開始喝。\n溫度：16 到 17°C。開瓶前可以先放冰箱 20 分鐘。\n酒杯：大的勃根地杯或波爾多杯，讓陳年香氣散開。\n搭配：烤鴨胸、紅燒豬肋、香菇燉雞、松露料理、熟成起司；口味不要太重、太辣。\n份量：750ml 大約 6 杯，適合 4 到 6 人。\n\n開瓶前先檢查\n液面：25 年的波爾多，液面在瓶肩上緣算正常；落到瓶肩中段以下風險較高，最好先準備備用酒。\n瓶封與軟木塞：瓶封下不應該有酒漬滲出或黏膩；軟木塞可能已經很軟，建議用兩段式開瓶器（Ah-So）或慢慢拔，避免斷塞。\n酒色：應該是石榴紅帶磚紅邊；如果整體已經偏棕、聞起來像醬油或雪莉酒，表示已經氧化過頭。\n沉澱：這個酒齡一定有沉澱。開瓶前一天把酒瓶直立放好，倒酒時慢慢倒，最後一點留在瓶裡。\n保存紀錄：系統裡沒有這瓶的購入來源和日期（備註只有「2026.12 估算價」），之前的存放狀況不清楚；目前放在 7 樓 CAF 整櫃。",
+    "verdict": "past",
+    "source": "Claude Opus",
+    "by": "Claude",
+    "at": "2026-12-18T15:23:41.639Z"
+   }
   },
   "W270": {
    "wineName": "Clos Saint-Denis Grand Cru",
@@ -13661,9 +13822,16 @@
    "status": "active",
    "createdAt": "2026-12-18T15:11:05.593Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-18T15:11:05.593Z",
+   "updatedAt": "2026-12-18T15:23:41.639Z",
    "updatedBy": "Claude",
-   "revision": 1
+   "revision": 2,
+   "assess": {
+    "text": "結論：這支 2005 年 Bertagna 的 Clos Saint-Denis 特級園今年 21 歲，正值高峰期，現在開很合適；保存得好的話還可以再放幾年，但不必再等。\n\n年份背景\n這款酒還沒有照片，無法核對酒標。\n2005 年是勃根地公認的偉大年份：夏天溫暖乾燥、病害少，葡萄熟度和健康度都很好，紅酒顏色深、果味集中、單寧多但成熟。年輕時結構偏緊，特級園一般建議至少放 10 年；酒評普遍認為好的特級園可以陳放 20 到 30 年以上。\n這支是 100% 黑皮諾，來自莫瑞－聖丹尼村（Morey-Saint-Denis）的 Clos Saint-Denis 特級園，位在 Clos de la Roche 和 Clos des Lambrays 之間。\n[Decanter：2005 vintage guide for red Burgundy](https://www.decanter.com/wine/wine-regions/burgundy-wine/2005-vintage-guide-for-red-burgundy-115096/)\n\n專業酒評\n以下分數來自零售商與酒評網站的轉載，沒有逐一打開原文核對。\nStephen Tanzer：92 分，形容口感濃郁、帶奶油感與甜美果味，有礦物骨架、香料和花香，尾韻很長。\nDavid Schildknecht：89–91 分（桶邊評分）。\nBurgundy Report（2009 年品飲）：形容當時香氣已經意外地開放、很討喜。\n另有零售商頁面轉載 Wine Spectator 92 分和「2012 年起可飲」的評語，但看不出評語出自哪位酒評家，僅供參考。\n沒有找到專業酒評給這款酒的明確適飲期。\n[Bordeaux Index：2005 Bertagna Clos Saint-Denis](https://bordeauxindex.com/fine-wine/france/burgundy/bertcd-2005)\n[Sokolin：2005 Bertagna Clos Saint-Denis](https://www.sokolin.com/2005-bertagna-clos-saint-denis)\n[Burgundy Report：Bertagna 2005 Clos Saint-Denis](https://www.burgundy-report.com/2009/01/bertagna-2005-clos-saint-denis/)\n[Berry Bros. & Rudd：2005 Clos Saint-Denis, Domaine Bertagna](https://www.bbr.com/products-20058015200-2005-clos-st-denis-grand-cru-domaine-bertagna)\n\n適飲階段\n階段\t估計時間\n年輕期（果味濃、單寧緊）\t2008–2014\n開始成熟（單寧變柔、香氣打開）\t2015–2020\n高峰期（現在）\t2021–2031\n平穩到慢慢下滑（以陳年香氣為主）\t2032–2038\n走下坡\t2039 以後\n沒有找到這款酒的專業適飲期，這張表是根據 2005 年勃根地的年份建議推估的：Decanter 建議特級園 2013–2015 年起開始適飲，可以陪伴 20 到 30 年以上。Bertagna 的風格偏果味外放，年輕時就算好喝，所以不抓得像頂尖酒莊那麼長。以上是推估，實際狀況會受保存條件影響，勃根地老酒瓶與瓶之間差異也比較大。\n\n酒莊定位\nBertagna 是位在伏舊村（Vougeot）的酒莊，1982 年前後由德國 Reh 家族接手，Eva Reh 主持多年，在夜丘擁有多塊一級園和特級園（例如 Clos de Vougeot、Clos Saint-Denis）。2000 年代起品質明顯提升，屬於中上水準、價格相對合理的酒莊，不算頂尖名莊。Clos Saint-Denis 在莫瑞村的特級園裡屬於較細緻、花香多的風格，帶紅櫻桃、覆盆子、香料，陳年後出現森林地表、蘑菇的氣味。\n[Burgundy Report：Domaine Bertagna 酒莊介紹](https://www.burgundy-report.com/burgundy-report-extra/07-2004/profile-domaine-bertagna-vougeot/)\n\n開瓶建議\n醒酒：不用長時間醒酒。開瓶後倒杯，在杯中慢慢變化即可；有沉澱的話輕輕換瓶，換完 20 到 30 分鐘內喝。\n溫度：15 到 16°C，比波爾多稍涼。開瓶前可以先放冰箱 30 分鐘。\n酒杯：大肚的勃根地杯。\n搭配：烤鴨、紅燒鴨、香菇燉雞、松露或野菇料理、烤乳鴿、口味溫和的軟質起司。\n份量：750ml 大約 6 杯，適合 4 到 6 人。\n\n開瓶前先檢查\n液面：21 年的勃根地，液面在瓶頸下方 3 到 4 公分以內算正常；明顯更低要留意。\n瓶封與軟木塞：瓶封下不應該有酒漬滲出或黏膩；軟木塞不應該往外凸。木塞可能較軟，建議用兩段式開瓶器，慢慢拔。\n酒色：黑皮諾本來就顏色較淺，這個酒齡應該是石榴紅帶橘紅邊；如果整體偏棕、聞起來有醬油或雪莉酒味，可能已經氧化。\n沉澱：可能有少量沉澱。開瓶前一天把酒瓶直立放好，倒酒時慢慢倒。\n保存紀錄：系統裡沒有這瓶的購入來源和日期（備註只有「2026.12 估算價」），之前的存放狀況不清楚；目前放在 7 樓 CAF 整櫃。勃根地對溫度變化比較敏感，保存紀錄不明時開瓶要多注意。",
+    "verdict": "now",
+    "source": "Claude Opus",
+    "by": "Claude",
+    "at": "2026-12-18T15:23:41.639Z"
+   }
   },
   "W271": {
    "wineName": "RWT Bin 798",
@@ -13691,9 +13859,16 @@
    "status": "active",
    "createdAt": "2026-12-18T15:11:05.593Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-18T15:11:05.593Z",
+   "updatedAt": "2026-12-18T15:23:41.639Z",
    "updatedBy": "Claude",
-   "revision": 1
+   "revision": 2,
+   "assess": {
+    "text": "結論：這支 2022 年奔富 RWT Bin 798 今年才 4 歲，還很年輕、單寧緊，建議再放 3 到 5 年再開；之後可以放到 2040 年代。\n\n年份背景\n這款酒還沒有照片，無法核對酒標。\n2022 年巴羅莎是涼爽的年份：冬天雨水充足，但霜害、冰雹和強風讓果串變小、產量偏低；夏天涼爽、成熟期拉長，酒的風味比較細緻複雜。Decanter 給這個年份 4／5 分，Vinous 也形容是非常出色的巴羅莎年份。\n這支是 100% 巴羅莎谷希拉，在法國橡木桶（67% 新桶）熟成 14 個月。和葛蘭許（Grange）用美國橡木桶不同，RWT 走法國桶、偏細緻的路線。\n[Decanter：Barossa Shiraz 2022 vintage report](https://www.decanter.com/wine-reviews-tastings/barossa-shiraz-2022-vintage-report-and-top-scoring-wines-534469/)\n[Vinous：Barossa 2022: Run, Don't Walk](https://vinous.com/articles/barossa-2022-run-don-t-walk-aug-2024)\n\n專業酒評\n以下分數來自零售商與酒評網站的轉載，沒有逐一打開原文核對。\nErin Larkin（Wine Advocate，2024 年 7 月）：96 分，建議適飲期 2024–2042；說它現在還遠遠沒到適飲。\nHuon Hooke（The Real Review）：96 分。\nColin Hay（The Drinks Business）：96 分。\nDan Murphy's 品酒小組：96 分。\nJames Suckling（2024 年 8 月）：95 分。\n奔富官方建議最佳品飲期：2026–2050。\n[James Suckling：Penfolds RWT Bin 798 2022](https://www.jamessuckling.com/tasting-notes/268071/penfolds-shiraz-barossa-valley-bin-798-rwt-2022)\n[Penfolds 官網：RWT Bin 798 2022](https://penfolds.com/zh-tw/rwt-bin-798-barossa-valley-shiraz-2022-gift-box-8097112.html)\n[Dan Murphy's：Penfolds RWT Shiraz 2022](https://www.danmurphys.com.au/product/DM_911292/penfolds-rwt-shiraz-2022)\n[FINE+RARE：2022 RWT Bin 798](https://frw.co.uk/product/66ddf9378ab492c3c142e9e4/2022-rwt-bin-798-shiraz-penfolds)\n\n適飲階段\n階段\t估計時間\n年輕期（現在，果味濃、單寧緊）\t2024–2029\n高峰期\t2030–2042\n平穩到慢慢下滑（以陳年香氣為主）\t2043–2050\n走下坡\t2051 以後\n這張表是根據 Erin Larkin 的 2024–2042 和奔富官方的 2026–2050 推估的。Larkin 也說這支酒現在還遠沒準備好，加上 2022 年是涼爽、結構好的年份，所以高峰期抓 2030–2042。以上是推估，實際狀況會受保存條件影響。\n\n酒莊定位\n奔富是澳洲最有名的酒廠，RWT（Red Winemaking Trial）是 1997 年首釀的巴羅莎希拉，定位僅次於葛蘭許，和 St Henri、Magill Estate 同屬高階系列。風格濃郁但比葛蘭許細緻，帶黑莓、李子、摩卡、香料和法國橡木的煙燻味，好年份可放 20 年以上。\n\n開瓶建議\n醒酒：如果現在就要開，至少醒 2 到 3 小時，最好前一晚先試一杯看看；放到 2030 年後再開，醒 1 小時左右即可。\n溫度：16 到 18°C。台灣室溫偏高，開瓶前可以先放冰箱 20 到 30 分鐘。\n酒杯：大的波爾多杯或希拉杯。\n搭配：炭烤牛排、烤羊排、BBQ 豬肋排、紅燒牛腩、黑胡椒牛肉。\n份量：750ml 大約 6 杯，適合 4 到 6 人。\n比較：酒窖裡另有奔富 Bin 707 Cabernet Sauvignon 1996（W274），那支已經 30 歲，建議先喝 Bin 707，這支 RWT 再放幾年。\n\n開瓶前先檢查\n液面：新酒液面應該在瓶頸，若明顯低於瓶頸底部要留意。\n瓶封與軟木塞：瓶封下不應該有酒漬滲出或黏膩；軟木塞不應該往外凸。\n酒色：應該是很深的紫黑色；如果已經偏磚紅，可能曾經過熱。\n沉澱：這個酒齡幾乎不會有沉澱。\n保存紀錄：系統裡沒有這瓶的購入來源和日期，之前的存放狀況不清楚；目前放在 7 樓 CAF 整櫃，要長期陳放的話記得維持恆溫。",
+    "verdict": "hold",
+    "source": "Claude Opus",
+    "by": "Claude",
+    "at": "2026-12-18T15:23:41.639Z"
+   }
   },
   "W272": {
    "wineName": "Roodeberg Red",
@@ -13721,9 +13896,16 @@
    "status": "active",
    "createdAt": "2026-12-18T15:11:05.593Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-18T15:11:05.593Z",
+   "updatedAt": "2026-12-18T15:23:41.639Z",
    "updatedBy": "Claude",
-   "revision": 1
+   "revision": 2,
+   "assess": {
+    "text": "結論：這支 2003 年 KWV Roodeberg 今年 23 歲，原本是適合在 10 年內喝的日常款紅酒，現在很可能已經過了適飲期，建議盡快開來確認，不要再放。\n\n年份背景\n這款酒還沒有照片，無法核對酒標。\n2003 年是南非公認的好年份，官方採收報告說是近年最好的年份之一，紅酒顏色深、果味集中；Jancis Robinson 也形容 2003 年對南非開普產區紅酒是特別好的一年。不過 Decanter 的年份指南對 2003 年南非紅酒的建議是「盡快喝」。\nRoodeberg 是 KWV 自 1949 年推出的經典紅酒混調，混調比例每年依年份調整，早期以仙梭為主，後來多用卡本內蘇維翁、希拉、美洛等。2003 年的確切比例沒有找到可靠資料（Meininger 的資料只寫卡本內蘇維翁，與一般說的混調不一致），需要看酒標確認。\n[SAWIS：South African Wine Harvest Report 2003](https://sawis.co.za/info/download/SOUTH_AFRICAN_WINE_HARVEST_REPORT_2003.pdf)\n[Jancis Robinson：Waterford Estate Cabernet Sauvignon 2003（提到 2003 年份）](https://www.jancisrobinson.com/articles/waterford-estate-cabernet-sauvignon-2003-stellenbosch)\n[Wine Magazine：SA wine history: The forbidden fruit that was Roodeberg](https://winemag.co.za/?p=45886)\n\n專業酒評\n以下分數來自零售商與酒評網站的轉載，沒有逐一打開原文核對。\nAnthony Gismondi：85 分（15.25／20），形容有煙燻、李子乾、菸草、黑櫻桃、黑橄欖、草本和鐵質的氣味。\nMeininger：86 分，提到青椒、黑醋栗、一點動物氣息，帶些草本青澀感。\n沒有找到給這款酒的適飲期，也沒有大型酒評媒體的正式評論。\n[Gismondi on Wine：KWV Roodeberg 2003](https://gismondionwine.com/tasting-notes/200612/kwv-roodeberg-2003?note=8923)\n[Meininger：2003 KWV Roodeberg](https://www.meininger.de/en/wine/awarded-wines/2003-kwv-roodeberg)\n[Wine.com：KWV Roodeberg Red 2003](https://www.wine.com/product/kwv-roodeberg-red-2003/83388)\n\n適飲階段\n階段\t估計時間\n高峰期\t2006–2012\n平穩到慢慢下滑（以陳年香氣為主）\t2013–2018\n走下坡（現在）\t2019 以後\n沒有找到這款酒的專業適飲期，這張表是根據酒款定位和分數推估的：Roodeberg 是價位親民的日常款，85–86 分的紅酒通常在 5 到 10 年內最好喝；Decanter 對 2003 年南非紅酒的建議也是盡快喝。到現在 23 年，很可能已經在走下坡，只剩少數保存極好的瓶子還有陳年香氣。以上是推估，實際狀況會受保存條件影響。\n\n酒莊定位\nKWV 是南非歷史最悠久、規模最大的酒商之一，前身是 1918 年成立的釀酒合作社。Roodeberg 是它最有名的紅酒品牌之一，過去長期以外銷為主，南非國內很難買到，要透過有 KWV 配額的人才拿得到，2004 年後才在國內自由販售。定位是平價、易飲的日常紅酒，不是為長期陳年設計的酒。\n[KWV 官網：Roodeberg](https://kwv.co.za/our-company/our-brands/roodeberg/)\n\n開瓶建議\n醒酒：不要醒酒。開瓶後先倒一小杯試試，如果還有果味和乾燥花、皮革等陳年香氣，就直接倒杯喝完；換瓶只為了濾沉澱。\n溫度：16°C 左右。\n酒杯：一般紅酒杯即可。\n搭配：滷味、紅燒肉、烤香腸、家常牛肉料理；如果酒已經變淡，可以拿來入菜燉牛肉。\n份量：750ml 大約 6 杯，適合 4 到 6 人。\n\n開瓶前先檢查\n液面：23 年的酒，液面落到瓶肩上緣算可以接受；落到瓶肩中段以下，酒很可能已經氧化。\n瓶封與軟木塞：瓶封下有酒漬滲出或黏膩、軟木塞外凸或內陷，都表示曾經漏氣或過熱。木塞可能已經乾脆，建議用兩段式開瓶器慢慢拔。\n酒色：如果已經整體偏棕、像紅茶色，聞起來像醬油、雪莉酒或醋，就是過期了。\n沉澱：這個酒齡一定有沉澱。開瓶前一天把酒瓶直立放好，倒酒時慢慢倒。\n保存紀錄：系統裡沒有這瓶的購入來源和日期，之前的存放狀況不清楚；目前放在 7 樓 CAF 整櫃。保存紀錄不明的平價老酒，開瓶時最好準備一支備用酒。",
+    "verdict": "past",
+    "source": "Claude Opus",
+    "by": "Claude",
+    "at": "2026-12-18T15:23:41.639Z"
+   }
   },
   "W273": {
    "wineName": "Monte Diavoli",
@@ -13751,9 +13933,16 @@
    "status": "active",
    "createdAt": "2026-12-18T15:11:05.593Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-18T15:11:05.593Z",
+   "updatedAt": "2026-12-18T15:23:41.639Z",
    "updatedBy": "Claude",
-   "revision": 1
+   "revision": 2,
+   "assess": {
+    "text": "結論：這支 2021 年 Masseria Cuturi 的 Monte Diavoli 今年 5 歲，已經進入好喝的階段，現在開很合適；也還可以再放 4 到 5 年。\n\n年份背景\n這款酒還沒有照片，無法核對酒標。\n酒名寫的是 Monte Diavoli，應該就是 Masseria Cuturi 1881 的單一園 Primitivo di Manduria DOC「Monte Diavoli」，是酒莊的頂級款。\n2021 年普利亞夏天炎熱乾旱，7、8 月高溫讓產量減少，但各方報導大多認為葡萄健康、品質良好，紅酒果味成熟濃郁。這部分只找到酒廠和進口商的說法，沒有找到獨立的年份報告。\n這支是 100% 普里米蒂沃（Primitivo），名稱來自莊園裡一小塊地勢較高、叫「Monte dei Diavoli」的葡萄園。不鏽鋼槽發酵、浸皮約 30 天，再放法國大橡木桶熟成；熟成時間資料不一（18 個月到約 2 年），2021 年產量約 2,200 瓶。\n[Gambero Rosso International：Masseria Cuturi 新聞頁](https://www.gamberorossointernational.com/?p=559566)\n[Gambero Rosso：Primitivo di Manduria Monte Diavoli 2019](https://www.gamberorosso.it/?p=178216)\n\n專業酒評\n以下分數來自零售商與酒評網站的轉載，沒有逐一打開原文核對。\nGambero Rosso International（2025 年評分）：2021 年份 92 分，描述有藍莓、皮革和香料的氣味。\nFalstaff：2020 年份（不是這支 2021）92 分，可當作這款酒水準的參考。\n沒有找到 2021 年份的其他專業酒評或適飲期。\n[Falstaff：Masseria Cuturi 2020 Monte Diavoli](https://www.falstaff.com/en/wines/masseria-cuturi-2020-monte-diavoli-primitivo-di-manduria-doc-1)\n\n適飲階段\n階段\t估計時間\n年輕期（果味濃、橡木味明顯）\t2023–2025\n高峰期（現在）\t2026–2031\n平穩到慢慢下滑（以陳年香氣為主）\t2032–2035\n走下坡\t2036 以後\n沒有找到這款酒的專業適飲期，這張表是根據酒款風格推估的：頂級的 Primitivo di Manduria 果味濃、酒精度高、經過兩年左右橡木桶，一般在裝瓶後 3 到 10 年最好喝。2021 年是炎熱的年份，酒偏成熟濃郁，所以高峰期抓 2026–2031。以上是推估，實際狀況會受保存條件影響。\n\n酒莊定位\nMasseria Cuturi 位在普利亞南部曼杜里亞（Manduria）一帶，是一座歷史悠久的莊園，現在以有機方式種植，主力是當地的普里米蒂沃，還有 Tumà、Chidro 等酒款。Monte Diavoli 是產量很少的頂級款，風格濃郁飽滿，帶黑莓、李子乾、香料和橡木的氣味，屬於近年受酒評肯定的新興酒莊。\n[Jancis Robinson：Masseria Cuturi 1881 酒莊頁](https://www.jancisrobinson.com/producers/masseria-cuturi-1881)\n\n開瓶建議\n醒酒：開瓶後醒 45 分鐘到 1 小時，讓橡木味和酒精感收斂。\n溫度：16 到 17°C。這類酒精度高的酒溫度太高會很沖，開瓶前先放冰箱 30 分鐘。\n酒杯：大的波爾多杯。\n搭配：紅燒肉、三杯雞、烤肋排、茄汁燉牛肉、義大利肉醬麵、熟成硬質起司。\n份量：750ml 大約 6 杯，適合 4 到 6 人。\n\n開瓶前先檢查\n液面：5 年的酒，液面應該在瓶頸；如果明顯偏低，要留意保存狀況。\n瓶封與軟木塞：瓶封下不應該有酒漬滲出或黏膩；軟木塞不應該往外凸。\n酒色：應該是深紫紅到深寶石紅；如果已經偏磚紅，可能曾經過熱。\n沉澱：這個酒齡通常沉澱不多，開瓶前直立放幾個小時即可。\n保存紀錄：系統裡沒有這瓶的購入來源和日期（備註只有「海外售價」），之前的存放狀況不清楚；目前放在 7 樓 CAF 整櫃。",
+    "verdict": "now",
+    "source": "Claude Opus",
+    "by": "Claude",
+    "at": "2026-12-18T15:23:41.639Z"
+   }
   },
   "W274": {
    "wineName": "Bin 707 Cabernet Sauvignon",
@@ -13781,9 +13970,16 @@
    "status": "active",
    "createdAt": "2026-12-18T15:11:05.593Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-18T15:11:05.593Z",
+   "updatedAt": "2026-12-18T15:23:41.639Z",
    "updatedBy": "Claude",
-   "revision": 1
+   "revision": 2,
+   "assess": {
+    "text": "結論：這支 1996 年奔富 Bin 707 今年 30 歲，好年份、結構強，保存得好的話應該還有陳年風味，但已經在尾段，建議優先安排喝掉，不要再久放。\n\n年份背景\n這款酒還沒有照片，無法核對酒標。\n1996 年是南澳公認的好年份，Decanter 把巴羅莎、麥克拉倫谷和庫納瓦拉列為表現最好的產區，特別是庫納瓦拉的卡本內；Yalumba 也形容 1996 年是巴羅莎很棒的生長季。\n這支是 100% 卡本內蘇維翁，Bin 707 一向是南澳多產區調配（常見巴羅莎、庫納瓦拉、麥克拉倫谷等）；1996 年的確切產區比例和桶陳方式沒有找到資料，Bin 707 一般用新的美國橡木桶熟成 16 個月左右。\n[Decanter：1996 vintage guide for red Australia](https://www.decanter.com/learn/vintage-guides/australia-vintage-guide/1996-vintage-guide-for-red-australia-115951/)\n\n專業酒評\n以下分數來自零售商與酒評網站的轉載，沒有逐一打開原文核對。\nJeremy Oliver：96 分，說可能是近二十年最好的 Bin 707 之一。\nLangtons 拍賣網列出三位澳洲酒評家的分數：97、96、96 分，評為「Exceptional」。\nAnthony Gismondi：93 分（17.25／20）。\nWine Advocate：91 分，形容有成熟黑醋栗、黑櫻桃、桑葚和檀香的氣味。\n零售商標示的陳放建議是 5 到 15 年（2004–2014），這是早期的建議；2014 年有飲家留言說它當時仍在巔峰。沒有找到最近幾年的專業酒評或新的適飲期。\n[Langtons：1996 Penfolds Bin 707](https://www.langtons.com.au/10304-1996-1.html)\n[Nick's Wine Merchants：1996 Penfolds Bin 707](https://www.nicks.com.au/1996-penfolds-bin-707-cabernet-sauvignon)\n[Gismondi on Wine：Penfolds Bin 707 1996](https://gismondionwine.com/tasting-notes/199903/penfolds-cabernet-sauvignon-bin-707-1996?note=2689)\n[FINE+RARE：1996 Bin 707](https://frw.co.uk/product/612ec280010000000000764c/1996-bin-707-penfolds)\n[Delectable：Penfolds Bin 707 1996](https://delectable.com/wine/penfolds/bin-707-cabernet-sauvignon/1996)\n\n適飲階段\n階段\t估計時間\n年輕期（果味濃、單寧緊）\t1999–2005\n開始成熟（單寧變柔、香氣打開）\t2006–2010\n高峰期\t2011–2022\n平穩到慢慢下滑（現在，以陳年香氣為主）\t2023–2030\n走下坡\t2031 以後\n這張表是根據零售商的 2004–2014 陳放建議、2014 年「仍在巔峰」的飲家留言，以及 Bin 707 一向濃郁、耐放的風格推估的。1996 年是好年份、分數高，比早期建議撐得久，但到 30 歲已經在平穩到慢慢下滑的階段，建議這幾年內喝。以上是推估，實際狀況會受保存條件影響，這個酒齡瓶與瓶差異很大。\n\n酒莊定位\n奔富是澳洲最有名的酒廠，Bin 707 是旗下最頂級的卡本內蘇維翁，常被稱為「卡本內版的葛蘭許」，1964 年首釀。風格濃郁厚實，帶黑醋栗、雪松、薄荷、摩卡和美國橡木的香草味，好年份可陳放 20 到 30 年。\n\n開瓶建議\n醒酒：老酒不要醒太久。開瓶後先倒一點試試；有沉澱的話輕輕換瓶，換完 15 到 30 分鐘內開始喝，讓香氣在杯中慢慢打開。\n溫度：16 到 18°C。開瓶前可以先放冰箱 20 分鐘。\n酒杯：大的波爾多杯。\n搭配：炭烤牛排、烤羊排、紅燒牛腩、滷牛腱、熟成硬質起司。\n份量：750ml 大約 6 杯，適合 4 到 6 人。\n比較：酒窖裡另有奔富 RWT Bin 798 2022（W271），那支還很年輕；建議先喝這支 Bin 707，RWT 再放幾年。\n\n開瓶前先檢查\n液面：30 年的酒，液面在瓶肩上緣算正常；落到瓶肩中段以下風險較高，最好準備備用酒。\n瓶封與軟木塞：瓶封下不應該有酒漬滲出或黏膩；軟木塞可能很軟、容易斷，建議用兩段式開瓶器（Ah-So）慢慢拔。瓶頸如果有奔富「重新換塞（Re-corking Clinic）」的標籤，表示曾經檢查補酒過，是加分。\n酒色：應該是深石榴紅帶磚紅邊；如果整體偏棕、聞起來像醬油或雪莉酒，表示已經氧化過頭。\n沉澱：這個酒齡一定有沉澱。開瓶前一天把酒瓶直立放好，倒酒時慢慢倒，最後一點留在瓶裡。\n保存紀錄：系統裡沒有這瓶的購入來源和日期，之前的存放狀況不清楚；目前放在 7 樓 CAF 整櫃。",
+    "verdict": "past",
+    "source": "Claude Opus",
+    "by": "Claude",
+    "at": "2026-12-18T15:23:41.639Z"
+   }
   },
   "W275": {
    "wineName": "Joseph Phelps Estate Grown Sauvignon Blanc",
@@ -13811,9 +14007,16 @@
    "status": "active",
    "createdAt": "2026-12-18T15:11:05.593Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-18T15:11:05.593Z",
+   "updatedAt": "2026-12-18T15:23:41.639Z",
    "updatedBy": "Claude",
-   "revision": 1
+   "revision": 2,
+   "assess": {
+    "text": "結論：這支 2025 年 Joseph Phelps 聖海倫娜自有園白蘇維濃才上市一年左右，正是果香最新鮮的時候，現在開正好；建議 2029 年前喝完，不必久放。\n\n年份背景\n這款酒還沒有照片，無法核對酒標。\n2025 年納帕谷是涼爽、平穩的年份：夏天比往年涼，沒有明顯熱浪，8 月中開始採收，產量回升、品質好，白酒的酸度清爽。\n這款白蘇維濃全部用酒莊在聖海倫娜 Home Ranch 園的自家葡萄。以 2024 年份的資料來看，做法是 100% 白蘇維濃（含部分 Musqué 品系），在法國橡木桶發酵、不做乳酸發酵，桶陳約 10 個月。2025 年份的釀造細節還沒查到，應該相近。\n[Wine Institute：California 2025 Harvest Report](https://wineinstitute.org/press-releases/california-2025-harvest-report-a-mild-season-brings-concentrated-flavors-and-bright-acidity/)\n[Wine Industry Advisor：2025 Napa Valley 年份記者會](https://wineindustryadvisor.com/2025/11/14/2025-napa-valley-press-conference-a-vintage-worth-waiting-for-where-patience-was-rewarded/)\n\n專業酒評\n2025 年份還沒找到公開的酒評分數。\n參考前一個年份 2024：Jeb Dunnuck 93 分（零售商轉載），零售商標示建議適飲期 2025–2029；Wine Spectator 和 Jancis Robinson 也評過 2024 年份，但分數沒看到。\n[Jancis Robinson：Joseph Phelps Sauvignon Blanc 2024 St Helena](https://www.jancisrobinson.com/tastings/323359)\n[Wine Spectator：Joseph Phelps Sauvignon Blanc St. Helena 2024](https://www.winespectator.com/wine/wine-detail/id/1333755/name/joseph-phelps-sauvignon-blanc-st-helena-2024/guest)\n\n適飲階段\n階段\t估計時間\n高峰期（現在，果香最新鮮）\t2026–2029\n平穩到慢慢下滑（果香變淡、桶味和堅果味變明顯）\t2030–2032\n走下坡\t2033 以後\n這張表是參考 2024 年份的建議適飲期（上市後約 4 到 5 年），往後推一年估的。這是桶發酵的白蘇維濃，比一般清爽型耐放一點，但重點還是新鮮果香，所以高峰期抓 2026–2029。以上是推估，實際狀況會受保存條件影響。\n\n酒莊定位\nJoseph Phelps 1973 年在聖海倫娜創立，是納帕谷的代表性酒莊之一，招牌是波爾多式混調 Insignia。這款白蘇維濃產自酒莊所在的 Home Ranch 園，產量不大（2024 年約 2,380 箱），屬於酒莊的日常款，風格是柑橘、白桃、草本加一點桶味，口感比紐西蘭白蘇維濃圓潤。\n\n開瓶建議\n醒酒：不用醒酒，開瓶直接倒；在杯裡放 10 到 15 分鐘，香氣會更開。\n溫度：8 到 10°C。從酒櫃拿出來後放冰箱 30 分鐘左右，或用冰桶加冰水冰 15 分鐘。\n酒杯：白酒杯，杯口稍窄的較好。\n搭配：生蠔、鹽烤魚、白斬雞、蘆筍、山羊起司、泰式涼拌、鹽水蝦。\n份量：750ml 大約 6 杯，適合 4 到 6 人。\n比較：酒窖裡另有同酒莊的 Insignia（2012、2019、2021 Claire 借放、2023）、Chenoweth Vineyard 黑皮諾 2023 和 Proem No. 5 夏多內 2022。這支白蘇維濃最不耐放，建議先喝；Insignia 都還可以再放。\n\n開瓶前先檢查\n液面：這麼年輕的酒，液面應該在瓶頸、接近瓶塞下方；明顯偏低要留意。\n瓶封與軟木塞：瓶封下不應該有酒漬滲出；瓶塞不應該往外凸（從美國帶回，途中如果受熱可能會這樣）。\n酒色：應該是淡檸檬黃、帶一點綠光；如果已經偏金黃或偏褐，可能受過熱。\n沉澱：年輕白酒一般沒有沉澱；如果看到白色細小結晶，是酒石酸結晶，無害。\n保存紀錄：這瓶是 2026 年 10 月在美國買的（約 60 美元），從美國帶回；運送途中有沒有受熱不清楚，之後一直放在 7 樓 CAF 酒櫃的話，狀況應該不錯。",
+    "verdict": "now",
+    "source": "Claude Opus",
+    "by": "Claude",
+    "at": "2026-12-18T15:23:41.639Z"
+   }
   },
   "W276": {
    "wineName": "Leflaive & Associés Auxey-Duresses",
@@ -13841,9 +14044,16 @@
    "status": "active",
    "createdAt": "2026-12-18T15:11:05.593Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-18T15:11:05.593Z",
+   "updatedAt": "2026-12-18T15:23:41.639Z",
    "updatedBy": "Claude",
-   "revision": 1
+   "revision": 2,
+   "assess": {
+    "text": "結論：這支 2022 年 Leflaive & Associés 奧克塞-迪雷斯（Auxey-Duresses）白酒今年 4 歲，已經進入好喝的階段，現在開很適合；也可以再放 3 到 4 年，但不建議久放。\n\n年份背景\n這款酒還沒有照片，無法核對酒標。\n2022 年勃根地是炎熱、乾燥的年份（有紀錄以來第二熱的年份之一），前一年霜害後產量大幅回升。白酒普遍評價很好，常被拿來和 2017、2020 比較：果味成熟，比 2020 少一點衝勁、但更精準，酒精偏高的例子較少。\n這支酒的葡萄來自 Auxey-Duresses 的 Melin 小區，約 1.28 公頃。葡萄是向外採購、由通過生物動力法認證的農友種植，所以掛 Leflaive & Associés，而不是 Domaine Leflaive。手工採收，每天把葡萄汁運到普里尼-蒙哈榭（Puligny-Montrachet），由 Domaine Leflaive 的團隊負責發酵和培養；橡木桶陳 12 個月（20% 新桶），再放不鏽鋼槽 6 個月後裝瓶。\n[Wilson Daniels：Auxey-Duresses 2022](https://wilsondaniels.com/?p=70354)\n[Domaine Leflaive：Auxey-Duresses Blanc 技術資料](https://leflaive.fr/en_US/winepdf/auxey-duresses-blanc)\n[Berry Bros. & Rudd：Burgundy 2022 年份報告](https://www.bbr.com/editorial/2023/burgundy-2022-vintage-report)\n\n專業酒評\n沒有找到這支酒 2022 年份公開的酒評分數。進口商的描述是：香氣兼具檸檬和豐潤感，帶一點新鮮杏仁，濃郁度中等，比普里尼的風格輕盈。\n要注意：網路上很多「Auxey-Duresses 2022」的分數是 Olivier Leflaive（另一家公司）的，不是這支，不能拿來對照。\n[Italian Wine Merchants：Leflaive & Associés Auxey-Duresses 2022](https://italianwinemerchants.com/wines/Domaine-Leflaive-Leflaive-and-Associes-Auxey-Duresses-2022-750ml-2022-w050518250)\n\n適飲階段\n階段\t估計時間\n高峰期（現在）\t2025–2030\n平穩到慢慢下滑（果香轉淡、出現堅果和蜂蜜味）\t2031–2033\n走下坡\t2034 以後\n沒有酒評家的適飲期可參考，這張表是依村莊級白酒的一般表現估的：Auxey-Duresses 村莊級白酒通常裝瓶後 2 到 3 年開始好喝，好的酒莊可以放 8 到 10 年。2022 年熱、果味成熟，早期就好喝，所以高峰期抓 2025–2030。以上是推估，實際狀況會受保存條件影響。\n\n酒莊定位\nDomaine Leflaive 是普里尼-蒙哈榭最有名的白酒酒莊之一，擁有 Montrachet、Chevalier-Montrachet 等特級園，長年採用生物動力法。Leflaive & Associés 是酒莊用採購葡萄釀的系列，由同一個團隊釀造，價格比酒莊自有園的酒親民，算是用較低的價格體驗 Leflaive 的風格。Auxey-Duresses 位在默爾索（Meursault）旁邊，是性價比高的村莊。\n\n開瓶建議\n醒酒：不用醒酒；開瓶後先倒一杯，放 10 到 20 分鐘香氣會更開。\n溫度：10 到 12°C，不要太冰，不然香氣出不來。從酒櫃拿出來放冰箱 20 分鐘左右即可。\n酒杯：勃根地白酒杯（杯肚較寬）。\n搭配：奶油煎干貝、清蒸魚、白醬雞肉、烤雞、菇類料理、鹽烤透抽、康堤起司。\n份量：750ml 大約 6 杯，適合 4 到 6 人。\n\n開瓶前先檢查\n液面：年輕的酒，液面應該在瓶頸、接近軟木塞下方。\n瓶封與軟木塞：瓶封下不應該有酒漬滲出或黏膩；軟木塞不應該往外凸。\n酒色：應該是淡金黃或檸檬黃；如果已經明顯偏深金色或琥珀色，可能有提前氧化的問題（勃根地白酒偶爾會有）。\n沉澱：一般沒有沉澱；如果有白色細小結晶，是酒石酸結晶，無害。\n保存紀錄：沒有記錄購買來源和日期，之前的存放狀況不清楚；如果一直放在酒櫃，狀況應該不錯。",
+    "verdict": "now",
+    "source": "Claude Opus",
+    "by": "Claude",
+    "at": "2026-12-18T15:23:41.639Z"
+   }
   },
   "W277": {
    "wineName": "Chablis Grand Cru Les Clos",
@@ -13871,9 +14081,16 @@
    "status": "active",
    "createdAt": "2026-12-18T15:11:05.593Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-18T15:11:05.593Z",
+   "updatedAt": "2026-12-18T15:23:41.639Z",
    "updatedBy": "Claude",
-   "revision": 1
+   "revision": 2,
+   "assess": {
+    "text": "結論：這支 2010 年 William Fèvre 夏布利特級園 Les Clos 今年 16 歲，正值高峰期，現在開很好喝；保存好的話還可以再放幾年，但白酒有提前氧化的風險，不建議放太久。\n\n年份背景\n這款酒還沒有照片，無法核對酒標。\n2010 年是夏布利的好年份：開花期天氣冷又多雨，產量明顯減少（不少酒莊少了 25% 到 40%），但留下的葡萄濃縮、酸度很好，酒的結構緊實、礦物感強，被認為很耐陳放。William Fèvre 的釀酒師 Didier Séguier 也認為 2010 是很適合長期陳放的偉大年份。Decanter 給 2010 年夏布利 5／5 分。\nLes Clos 是夏布利 7 塊特級園裡面積最大、公認最好的一塊，酒體最厚實，也最耐放。\n[Vinous：Chablis 2010 and 2009](https://billing.vinous.com/articles/chablis-2010-and-2009-jul-2011)\n[Decanter：2010 white Burgundy vintage guide](https://www.decanter.com/learn/vintage-guides/2010-white-burgundy-vintage-guide-260862)\n\n專業酒評\n以下分數來自零售商轉載，沒有逐一打開原文核對；不同零售商對評語出處的標示有些不一致。\nAllen Meadows（Burghound，2012 年 9 月）：97 分。\nAntonio Galloni（Wine Advocate，2012 年 8 月）：95+ 分；Wine Advocate 的評語預估成熟期是 2014 年以後。\nAntonio Galloni（Vinous）：95 分。\nCellarTracker 有網友 2023 年 12 月的筆記說，這支酒當時還在很長的適飲期前段（前提是沒有提前氧化）。\n[Farr Vintners：2010 William Fèvre Les Clos](https://www.farrvintners.com/wine.php?preset=1&wine=32570)\n[Fine & Rare：2010 Chablis Les Clos, William Fèvre](https://frw.co.uk/product/612ec2800100000000014f5c/2010-chablis-les-clos-william-fevre)\n[Justerini & Brooks：William Fèvre Les Clos 2010](https://www.justerinis.com/fine-wines/france/burgundy/william-fevre/chablis-les-clos-grand-cru/2010)\n\n適飲階段\n階段\t估計時間\n年輕期（酸度高、礦物感緊）\t2012–2017\n開始成熟（香氣打開）\t2018–2021\n高峰期（現在）\t2022–2030\n平穩到慢慢下滑（以陳年香氣為主）\t2031–2035\n走下坡\t2036 以後\n沒有找到酒評家寫明的結束年份。這張表是依 Wine Advocate 的「2014 年以後成熟」、2023 年網友筆記說還在適飲期前段，加上 Les Clos 好年份一般可放 15 到 25 年估的。2010 年酸度高、結構好，所以高峰期抓 2022–2030。白酒有提前氧化的風險，以上是推估，實際狀況會受保存條件影響。\n\n酒莊定位\nWilliam Fèvre 是夏布利最重要的酒莊之一，持有的特級園面積在當地數一數二，1998 年起由香檳 Henriot 家族經營，之後品質大幅提升。釀法上新桶比例很低，保留夏布利的礦物感和酸度。Les Clos 是酒莊的旗艦之一，風格厚實、緊密，年輕時偏硬，陳放後會出現蜂蜜、烤杏仁、海水和打火石的香氣。\n\n開瓶建議\n醒酒：先開瓶倒一杯試喝，如果香氣還緊，倒進醒酒瓶醒 30 分鐘左右。\n溫度：12 到 14°C，不要太冰。從酒櫃拿出來放冰箱 15 到 20 分鐘即可。\n酒杯：勃根地白酒杯。\n搭配：生蠔、清蒸石斑、奶油煎干貝、蒜香龍蝦、白醬雞肉、康堤起司。\n份量：750ml 大約 6 杯，適合 4 到 6 人。\n比較：酒窖裡另有同酒莊的 Les Clos 2006、Les Clos 2008 和一級園 Vaulorent 2008。建議先喝 2006，再喝一級園 Vaulorent 2008，然後是 Les Clos 2008，這支 2010 最後喝；也可以找機會把幾個年份的 Les Clos 一起開來比較。\n\n開瓶前先檢查\n液面：16 年的白酒，液面在瓶頸底部算正常；落到瓶肩就要留意。\n瓶封與軟木塞：瓶封下不應該有酒漬滲出或黏膩；瓶塞不應該往外凸。有說法指 William Fèvre 從 2010 年份起改用 Diam 技術塞，比較不容易有木塞味，但沒查到酒莊的正式說法。\n酒色：應該是金黃色，帶一點綠光或轉成較深的金色都正常；如果偏琥珀或褐色，可能已經提前氧化。\n沉澱：一般沒有沉澱；如果有白色細小結晶，是酒石酸結晶，無害。\n保存紀錄：這瓶是買來的，備註只記了 2026 年 12 月查的海外同年份行情（約 NT$5,400–6,900），購買時間和之前的存放狀況沒有記錄；如果一直放在酒櫃，狀況應該不錯。",
+    "verdict": "now",
+    "source": "Claude Opus",
+    "by": "Claude",
+    "at": "2026-12-18T15:23:41.639Z"
+   }
   },
   "W278": {
    "wineName": "G Lot Pinot Noir",
@@ -13901,9 +14118,16 @@
    "status": "active",
    "createdAt": "2026-12-18T15:11:05.593Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-18T15:11:05.593Z",
+   "updatedAt": "2026-12-18T15:23:41.639Z",
    "updatedBy": "Claude",
-   "revision": 1
+   "revision": 2,
+   "assess": {
+    "text": "結論：這支 2022 年 Luca G Lot 黑皮諾今年 4 歲，已經進入好喝的階段，現在開很適合；也可以再放兩三年，但不必久放。\n\n年份背景\n這款酒還沒有照片，無法核對酒標。\n登錄資料把酒莊寫成「Luca Wines/Toscana」，但這款酒是阿根廷的（產地欄寫阿根廷是對的）：Luca 是 Catena 家族的 Laura Catena 的個人品牌，G Lot 黑皮諾產自門多薩烏可谷（Uco Valley）的 Gualtallary，海拔約 1,500 公尺，葡萄樹 1994 年種植。\n2022 年門多薩春天涼爽乾燥，10 到 11 月有好幾次霜害，產量減少（平均約一成，部分地區更多），但品質評價很高：酸度好、濃縮、酒精適中。Catena Zapata 稱 2022 年從各方面看都是很出色的年份。\n這支酒是 100% 黑皮諾，用 777 和 115 兩個勃根地品系（約 7 比 3），在法國橡木桶陳 12 個月（30% 新桶）；另有資料寫 10 個月、10% 新桶，可能是不同市場的版本。\n[Catena Zapata：Harvest 2022](https://catenazapata.com/harvest-2022)\n[Decanter：Argentina harvest report 2022](https://www.decanter.com/wine-news/argentina-harvest-report-2022-wines-with-excellent-ageing-potential-479569/)\n[Vine Connections：Luca Pinot Noir 2022 技術資料](https://vineconnections.com/media/254507/luca_pinot-noir-2022_gv-tech-sheet.pdf)\n\n專業酒評\n以下分數來自零售商和進口商的轉載，沒有逐一打開原文核對。\nWine Enthusiast：91 分（加拿大進口商列出）。\n零售商頁面另外列出 James Suckling 94 分、Descorchados 91 分、Tim Atkin 91 分，但沒能確認這些分數都是 2022 年份。\n酒評描述：草本、微濕泥土、櫻桃、一點肉桂，入口有紅茶、黑莓、胡椒和肉豆蔻的味道。\n[James Suckling：Luca Pinot Noir Mendoza G Lot 2022](https://www.jamessuckling.com/tasting-notes/251036/luca-pinot-noir-mendoza-g-lot-2022)\n[Trialto：Wine Enthusiast Pinot Noir 2022](https://trialto.kork.ca/en/press-reviews/-wine-enthusiast-pinot-noir-2022)\n[Wine.com：Luca G Lot Pinot Noir 2022](https://www.wine.com/product/luca-g-lot-pinot-noir-2022/2469177)\n\n適飲階段\n階段\t估計時間\n高峰期（現在）\t2025–2029\n平穩到慢慢下滑（果味轉淡、出現泥土和菇類味）\t2030–2032\n走下坡\t2033 以後\n沒有找到酒評家寫的適飲期，這張表是依新世界高海拔黑皮諾的一般表現估的：這類酒通常上市後 2 到 6 年最好喝，好的可以放到 8 到 10 年。2022 年酸度好，所以可以撐到 2029 年左右。以上是推估，實際狀況會受保存條件影響。\n\n酒莊定位\nLaura Catena 是阿根廷名莊 Catena Zapata 的第四代，Luca 是她自己創立的小型品牌，以老藤、單一產區、小批量為主，價格比 Catena 的高級線親民。G Lot 是阿根廷黑皮諾裡評價較好的一款。\n\n開瓶建議\n醒酒：不一定要醒酒；如果開瓶覺得香氣還緊或桶味明顯，可以醒 20 到 30 分鐘。\n溫度：14 到 16°C。台灣室溫偏高，開瓶前可以先放冰箱 20 分鐘。\n酒杯：勃根地杯（大杯肚）。\n搭配：烤鴨、三杯雞、香煎鮭魚、菇類燉飯、烤豬里肌、鹽酥雞。\n份量：750ml 大約 6 杯，適合 4 到 6 人。\n\n開瓶前先檢查\n液面：年輕的酒，液面應該在瓶頸、接近軟木塞下方。\n瓶封與軟木塞：瓶封下不應該有酒漬滲出；軟木塞不應該往外凸。\n酒色：應該是明亮的寶石紅；如果已經明顯偏磚紅或偏棕，可能受過熱。\n沉澱：這個酒齡一般不會有明顯沉澱。\n保存紀錄：這瓶是 2026 年 5 月李大維送的（備註寫「贈4」，應該是一次送了 4 瓶），之前的存放狀況不清楚；如果一直放在酒櫃，狀況應該不錯。",
+    "verdict": "now",
+    "source": "Claude Opus",
+    "by": "Claude",
+    "at": "2026-12-18T15:23:41.639Z"
+   }
   },
   "W279": {
    "wineName": "Brunello di Montalcino",
@@ -13931,9 +14155,16 @@
    "status": "active",
    "createdAt": "2026-12-18T15:11:05.593Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-18T15:11:05.593Z",
+   "updatedAt": "2026-12-18T15:23:41.639Z",
    "updatedBy": "Claude",
-   "revision": 1
+   "revision": 2,
+   "assess": {
+    "text": "結論：這支 2007 年 Villa Poggio Salvi 布雷諾（Brunello di Montalcino）今年 19 歲，已經過了酒評家當年建議的適飲期，處在平穩到慢慢下滑的尾段，建議盡快找機會開。\n\n年份背景\n這款酒還沒有照片，無法核對酒標。\n2007 年蒙塔奇諾是溫暖的年份：幾乎沒有冬天，整年比平常溫暖，但沒有極端熱浪。產區公會給五顆星（最高評等），酒的風格比 2006 年肉感、果味豐富、甜美，結構沒那麼緊，所以較早熟；少數酒因為太熟，失去山吉歐維榭的清新感。\n布雷諾規定必須 100% 山吉歐維榭（Sangiovese Grosso），上市前要陳放約 5 年，其中橡木桶至少 2 年。\n[Vinous：Brunello di Montalcino 2007 and 2006 Riserva](https://vinous.com/articles/brunello-di-montalcino-2007-and-2006-riserva-jul-2012)\n[Jancis Robinson：Brunello di Montalcino 2007](https://www.jancisrobinson.com/articles/brunello-di-montalcino-2007)\n[James Suckling：2007 Brunello 年份報告](https://www.jamessuckling.com/wine-tasting-reports/2007-brunello-di-montalcinos-are-superlative-quality)\n\n專業酒評\nDecanter：90 分，形容有淡淡花香、成熟黑櫻桃和甜覆盆子，單寧緊實成熟、尾韻長，建議適飲期 2013–2020（看起來是一般版，不是 Riserva）。\n同酒莊的 2007 Riserva 另有評分（WineAlign 89 分；Jancis Robinson 網站的 Walter Speller 也評過，說它顏色和香氣都已經偏成熟），但那是另一款酒，這瓶登錄的是一般版。\n[Decanter：Poggio Salvi di Montalcino Brunello 2007](https://www.decanter.com/wine-reviews/italy/tuscany/poggio-salvi-di-montalcino-brunello-di-montalcino-2007-1575/)\n\n適飲階段\n階段\t估計時間\n高峰期\t2013–2020\n平穩到慢慢下滑（以陳年香氣為主，現在）\t2021–2026\n走下坡\t2027 以後\nDecanter 當年建議的適飲期是 2013–2020，2007 年本身偏早熟，所以高峰期就照這個抓。好的布雷諾放 20 年沒問題，但這款屬於中等價位的一般版，現在 19 歲，應該已在尾段，香氣以乾果、皮革、菸草、乾燥花為主。以上是推估，保存好的瓶子可能比表上撐得久。\n\n酒莊定位\nVilla Poggio Salvi 位在蒙塔奇諾，1979 年由 Pierluigi Tagliabue 買下整頓，約 21 公頃葡萄園全部種山吉歐維榭。Tagliabue 和鄰近的名莊 Biondi-Santi 有很深的淵源（曾合作經營），但兩家是不同酒莊。整體定位是穩健的中價位傳統派布雷諾，不是頂級名莊。\n\n開瓶建議\n醒酒：先開瓶試喝。狀況好的話，倒進醒酒瓶醒 30 到 45 分鐘就好，不要醒太久，老酒香氣散得快；如果已經很淡，直接倒杯喝。\n溫度：16 到 18°C。台灣室溫偏高，開瓶前可以先放冰箱 20 到 30 分鐘。\n酒杯：大的勃根地杯或波爾多杯。\n搭配：紅酒燉牛肋、烤羊排、牛肝菌燉飯、滷牛腱、番茄肉醬麵、帕瑪森或佩克里諾起司。\n份量：750ml 大約 6 杯，適合 4 到 6 人。\n\n開瓶前先檢查\n液面：19 年的酒，液面在瓶頸底部到瓶肩上緣都算正常；落到瓶肩中段以下要留意。\n瓶封與軟木塞：瓶封下不應該有酒漬滲出或黏膩；軟木塞不應該往外凸。木塞可能已經變軟，建議用兩段式開瓶器或 Ah-So 老酒開瓶器慢慢拔。\n酒色：應該是石榴紅、杯緣帶橘或磚紅；整體偏棕褐色，表示可能已經過了。\n沉澱：這個酒齡多半有沉澱。開瓶前一天把酒瓶直立放好，倒酒時慢慢倒，最後一點留在瓶裡。\n保存紀錄：沒有記錄購買來源和日期，之前的存放狀況不清楚；如果一直放在酒櫃，狀況應該還可以。",
+    "verdict": "past",
+    "source": "Claude Opus",
+    "by": "Claude",
+    "at": "2026-12-18T15:23:41.639Z"
+   }
   },
   "W280": {
    "wineName": "Château La Gomerie",
@@ -13961,9 +14192,16 @@
    "status": "active",
    "createdAt": "2026-12-18T15:11:05.593Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-18T15:11:05.593Z",
+   "updatedAt": "2026-12-18T15:23:41.639Z",
    "updatedBy": "Claude",
-   "revision": 1
+   "revision": 2,
+   "assess": {
+    "text": "結論：這支 1997 年 La Gomerie 今年 29 歲，1997 是偏弱、早熟的年份，這款酒應該已經過了高峰、在走下坡，建議盡快開，不要再放。\n\n年份背景\n這款酒還沒有照片，無法核對酒標。\n登錄資料的產地寫「France,Burg」，但 La Gomerie 是波爾多右岸聖愛美濃（Saint-Émilion）的酒，不是勃根地。\n1997 年波爾多紅酒偏弱：8 月底到 9 月初下了大雨，葡萄吸水膨脹，右岸早熟的美洛受影響最大，很多雨後就得趕快採收，酒偏稀、早熟、不夠集中。當年的評分大致是聖愛美濃和玉美侯 85 分左右，這類酒多半在 10 到 15 年內就該喝。\nLa Gomerie 是 100% 美洛，用新橡木桶培養；這個年份產了約 9,600 瓶。\n[The Wine Cellar Insider：1997 Bordeaux vintage report](https://www.thewinecellarinsider.com/wine-topics/bordeaux-wine-buying-guide-tasting-notes-ratings/bordeaux-wine-detailed-vintage-summary-1945-today/1997-bordeaux-wine-vintage-report-buying-tips)\n[Jancis Robinson：1997 first growths 10 years on](https://www.jancisrobinson.com/articles/1997-first-growths-10-years-on)\n[The Wine Independent：1997 Bordeaux](https://thewineindependent.com/1997-bordeaux/)\n\n專業酒評\n沒有找到這個年份可以確認的酒評家分數（Parker、Jancis Robinson 都沒查到）。\n法國 Hachette 葡萄酒指南 2001 年版有收錄 1997 年份，但是 0 顆星（只列名、沒有加星）。\n其他年份可以參考：1995 年 Parker 93 分、1998 年 Parker 94–96 分、2000 年 Parker 96 分。Parker 曾形容這款酒像 Le Pin，用很熟的葡萄、低產量釀成，風格濃郁華麗。\n[Hachette：Château La Gomerie 1997](https://www.hachette-vins.com/guide-vins/les-vins/chateau-la-gomerie-1997-2001/20015269/)\n[The Wine Cellar Insider：La Gomerie](https://www.thewinecellarinsider.com/bordeaux-wine-producer-profiles/bordeaux/st-emilion/gomerie)\n\n適飲階段\n階段\t估計時間\n高峰期\t2003–2012\n平穩到慢慢下滑（以陳年香氣為主）\t2013–2022\n走下坡（現在）\t2023 以後\n沒有酒評家的適飲期可參考，這張表是依 1997 年右岸的整體表現估的：這個年份的美洛酒早熟、不夠集中，一般建議 2010 年代中期前喝完。La Gomerie 濃縮度比一般酒高、新桶多，可能撐得久一點，但到 29 歲，很可能已經在走下坡，果味淡了，以乾果、皮革、菸草、土壤味為主。以上是推估，保存好的瓶子可能還不錯，開了才知道。\n\n酒莊定位\nLa Gomerie 是 1995 年由 Bécot 兄弟（Gérard 和 Dominique，也擁有聖愛美濃一級特等酒莊 Beau-Séjour Bécot）買下的小酒莊，只有約 2.5 公頃，是 1990 年代聖愛美濃「車庫酒」風潮的代表之一：100% 美洛、低產量、很熟的葡萄、大量新桶，風格華麗濃郁。最後一個年份是 2011，之後葡萄園併入 Beau-Séjour Bécot，這個酒名已經停產。\n\n開瓶建議\n醒酒：不建議長時間醒酒。開瓶後先試喝，狀況好的話直接倒杯，在杯中慢慢等香氣打開；有沉澱的話，只做短時間換瓶去渣，倒好就喝。\n溫度：16 到 17°C。台灣室溫偏高，開瓶前可以先放冰箱 20 分鐘。\n酒杯：大的波爾多杯或勃根地杯。\n搭配：烤鴨、紅燒肉、滷牛腱、松露或菇類料理、熟成硬質起司。老酒味道細，不要配太重口味的菜。\n份量：750ml 大約 6 杯，適合 4 到 6 人；老酒開瓶後隔天通常就散了，建議當天喝完。\n\n開瓶前先檢查\n液面：29 年的波爾多，液面在瓶肩上緣算正常；落到瓶肩中段以下，風險就高。\n瓶封與軟木塞：瓶封下不應該有酒漬滲出或黏膩；軟木塞不應該往外凸。木塞很可能已經變軟易碎，建議用 Ah-So 老酒開瓶器或兩段式開瓶器慢慢拔。\n酒色：應該是石榴紅轉磚紅、杯緣偏橘；如果整體偏棕褐色，聞起來像醬油或雪莉酒，表示已經過了。\n沉澱：這個酒齡一定有沉澱。開瓶前一天把酒瓶直立放好，倒酒時慢慢倒，最後一點留在瓶裡。\n保存紀錄：沒有記錄購買來源和日期，之前的存放狀況不清楚；老酒很看保存，如果曾放在常溫環境，狀況可能已經不好。",
+    "verdict": "past",
+    "source": "Claude Opus",
+    "by": "Claude",
+    "at": "2026-12-18T15:23:41.639Z"
+   }
   },
   "W281": {
    "wineName": "SEQUEL Syrah",
@@ -13991,9 +14229,16 @@
    "status": "active",
    "createdAt": "2026-12-18T15:11:05.593Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-18T15:11:05.593Z",
+   "updatedAt": "2026-12-18T15:23:41.639Z",
    "updatedBy": "Claude",
-   "revision": 1
+   "revision": 2,
+   "assess": {
+    "text": "結論：這支 2009 年 Long Shadows Sequel 希哈今年 17 歲，在高峰期的後段，現在開很好喝；建議這兩三年內喝完，不要再久放。\n\n年份背景\n這款酒還沒有照片，無法核對酒標。\n2009 年華盛頓州哥倫比亞谷是溫暖的年份，比平常熱，葡萄熟度高、酒精偏高。10 月 10 日到 11 日左右來了一波提早的強烈霜凍，低海拔區和瓦拉瓦拉受影響最大；霜凍前採收的葡萄濃縮度很好，整體算是好壞不一的年份。\n這支酒是 99% 希哈、1% 卡本內蘇維翁，由澳洲 Penfolds 前首席釀酒師 John Duval 釀造（和備註寫的一樣）。\n[Northwest Wine Report：2009 vintage report](https://www.northwestwinereport.com/2009/12/2009-vintage-report.html)\n[Vinous：New releases from Washington State（2010 年 11 月）](https://v1.vinous.com/articles/new-releases-from-washington-state-nov-2010)\n\n專業酒評\n以下分數來自酒評網站和零售商的轉載，沒有逐一打開原文核對。\nAnthony Gismondi（2013 年 2 月）：92 分（17／20），形容有煙燻肉、胡椒、菸草、黑莓香氣，單寧細緻，當時還很年輕、濃縮度很高。\n零售商頁面另外列有 92 分和 93 分的專業評分，但看不到評論者名字；Wine Advocate 也評過，但分數沒查到。\nCellarTracker 網友評分大約 91 到 94 分。\n酒莊的描述：巧克力、摩卡、棕色香料，帶黑莓的多汁感，還有薄荷、黑胡椒和煙燻紅茶。\n[Gismondi on Wine：Sequel Syrah 2009](https://gismondionwine.com/tasting-notes/201302/sequel-syrah-2009?note=18790)\n[Long Shadows：2009 Sequel](https://longshadows.com/library/2009-sequel/471)\n[Wine.com：Long Shadows Sequel Syrah 2009](https://www.wine.com/product/long-shadows-vintners-sequel-syrah-2009/123578)\n\n適飲階段\n階段\t估計時間\n年輕期（果味濃、單寧緊）\t2012–2015\n高峰期（現在）\t2016–2026\n平穩到慢慢下滑（以陳年香氣為主）\t2027–2030\n走下坡\t2031 以後\n沒有找到酒評家寫的適飲期，這張表是依華盛頓州高級希哈的一般表現估的：這類酒通常 15 到 20 年內最好喝。2009 年溫暖、熟度高，2013 年時還很年輕，但不算特別長壽的風格，所以高峰期抓到 2026 年左右，現在 17 歲已經在高峰後段。以上是推估，實際狀況會受保存條件影響。\n\n酒莊定位\nLong Shadows 是前 Chateau Ste. Michelle 執行長 Allen Shoup 在 2000 年代初創立的酒莊，概念是請各國知名釀酒師在華盛頓州各做一款酒，例如 Michel Rolland 的 Pedestal（美洛）、Randy Dunn 的 Feather（卡本內）。Sequel 是 John Duval 負責的希哈，有澳洲 Shiraz 的豐厚感但比較收斂，是華盛頓州評價很好的希哈之一。\n\n開瓶建議\n醒酒：開瓶後倒進醒酒瓶醒 45 分鐘到 1 小時，同時把沉澱去掉。\n溫度：16 到 18°C。台灣室溫偏高，開瓶前可以先放冰箱 20 到 30 分鐘。\n酒杯：大的波爾多杯或希哈杯。\n搭配：炭烤牛排、烤羊排、黑胡椒牛柳、BBQ 豬肋排、孜然羊肉、煙燻肉品。\n份量：750ml 大約 6 杯，適合 4 到 6 人。\n\n開瓶前先檢查\n液面：17 年的酒，液面在瓶頸底部到瓶肩上緣都算正常；落到瓶肩中段以下要留意。\n瓶封與軟木塞：瓶封下不應該有酒漬滲出或黏膩；軟木塞不應該往外凸。木塞可能較軟，建議用兩段式開瓶器慢慢拔。\n酒色：應該是深石榴紅、杯緣開始帶磚紅；如果整體偏棕，可能曾經受熱或氧化。\n沉澱：這個酒齡可能已有沉澱。開瓶前一天把酒瓶直立放好，倒酒時慢慢倒，最後一點留在瓶裡。\n保存紀錄：沒有記錄購買來源和日期，之前的存放狀況不清楚；如果一直放在酒櫃，狀況應該不錯。",
+    "verdict": "now",
+    "source": "Claude Opus",
+    "by": "Claude",
+    "at": "2026-12-18T15:23:41.639Z"
+   }
   },
   "W282": {
    "wineName": "Les Armoiries de Belcier Côtes de Castillon",
@@ -14021,9 +14266,16 @@
    "status": "active",
    "createdAt": "2026-12-18T15:11:05.593Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-18T15:11:05.593Z",
+   "updatedAt": "2026-12-18T15:23:41.639Z",
    "updatedBy": "Claude",
-   "revision": 1
+   "revision": 2,
+   "assess": {
+    "text": "結論：這支 2008 年 Les Armoiries de Belcier 是卡斯蒂永（Castillon）的平價波爾多紅酒，今年 18 歲，已經過了最好喝的時候，建議盡早開來喝，不要再放。\n\n年份背景\n這款酒還沒有照片，無法核對酒標。\nLes Armoiries de Belcier 是 Château de Belcier 名下的一款 Castillon Côtes de Bordeaux 紅酒，網路上找得到 2005、2012 年份的紀錄，但查不到 2008 年的技術資料，所以混調比例無法確認。同一酒莊的酒以美洛為主，搭配卡本內弗朗（例如同酒莊的 Le Pin de Belcier 2008 是 80% 美洛、20% 卡本內弗朗），這支應該也是類似的風格。\n2008 年波爾多是中等偏好的年份：夏天偏涼，靠九、十月的好天氣把葡萄熟度救回來，酒的酸度明亮、結構中等，不需要像 2005 年那樣久放，屬於比較早可以喝的年份。法國《Hachette 葡萄酒指南》評 Château de Belcier 2008 時也說它柔順、適合趁年輕喝。\n[Château de Belcier（Hachette 葡萄酒指南）](https://www.hachette-vins.com/guide-vins/producteurs/687/ch-de-belcier/)\n[Le Pin de Belcier 2008（香港貿發局產品頁）](https://sourcing.hktdc.com/en/Product-Detail/Le-Pin-De-Belcier-2008-Castillon-Cotes-de-Bordeaux-1X0YRR2P)\n[Jancis Robinson：Bordeaux 2008 回顧](https://www.jancisrobinson.com/articles/bordeaux-2008-last-affordable-vintage-revisited)\n\n專業酒評\n沒有找到 2008 年這支酒的公開酒評分數。\nJames Suckling 評過 2012 年份，公開的片段形容它明亮、果味為主，分數看不到。\n同產區同年份的參考：Jancis Robinson 評 Roc de Castillon 2008 為 16.5／20 分，建議適飲期 2013–2018。\n[James Suckling：Les Armoiries de Belcier 2012](https://www.jamessuckling.com/tasting-notes/38562/les-armoiries-de-belcier-castillon-cotes-de-bordeaux-2012)\n[Jancis Robinson：Roc 2008 Castillon Côtes de Bordeaux](https://www.jancisrobinson.com/articles/roc-2008-castillon-cotes-de-bordeaux)\n\n適飲階段\n階段\t估計時間\n年輕期（果味濃、單寧略緊）\t2010–2011\n高峰期\t2012–2018\n平穩到慢慢下滑（果味變淡、以陳年香氣為主）\t2019–2024\n走下坡（現在）\t2025 以後\n因為查不到這支酒本身的評分和適飲期，這張表是根據年份、產區和價位推估的：Castillon 的平價美洛紅酒一般 5 到 10 年內最好喝，同產區的 Roc de Castillon 2008 酒評家給的適飲期也只到 2018。現在 18 歲，果味大概已經明顯變淡。以上是推估，保存良好的話可能還有一點陳年風味，但不建議再等。\n\n酒莊定位\nChâteau de Belcier 位在波爾多右岸的 Les Salles de Castillon，屬於 Castillon Côtes de Bordeaux 產區，在聖愛美濃（Saint-Émilion）東邊，由法國保險集團 MACIF 持有。這個產區以美洛為主，風格柔順、價格親民，屬於日常飲用等級，不是長期陳年型的酒。Les Armoiries de Belcier 在酒莊產品線裡的定位（正牌或副牌）網路上沒有查到明確說明。\n\n開瓶建議\n醒酒：不建議長時間醒酒。開瓶後先倒一點試喝，如果還有果香，直接倒杯慢慢喝；如果香氣悶住，可以在杯中轉一轉，醒 15 到 20 分鐘就好。\n溫度：16 到 18°C。台灣室溫偏高，開瓶前可以先放冰箱 20 到 30 分鐘。\n酒杯：一般紅酒杯或波爾多杯。\n搭配：滷肉、烤雞腿、香腸、炒牛肉、披薩、中等熟成的起司。\n份量：750ml 大約 6 杯，適合 3 到 6 人。\n\n開瓶前先檢查\n液面：18 年的波爾多，液面在瓶頸底部到瓶肩上緣都算正常；明顯落到瓶肩中段以下，酒可能已經氧化。\n瓶封與軟木塞：瓶封下不應該有酒漬滲出或黏膩；軟木塞不應該往外凸。木塞可能較軟，建議用兩段式開瓶器，慢慢拔。\n酒色：應該是石榴紅偏磚紅；如果整體偏棕、像紅茶色，表示已經氧化，喝起來會偏淡、偏酸。\n沉澱：這個酒齡可能有少量沉澱。開瓶前一天把酒瓶直立放好，倒酒時慢慢倒，最後一點留在瓶裡。\n保存紀錄：這瓶是自己買的，目前放在 7 樓 CAF 酒櫃，之前的存放狀況不清楚；開瓶前先聞一下，有濕紙板味或明顯醋味就不要喝。",
+    "verdict": "past",
+    "source": "Claude Opus",
+    "by": "Claude",
+    "at": "2026-12-18T15:23:41.639Z"
+   }
   },
   "W283": {
    "wineName": "Château d'Yquem 1995",
@@ -14051,9 +14303,16 @@
    "status": "active",
    "createdAt": "2026-12-18T15:11:05.593Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-18T15:11:05.593Z",
+   "updatedAt": "2026-12-18T15:23:41.639Z",
    "updatedBy": "Claude",
-   "revision": 1
+   "revision": 2,
+   "assess": {
+    "text": "結論：這支 1995 年伊更堡（Château d'Yquem）是 375ml 半瓶裝的頂級貴腐甜白酒，今年 31 歲，正值高峰期，現在開很好喝；還可以再放，但半瓶熟得比較快，建議 10 年內喝掉。\n\n年份背景\n這款酒還沒有照片，無法核對酒標。\n1995 年索甸（Sauternes）的條件不錯：五到八月溫暖乾燥，九月的雨帶來貴腐菌，之後貴腐擴散得很好，大約從 9 月 20 日起蔓延。不過這一年各批採收品質有落差，需要嚴格挑選，伊更堡照例分很多次、逐串逐粒採收。\n伊更堡以榭密雍（Sémillon）為主，搭配少量白蘇維濃（Sauvignon Blanc），一般比例大約是 75 到 80% 比 20 到 25%；1995 年的確切比例沒有查到原始資料。\n[Château d'Yquem 官網：1995 年份](https://yquem.fr/int-en/millesimes/yquem/1995)\n[Decanter：1995 年索甸與巴薩克年份指南](https://www.decanter.com/learn/vintage-guides/bordeaux-vintage-guide/sauternes-and-barsac/1995-vintage-guide-for-sauternes-and-barsac-116080/)\n\n專業酒評\n以下分數來自零售商與酒評網站的轉載，沒有逐一打開原文核對。\nNeal Martin（Vinous，2025 年 4 月）：96 分，建議適飲期 2025–2050，說它經過四分之一個世紀，現在非常好喝。\nRobert Parker（Wine Advocate）：95 分，說它正在進入以陳年香氣為主的階段。\nJeb Dunnuck：96 分（從半瓶裝品嘗）。\nAntonio Galloni（Vinous）：95 分。\nFalstaff：95 分。\nJancis Robinson：17／20 分（零售商轉載，頁面排版不清楚，僅供參考）。\n[Vinous：Yquem 1995](https://vinous.com/wines/yquem-1995-yquem)\n[Vinfolio：1995 Yquem](https://www.vinfolio.com/product/612ec28001000000000078c2/1995-yquem-d-yquem)\n[Wine House：1995 Yquem 半瓶](https://www.winehouse.com/product/1995-chateau-dyquem-sauternes-half-bottle/)\n[Falstaff：Yquem 1995](https://www.falstaff.com/en/wines/chateau-dyquem-1995-chateau-dyquem)\n[Hedonism：Yquem 1995 半瓶](https://hedonism.co.uk/products/yquem-half-1995)\n\n適飲階段\n階段\t估計時間\n年輕期（甜度與果香為主，蜂蜜、杏桃）\t1999–2010\n開始成熟（顏色轉金、出現焦糖與果乾香）\t2011–2019\n高峰期（現在）\t2020–2035\n平穩到慢慢下滑（以焦糖、橘皮、香料等陳年香氣為主）\t2036–2045\n走下坡\t2046 以後\n這張表是根據 Neal Martin 2025 年給的適飲期 2025–2050 推估的。伊更堡的壽命非常長，750ml 正常瓶裝可以放到 2050 年以後；但這支是 375ml 半瓶，瓶中空氣比例較高，熟成比較快，所以把高峰期和下滑期各往前抓了一些。現在正是好喝的時候，不急著開，也不建議再放太久。以上是推估，實際狀況會受保存條件影響。\n\n酒莊定位\n伊更堡是索甸產區、也是全世界最有名的貴腐甜白酒酒莊，在 1855 年分級裡是唯一的「特等一級」（Premier Cru Supérieur），地位比其他一級酒莊還高。現由 LVMH 集團持有。風格濃郁、甜美但酸度撐得住，帶蜂蜜、杏桃、柑橘皮、焦糖、香料的氣味，好年份可以放 50 年甚至上百年。\n\n開瓶建議\n醒酒：不需要醒酒，開瓶後直接倒杯，在杯中慢慢會更香。軟木塞可能已經變軟，開瓶時要小心。\n溫度：10 到 12°C。開瓶前放冰箱冷藏 2 到 3 小時，太冰會把香氣壓住。\n酒杯：小一點的白酒杯或甜酒杯。\n搭配：鵝肝、藍紋起司（例如洛克福）、焦糖布丁、杏桃塔、水果塔；也可以搭配不太辣的鹹甜口味中菜，例如蜜汁叉燒。也可以單獨當餐後酒慢慢喝。\n份量：375ml 甜酒每杯倒 60 到 75ml 就夠，大約 5 到 6 小杯，適合 4 到 6 人淺嘗。開瓶後塞回去放冰箱，可以放幾天到一週，風味不會掉太多。\n\n開瓶前先檢查\n液面：31 年的甜酒，液面在瓶頸底部到瓶肩上緣都算正常；半瓶落到瓶肩中段以下要特別留意。\n瓶封與軟木塞：瓶封下不應該有黏膩的糖漬滲出；軟木塞不應該往外凸。建議用兩段式開瓶器，木塞斷掉的話可以用濾網過濾。\n酒色：這個年齡應該是深金黃到琥珀色，正常；如果已經是深咖啡色、像醬油，可能曾經過熱或氧化過頭。\n沉澱：可能有少量結晶或細沉澱，屬於正常現象。開瓶前一天直立放好，倒酒時慢慢倒。\n保存紀錄：這瓶是自己買的，目前放在 7 樓 CAF 酒櫃，之前的存放狀況不清楚；這款價值高，開瓶前可以拍下酒標和液面留作紀錄。",
+    "verdict": "now",
+    "source": "Claude Opus",
+    "by": "Claude",
+    "at": "2026-12-18T15:23:41.639Z"
+   }
   },
   "W284": {
    "wineName": "Oregon Pinot Gris",
@@ -14081,9 +14340,16 @@
    "status": "active",
    "createdAt": "2026-12-18T15:11:05.593Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-18T15:11:05.593Z",
+   "updatedAt": "2026-12-18T15:23:41.639Z",
    "updatedBy": "Claude",
-   "revision": 1
+   "revision": 2,
+   "assess": {
+    "text": "結論：這支 2003 年 King Estate 奧勒岡灰皮諾（Pinot Gris）是趁新鮮喝的白酒，今年 23 歲，已經遠遠超過適飲期，建議盡快開來確認狀況，能喝就馬上喝。\n\n年份背景\n這款酒還沒有照片，無法核對酒標。King Estate 同一年有一般款 Oregon Pinot Gris，也有 Domaine 等較高階款，登錄資料只寫 Oregon Pinot Gris，無法確定是哪一款。\n2003 年是奧勒岡非常熱的一年，威拉米特谷（Willamette Valley）六到九月都創下 1967 年以來的高溫紀錄。熱年的酒果味成熟、酸度偏低，酒評普遍建議早喝，Decanter 的年份指南標題就是「Oregon 2003：盡早喝」。\n這支是灰皮諾單一品種。這類奧勒岡灰皮諾強調新鮮果香（梨子、蘋果、柑橘）和清爽酸度，一般是上市後兩三年內喝的。\n[Decanter：2003 年奧勒岡年份指南](https://www.decanter.com/wine/wine-regions/oregon-region/2003-vintage-guide-for-oregon-pinot-noir-115249)\n[Vinous：Focus on Oregon Pinot Noir（2006）](https://vinous.com/articles/focus-on-oregon-pinot-noir-may-2006)\n[Wine.com：King Estate Pinot Gris 2003](https://www.wine.com/product/king-estate-pinot-gris-2003/80511)\n\n專業酒評\n沒有找到 2003 年這支酒的公開酒評分數，只找到零售商轉載的酒莊自評，說它是美國灰皮諾的標竿，果味與酸度平衡。這屬於酒莊宣傳文字，不是獨立酒評。\n同年份同產區的參考：WillaKenzie 酒莊 2003 年灰皮諾上市時，酒莊自己建議 3 到 5 年內喝完。\n\n適飲階段\n階段\t估計時間\n高峰期\t2004–2007\n平穩到慢慢下滑（果香變淡）\t2008–2012\n走下坡（現在）\t2013 以後\n這張表是根據年份和酒款風格推估的：奧勒岡灰皮諾一般上市後 2 到 4 年最好喝，少數好的可以放到 8 到 10 年；2003 年又是酸度偏低的熱年，更不耐放。現在 23 歲，很可能已經氧化，顏色變深、香氣變成堅果或雪莉酒的味道。以上是推估，如果一直低溫保存，偶爾會有還能喝的瓶子，但機率不高。\n\n酒莊定位\nKing Estate 1991 年由 King 家族在奧勒岡州尤金（Eugene）西南方的 Lorane 創立，是奧勒岡規模最大的酒莊之一，以灰皮諾聞名，被視為把灰皮諾推廣到全美的重要酒莊。2002 年起取得有機認證，2016 年取得生物動力法認證。灰皮諾是酒莊招牌，但定位是品質穩定的日常白酒，不是陳年型的酒。\n[King Estate（維基百科）](https://en.wikipedia.org/wiki/King_Estate_Winery)\n\n開瓶建議\n醒酒：不需要醒酒。開瓶後先倒一點試喝，確認沒有氧化或木塞味再倒給大家。\n溫度：8 到 10°C。開瓶前放冰箱冷藏 2 小時左右。\n酒杯：一般白酒杯。\n搭配：如果還能喝，可以配鹽烤魚、清蒸蝦、鹹酥雞、蔥油餅、白切雞、炒蛤蜊。如果已經偏氧化，帶堅果味，可以搭配堅果、硬質起司，或當料理酒燉雞。\n份量：750ml 大約 6 杯，適合 4 到 6 人。\n\n開瓶前先檢查\n液面：白酒放 23 年，液面明顯下降（落到瓶肩）的話，酒很可能已經氧化。\n瓶封與軟木塞：瓶封下不應該有酒漬滲出或黏膩；軟木塞不應該往外凸。木塞可能已經變乾變脆，建議用兩段式開瓶器，慢慢拔。\n酒色：年輕的灰皮諾是淡金色；現在如果是深金黃還可以試試，變成琥珀色或褐色就是氧化了。\n沉澱：白酒可能有白色細小結晶（酒石酸），是正常現象，不影響品質。\n保存紀錄：這瓶是自己買的，目前放在 7 樓 CAF 酒櫃，之前的存放狀況不清楚。",
+    "verdict": "past",
+    "source": "Claude Opus",
+    "by": "Claude",
+    "at": "2026-12-18T15:23:41.639Z"
+   }
   },
   "W285": {
    "wineName": "Château Grand Corbin",
@@ -14111,9 +14377,16 @@
    "status": "active",
    "createdAt": "2026-12-18T15:11:05.593Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-18T15:11:05.593Z",
+   "updatedAt": "2026-12-18T15:23:41.639Z",
    "updatedBy": "Claude",
-   "revision": 1
+   "revision": 2,
+   "assess": {
+    "text": "結論：這支 1996 年 Château Grand Corbin 是聖愛美濃（Saint-Émilion）的 375ml 半瓶紅酒，今年 30 歲，1996 年右岸表現普通，半瓶又熟得比較快，應該已在尾段，建議盡早開來喝。\n\n年份背景\n這款酒還沒有照片，無法核對酒標。要注意附近有好幾個名字相近的酒莊（Grand Corbin-Despagne、Corbin、Haut-Corbin），開瓶前請確認酒標上是「Château Grand Corbin」。\n1996 年是波爾多「左岸好、右岸普通」的年份：梅多克的卡本內蘇維翁表現很好，但八月底的大雨主要落在右岸，美洛又有落果、結實不良的問題，聖愛美濃和玻美侯整體只算中等。酒評家普遍認為 1996 年右岸不如 1998 年。\nGrand Corbin 的葡萄園以美洛為主，搭配卡本內弗朗和少量卡本內蘇維翁；1996 年的確切混調比例沒有查到。\n[The Wine Cellar Insider：1996 年波爾多年份報告](https://www.thewinecellarinsider.com/wine-topics/bordeaux-wine-buying-guide-tasting-notes-ratings/bordeaux-wine-detailed-vintage-summary-1945-today/1996-bordeaux-vintage-report-buying-tips/)\n[Jancis Robinson：Bordeaux 1996 – how do they look?](https://www.jancisrobinson.com/articles/bordeaux-1996-how-do-they-look)\n\n專業酒評\n沒有找到 Château Grand Corbin 1996 的公開酒評分數。\n網路上找到的 1996 年分數多半是隔壁的 Grand Corbin-Despagne（不同酒莊），例如 Franck Dubourdieu 給 86 分、適飲期 2010–2035，只能當作同區同年份的參考，不能直接套用在這支酒上。\n[Grand Corbin-Despagne 1996 新聞資料（酒莊自己整理）](https://www.grand-corbin-despagne.com/download/presse_1996.pdf)\n[The Wine Cellar Insider：Château Grand Corbin 介紹](https://www.thewinecellarinsider.com/bordeaux-wine-producer-profiles/bordeaux/st-emilion/grand-corbin)\n\n適飲階段\n階段\t估計時間\n年輕期（果味濃、單寧略緊）\t1999–2003\n高峰期\t2004–2014\n平穩到慢慢下滑（以陳年香氣為主）\t2015–2022\n走下坡（現在）\t2023 以後\n因為查不到這支酒本身的評分和適飲期，這張表是根據年份、酒莊等級和瓶裝大小推估的：1996 年右岸是中等年份，Grand Corbin 屬於聖愛美濃的中堅酒莊，750ml 正常瓶大概 10 到 20 年最好喝；這支是 375ml 半瓶，熟成比較快，所以整體往前抓。現在 30 歲，很可能只剩淡淡的陳年香氣（皮革、菸草、乾燥花）。以上是推估，保存良好的話可能還能喝，但不建議再放。\n\n酒莊定位\nChâteau Grand Corbin 位在聖愛美濃北邊、靠近玻美侯的邊界，以美洛為主，風格偏圓潤柔和。1960 年起由 Giraud 家族經營了好幾十年，2010 年前後賣給法國保險集團 SMABTP。目前是聖愛美濃「列級特等酒莊」（Grand Cru Classé，2006 年分級列入，2012 年新分級維持，並和隔壁的 Haut-Corbin 合併）；1996 年當時的分級地位沒有查到可靠資料。屬於聖愛美濃的中價位酒莊，不是頂級名莊。\n\n開瓶建議\n醒酒：老酒不要長時間醒酒。開瓶後直接倒杯，在杯中慢慢喝；如果有沉澱，可以用醒酒瓶把酒和沉澱分開後馬上倒杯。\n溫度：16 到 17°C。台灣室溫偏高，開瓶前可以先放冰箱 15 到 20 分鐘。\n酒杯：波爾多杯或一般紅酒杯。\n搭配：老酒味道細緻，適合清淡一點的肉類，例如烤鴨胸、香菇燉雞、烤松阪豬、蘑菇料理、熟成硬質起司。\n份量：375ml 大約 3 杯，適合 2 到 3 人。\n\n開瓶前先檢查\n液面：30 年的半瓶，液面在瓶頸底部到瓶肩上緣都算正常；落到瓶肩中段以下，酒很可能已經氧化。\n瓶封與軟木塞：瓶封下不應該有酒漬滲出或黏膩；軟木塞不應該往外凸。木塞可能很軟、容易斷，建議用兩段式開瓶器，慢慢拔。\n酒色：應該是磚紅色、杯緣偏橘；如果整體偏棕、像紅茶色，表示已經氧化。\n沉澱：這個酒齡一定會有沉澱。開瓶前一天把酒瓶直立放好，倒酒時慢慢倒，最後一點留在瓶裡。\n保存紀錄：這瓶是自己買的，目前放在 7 樓 CAF 酒櫃，之前的存放狀況不清楚；開瓶前先聞一下，有濕紙板味或明顯醋味就不要喝。",
+    "verdict": "past",
+    "source": "Claude Opus",
+    "by": "Claude",
+    "at": "2026-12-18T15:23:41.639Z"
+   }
   },
   "W286": {
    "wineName": "La Cuvée Mythique Rouge",
@@ -14141,9 +14414,16 @@
    "status": "active",
    "createdAt": "2026-12-18T15:11:05.593Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-18T15:11:05.593Z",
+   "updatedAt": "2026-12-18T15:23:41.639Z",
    "updatedBy": "Claude",
-   "revision": 1
+   "revision": 2,
+   "assess": {
+    "text": "結論：這支 2024 年 La Cuvée Mythique 紅酒是南法朗格多克的日常紅酒，現在就很好喝，而且放在常溫區，建議 1 年內喝完，不要久放。\n\n年份背景\n這款酒還沒有照片，無法核對酒標。\nLa Cuvée Mythique 是南法朗格多克－胡西雍（Languedoc-Roussillon）的 Pays d'Oc IGP（地區餐酒）紅酒，由多個產區小批次混調而成。國際葡萄酒挑戰賽（IWC）的 2024 年紀錄寫的是希哈（Syrah）、格那希（Grenache）、卡利濃（Carignan），酒精度 12.5%；其他年份還用過慕維得爾（Mourvèdre）和馬瑟蘭（Marselan），各年比例會變。\n2024 年是很新的年份，這類酒上市時就是可以直接喝的狀態，重點是新鮮果味，不靠年份陳放。\n[IWC：Mythique 2024 紀錄](https://www.internationalwinechallenge.com/canopy/beverage_details?wid=200637)\n[Leclerc：Mythique 2024 Pays d'Oc 紅酒](https://www.e.leclerc/fp/mythique-2024-pays-d-oc-igp-rouge-75-cl-3148592019745)\n[Vivino：La Cuvée Mythique Rouge](https://www.vivino.com/w/1138207)\n\n專業酒評\n沒有找到 2024 年這支酒的公開酒評分數。IWC 的紀錄形容它成熟有活力，有黑醋栗果香，濃縮度不錯；但這筆紀錄的得獎年份沒有寫清楚，僅供參考。\n\n適飲階段\n階段\t估計時間\n高峰期（現在）\t2025–2027\n平穩到慢慢下滑（果味變淡）\t2028–2029\n走下坡\t2030 以後\n這張表是根據酒款風格和價位推估的：這類南法地區餐酒設計上是上市後 2 到 3 年內喝，果味最好。這瓶放在 7 樓常溫區，台灣室溫偏高，熟成會更快，所以建議 2027 年前喝完。以上是推估。\n\n酒莊定位\n這款酒原本由 Val d'Orbieu 推出，Val d'Orbieu 是以納博訥（Narbonne）為基地的大型合作社集團，後來併入 Vinadeis 集團；近年法國通路的酒標也有以 Cordier 名義出現的。台灣好市多這瓶的酒標寫哪個名稱，有照片後可以再核對。La Cuvée Mythique 是集團歷史很久的招牌平價紅酒，定位是品質穩定、價格親民的日常餐酒。\n\n開瓶建議\n醒酒：不需要醒酒，開瓶後直接倒杯就可以喝；想讓香氣柔和一點，可以先開瓶放 15 分鐘。\n溫度：15 到 17°C。常溫區的酒溫通常偏高，開瓶前放冰箱 30 分鐘左右。\n酒杯：一般紅酒杯。\n搭配：燒烤、滷味、三杯雞、紅燒肉、披薩、漢堡、義大利麵，日常家常菜都很好搭。\n份量：750ml 大約 6 杯，適合 3 到 6 人。\n\n開瓶前先檢查\n液面：新酒液面應該在瓶頸，明顯偏低可能是漏酒。\n瓶封與軟木塞：瓶封下不應該有酒漬滲出或黏膩；軟木塞不應該往外凸。常溫區夏天溫度高，軟木塞外凸或瓶口有酒漬，代表酒曾經受熱。\n酒色：應該是深紫紅色；如果已經偏磚紅或偏棕，表示受熱老化。\n沉澱：新酒一般沒有沉澱，有少量也不影響。\n保存紀錄：這瓶是在好市多買的，目前放在 7 樓常溫區，沒有溫控；台灣夏天室溫可能超過 30°C，對酒不利，建議盡早喝，或移到酒櫃。",
+    "verdict": "now",
+    "source": "Claude Opus",
+    "by": "Claude",
+    "at": "2026-12-18T15:23:41.639Z"
+   }
   },
   "W287": {
    "wineName": "Villa Antinori Chianti Classico Riserva",
@@ -14175,9 +14455,16 @@
    "status": "active",
    "createdAt": "2026-12-18T15:11:05.593Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-18T15:11:05.593Z",
+   "updatedAt": "2026-12-18T15:23:41.639Z",
    "updatedBy": "Claude",
-   "revision": 1
+   "revision": 2,
+   "assess": {
+    "text": "結論：這款 2022 年 Villa Antinori 經典奇揚地珍藏（Chianti Classico Riserva）現在已經好喝，正常可以放到 2030 年左右；但這 5 瓶放在常溫區，建議 2028 年前陸續喝完。\n\n年份背景\n這款酒還沒有照片，無法核對酒標。\n2022 年托斯卡尼又熱又乾：前一年秋冬雨很少，春夏乾旱。奇揚地經典區各酒莊表現落差大，有的遇到冰雹減產，有的靠八月的雨撐過來。Jancis Robinson 認為 2022 年比預期好，但不如 2021 年；Vinous 則說 2022、2023 都是需要挑酒莊的年份。\n這款酒以山吉歐維榭（Sangiovese）為主，搭配約 10% 卡本內蘇維翁等其他品種，屬於 Riserva（珍藏級），法規要求比一般奇揚地經典熟成更久，單寧更圓順。\n[Jancis Robinson：Chianti Classico 2022 年份](https://www.jancisrobinson.com/articles/chianti-classico-2022-vintage-and-late-releases)\n[Antinori 官網：Villa Antinori Chianti Classico Riserva](https://www.antinori.it/en/vino/villa-antinori-chianti-classico-riserva-en/?gen_pdf=1)\n[Millesima：Villa Antinori Riserva 2022](https://www.millesima-usa.com/villa-antinori-riserva-2022.html)\n\n專業酒評\n以下分數來自零售商與酒評網站的轉載，沒有逐一打開原文核對。\nJames Suckling（2025 年 3 月）：93 分。\nWine Enthusiast：92 分。\nAntonio Galloni（Vinous）：91 分，形容酒體飽滿、果味豐厚，年輕就討喜。\nKerin O'Keefe：95 分（只在一家零售商看到，僅供參考）。\n注意：網路上常見的 95 分（Suckling）多半是同酒莊另一款 Marchese Antinori Tenuta Tignanello Riserva 2022，不是這支。\n[James Suckling：Villa Antinori Riserva 2022](https://www.jamessuckling.com/tasting-notes/304903/marchesi-antinori-chianti-classico-villa-antinori-riserva-2022)\n[WHWC：Villa Antinori Riserva 2022](https://whwc.com/antinori-chianti-classico-villa-antinori-riserva-2022)\n[Zachys：Villa Antinori Riserva 2022](https://www.zachys.com/products/572227)\n\n適飲階段\n階段\t估計時間\n年輕期（果味濃、單寧略緊）\t2024–2025\n高峰期（現在）\t2026–2030\n平穩到慢慢下滑（以陳年香氣為主）\t2031–2034\n走下坡\t2035 以後\n這張表是根據酒評的描述和零售商給的適飲期（喝到 2030 年左右）推估的：Galloni 說它年輕就好喝，2022 年又是熱年，果味成熟、早熟。正常在酒櫃保存可以放到 2030 年代初；但這 5 瓶在 7 樓常溫區，熟成會加快，建議 2026 到 2028 年之間陸續喝完。以上是推估，實際狀況會受保存條件影響。\n\n酒莊定位\nAntinori 是佛羅倫斯的百年葡萄酒世家，從 1385 年起經營葡萄酒，旗下有 Tignanello、Solaia 等名酒。Villa Antinori 是酒莊歷史最久的品牌之一，Chianti Classico Riserva 是穩定、好買的經典奇揚地，屬於中價位、品質可靠的日常好酒，不是頂級收藏酒。\n\n開瓶建議\n醒酒：開瓶後倒進醒酒瓶醒 30 分鐘到 1 小時，單寧會更柔順。\n溫度：16 到 18°C。常溫區的酒溫通常偏高，開瓶前放冰箱 30 分鐘左右。\n酒杯：勃根地杯或大的紅酒杯。\n搭配：番茄肉醬義大利麵、披薩、烤牛排、燉牛肉、紅燒牛肉麵、帕瑪森起司；山吉歐維榭酸度好，很適合搭配番茄類料理。\n份量：750ml 大約 6 杯，適合 4 到 6 人。共有 5 瓶，可以每隔幾個月開一瓶，觀察變化。\n\n開瓶前先檢查\n液面：新酒液面應該在瓶頸，明顯偏低可能是漏酒或受熱。\n瓶封與軟木塞：瓶封下不應該有酒漬滲出或黏膩；軟木塞不應該往外凸。常溫區夏天溫度高，軟木塞外凸或瓶口有酒漬，代表酒曾經受熱。\n酒色：應該是寶石紅；如果已經明顯偏磚紅或偏棕，表示受熱老化。\n沉澱：年輕的酒一般沒有沉澱，有少量也不影響。\n保存紀錄：這 5 瓶是在好市多買的，目前放在 7 樓常溫區，沒有溫控；台灣夏天室溫可能超過 30°C，如果酒櫃有空位，建議移進去，或盡早喝。",
+    "verdict": "now",
+    "source": "Claude Opus",
+    "by": "Claude",
+    "at": "2026-12-18T15:23:41.639Z"
+   }
   },
   "W288": {
    "wineName": "Château Le Pin Bordeaux",
@@ -14205,13 +14492,20 @@
    "status": "active",
    "createdAt": "2026-12-18T15:11:05.593Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-18T15:11:05.593Z",
+   "updatedAt": "2026-12-18T15:23:41.639Z",
    "updatedBy": "Claude",
-   "revision": 1
+   "revision": 2,
+   "assess": {
+    "text": "結論：這支 2010 年「Château Le Pin」波爾多紅酒，從價位看不是玻美侯的名酒 Le Pin，而是同名的平價波爾多，無法確定是哪一家；今年 16 歲，又放在常溫區，應該已在尾段，建議盡早開來喝。\n\n年份背景\n這款酒還沒有照片，無法核對酒標。\n登錄資料寫「Château Le Pin Bordeaux」，估價 NT$300 到 800。玻美侯（Pomerol）的 Château Le Pin 2010 一瓶要價好幾千美元，酒標上寫的是 Pomerol，不會寫 Bordeaux，所以這瓶幾乎可以確定不是那一支。\n名字相近、價位合理的波爾多酒有幾個可能：\nChâteau Le Pin d'Ambert：AOC Bordeaux，在 Saint-Martial，以美洛為主，價位最符合。\nChâteau du Pin：AOC Bordeaux，美洛和卡本內蘇維翁混調，風格果味為主、容易入口。\nChâteau Le Pin Beausoleil：Bordeaux Supérieur，品質較好，2010 年份得過《Hachette 葡萄酒指南》的「Coup de Cœur」推薦，價位可能比這個估價高一些。\n沒有酒標照片，無法確定是哪一支；拍下酒標後可以再核對。\n2010 年是波爾多公認的偉大年份：夏天乾燥、日夜溫差大，葡萄熟度高，酒的單寧和酸度都很足，好酒莊的酒可以放很久；但平價的 AOC Bordeaux 本來就不是長期陳年型的酒，年份好只能延長一點適飲期。\n[Château le Pin d'Ambert（Hachette 葡萄酒指南）](https://www.hachette-vins.com/guide-vins/producteurs/23795/ch-le-pin-dambert/)\n[Château du Pin 2020 技術資料（Borie-Manoux）](https://www.borie-manoux.com/wp-content/uploads/2022/10/dupinrge2020_fr.pdf)\n[Château le Pin Beausoleil 2010（Hachette 葡萄酒指南）](https://www.hachette-vins.com/guide-vins/les-vins/chateau-le-pin-beausoleil-2010-2014/20146086/)\n\n專業酒評\n因為無法確定是哪一支酒，沒有可以直接套用的酒評分數。\n如果是 Le Pin Beausoleil 2010：《Hachette 葡萄酒指南》2014 年版給兩顆星並列為「Coup de Cœur」；Jancis Robinson 2011 年桶邊試飲的評分轉載為 90–92 分（原文需付費，沒有核對）。\n如果是 Le Pin d'Ambert 或 Château du Pin，沒有找到 2010 年份的公開酒評。\n[Jancis Robinson：Ch Le Pin Beausoleil 2010](https://www.jancisrobinson.com/tastings/137768)\n\n適飲階段\n階段\t估計時間\n高峰期\t2013–2020\n平穩到慢慢下滑（果味變淡、以陳年香氣為主）\t2021–2025\n走下坡（現在）\t2026 以後\n因為無法確定是哪一支酒，這張表是根據價位、產區等級和年份保守推估的：平價 AOC Bordeaux 一般上市後 3 到 10 年最好喝，2010 年的好年份可以再多撐幾年。這瓶放在 7 樓常溫區，熟成會加快，所以下滑期抓得比較早。如果之後確認是 Le Pin Beausoleil，而且以前一直放在酒櫃，狀況可能比表上好一些。以上是推估。\n\n酒莊定位\n目前無法確定酒莊。以價位來看，應該是波爾多大產區（AOC Bordeaux 或 Bordeaux Supérieur）的家族酒莊，定位是日常飲用的平價紅酒，以美洛為主，風格柔順、果味為主，不是陳年型的酒。跟玻美侯那家葡萄園很小、產量很少的名莊 Le Pin 沒有關係。\n\n開瓶建議\n醒酒：不建議長時間醒酒。開瓶後先倒一點試喝，如果還有果香就直接倒杯慢慢喝；香氣悶住的話，在杯中轉一轉，醒 15 到 20 分鐘就好。\n溫度：16 到 17°C。常溫區的酒溫通常偏高，開瓶前放冰箱 30 分鐘左右。\n酒杯：一般紅酒杯或波爾多杯。\n搭配：滷肉飯、紅燒肉、烤雞、牛肉漢堡、炒牛肉、中等熟成的起司。\n份量：750ml 大約 6 杯，適合 3 到 6 人。\n比較：系統把酒窖裡的 W013（Bordeaux 安貝松堡 2020 紀念珍藏，2017 年份）列為相關酒款，但看起來只是同為波爾多，不是同一家酒莊。兩支比較的話，先喝這支 2010，W013 是 2017 年份，可以晚一點再喝。\n\n開瓶前先檢查\n液面：16 年的波爾多，液面在瓶頸底部到瓶肩上緣都算正常；明顯落到瓶肩中段以下，酒可能已經氧化。\n瓶封與軟木塞：瓶封下不應該有酒漬滲出或黏膩；軟木塞不應該往外凸。常溫區夏天溫度高，軟木塞外凸或瓶口有酒漬，代表酒曾經受熱。\n酒色：應該是石榴紅偏磚紅；如果整體偏棕、像紅茶色，表示受熱或氧化。\n沉澱：這個酒齡可能有少量沉澱。開瓶前一天把酒瓶直立放好，倒酒時慢慢倒，最後一點留在瓶裡。\n保存紀錄：這瓶是自己買的，價格是 2026 年 12 月的估算價，目前放在 7 樓常溫區，沒有溫控；台灣夏天室溫可能超過 30°C，對老酒不利。開瓶前先聞一下，有濕紙板味、煮過的果醬味或明顯醋味就不要喝。",
+    "verdict": "past",
+    "source": "Claude Opus",
+    "by": "Claude",
+    "at": "2026-12-18T15:23:41.639Z"
+   }
   }
  },
- "rev": 1116,
- "updatedAt": "2026-12-18T15:11:05.593Z",
+ "rev": 1117,
+ "updatedAt": "2026-12-18T15:23:41.639Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
