@@ -1220,16 +1220,25 @@
       59,
       60
      ]
+    },
+    {
+     "cabinet": "7樓常溫區",
+     "shelf": "整櫃",
+     "quantity": 2,
+     "bottles": [
+      489,
+      490
+     ]
     }
    ],
    "origin": "France",
    "photo": "images/W024-1794286899564.jpg",
    "referencePrice": 1485,
-   "revision": 12,
+   "revision": 13,
    "source": "購",
    "status": "active",
-   "updatedAt": "2026-12-10T10:25:22.169Z",
-   "updatedBy": "芝琦",
+   "updatedAt": "2026-12-18T15:53:21.212Z",
+   "updatedBy": "阿奇",
    "vintage": "2022",
    "volume": "750ml",
    "wineName": "Le Clos",
@@ -1258,6 +1267,15 @@
      "note": "入庫",
      "by": "芝琦",
      "at": "2026-12-05T01:29:45.420Z"
+    },
+    {
+     "date": "2026-12-18",
+     "qty": 2,
+     "cabinet": "7樓常溫區",
+     "shelf": "整櫃",
+     "note": "入庫",
+     "by": "阿奇",
+     "at": "2026-12-18T15:53:21.212Z"
     }
    ],
    "moves": [
@@ -14640,8 +14658,8 @@
    }
   }
  },
- "rev": 1123,
- "updatedAt": "2026-12-18T15:52:07.219Z",
+ "rev": 1124,
+ "updatedAt": "2026-12-18T15:53:21.213Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
@@ -14794,5 +14812,5 @@
   "091ffe44579571b496f3bc2a920d1ffceaac1390",
   "350f5dba9c425ec8d0f7c4f2348fa684c0feeb41"
  ],
- "nextBottle": 489
+ "nextBottle": 491
 }
