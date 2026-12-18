@@ -12839,7 +12839,8 @@
     "source": "Gemini（gemini-robotics-er-2-preview）",
     "by": "芝琦",
     "at": "2026-12-18T10:37:09.334Z"
-   }
+   },
+   "priority": 2
   },
   "W246": {
    "wineName": "Villa Pani Barolo",
@@ -12921,7 +12922,7 @@
    ]
   }
  },
- "rev": 1109,
+ "rev": 1110,
  "updatedAt": "2026-12-18T10:37:09.336Z",
  "pending": [],
  "capacity": {
