@@ -2139,11 +2139,11 @@
    "origin": "South Africa",
    "photo": "images/W049-1794286963760.jpg",
    "referencePrice": 1830,
-   "revision": 9,
+   "revision": 10,
    "source": "購",
    "status": "active",
-   "updatedAt": "2026-12-17T11:27:14.378Z",
-   "updatedBy": "浚凱",
+   "updatedAt": "2026-12-18T01:12:27.731Z",
+   "updatedBy": "廖炎鴻",
    "vintage": "2020",
    "volume": "750ml",
    "wineName": "Rhodium",
@@ -2180,12 +2180,14 @@
     {
      "date": "2026-12-17",
      "type": "聚餐",
-     "reason": "幕僚餐會",
+     "reason": "政務官",
      "qty": 1,
      "cabinet": "8樓右LB",
      "shelf": "第3層",
      "by": "浚凱",
-     "at": "2026-12-17T11:27:14.378Z"
+     "at": "2026-12-17T11:27:14.378Z",
+     "editedAt": "2026-12-18T01:12:27.731Z",
+     "editedBy": "廖炎鴻"
     }
    ],
    "moves": [
@@ -11932,8 +11934,8 @@
    ]
   }
  },
- "rev": 1106,
- "updatedAt": "2026-12-18T00:25:23.789Z",
+ "rev": 1107,
+ "updatedAt": "2026-12-18T01:12:27.731Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
