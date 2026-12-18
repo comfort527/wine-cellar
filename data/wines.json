@@ -12979,16 +12979,24 @@
    "status": "active",
    "createdAt": "2026-12-18T15:11:05.593Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-18T15:23:41.639Z",
-   "updatedBy": "Claude",
-   "revision": 2,
+   "updatedAt": "2026-12-18T15:57:40.030Z",
+   "updatedBy": "芝琦",
+   "revision": 3,
    "assess": {
     "text": "結論：這瓶是不標年份的法國一般氣泡酒（Vin mousseux de qualité，不是香檳），買來就該喝，不會越放越好；不知道是什麼時候買的，建議盡早開來喝掉。\n\n年份背景\n這款酒還沒有照片，無法核對酒標。\n這支酒沒有標年份（NV），是把不同批次的基酒調和後做成的氣泡酒。登錄的酒莊是 Château d'Hugues（隆河南部 Uchaux 的酒莊），但網路上找不到這家酒莊出過叫「Élise」的白中白氣泡酒，資料可能有誤（例如酒莊名稱登錄錯了，或是酒商代工、只掛品牌）。目前無法確認是哪一支酒。\n「Vin mousseux de qualité（優質氣泡酒）」是法國一般氣泡酒的等級，不屬於香檳或 Crémant 這些有產區規範的類別。這類酒以清爽果香為主、價位平易，設計上是上市後 1 到 2 年內喝。\n「Blanc de Blancs（白中白）」是只用白葡萄釀，常見是夏多內，這瓶實際用什麼品種不清楚。\n[Hachette：Château d'Hugues 酒莊介紹](https://www.hachette-vins.com/guide-vins/producteurs/2392/chateau-d-hugues)\n\n專業酒評\n沒有找到這支酒的任何公開評分或酒評。網路上只找到名字相近的別款酒，例如加拿大 LCBO 販售、產自羅亞爾河的 Élysée Blanc de Blancs Brut，無法確認是同一支，所以不採用。\n\n適飲階段\n階段\t估計時間\n高峰期（上市後 1 到 2 年）\t2023–2025\n平穩到慢慢下滑（現在，氣泡和果香會變弱）\t2026–2027\n走下坡\t2028 以後\n這類不標年份的一般氣泡酒沒有陳年潛力，上市後 1 到 2 年最好喝。因為不知道這瓶的上市和購入時間，這裡假設大約是 2023 到 2024 年上市；如果其實是最近才買的，每個階段可以往後挪 1 到 2 年。以上是推估，實際狀況會受保存條件影響。\n\n酒莊定位\nChâteau d'Hugues 位在隆河谷地南部的 Uchaux，以隆河丘（Côtes du Rhône）紅酒為主，酒莊名稱來自 17 世紀末蓋的城堡，2017 年起由 Grégory Payan 經營。查到的資料都沒有提到這家酒莊做氣泡酒。這瓶酒的定位應該是日常、聚會用的平價氣泡酒，不是收藏型的酒。\n[Provence-Alpes-Côte d'Azur 旅遊網：Château d'Hugues](https://provence-alpes-cotedazur.com/que-faire/vin-et-gastronomie/toutes-les-activites-vin-et-gastronomie/chateau-dhugues-uchaux-fr-2876363/)\n\n開瓶建議\n醒酒：不需要醒酒，開瓶直接倒。\n溫度：6 到 8°C。開瓶前放冰箱冷藏 3 小時以上，或放進加冰水的冰桶 20 到 30 分鐘。\n酒杯：鬱金香型的白酒杯或香檳杯。\n搭配：開胃小點、炸物（鹽酥雞、天婦羅）、生蠔、海鮮沙拉、清蒸魚、白切雞。\n份量：750ml 大約 6 杯，適合 4 到 6 人；氣泡酒開了最好當天喝完。\n\n開瓶前先檢查\n液面：氣泡酒裝得很滿，液面應該在瓶頸；明顯偏低可能是漏氣。\n瓶封與軟木塞：鋁箔下不應該有酒漬或黏膩；蘑菇頭木塞不應該往外凸或乾縮。開瓶時用布蓋住瓶口，握住木塞、轉動瓶身慢慢放氣，不要讓木塞彈出來。\n酒色：應該是淡金黃色；如果偏深金或帶琥珀色，表示已經氧化或放太久。\n沉澱：這類氣泡酒出廠前已經除渣，正常不應該有沉澱；如果混濁要留意。\n保存紀錄：登錄資料沒有購入來源和時間，只註明是法國優質氣泡酒、不是香檳，之前的存放狀況不清楚。氣泡酒怕熱怕光，如果曾放在室溫下，風味會掉得比較快。",
     "verdict": "past",
     "source": "Claude Opus",
     "by": "Claude",
     "at": "2026-12-18T15:23:41.639Z"
-   }
+   },
+   "photos": [
+    {
+     "photo": "images/W247-1797609457856.jpg",
+     "thumb": "images/W247-1797609457856-t.jpg"
+    }
+   ],
+   "photo": "images/W247-1797609457856.jpg",
+   "thumb": "images/W247-1797609457856-t.jpg"
   },
   "W248": {
    "wineName": "Le Chemin de Croix",
@@ -14666,8 +14674,8 @@
    }
   }
  },
- "rev": 1126,
- "updatedAt": "2026-12-18T15:57:06.769Z",
+ "rev": 1127,
+ "updatedAt": "2026-12-18T15:57:40.030Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
