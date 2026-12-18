@@ -96,6 +96,15 @@
    "iv": "MSLDqh1FANTGoGml",
    "ct": "RYdI8ZLZE9J0+Gf87vfevasrsEl8gqrtjD6maRggpgfgMf1wD2lUIgrz7K4F70kN",
    "createdAt": "2026-11-15T05:55:41.841Z"
+  },
+  {
+   "id": "f382a89c-8069-4b67-aa7e-411f47e2a382",
+   "label": "阿奇",
+   "role": "editor",
+   "salt": "XxAEFaSdc7jsl4RZ6ph2BA==",
+   "iv": "hKXzI5vKSd8BY9qi",
+   "ct": "klTkiaLFLA9hteqdLHz8fW3LmGbz2RfQobIAOmiWoXxYj7lyzkHKY1thbvMXglPe",
+   "createdAt": "2026-12-18T00:18:35.505Z"
   }
  ]
 }
