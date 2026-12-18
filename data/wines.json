@@ -13114,16 +13114,24 @@
    "status": "active",
    "createdAt": "2026-12-18T15:11:05.593Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-18T15:23:41.639Z",
-   "updatedBy": "Claude",
-   "revision": 2,
+   "updatedAt": "2026-12-18T15:59:44.628Z",
+   "updatedBy": "芝琦",
+   "revision": 3,
    "assess": {
     "text": "結論：這支 2020 年科西嘉 Vermentino 白酒今年 6 歲，已過高峰、進入尾段，建議優先開來喝，不要再久放。\n\n年份背景\n這款酒還沒有照片，無法核對酒標。\n這支是 Clos Venturi 的 Le Clos 白酒（Vin de Corse），用約 45 年樹齡的 Vermentinu（科西嘉對 Vermentino 的叫法）釀成。這款酒風格偏飽滿，帶成熟的柑橘、白桃和地中海香草氣味，尾韻有鹹味和礦物感。\n2020 年科西嘉炎熱乾燥，白酒熟度高、酒體較飽滿，酸度相對沒那麼尖銳，比較適合在年輕到中年時喝。\n沒有找到 2020 年份的技術資料；鄰近年份（2021、2022）的資料寫的是 100% Vermentinu，裝瓶前只輕微過濾。\n[Lebendige Weine：Le Clos Blanc 2021](https://www.lebendigeweine.de/en/clos-venturi-le-clos-blanc-aoc-2021-clos-venturi/)\n\n專業酒評\n沒有找到這支 2020 年 Le Clos 白酒的公開評分。進口商和零售商對其他年份的描述可以當風格參考：2021 年「香氣奔放，成熟果味加上地中海香草」，2023 年「帶鹹味的強度和明顯的橘子果味」。\n[Liberty Wines：Clos Venturi Le Clos Blanc](https://www.libertywines.co.uk/our-portfolio/VE304-le-clos-blanc)\n\n適飲階段\n階段\t估計時間\n年輕期（果味新鮮、酸度明亮）\t2021–2022\n高峰期\t2023–2025\n平穩到慢慢下滑（現在，香氣轉為蜂蜜、堅果）\t2026–2028\n走下坡\t2029 以後\n找不到酒評家給的適飲期，這張表是根據品種、年份和酒莊風格推估的：Vermentino 大多在 2 到 5 年內最好喝，Clos Venturi 用老藤、酒體較飽滿，可以多放幾年，但 2020 年偏熱、酸度較低，不適合久放。以上是推估，實際狀況會受保存條件影響。\n\n酒莊定位\nClos Venturi 屬於 Venturi 家族，2005 年從家族的 Domaine Vico 中挑出最好的地塊獨立成立，2006 年起用生物動力法耕作，2020 年取得 Demeter 認證，以科西嘉原生品種為主，是近年科西嘉很受注目的酒莊。Le Clos 是酒莊的主力酒款，白酒的釀法和 Domaine Vico 相同。\n[Cellarhand：About Clos Venturi](https://cellarhand.com.au/producers/clos-venturi/)\n\n開瓶建議\n醒酒：不用醒酒，倒在杯中放 10 分鐘，香氣會更打開。\n溫度：10 到 12°C。放冰箱 2 小時，拿出來放 10 分鐘再倒。\n酒杯：中型白酒杯。\n搭配：清蒸魚、蒜炒蝦、海鮮義大利麵、烤小卷、鹽烤香魚、地中海香草料理、羊奶起司。\n份量：750ml 大約 6 杯，適合 4 到 6 人。\n比較：酒窖裡還有同酒莊的 Le Clos 2022 和 Le Chemin de Croix 2020。三支裡這支白酒最該先喝；Le Chemin de Croix 2020 正值高峰，可以接著喝；Le Clos 2022 最年輕，可以留到最後。\n\n開瓶前先檢查\n液面：6 年的白酒，液面應該在瓶頸；如果落到瓶肩，可能已經氧化。\n瓶封與軟木塞：瓶封下不應該有酒漬滲出或黏膩；軟木塞不應該往外凸。\n酒色：應該是金黃色；如果已經轉成深金或琥珀色，表示氧化，香氣可能已經走下坡。\n沉澱：白酒有時會出現透明的酒石結晶，對身體無害，不影響品質。\n保存紀錄：這瓶是駐法代表送的禮（登錄註記「駐法代表」），送禮時間不清楚，之前的存放狀況也不清楚；如果一直放在酒櫃，狀況應該不錯。",
     "verdict": "past",
     "source": "Claude Opus",
     "by": "Claude",
     "at": "2026-12-18T15:23:41.639Z"
-   }
+   },
+   "photos": [
+    {
+     "photo": "images/W250-1797609582193.jpg",
+     "thumb": "images/W250-1797609582193-t.jpg"
+    }
+   ],
+   "photo": "images/W250-1797609582193.jpg",
+   "thumb": "images/W250-1797609582193-t.jpg"
   },
   "W251": {
    "wineName": "Nuits-Saint-Georges 1er Cru Clos des Porrets Saint-Georges",
@@ -14690,8 +14698,8 @@
    }
   }
  },
- "rev": 1129,
- "updatedAt": "2026-12-18T15:59:13.787Z",
+ "rev": 1130,
+ "updatedAt": "2026-12-18T15:59:44.629Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
