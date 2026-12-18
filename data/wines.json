@@ -12927,10 +12927,1291 @@
     "by": "芝琦",
     "at": "2026-12-18T10:40:19.308Z"
    }
+  },
+  "W247": {
+   "wineName": "Élise Blanc de Blancs Brut",
+   "wineryRegion": "Château d'Hugues/Uchaux,Rhône",
+   "vintage": "NV",
+   "entryDate": "",
+   "drinkWindow": "",
+   "grapes": "",
+   "grapeNotes": "法國 Vin mousseux de qualité（優質氣泡酒），不是香檳",
+   "origin": "France,Rhône",
+   "volume": "750ml",
+   "source": "",
+   "color": "white",
+   "referencePrice": null,
+   "locations": [
+    {
+     "cabinet": "7樓CAF",
+     "shelf": "整櫃",
+     "quantity": 1,
+     "bottles": [
+      429
+     ]
+    }
+   ],
+   "status": "active",
+   "createdAt": "2026-12-18T15:11:05.593Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-18T15:11:05.593Z",
+   "updatedBy": "Claude",
+   "revision": 1
+  },
+  "W248": {
+   "wineName": "Le Chemin de Croix",
+   "wineryRegion": "Clos Venturi/Heathcote",
+   "vintage": "2020",
+   "entryDate": "",
+   "drinkWindow": "",
+   "grapes": "Sciaccarellu",
+   "grapeNotes": "",
+   "origin": "France",
+   "volume": "750ml",
+   "source": "",
+   "color": "red",
+   "referencePrice": 1600,
+   "locations": [
+    {
+     "cabinet": "7樓CAF",
+     "shelf": "整櫃",
+     "quantity": 1,
+     "bottles": [
+      430
+     ]
+    }
+   ],
+   "status": "active",
+   "createdAt": "2026-12-18T15:11:05.593Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-18T15:11:05.593Z",
+   "updatedBy": "Claude",
+   "revision": 1
+  },
+  "W249": {
+   "wineName": "Jasper Hill Georgia’s Paddock Shiraz 2024",
+   "wineryRegion": "Jasper Hill",
+   "vintage": "2024",
+   "entryDate": "",
+   "drinkWindow": "",
+   "grapes": "Shiraz",
+   "grapeNotes": "2026.12估算價",
+   "origin": "Australia",
+   "volume": "750ml",
+   "source": "",
+   "color": "red",
+   "referencePrice": "2300-2800",
+   "locations": [
+    {
+     "cabinet": "7樓CAF",
+     "shelf": "整櫃",
+     "quantity": 1,
+     "bottles": [
+      431
+     ]
+    }
+   ],
+   "status": "active",
+   "createdAt": "2026-12-18T15:11:05.593Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-18T15:11:05.593Z",
+   "updatedBy": "Claude",
+   "revision": 1
+  },
+  "W250": {
+   "wineName": "Le Clos(White Wine)",
+   "wineryRegion": "Clos Venturi/Corse",
+   "vintage": "2020",
+   "entryDate": "",
+   "drinkWindow": "",
+   "grapes": "Vermentino",
+   "grapeNotes": "駐法代表",
+   "origin": "France",
+   "volume": "750ml",
+   "source": "贈",
+   "color": "white",
+   "referencePrice": 1485,
+   "locations": [
+    {
+     "cabinet": "7樓CAF",
+     "shelf": "整櫃",
+     "quantity": 1,
+     "bottles": [
+      432
+     ]
+    }
+   ],
+   "status": "active",
+   "createdAt": "2026-12-18T15:11:05.593Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-18T15:11:05.593Z",
+   "updatedBy": "Claude",
+   "revision": 1
+  },
+  "W251": {
+   "wineName": "Nuits-Saint-Georges 1er Cru Clos des Porrets Saint-Georges",
+   "wineryRegion": "Domaine Henri Gouges",
+   "vintage": "2013",
+   "entryDate": "",
+   "drinkWindow": "",
+   "grapes": "Pinot Noir",
+   "grapeNotes": "2026.12估算價",
+   "origin": "France,Burg",
+   "volume": "750ml",
+   "source": "",
+   "color": "red",
+   "referencePrice": "4500-5500",
+   "locations": [
+    {
+     "cabinet": "7樓CAF",
+     "shelf": "整櫃",
+     "quantity": 1,
+     "bottles": [
+      433
+     ]
+    }
+   ],
+   "status": "active",
+   "createdAt": "2026-12-18T15:11:05.593Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-18T15:11:05.593Z",
+   "updatedBy": "Claude",
+   "revision": 1
+  },
+  "W252": {
+   "wineName": "Yangarra High Sands Grenache",
+   "wineryRegion": "Yangarra Estate Vineyard/McLaren Vale",
+   "vintage": "2016",
+   "entryDate": "",
+   "drinkWindow": "",
+   "grapes": "Grenache",
+   "grapeNotes": "2020.12 Australian office",
+   "origin": "Australia",
+   "volume": "750ml",
+   "source": "贈",
+   "color": "red",
+   "referencePrice": 3425,
+   "locations": [
+    {
+     "cabinet": "7樓CAF",
+     "shelf": "整櫃",
+     "quantity": 1,
+     "bottles": [
+      434
+     ]
+    }
+   ],
+   "status": "active",
+   "createdAt": "2026-12-18T15:11:05.593Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-18T15:11:05.593Z",
+   "updatedBy": "Claude",
+   "revision": 1
+  },
+  "W253": {
+   "wineName": "Marques de Griñon Emeritvs 2014",
+   "wineryRegion": "Marqués de Griñón/Dominio de Valdepusa",
+   "vintage": "2014",
+   "entryDate": "",
+   "drinkWindow": "",
+   "grapes": "",
+   "grapeNotes": "2026.12估算價",
+   "origin": "Spain",
+   "volume": "750ml",
+   "source": "",
+   "color": "red",
+   "referencePrice": "2500-3500",
+   "locations": [
+    {
+     "cabinet": "7樓CAF",
+     "shelf": "整櫃",
+     "quantity": 1,
+     "bottles": [
+      435
+     ]
+    }
+   ],
+   "status": "active",
+   "createdAt": "2026-12-18T15:11:05.593Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-18T15:11:05.593Z",
+   "updatedBy": "Claude",
+   "revision": 1
+  },
+  "W254": {
+   "wineName": "Hilltop Cabernet Sauvignon",
+   "wineryRegion": "J. Lohr Vineyards & Wines",
+   "vintage": "2009",
+   "entryDate": "",
+   "drinkWindow": "",
+   "grapes": "Cabernet Sauvignon",
+   "grapeNotes": "",
+   "origin": "United States",
+   "volume": "750ml",
+   "source": "",
+   "color": "red",
+   "referencePrice": 1170,
+   "locations": [
+    {
+     "cabinet": "7樓CAF",
+     "shelf": "整櫃",
+     "quantity": 1,
+     "bottles": [
+      436
+     ]
+    }
+   ],
+   "status": "active",
+   "createdAt": "2026-12-18T15:11:05.593Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-18T15:11:05.593Z",
+   "updatedBy": "Claude",
+   "revision": 1
+  },
+  "W255": {
+   "wineName": "Mas La Plana 2018",
+   "wineryRegion": "Familia Torres/Turons de Vilafranca",
+   "vintage": "2018",
+   "entryDate": "",
+   "drinkWindow": "",
+   "grapes": "Cabernet Sauvignon",
+   "grapeNotes": "",
+   "origin": "Spain",
+   "volume": "750ml",
+   "source": "",
+   "color": "red",
+   "referencePrice": 2950,
+   "locations": [
+    {
+     "cabinet": "7樓CAF",
+     "shelf": "整櫃",
+     "quantity": 1,
+     "bottles": [
+      437
+     ]
+    }
+   ],
+   "status": "active",
+   "createdAt": "2026-12-18T15:11:05.593Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-18T15:11:05.593Z",
+   "updatedBy": "Claude",
+   "revision": 1
+  },
+  "W256": {
+   "wineName": "2023 Rutherford Estate Family Reserve Cabernet Sauvignon",
+   "wineryRegion": "Del Dotto Vineyards",
+   "vintage": "2023",
+   "entryDate": "",
+   "drinkWindow": "",
+   "grapes": "Cabernet Sauvignon",
+   "grapeNotes": "USD250,2026.10美國購3",
+   "origin": "United States",
+   "volume": "750ml",
+   "source": "購",
+   "color": "red",
+   "referencePrice": 8000,
+   "locations": [
+    {
+     "cabinet": "7樓CAF",
+     "shelf": "整櫃",
+     "quantity": 3,
+     "bottles": [
+      438,
+      439,
+      440
+     ]
+    }
+   ],
+   "status": "active",
+   "createdAt": "2026-12-18T15:11:05.593Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-18T15:11:05.593Z",
+   "updatedBy": "Claude",
+   "revision": 1
+  },
+  "W257": {
+   "wineName": "2023 St. Helena Mountain Family Reserve Cabernet Sauvignon",
+   "wineryRegion": "Del Dotto Vineyards",
+   "vintage": "2023",
+   "entryDate": "",
+   "drinkWindow": "",
+   "grapes": "Cabernet Sauvignon",
+   "grapeNotes": "USD250,2026.10美國購3",
+   "origin": "United States",
+   "volume": "750ml",
+   "source": "購",
+   "color": "red",
+   "referencePrice": 8125,
+   "locations": [
+    {
+     "cabinet": "7樓CAF",
+     "shelf": "整櫃",
+     "quantity": 3,
+     "bottles": [
+      441,
+      442,
+      443
+     ]
+    }
+   ],
+   "status": "active",
+   "createdAt": "2026-12-18T15:11:05.593Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-18T15:11:05.593Z",
+   "updatedBy": "Claude",
+   "revision": 1
+  },
+  "W258": {
+   "wineName": "2023 Vineyard 887 Family Reserve Cabernet Sauvignon",
+   "wineryRegion": "Del Dotto Vineyards",
+   "vintage": "2023",
+   "entryDate": "",
+   "drinkWindow": "",
+   "grapes": "Cabernet Sauvignon",
+   "grapeNotes": "USD250,2026.10美國購3",
+   "origin": "United States",
+   "volume": "750ml",
+   "source": "購",
+   "color": "red",
+   "referencePrice": 8125,
+   "locations": [
+    {
+     "cabinet": "7樓CAF",
+     "shelf": "整櫃",
+     "quantity": 2,
+     "bottles": [
+      444,
+      445
+     ]
+    }
+   ],
+   "status": "active",
+   "createdAt": "2026-12-18T15:11:05.593Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-18T15:11:05.593Z",
+   "updatedBy": "Claude",
+   "revision": 1
+  },
+  "W259": {
+   "wineName": "2023 Villa Del Lago Cabernet Sauvignon",
+   "wineryRegion": "Del Dotto Vineyards",
+   "vintage": "2023",
+   "entryDate": "",
+   "drinkWindow": "",
+   "grapes": "Cabernet Sauvignon",
+   "grapeNotes": "USD350,2026.10美國購3",
+   "origin": "United States",
+   "volume": "750ml",
+   "source": "購",
+   "color": "red",
+   "referencePrice": 11375,
+   "locations": [
+    {
+     "cabinet": "7樓CAF",
+     "shelf": "整櫃",
+     "quantity": 2,
+     "bottles": [
+      446,
+      447
+     ]
+    }
+   ],
+   "status": "active",
+   "createdAt": "2026-12-18T15:11:05.593Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-18T15:11:05.593Z",
+   "updatedBy": "Claude",
+   "revision": 1
+  },
+  "W260": {
+   "wineName": "2023 The Beast Cabernet Sauvignon",
+   "wineryRegion": "Del Dotto Vineyards",
+   "vintage": "2023",
+   "entryDate": "",
+   "drinkWindow": "",
+   "grapes": "Cabernet Sauvignon",
+   "grapeNotes": "USD350,2026.10美國購3",
+   "origin": "United States",
+   "volume": "750ml",
+   "source": "購",
+   "color": "red",
+   "referencePrice": 11375,
+   "locations": [
+    {
+     "cabinet": "7樓CAF",
+     "shelf": "整櫃",
+     "quantity": 2,
+     "bottles": [
+      448,
+      449
+     ]
+    }
+   ],
+   "status": "active",
+   "createdAt": "2026-12-18T15:11:05.593Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-18T15:11:05.593Z",
+   "updatedBy": "Claude",
+   "revision": 1
+  },
+  "W261": {
+   "wineName": "2024 The Beast Cabernet Sauvignon",
+   "wineryRegion": "Del Dotto Vineyards",
+   "vintage": "2024",
+   "entryDate": "",
+   "drinkWindow": "",
+   "grapes": "Cabernet Sauvignon",
+   "grapeNotes": "2026.10舊金山Chanile",
+   "origin": "United States",
+   "volume": "750ml",
+   "source": "贈",
+   "color": "red",
+   "referencePrice": 11375,
+   "locations": [
+    {
+     "cabinet": "7樓CAF",
+     "shelf": "整櫃",
+     "quantity": 1,
+     "bottles": [
+      450
+     ]
+    }
+   ],
+   "status": "active",
+   "createdAt": "2026-12-18T15:11:05.593Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-18T15:11:05.593Z",
+   "updatedBy": "Claude",
+   "revision": 1
+  },
+  "W262": {
+   "wineName": "2022 Backus Cabernet Sauvignon",
+   "wineryRegion": "Joseph Phelps/Napa Valley",
+   "vintage": "2022",
+   "entryDate": "",
+   "drinkWindow": "",
+   "grapes": "Cabernet Sauvignon",
+   "grapeNotes": "USD380,2026.10美國購3",
+   "origin": "United States",
+   "volume": "750ml",
+   "source": "購",
+   "color": "red",
+   "referencePrice": 12350,
+   "locations": [
+    {
+     "cabinet": "7樓CAF",
+     "shelf": "整櫃",
+     "quantity": 3,
+     "bottles": [
+      451,
+      452,
+      453
+     ]
+    }
+   ],
+   "status": "active",
+   "createdAt": "2026-12-18T15:11:05.593Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-18T15:11:05.593Z",
+   "updatedBy": "Claude",
+   "revision": 1
+  },
+  "W263": {
+   "wineName": "Weightstone Blanc de Blancs Vintage Extra Brut 2022白中白傳統釀造氣泡酒",
+   "wineryRegion": "Weightstone威石東",
+   "vintage": "2022",
+   "entryDate": "",
+   "drinkWindow": "",
+   "grapes": "",
+   "grapeNotes": "氣泡酒/王震緯",
+   "origin": "Taiwan",
+   "volume": "750ml",
+   "source": "贈",
+   "color": "white",
+   "referencePrice": 3600,
+   "locations": [
+    {
+     "cabinet": "7樓CAF",
+     "shelf": "整櫃",
+     "quantity": 1,
+     "bottles": [
+      454
+     ]
+    }
+   ],
+   "status": "active",
+   "createdAt": "2026-12-18T15:11:05.593Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-18T15:11:05.593Z",
+   "updatedBy": "Claude",
+   "revision": 1
+  },
+  "W264": {
+   "wineName": "Nuits-Saint-Georges 1er Cru Les Didiers – Cuvée Jacques Duret",
+   "wineryRegion": "Hospices de Nuits-Saint-Georges",
+   "vintage": "2003",
+   "entryDate": "",
+   "drinkWindow": "",
+   "grapes": "Pinot Noir",
+   "grapeNotes": "2026.12估算價",
+   "origin": "France,Burg",
+   "volume": "750ml",
+   "source": "",
+   "color": "red",
+   "referencePrice": "2000-4000",
+   "locations": [
+    {
+     "cabinet": "7樓CAF",
+     "shelf": "整櫃",
+     "quantity": 1,
+     "bottles": [
+      455
+     ]
+    }
+   ],
+   "status": "active",
+   "createdAt": "2026-12-18T15:11:05.593Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-18T15:11:05.593Z",
+   "updatedBy": "Claude",
+   "revision": 1
+  },
+  "W265": {
+   "wineName": "Château L’Hermitage 2003",
+   "wineryRegion": "Château Matras/Saint-Émilion Grand Cru AOC",
+   "vintage": "2003",
+   "entryDate": "",
+   "drinkWindow": "",
+   "grapes": "約 70% Merlot、30% Cabernet Franc",
+   "grapeNotes": "2026.12估算價",
+   "origin": "France,Bdx",
+   "volume": "750ml",
+   "source": "購",
+   "color": "red",
+   "referencePrice": 650,
+   "locations": [
+    {
+     "cabinet": "7樓CAF",
+     "shelf": "整櫃",
+     "quantity": 1,
+     "bottles": [
+      456
+     ]
+    }
+   ],
+   "status": "active",
+   "createdAt": "2026-12-18T15:11:05.593Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-18T15:11:05.593Z",
+   "updatedBy": "Claude",
+   "revision": 1
+  },
+  "W266": {
+   "wineName": "S.L.V. Cabernet Sauvignon",
+   "wineryRegion": "Stag's Leap Wine Cellars",
+   "vintage": "2012",
+   "entryDate": "",
+   "drinkWindow": "",
+   "grapes": "Cabernet Sauvignon",
+   "grapeNotes": "",
+   "origin": "United States",
+   "volume": "750ml",
+   "source": "",
+   "color": "red",
+   "referencePrice": 6330,
+   "locations": [
+    {
+     "cabinet": "7樓CAF",
+     "shelf": "整櫃",
+     "quantity": 1,
+     "bottles": [
+      457
+     ]
+    }
+   ],
+   "status": "active",
+   "createdAt": "2026-12-18T15:11:05.593Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-18T15:11:05.593Z",
+   "updatedBy": "Claude",
+   "revision": 1
+  },
+  "W267": {
+   "wineName": "Palermo Cabernet Sauvignon",
+   "wineryRegion": "Orin Awift Cellars/Napa Valley",
+   "vintage": "2022",
+   "entryDate": "",
+   "drinkWindow": "",
+   "grapes": "Cabernet Sauvignon",
+   "grapeNotes": "張瀚書",
+   "origin": "United States",
+   "volume": "750ml",
+   "source": "贈",
+   "color": "red",
+   "referencePrice": 3000,
+   "locations": [
+    {
+     "cabinet": "7樓CAF",
+     "shelf": "整櫃",
+     "quantity": 1,
+     "bottles": [
+      458
+     ]
+    }
+   ],
+   "status": "active",
+   "createdAt": "2026-12-18T15:11:05.593Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-18T15:11:05.593Z",
+   "updatedBy": "Claude",
+   "revision": 1
+  },
+  "W268": {
+   "wineName": "Château Clerc Milon",
+   "wineryRegion": "Château Clerc Milon/Pauillac (Grand Cru Classé)",
+   "vintage": "2017",
+   "entryDate": "",
+   "drinkWindow": "",
+   "grapes": "",
+   "grapeNotes": "",
+   "origin": "France,Bdx",
+   "volume": "750ml",
+   "source": "",
+   "color": "red",
+   "referencePrice": 3045,
+   "locations": [
+    {
+     "cabinet": "7樓CAF",
+     "shelf": "整櫃",
+     "quantity": 1,
+     "bottles": [
+      459
+     ]
+    }
+   ],
+   "status": "active",
+   "createdAt": "2026-12-18T15:11:05.593Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-18T15:11:05.593Z",
+   "updatedBy": "Claude",
+   "revision": 1
+  },
+  "W269": {
+   "wineName": "Château Clinet",
+   "wineryRegion": "Château Clinet/Pomerol",
+   "vintage": "2001",
+   "entryDate": "",
+   "drinkWindow": "",
+   "grapes": "",
+   "grapeNotes": "2026.12估算價",
+   "origin": "France,Bdx",
+   "volume": "750ml",
+   "source": "",
+   "color": "red",
+   "referencePrice": 3300,
+   "locations": [
+    {
+     "cabinet": "7樓CAF",
+     "shelf": "整櫃",
+     "quantity": 1,
+     "bottles": [
+      460
+     ]
+    }
+   ],
+   "status": "active",
+   "createdAt": "2026-12-18T15:11:05.593Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-18T15:11:05.593Z",
+   "updatedBy": "Claude",
+   "revision": 1,
+   "photo": "images/W247-1797605634818.jpg",
+   "thumb": "images/W247-1797605634818-t.jpg",
+   "photos": [
+    {
+     "photo": "images/W247-1797605634818.jpg",
+     "thumb": "images/W247-1797605634818-t.jpg"
+    }
+   ]
+  },
+  "W270": {
+   "wineName": "Clos Saint-Denis Grand Cru",
+   "wineryRegion": "Domaine Bertagna",
+   "vintage": "2005",
+   "entryDate": "",
+   "drinkWindow": "",
+   "grapes": "Pinot Noir",
+   "grapeNotes": "2026.12估算價",
+   "origin": "France,Burg",
+   "volume": "750ml",
+   "source": "",
+   "color": "red",
+   "referencePrice": 7500,
+   "locations": [
+    {
+     "cabinet": "7樓CAF",
+     "shelf": "整櫃",
+     "quantity": 1,
+     "bottles": [
+      461
+     ]
+    }
+   ],
+   "status": "active",
+   "createdAt": "2026-12-18T15:11:05.593Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-18T15:11:05.593Z",
+   "updatedBy": "Claude",
+   "revision": 1
+  },
+  "W271": {
+   "wineName": "RWT Bin 798",
+   "wineryRegion": "Penfolds 奔富/Barossa Valley",
+   "vintage": "2022",
+   "entryDate": "",
+   "drinkWindow": "",
+   "grapes": "Shiraz",
+   "grapeNotes": "",
+   "origin": "Australia",
+   "volume": "750ml",
+   "source": "",
+   "color": "red",
+   "referencePrice": "NT$6,840–7,200",
+   "locations": [
+    {
+     "cabinet": "7樓CAF",
+     "shelf": "整櫃",
+     "quantity": 1,
+     "bottles": [
+      462
+     ]
+    }
+   ],
+   "status": "active",
+   "createdAt": "2026-12-18T15:11:05.593Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-18T15:11:05.593Z",
+   "updatedBy": "Claude",
+   "revision": 1
+  },
+  "W272": {
+   "wineName": "Roodeberg Red",
+   "wineryRegion": "KWV/Western Cape",
+   "vintage": "2003",
+   "entryDate": "",
+   "drinkWindow": "",
+   "grapes": "",
+   "grapeNotes": "",
+   "origin": "South Africa",
+   "volume": "750ml",
+   "source": "",
+   "color": "red",
+   "referencePrice": 1050,
+   "locations": [
+    {
+     "cabinet": "7樓CAF",
+     "shelf": "整櫃",
+     "quantity": 1,
+     "bottles": [
+      463
+     ]
+    }
+   ],
+   "status": "active",
+   "createdAt": "2026-12-18T15:11:05.593Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-18T15:11:05.593Z",
+   "updatedBy": "Claude",
+   "revision": 1
+  },
+  "W273": {
+   "wineName": "Monte Diavoli",
+   "wineryRegion": "Masseria Cuturi 1881/Puglia",
+   "vintage": "2021",
+   "entryDate": "",
+   "drinkWindow": "",
+   "grapes": "",
+   "grapeNotes": "海外售價",
+   "origin": "Italy",
+   "volume": "750ml",
+   "source": "",
+   "color": "red",
+   "referencePrice": "NT$1,500–1,650",
+   "locations": [
+    {
+     "cabinet": "7樓CAF",
+     "shelf": "整櫃",
+     "quantity": 1,
+     "bottles": [
+      464
+     ]
+    }
+   ],
+   "status": "active",
+   "createdAt": "2026-12-18T15:11:05.593Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-18T15:11:05.593Z",
+   "updatedBy": "Claude",
+   "revision": 1
+  },
+  "W274": {
+   "wineName": "Bin 707 Cabernet Sauvignon",
+   "wineryRegion": "Penfolds 奔富/Barossa Valley",
+   "vintage": "1996",
+   "entryDate": "",
+   "drinkWindow": "",
+   "grapes": "Cabernet Sauvignon",
+   "grapeNotes": "",
+   "origin": "Australia",
+   "volume": "750ml",
+   "source": "",
+   "color": "red",
+   "referencePrice": 15500,
+   "locations": [
+    {
+     "cabinet": "7樓CAF",
+     "shelf": "整櫃",
+     "quantity": 1,
+     "bottles": [
+      465
+     ]
+    }
+   ],
+   "status": "active",
+   "createdAt": "2026-12-18T15:11:05.593Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-18T15:11:05.593Z",
+   "updatedBy": "Claude",
+   "revision": 1
+  },
+  "W275": {
+   "wineName": "Joseph Phelps Estate Grown Sauvignon Blanc",
+   "wineryRegion": "JOSEPH PHELPS/St. Helena,Napa Valley",
+   "vintage": "2025",
+   "entryDate": "",
+   "drinkWindow": "",
+   "grapes": "Sauvignon Blanc",
+   "grapeNotes": "$USD60,2026.10美國購",
+   "origin": "United States",
+   "volume": "750ml",
+   "source": "購",
+   "color": "white",
+   "referencePrice": 1980,
+   "locations": [
+    {
+     "cabinet": "7樓CAF",
+     "shelf": "整櫃",
+     "quantity": 1,
+     "bottles": [
+      466
+     ]
+    }
+   ],
+   "status": "active",
+   "createdAt": "2026-12-18T15:11:05.593Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-18T15:11:05.593Z",
+   "updatedBy": "Claude",
+   "revision": 1
+  },
+  "W276": {
+   "wineName": "Leflaive & Associés Auxey-Duresses",
+   "wineryRegion": "Leflaive & Associés",
+   "vintage": "2022",
+   "entryDate": "",
+   "drinkWindow": "",
+   "grapes": "Chardonnay",
+   "grapeNotes": "",
+   "origin": "France,Burg",
+   "volume": "750ml",
+   "source": "",
+   "color": "white",
+   "referencePrice": 3950,
+   "locations": [
+    {
+     "cabinet": "7樓CAF",
+     "shelf": "整櫃",
+     "quantity": 1,
+     "bottles": [
+      467
+     ]
+    }
+   ],
+   "status": "active",
+   "createdAt": "2026-12-18T15:11:05.593Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-18T15:11:05.593Z",
+   "updatedBy": "Claude",
+   "revision": 1
+  },
+  "W277": {
+   "wineName": "Chablis Grand Cru Les Clos",
+   "wineryRegion": "Domaine William Fèvre",
+   "vintage": "2010",
+   "entryDate": "",
+   "drinkWindow": "",
+   "grapes": "Chardonnay",
+   "grapeNotes": "海外同年份行情,2026.12查價",
+   "origin": "France",
+   "volume": "750ml",
+   "source": "購",
+   "color": "white",
+   "referencePrice": "NT$5,400–6,900",
+   "locations": [
+    {
+     "cabinet": "7樓CAF",
+     "shelf": "整櫃",
+     "quantity": 1,
+     "bottles": [
+      468
+     ]
+    }
+   ],
+   "status": "active",
+   "createdAt": "2026-12-18T15:11:05.593Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-18T15:11:05.593Z",
+   "updatedBy": "Claude",
+   "revision": 1
+  },
+  "W278": {
+   "wineName": "G Lot Pinot Noir",
+   "wineryRegion": "Luca Wines/Toscana",
+   "vintage": "2022",
+   "entryDate": "",
+   "drinkWindow": "",
+   "grapes": "Pinot Noir",
+   "grapeNotes": "2026.5李大維贈4",
+   "origin": "Argentina",
+   "volume": "750ml",
+   "source": "贈",
+   "color": "red",
+   "referencePrice": 1190,
+   "locations": [
+    {
+     "cabinet": "7樓CAF",
+     "shelf": "整櫃",
+     "quantity": 1,
+     "bottles": [
+      469
+     ]
+    }
+   ],
+   "status": "active",
+   "createdAt": "2026-12-18T15:11:05.593Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-18T15:11:05.593Z",
+   "updatedBy": "Claude",
+   "revision": 1
+  },
+  "W279": {
+   "wineName": "Brunello di Montalcino",
+   "wineryRegion": "Villa Poggio Salvi",
+   "vintage": "2007",
+   "entryDate": "",
+   "drinkWindow": "",
+   "grapes": "Sangiovese",
+   "grapeNotes": "",
+   "origin": "Italy",
+   "volume": "750ml",
+   "source": "",
+   "color": "red",
+   "referencePrice": 1446,
+   "locations": [
+    {
+     "cabinet": "7樓CAF",
+     "shelf": "整櫃",
+     "quantity": 1,
+     "bottles": [
+      470
+     ]
+    }
+   ],
+   "status": "active",
+   "createdAt": "2026-12-18T15:11:05.593Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-18T15:11:05.593Z",
+   "updatedBy": "Claude",
+   "revision": 1
+  },
+  "W280": {
+   "wineName": "Château La Gomerie",
+   "wineryRegion": "Château La Gomerie/Saint-Émilion",
+   "vintage": "1997",
+   "entryDate": "",
+   "drinkWindow": "",
+   "grapes": "Merlot",
+   "grapeNotes": "",
+   "origin": "France,Burg",
+   "volume": "750ml",
+   "source": "",
+   "color": "red",
+   "referencePrice": 3975,
+   "locations": [
+    {
+     "cabinet": "7樓CAF",
+     "shelf": "整櫃",
+     "quantity": 1,
+     "bottles": [
+      471
+     ]
+    }
+   ],
+   "status": "active",
+   "createdAt": "2026-12-18T15:11:05.593Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-18T15:11:05.593Z",
+   "updatedBy": "Claude",
+   "revision": 1
+  },
+  "W281": {
+   "wineName": "SEQUEL Syrah",
+   "wineryRegion": "Long Shadows Vintners/Columbia Valley",
+   "vintage": "2009",
+   "entryDate": "",
+   "drinkWindow": "",
+   "grapes": "Syrah",
+   "grapeNotes": "由澳洲奔富 Penfolds 前首席釀酒師 John Duval 參與創作的酒款",
+   "origin": "United States",
+   "volume": "750ml",
+   "source": "",
+   "color": "red",
+   "referencePrice": 1920,
+   "locations": [
+    {
+     "cabinet": "7樓CAF",
+     "shelf": "整櫃",
+     "quantity": 1,
+     "bottles": [
+      472
+     ]
+    }
+   ],
+   "status": "active",
+   "createdAt": "2026-12-18T15:11:05.593Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-18T15:11:05.593Z",
+   "updatedBy": "Claude",
+   "revision": 1
+  },
+  "W282": {
+   "wineName": "Les Armoiries de Belcier Côtes de Castillon",
+   "wineryRegion": "Château de Belcier",
+   "vintage": "2008",
+   "entryDate": "",
+   "drinkWindow": "",
+   "grapes": "",
+   "grapeNotes": "",
+   "origin": "France,Bdx",
+   "volume": "750ml",
+   "source": "購",
+   "color": "red",
+   "referencePrice": 660,
+   "locations": [
+    {
+     "cabinet": "7樓CAF",
+     "shelf": "整櫃",
+     "quantity": 1,
+     "bottles": [
+      473
+     ]
+    }
+   ],
+   "status": "active",
+   "createdAt": "2026-12-18T15:11:05.593Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-18T15:11:05.593Z",
+   "updatedBy": "Claude",
+   "revision": 1
+  },
+  "W283": {
+   "wineName": "Château d'Yquem 1995",
+   "wineryRegion": "Château d'Yquem伊更堡一軍甜白酒/Sauternes",
+   "vintage": "1995",
+   "entryDate": "",
+   "drinkWindow": "",
+   "grapes": "Sémillon、Sauvignon Blanc",
+   "grapeNotes": "",
+   "origin": "France,Bdx",
+   "volume": "375ml",
+   "source": "購",
+   "color": "sweet",
+   "referencePrice": 20279,
+   "locations": [
+    {
+     "cabinet": "7樓CAF",
+     "shelf": "整櫃",
+     "quantity": 1,
+     "bottles": [
+      474
+     ]
+    }
+   ],
+   "status": "active",
+   "createdAt": "2026-12-18T15:11:05.593Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-18T15:11:05.593Z",
+   "updatedBy": "Claude",
+   "revision": 1
+  },
+  "W284": {
+   "wineName": "Oregon Pinot Gris",
+   "wineryRegion": "King Estate Winery/Oregon",
+   "vintage": "2003",
+   "entryDate": "",
+   "drinkWindow": "",
+   "grapes": "Pinot Gris",
+   "grapeNotes": "",
+   "origin": "United States",
+   "volume": "750ml",
+   "source": "購",
+   "color": "white",
+   "referencePrice": 2610,
+   "locations": [
+    {
+     "cabinet": "7樓CAF",
+     "shelf": "整櫃",
+     "quantity": 1,
+     "bottles": [
+      475
+     ]
+    }
+   ],
+   "status": "active",
+   "createdAt": "2026-12-18T15:11:05.593Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-18T15:11:05.593Z",
+   "updatedBy": "Claude",
+   "revision": 1
+  },
+  "W285": {
+   "wineName": "Château Grand Corbin",
+   "wineryRegion": "Château Grand Corbin",
+   "vintage": "1996",
+   "entryDate": "",
+   "drinkWindow": "",
+   "grapes": "",
+   "grapeNotes": "",
+   "origin": "France,Bdx",
+   "volume": "375ml",
+   "source": "購",
+   "color": "red",
+   "referencePrice": 1040,
+   "locations": [
+    {
+     "cabinet": "7樓CAF",
+     "shelf": "整櫃",
+     "quantity": 1,
+     "bottles": [
+      476
+     ]
+    }
+   ],
+   "status": "active",
+   "createdAt": "2026-12-18T15:11:05.593Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-18T15:11:05.593Z",
+   "updatedBy": "Claude",
+   "revision": 1
+  },
+  "W286": {
+   "wineName": "La Cuvée Mythique Rouge",
+   "wineryRegion": "Val d’Orbieu/Languedoc-Roussillon",
+   "vintage": "2024",
+   "entryDate": "",
+   "drinkWindow": "",
+   "grapes": "",
+   "grapeNotes": "好市多",
+   "origin": "France",
+   "volume": "750ml",
+   "source": "購",
+   "color": "red",
+   "referencePrice": 389,
+   "locations": [
+    {
+     "cabinet": "7樓常溫區",
+     "shelf": "整櫃",
+     "quantity": 1,
+     "bottles": [
+      477
+     ]
+    }
+   ],
+   "status": "active",
+   "createdAt": "2026-12-18T15:11:05.593Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-18T15:11:05.593Z",
+   "updatedBy": "Claude",
+   "revision": 1
+  },
+  "W287": {
+   "wineName": "Villa Antinori Chianti Classico Riserva",
+   "wineryRegion": "Marchesi Antinori/Toscana",
+   "vintage": "2022",
+   "entryDate": "",
+   "drinkWindow": "",
+   "grapes": "Sangiovese",
+   "grapeNotes": "好市多",
+   "origin": "Italy",
+   "volume": "750ml",
+   "source": "購",
+   "color": "red",
+   "referencePrice": 949,
+   "locations": [
+    {
+     "cabinet": "7樓常溫區",
+     "shelf": "整櫃",
+     "quantity": 5,
+     "bottles": [
+      478,
+      479,
+      480,
+      481,
+      482
+     ]
+    }
+   ],
+   "status": "active",
+   "createdAt": "2026-12-18T15:11:05.593Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-18T15:11:05.593Z",
+   "updatedBy": "Claude",
+   "revision": 1
+  },
+  "W288": {
+   "wineName": "Château Le Pin Bordeaux",
+   "wineryRegion": "Château Le Pin",
+   "vintage": "2010",
+   "entryDate": "",
+   "drinkWindow": "",
+   "grapes": "",
+   "grapeNotes": "2026.12估算價",
+   "origin": "France,Bdx",
+   "volume": "750ml",
+   "source": "購",
+   "color": "red",
+   "referencePrice": "NT$300～800",
+   "locations": [
+    {
+     "cabinet": "7樓常溫區",
+     "shelf": "整櫃",
+     "quantity": 1,
+     "bottles": [
+      483
+     ]
+    }
+   ],
+   "status": "active",
+   "createdAt": "2026-12-18T15:11:05.593Z",
+   "createdBy": "Claude",
+   "updatedAt": "2026-12-18T15:11:05.593Z",
+   "updatedBy": "Claude",
+   "revision": 1
   }
  },
- "rev": 1115,
- "updatedAt": "2026-12-18T15:09:48.054Z",
+ "rev": 1116,
+ "updatedAt": "2026-12-18T15:11:05.593Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
@@ -13083,5 +14364,5 @@
   "091ffe44579571b496f3bc2a920d1ffceaac1390",
   "350f5dba9c425ec8d0f7c4f2348fa684c0feeb41"
  ],
- "nextBottle": 429
+ "nextBottle": 484
 }
