@@ -13277,9 +13277,9 @@
    "status": "active",
    "createdAt": "2026-12-18T15:11:05.593Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-18T16:08:20.972Z",
+   "updatedAt": "2026-12-18T16:08:26.790Z",
    "updatedBy": "芝琦",
-   "revision": 6,
+   "revision": 7,
    "assess": {
     "text": "結論：這支 2014 年 Marqués de Griñón 的 Emeritus 今年 12 歲，正處於高峰期，現在開很合適；可以再放兩三年，但不建議放太久。\n\n年份背景\n這款酒還沒有照片，無法核對酒標。登錄的酒名寫作 Emeritvs，是 Emeritus 的拉丁式拼法。\n這支酒來自西班牙托雷多（Toledo）的 Dominio de Valdepusa，這裡是西班牙第一個「Vino de Pago」（單一酒莊法定產區）。Emeritus 是酒莊的頂級混調，用卡本內蘇維翁、希哈、小維鐸（Petit Verdot）混調，在法國橡木桶培養約 20 個月到兩年（依年份不同）。沒有找到 2014 年份的混調比例。\n沒有找到 Valdepusa 2014 年份的年份報告。\n\n專業酒評\n沒有找到這支 2014 年的公開評分。James Suckling 網站有這支酒的品飲紀錄頁面，但搜尋看不到分數和內容；西班牙零售商的頁面也沒有列分數。\n其他年份只能當參考，不是這支酒的分數：Club Oenologique 給 2013 年 92 分；Decanter 給 2008 年一款 Dominio de Valdepusa 的酒 92 分（不確定是哪一款）。\n[James Suckling：Emeritus 2014](https://www.jamessuckling.com/tasting-notes/227396/marques-de-grinon-dominio-de-valdepusa-emeritus-2014)\n[Vinos Cutanda：Marqués de Griñón Emeritus 2014](https://www.vinoscutanda.com/en/domain-wines-valdepusa/16-marques-de-grinon-emeritus-2014.html)\n\n適飲階段\n階段\t估計時間\n年輕期（單寧緊、橡木味明顯）\t2017–2020\n開始成熟（單寧變柔、香氣打開）\t2021–2022\n高峰期（現在）\t2023–2028\n平穩到慢慢下滑（以陳年香氣為主）\t2029–2032\n走下坡\t2033 以後\n沒有找到這個年份的評分或適飲期，這張表是根據酒款風格推估的：卡本內、希哈、小維鐸的混調加上兩年左右的橡木桶，結構不錯，但產區炎熱、風格偏成熟果味，所以高峰期抓 2023–2028，估計比較保守。以上是推估，實際狀況會受保存條件影響。\n\n酒莊定位\nMarqués de Griñón 是已故的 Carlos Falcó 創立的酒莊。他在 1974 年就在自家莊園種下卡本內蘇維翁，也是西班牙最早種希哈和小維鐸的人，是西班牙現代葡萄酒的先驅之一。Dominio de Valdepusa 後來成為西班牙第一個單一酒莊法定產區，Emeritus 是酒莊的旗艦酒，屬於中高價位的國際風格混調。\n[Jancis Robinson：Marqués de Griñón](https://www.jancisrobinson.com/producers/marques-de-grinon)\n\n開瓶建議\n醒酒：開瓶後倒進醒酒瓶醒 45 分鐘到 1 小時。\n溫度：16 到 18°C。台灣室溫偏高，開瓶前可以先放冰箱 20 到 30 分鐘。\n酒杯：大的波爾多杯。\n搭配：炭烤牛排、烤羊排、伊比利豬、紅燒牛腩、滷牛腱、Manchego 等熟成起司。\n份量：750ml 大約 6 杯，適合 4 到 6 人。\n\n開瓶前先檢查\n液面：12 年的酒，液面在瓶頸底部都算正常；落到瓶肩要留意。\n瓶封與軟木塞：瓶封下不應該有酒漬滲出或黏膩；軟木塞不應該往外凸。\n酒色：應該是深石榴紅，杯緣帶一點磚紅；如果整體偏棕，可能曾經過熱或氧化。\n沉澱：這個酒齡可能已有沉澱。開瓶前一天把酒瓶直立放好，倒酒時慢慢倒，最後一點留在瓶裡。\n保存紀錄：登錄資料只有「2026.12 估算價」，沒有購入來源和時間的紀錄，之前的存放狀況不清楚；如果一直放在酒櫃，狀況應該不錯。",
     "verdict": "now",
@@ -13291,10 +13291,6 @@
     {
      "photo": "images/W253-1797610050675.jpg",
      "thumb": "images/W253-1797610050675-t.jpg"
-    },
-    {
-     "photo": "images/W253-1797610089395.jpg",
-     "thumb": "images/W253-1797610089395-t.jpg"
     },
     {
      "photo": "images/W253-1797610094408.jpg",
@@ -14724,8 +14720,8 @@
    }
   }
  },
- "rev": 1145,
- "updatedAt": "2026-12-18T16:08:20.973Z",
+ "rev": 1146,
+ "updatedAt": "2026-12-18T16:08:26.791Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
