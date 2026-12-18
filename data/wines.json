@@ -10159,18 +10159,15 @@
     {
      "cabinet": "7樓CAF",
      "shelf": "整櫃",
-     "quantity": 1,
-     "bottles": [
-      429
-     ]
+     "quantity": 0
     }
    ],
-   "status": "active",
+   "status": "archived",
    "createdAt": "2026-12-05T13:44:33.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-18T14:43:51.134Z",
-   "updatedBy": "阿奇",
-   "revision": 10,
+   "updatedAt": "2026-12-18T15:09:48.054Z",
+   "updatedBy": "Claude",
+   "revision": 11,
    "assess": {
     "text": "結論：波爾多成熟老酒。1996年左岸波爾多表現極佳，這款酒目前帶有經典的煙燻、雪松、黑醋栗與石墨氣息依舊清晰，表現沉穩，單寧絲滑，還能再戰10年。。",
     "verdict": "now",
@@ -10230,7 +10227,9 @@
      "by": "芝琦",
      "at": "2026-12-17T15:58:20.073Z"
     }
-   ]
+   ],
+   "archivedAt": "2026-12-17T15:58:20.073Z",
+   "archivedBy": "芝琦"
   },
   "W197": {
    "wineName": "Nuits-Saint-Georges 1er Cru Clos Saint-Marc",
@@ -12928,48 +12927,10 @@
     "by": "芝琦",
     "at": "2026-12-18T10:40:19.308Z"
    }
-  },
-  "W247": {
-   "wineName": "Château Clinet",
-   "wineryRegion": "波爾多・Pomerol",
-   "vintage": "2001",
-   "entryDate": "",
-   "drinkWindow": "",
-   "grapes": "",
-   "grapeNotes": "",
-   "origin": "France",
-   "volume": "750ml",
-   "source": "",
-   "color": "red",
-   "referencePrice": null,
-   "locations": [
-    {
-     "cabinet": "7樓CAF",
-     "shelf": "整櫃",
-     "quantity": 1,
-     "bottles": [
-      430
-     ]
-    }
-   ],
-   "photo": "images/W247-1797605634818.jpg",
-   "thumb": "images/W247-1797605634818-t.jpg",
-   "photos": [
-    {
-     "photo": "images/W247-1797605634818.jpg",
-     "thumb": "images/W247-1797605634818-t.jpg"
-    }
-   ],
-   "status": "active",
-   "createdAt": "2026-12-18T14:49:34.439Z",
-   "createdBy": "阿奇",
-   "updatedAt": "2026-12-18T14:53:57.194Z",
-   "updatedBy": "阿奇",
-   "revision": 2
   }
  },
- "rev": 1114,
- "updatedAt": "2026-12-18T14:53:57.194Z",
+ "rev": 1115,
+ "updatedAt": "2026-12-18T15:09:48.054Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
@@ -13117,7 +13078,10 @@
   "71268e0a871528e8901f31f4036ac952a498ac5a",
   "036e8a987733a0e1d8e28d390a3d24d49688b5b5",
   "85135889140674c97edf4473dadf6517bcbbc175",
-  "53c5f93180bf5c035bd0bbc8c4c3de68a47cd6a1"
+  "53c5f93180bf5c035bd0bbc8c4c3de68a47cd6a1",
+  "3007b6042edfc5dcaa4e45a36b06ea0066fef253",
+  "091ffe44579571b496f3bc2a920d1ffceaac1390",
+  "350f5dba9c425ec8d0f7c4f2348fa684c0feeb41"
  ],
- "nextBottle": 431
+ "nextBottle": 429
 }
