@@ -162,7 +162,7 @@ const PHL_MQ = '(orientation:landscape) and (max-height:500px) and (max-width:10
 const PHONE_MQ = '(max-width:760px) and (orientation:portrait), (max-width:760px) and (min-height:501px)'; // 手機直式
 const SPLIT_MQ = '(min-width:761px) and (max-width:1180px) and (min-height:600px) and (orientation:landscape), (min-width:761px) and (max-width:1400px) and (min-height:600px) and (pointer:coarse) and (orientation:landscape)';
 /* 版本檢查：手機或瀏覽器可能留著舊的 style.css，新程式配舊樣式會讓酒櫃畫不出來。不一致就重新載入樣式。 */
-const APP_VER = '20261217c';
+const APP_VER = '20261218a';
 (function ensureCss() {
   const cur = getComputedStyle(document.documentElement).getPropertyValue('--ver').replace(/["'\s]/g, '');
   if (cur === APP_VER) return;
@@ -1055,7 +1055,7 @@ function renderDrawer() {
   const ed = canEdit(), use = canUse(), t = total(w), archived = w.status === 'archived';
   const facts = `<div><dt>酒種</dt><dd>${colorName(w)}</dd></div>` + [['wineryRegion', '酒莊／產區'], ['origin', '產地'], ['volume', '容量'], ['source', '來源'], ['referencePrice', '參考價格'], ['entryDate', '入庫日期'], ['drinkWindow', '適飲期']]
     .map(([k, l]) => k === 'drinkWindow' ? drinkWinHtml(w) : `<div><dt>${l}</dt><dd>${k === 'referencePrice' ? fmtPrice(w[k]) : esc(w[k] || '—')}</dd></div>`).join('');
-  const locs = (w.locations || []).map(l => l.cabinet === BOX ? `<div class="dw-loc bx-loc"><span class="where"><img class="bx-ico" src="icons/basket-icon.png?v=20261217c" alt="">取出待放 <small>${esc([[l.boxAt ? fmtDate(l.boxAt.slice(0, 10)) : '', l.boxBy && nameOf(l.boxBy), '取出'].filter(Boolean).join(' '), l.shelf].join('・'))}</small></span><span class="n">${l.quantity}</span></div>` : `<div class="dw-loc ${S.filter?.cabinet === l.cabinet && (!S.filter.shelf || S.filter.shelf === l.shelf) ? 'here' : ''}"><span class="where">${esc(l.cabinet)} <small>· ${esc(l.shelf)}</small></span><span class="n">${l.quantity}</span></div>`).join('');
+  const locs = (w.locations || []).map(l => l.cabinet === BOX ? `<div class="dw-loc bx-loc"><span class="where"><img class="bx-ico" src="icons/basket-icon.png?v=20261218a" alt="">取出待放 <small>${esc([[l.boxAt ? fmtDate(l.boxAt.slice(0, 10)) : '', l.boxBy && nameOf(l.boxBy), '取出'].filter(Boolean).join(' '), l.shelf].join('・'))}</small></span><span class="n">${l.quantity}</span></div>` : `<div class="dw-loc ${S.filter?.cabinet === l.cabinet && (!S.filter.shelf || S.filter.shelf === l.shelf) ? 'here' : ''}"><span class="where">${esc(l.cabinet)} <small>· ${esc(l.shelf)}</small></span><span class="n">${l.quantity}</span></div>`).join('');
   // 同一款酒重畫時（例如背景同步到新資料）：內容沒變就不重畫；有變也保留照片位置、捲動位置與展開中的適飲評估
   const was = S.drawerShown === S.drawer, prevSl = $('drawerBody').querySelector('.slides'), keep = was && prevSl ? prevSl.scrollLeft : 0;
   const asWasOpen = was && !!$('drawerBody').querySelector('.as-card.open'), tops = was ? [$('drawer').scrollTop, $('drawerBody').scrollTop] : null;
@@ -1364,7 +1364,7 @@ function wire() {
   $('f_sourceChoice').addEventListener('change', e => { $('f_sourceOther').hidden = e.target.value !== '__other__'; });
   $('addLoc').addEventListener('click', () => addLocRow());
   $('installBtn').addEventListener('click', installApp);
-  $('auditList').addEventListener('click', e => { const b = e.target.closest('[data-audel]'); if (b) deleteAudit(b); });
+  $('auditList').addEventListener('click', e => { const b = e.target.closest('[data-audel]'); if (b) return deleteAudit(b); const ed = e.target.closest('[data-auedit]'); if (ed) editAudit(ed); });
   $('asl_group').addEventListener('click', e => { const b = e.target.closest('[data-v]'); if (b) { S.aslGroup = b.dataset.v; renderAssessList(); } });
   $('asl_list').addEventListener('click', e => { const b = e.target.closest('[data-aslopen]'); if (b) openFromAssessList(b.dataset.aslopen); });
   $('asGen').addEventListener('click', generateAssess);
@@ -1460,11 +1460,15 @@ function wire() {
   $('jDayList').addEventListener('click', e => {
     const r = e.target.closest('[data-rate]'); if (r) { e.stopPropagation(); return setRating(r.dataset.key, Number(r.dataset.rate)); }
     const ed = e.target.closest('[data-jedit]'); if (ed) return openJournal(ed.dataset.jedit);
+    const oe = e.target.closest('[data-oedit]'); if (oe) { e.stopPropagation(); return openOutEdit(oe.dataset.oedit, oe.dataset.at); }
     const dl = e.target.closest('[data-jdel]'); if (dl) return deleteJournal(dl);
     openHist(e);
   });
   $('jDayList').addEventListener('keydown', e => { if (!e.target.closest('button')) openHist(e); });
   onSubmit('journalForm', 'journalErr', saveJournal);
+  onSubmit('outEditForm', 'oeErr', saveOutEdit);
+  onSubmit('auditEditForm', 'aeErr', saveAuditEdit);
+  $('ae_reset').addEventListener('click', resetAuditEdit);
   document.querySelectorAll('input[name=j_src]').forEach(r => r.addEventListener('change', () => { S.jf = {src: '', cab: '', shelf: '', wineId: '', miss: false}; showErr('journalErr', ''); syncJournalForm(); }));
   $('j_pick').addEventListener('click', journalPick);
   onKeyActivate($('j_pick'), '[data-jview]', v => openViewer(v.dataset.jview));
@@ -3382,7 +3386,9 @@ function entryHtml(e) {
   const meta = e.kind === 'cellar'
     ? `<span class="badge c">酒窖</span>${esc(e.type)} · ${e.qty} 瓶${e.where ? ' · ' + esc(e.where) : ''}`
     : `<span class="badge e">非酒窖${e.source && e.source !== '非酒窖' ? ' · ' + esc(e.source) : ''}</span>${e.qty} 瓶${e.who ? ' · ' + esc(e.who) : ''}`;
-  const tools = e.kind === 'ext' && canModEntry(e) ? `<span class="etools"><button type="button" class="small" data-jedit="${esc(e.id)}">編輯</button><button type="button" class="small danger" data-jdel="${esc(e.id)}">刪除</button></span>` : '';
+  const tools = !canModEntry(e) ? '' : e.kind === 'ext'
+    ? `<span class="etools"><button type="button" class="small" data-jedit="${esc(e.id)}">編輯</button><button type="button" class="small danger" data-jdel="${esc(e.id)}">刪除</button></span>`
+    : `<span class="etools"><button type="button" class="small" data-oedit="${esc(e.wineId)}" data-at="${esc(e.at)}">編輯</button></span>`;
   const open = e.kind === 'cellar' ? `data-hist="${esc(e.wineId)}" role="button" tabindex="0"` : '';
   return `<div class="entry ${e.kind}" ${open}>${ph}<div class="eb"><div class="t">${esc(e.name)}${e.vintage ? ` <span class="v">${esc(e.vintage)}</span>` : ''}</div><div class="m">${meta}</div>${e.note ? `<div class="note">${esc(e.note)}</div>` : ''}<div class="erow">${starsHtml(e)}${tools}</div></div></div>`;
 }
@@ -3648,7 +3654,7 @@ async function loadAudit(wineId, page) {
       if (!r.ok) { authProblem(r); fail('讀取異動紀錄失敗。'); }
       const list = await r.json();
       for (const c of list) {
-        if (/^(飲用優先|評分|調整照片順序|更換封面照片|刪除異動紀錄) /.test(c.commit.message) || HIDDEN_AUDIT.has(c.sha) || (S.data?.auditHidden || []).includes(c.sha)) continue;
+        if (/^(飲用優先|評分|調整照片順序|更換封面照片|刪除異動紀錄|修改異動紀錄) /.test(c.commit.message) || HIDDEN_AUDIT.has(c.sha) || (S.data?.auditHidden || []).includes(c.sha)) continue;
         if (/操作者：Claude（依工程人員要求）/.test(c.commit.message)) continue;   // Claude 代工程人員做的資料整理，不列在異動紀錄
         if (wineId && !new RegExp('\\b' + wineId + '\\b').test(c.commit.message)) continue;
         if (own && !c.commit.message.split('\n').some(l => l.trim() === me)) continue;
@@ -3658,13 +3664,110 @@ async function loadAudit(wineId, page) {
       if (!more) break;
     }
     $('moreAudit').hidden = !more;
-    $('auditList').innerHTML = S.audit.map(c => {
-      const lines = c.commit.message.split('\n').map(s => s.replace(/\b[WH]\d{3,}\b\s*/g, '').trim()).filter(Boolean);
-      const op = lines.find(l => l.startsWith('操作者：'));
-      const body = lines.slice(1).filter(l => l !== op);
-      return `<div data-sha="${esc(c.sha)}">${isEng() ? '<button type="button" class="au-del" data-audel>刪除</button>' : ''}<span class="t">${fmtTime(c.commit.author?.date)}</span> · ${esc(op ? op.slice(4) : (c.author?.login || c.commit.author?.name || ''))}<br><b>${esc(lines[0] || '')}</b>${body.length ? '<br>' + body.map(esc).join('<br>') : ''}</div>`;
-    }).join('') || '<p class="hint">尚無紀錄。</p>';
+    renderAuditList();
   } catch (e) { $('auditList').innerHTML = `<p class="hint">${esc(msgOf(e))}</p>`; }
+}
+function renderAuditList() {
+  $('auditList').innerHTML = S.audit.map(c => {
+    const {msg, edited} = auditText(c);
+    const lines = msg.split('\n').map(s => s.replace(/\b[WH]\d{3,}\b\s*/g, '').trim()).filter(Boolean);
+    const op = lines.find(l => l.startsWith('操作者：'));
+    const body = lines.slice(1).filter(l => l !== op);
+    const tools = isEng() ? '<button type="button" class="au-del" data-audel>刪除</button><button type="button" class="au-del au-ed" data-auedit>編輯</button>' : '';
+    return `<div data-sha="${esc(c.sha)}">${tools}<span class="t">${fmtTime(c.commit.author?.date)}</span> · ${esc(op ? op.slice(4) : (c.author?.login || c.commit.author?.name || ''))}${edited ? '<span class="au-mod">已修改</span>' : ''}<br><b>${esc(lines[0] || '')}</b>${body.length ? '<br>' + body.map(esc).join('<br>') : ''}</div>`;
+  }).join('') || '<p class="hint">尚無紀錄。</p>';
+}
+/* ---------- 修改單筆紀錄 ----------
+   出庫：改日期、類型、說明（位置與瓶數牽涉庫存，不在這裡改）。日誌的酒窖紀錄、異動紀錄的出庫那筆都用這個。
+   其他異動紀錄：GitHub 上的修改歷史改不了，只能把要顯示的文字記在資料檔的 auditEdits（GitHub 上仍保留原文） */
+// 異動紀錄裡的某筆出庫，對應到酒款的哪一筆出庫：同款酒、同位置、同瓶數，出庫時間在這筆紀錄前 10 分鐘內，取最接近的
+function outOfCommit(c) {
+  const m = c.commit.message.split('\n')[0].match(/^出庫 ([WH]\d{3,}) .*（[^（）]*）：(.+)\/(.+) \d+→\d+（−(\d+)）/);
+  const w = m && byId(m[1]); if (!w) return null;
+  const t = Date.parse(c.commit.author?.date || '');
+  let best = null, gap = Infinity;
+  for (const o of w.outs || []) {
+    if (o.cabinet !== m[2] || o.shelf !== m[3] || Number(o.qty) !== Number(m[4])) continue;
+    const g = t - Date.parse(o.at || '');
+    if (g > -60000 && g < 600000 && Math.abs(g) < gap) { gap = Math.abs(g); best = o; }
+  }
+  return best ? {wineId: w.wineId, o: best} : null;
+}
+// 出庫紀錄改過之後，原來那筆異動紀錄改用新的日期、類型、說明顯示
+function rewriteOutMsg(msg, o) {
+  const [first, ...rest] = msg.split('\n');
+  const head = first.replace(/（[^（）]*）：(?=.+\/.+ \d+→\d+（−\d+）)/, `（${o.type}）：`);
+  const keep = rest.filter(l => l.trim() && !/^(日期|類型|說明)：/.test(l));
+  return [head, '', `日期：${o.date}`, `類型：${o.type}`, ...(o.reason ? [`說明：${o.reason}`] : []), ...keep].join('\n');
+}
+function auditText(c) {
+  const ov = S.data?.auditEdits?.[c.sha];
+  if (ov) return {msg: ov.text, edited: true};
+  const x = outOfCommit(c);
+  if (x?.o.editedAt) return {msg: rewriteOutMsg(c.commit.message, x.o), edited: true};
+  return {msg: c.commit.message, edited: false};
+}
+function editAudit(btn) {
+  if (!isEng()) return;
+  const sha = btn.closest('[data-sha]')?.dataset.sha, c = S.audit.find(x => x.sha === sha); if (!c) return;
+  const x = outOfCommit(c);
+  if (x) return openOutEdit(x.wineId, x.o.at);
+  S.auEdit = sha;
+  const lines = auditText(c).msg.split('\n').map(s => s.replace(/\b[WH]\d{3,}\b\s*/g, '').trim()).filter(l => l && !l.startsWith('操作者：'));
+  $('ae_text').value = lines.join('\n');
+  $('ae_reset').hidden = !S.data?.auditEdits?.[sha];
+  showDialog('auditEditModal');
+}
+async function saveAuditEdit() {
+  const sha = S.auEdit, c = S.audit.find(x => x.sha === sha); if (!c) return;
+  const text = $('ae_text').value.split('\n').map(s => s.trim()).filter(Boolean).join('\n');
+  if (!text) fail('內容不能空白；不要這筆請按「刪除」。');
+  const op = c.commit.message.split('\n').find(l => l.trim().startsWith('操作者：'));
+  const full = [text, op ? op.trim() : ''].filter(Boolean).join('\n');
+  await mutate(d => { d.auditEdits = {...(d.auditEdits || {}), [sha]: {text: full, by: S.session.label, at: now()}}; }, `修改異動紀錄 ${sha.slice(0, 7)}`, {quiet: true});
+  $('auditEditModal').close(); renderAuditList(); toast('已修改這筆異動紀錄。');
+}
+async function resetAuditEdit() {
+  const sha = S.auEdit; if (!sha) return;
+  try {
+    await mutate(d => { if (d.auditEdits) { delete d.auditEdits[sha]; if (!Object.keys(d.auditEdits).length) delete d.auditEdits; } }, `修改異動紀錄 ${sha.slice(0, 7)}：還原原文`, {quiet: true});
+    $('auditEditModal').close(); renderAuditList(); toast('已還原成原來的內容。');
+  } catch (e) { showErr('aeErr', msgOf(e)); }
+}
+function openOutEdit(wineId, at) {
+  const w = byId(wineId), o = (w?.outs || []).find(x => (x.at || '') === at);
+  if (!o) return toast('找不到這筆出庫，請重新整理。');
+  if (!canModEntry(o)) return;
+  S.outEdit = {wineId, at};
+  $('oeWine').textContent = [w.wineName, w.vintage].filter(Boolean).join('　');
+  $('oeFixed').textContent = `${o.cabinet} / ${o.shelf} · ${o.qty} 瓶`;
+  $('oe_date').value = o.date || ''; $('oe_date').max = today();
+  document.querySelectorAll('input[name=oe_type]').forEach(r => r.checked = r.value === o.type);
+  $('oe_reason').value = o.reason || '';
+  showDialog('outEditModal');
+}
+async function saveOutEdit() {
+  const {wineId, at} = S.outEdit || {}, who = S.session.label;
+  const date = $('oe_date').value, type = document.querySelector('input[name=oe_type]:checked')?.value || '', reason = $('oe_reason').value.trim();
+  checkDate(date, '出庫');
+  if (!OUT_TYPES.includes(type)) fail('請選擇出庫類型。');
+  if (type === '其他' && !reason) fail('選「其他」時請填寫說明。');
+  await mutate(d => {
+    const cur = wineOf(d, wineId), o = (cur.outs || []).find(x => (x.at || '') === at);
+    if (!o) fail('找不到這筆出庫，請重新整理。');
+    if (!canEdit() && o.by !== who) fail('只能修改自己記的出庫。');
+    const ch = [];
+    if ((o.date || '') !== date) ch.push(`日期 ${o.date || '—'}→${date}`);
+    if ((o.type || '') !== type) ch.push(`類型 ${o.type || '—'}→${type}`);
+    if ((o.reason || '') !== reason) ch.push(`說明 ${o.reason || '—'}→${reason || '—'}`);
+    if (!ch.length) fail('沒有修改任何內容。');
+    o.date = date; o.type = type; if (reason) o.reason = reason; else delete o.reason;
+    o.editedAt = now(); o.editedBy = who; touch(cur, who);
+    return {ch, name: cur.wineName, cab: o.cabinet, shelf: o.shelf};
+  }, r => `修改出庫紀錄 ${wineId} ${r.name}：${r.cab}/${r.shelf}\n\n${r.ch.join('\n')}`);
+  $('outEditModal').close();
+  if ($('auditList').children.length) renderAuditList();
+  toast('已修改這筆出庫紀錄。');
 }
 /* 工程人員：刪除單筆異動紀錄。異動紀錄就是 GitHub 上的修改歷史，無法真的抹掉，
    所以把那筆的編號記在資料檔的 auditHidden，所有裝置都不再列出（GitHub 上仍保留） */
