@@ -12952,19 +12952,24 @@
      ]
     }
    ],
-   "photo": "",
-   "thumb": "",
-   "photos": [],
+   "photo": "images/W247-1797605634818.jpg",
+   "thumb": "images/W247-1797605634818-t.jpg",
+   "photos": [
+    {
+     "photo": "images/W247-1797605634818.jpg",
+     "thumb": "images/W247-1797605634818-t.jpg"
+    }
+   ],
    "status": "active",
    "createdAt": "2026-12-18T14:49:34.439Z",
    "createdBy": "阿奇",
-   "updatedAt": "2026-12-18T14:49:34.439Z",
+   "updatedAt": "2026-12-18T14:53:57.194Z",
    "updatedBy": "阿奇",
-   "revision": 1
+   "revision": 2
   }
  },
- "rev": 1113,
- "updatedAt": "2026-12-18T14:49:34.440Z",
+ "rev": 1114,
+ "updatedAt": "2026-12-18T14:53:57.194Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
