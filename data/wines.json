@@ -12928,10 +12928,43 @@
     "by": "芝琦",
     "at": "2026-12-18T10:40:19.308Z"
    }
+  },
+  "W247": {
+   "wineName": "Château Clinet",
+   "wineryRegion": "波爾多・Pomerol",
+   "vintage": "2001",
+   "entryDate": "",
+   "drinkWindow": "",
+   "grapes": "",
+   "grapeNotes": "",
+   "origin": "France",
+   "volume": "750ml",
+   "source": "",
+   "color": "red",
+   "referencePrice": null,
+   "locations": [
+    {
+     "cabinet": "7樓CAF",
+     "shelf": "整櫃",
+     "quantity": 1,
+     "bottles": [
+      430
+     ]
+    }
+   ],
+   "photo": "",
+   "thumb": "",
+   "photos": [],
+   "status": "active",
+   "createdAt": "2026-12-18T14:49:34.439Z",
+   "createdBy": "阿奇",
+   "updatedAt": "2026-12-18T14:49:34.439Z",
+   "updatedBy": "阿奇",
+   "revision": 1
   }
  },
- "rev": 1112,
- "updatedAt": "2026-12-18T14:43:51.135Z",
+ "rev": 1113,
+ "updatedAt": "2026-12-18T14:49:34.440Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
@@ -13081,5 +13114,5 @@
   "85135889140674c97edf4473dadf6517bcbbc175",
   "53c5f93180bf5c035bd0bbc8c4c3de68a47cd6a1"
  ],
- "nextBottle": 430
+ "nextBottle": 431
 }
