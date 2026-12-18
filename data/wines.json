@@ -12830,9 +12830,16 @@
    "status": "active",
    "createdAt": "2026-12-17T16:49:57.004Z",
    "createdBy": "芝琦",
-   "updatedAt": "2026-12-17T16:50:50.424Z",
+   "updatedAt": "2026-12-18T10:37:09.334Z",
    "updatedBy": "芝琦",
-   "revision": 2
+   "revision": 3,
+   "assess": {
+    "text": "結論：這支酒目前正處於適飲期的高峰，建議盡快開瓶飲用以享受其新鮮的果香，不適合長期陳年。\n\n年份背景\n這款酒產自義大利托斯卡尼（Toscana）產區。2023年份的托斯卡尼在春季經歷了多雨和黴病的挑戰，導致葡萄產量有所減少，但夏末的良好氣候讓保留下來的葡萄保有不錯的酸度與風味集中度 [1.4]。這支酒採用托斯卡尼傳統的「超級托斯卡尼」風格進行混調，通常由山吉歐維榭（Sangiovese）、卡本內蘇維濃（Cabernet Sauvignon）與梅洛（Merlot）混釀而成，屬於親民、好入口的日常餐酒風格 [1.5, 1.7]。\n\n專業酒評\nCostco Wine Blog：87分，帶有辛香料與草本的氣息，並伴隨紅黑櫻桃與黑莓風味，中等酒體，酸度表現不錯，但餘韻偏短，適合搭配披薩等日常餐點 [1.3]。\nCellarTracker 社群：87.2分（均分），多位愛好者表示單寧感不會過於強烈，口感相當順口，以這個價位來說是一支不錯的日常餐酒 [1.2]。\n[Costco Wine Blog](https://costcowineblog.com/2023-kirkland-signature-toscana/)\n[CellarTracker](https://www.cellartracker.com/wine.asp?iWine=4922152)\n\n適飲階段\n階段\t估計時間\n上升期\t2024–2025\n高峰期\t2026–2028\n衰退期\t2029–\n\n這款酒屬於好市多的平價自有品牌，在釀造設計上著重於新鮮的紅色水果香氣與即飲性。這類日常餐酒沒有複雜、厚實的單寧與酒體結構，因此不具備長期陳年的潛力。通常在裝瓶上市後的2到4年內，也就是果香最充沛的時期飲用最佳。目前在2026年底正值其高峰期，建議盡快享用完畢。\n\n酒莊定位\nKirkland Signature 是好市多（Costco）的自有品牌，其葡萄酒定位為提供大眾市場超高性價比（QPR）的日常佐餐酒 [1.7]。本款 Toscana IGT 通常是與當地大型酒廠或合作社合作生產，呈現輕鬆易飲、酸度爽口且富有義大利傳統紅色櫻桃風味的日常佐餐風格，不具備收藏價值 [1.3, 1.5, 1.7]。\n\n開瓶建議\n醒酒：開瓶後靜置約 15 至 30 分鐘，或直接在杯中醒酒即可。\n溫度：建議飲用溫度約在攝氏 16 至 18 度。\n搭配：非常適合搭配紅醬義大利麵、披薩、烤肉、冷盤起司與日常家庭台菜 [1.7]。\n\n開瓶前先檢查\n液面：軟木塞底端與酒液面的距離應小於 2 公分。若過低可能代表瓶塞有微漏氧的情況。\n軟木塞：檢查是否有漏酒、發霉或乾縮嚴重。\n酒色：應呈現清亮的中等紅寶石色 [1.3]。若色澤已經轉為暗沉的紅褐色，可能代表已過度氧化。\n\n資料來源\n[vinopointer.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF6-CXizg1f4OYK8Ewbc4a81BqdE6lsd2hZhrDY6pYGxdyBzRp-oSGjaXxLo55U8nbFahPDFTUD5V3pMhazPQOM6XYxC10wB57ritdwTXC59bd5eWFjAmxKwUWks2BB46dA_DXzEZI9RgGnnnDwtKrAUPsy)\n[vivino.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFkYVUpPZurxkEMkO3dWAI8UKR1CKsrkAED5vJ3Jyd2Vel1xc6O8sjvq8P3zV06xu9_JGTMkEFAxnF0OwZSZCFMhgGQbWDtCKFLky6SHd5IV4F-KG3MoE0lrUvJvaxdZraqBVzQVhGFN4Wz7qbBk_JIF4uQUvEcu4Htr9qtgDqxkaCW5A==)\n[costcowineblog.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEAiwQ9wk0ElQu9YCLqKmCRfEoz0TiZA3TiZk5X-wotGlBw95-tMkvZyEOtVHP9Pzy4n1Y-wSGrsdk2jyKsgZE5JnG9Cbd0skuNy1qgsUFa4bTqwQ1hSbepB4eyNIKhUGrvPdpKtOLkynOceaARHnbFj2bBKDbW)",
+    "verdict": "now",
+    "source": "Gemini（gemini-robotics-er-2-preview）",
+    "by": "芝琦",
+    "at": "2026-12-18T10:37:09.334Z"
+   }
   },
   "W246": {
    "wineName": "Villa Pani Barolo",
@@ -12914,8 +12921,8 @@
    ]
   }
  },
- "rev": 1108,
- "updatedAt": "2026-12-18T10:13:21.000Z",
+ "rev": 1109,
+ "updatedAt": "2026-12-18T10:37:09.336Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
