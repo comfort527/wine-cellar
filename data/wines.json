@@ -13958,7 +13958,8 @@
     }
    ],
    "photo": "images/W264-1797610844480.jpg",
-   "thumb": "images/W264-1797610844480-t.jpg"
+   "thumb": "images/W264-1797610844480-t.jpg",
+   "priority": 3
   },
   "W265": {
    "wineName": "Château L’Hermitage 2003",
@@ -15232,7 +15233,7 @@
    "priority": 4
   }
  },
- "rev": 1238,
+ "rev": 1239,
  "updatedAt": "2026-12-19T06:22:43.228Z",
  "pending": [],
  "capacity": {
