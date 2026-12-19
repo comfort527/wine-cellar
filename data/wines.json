@@ -13486,7 +13486,8 @@
     }
    ],
    "photo": "images/W254-1797610214231.jpg",
-   "thumb": "images/W254-1797610214231-t.jpg"
+   "thumb": "images/W254-1797610214231-t.jpg",
+   "priority": 3
   },
   "W255": {
    "wineName": "Mas La Plana 2018",
@@ -15231,7 +15232,7 @@
    "priority": 4
   }
  },
- "rev": 1236,
+ "rev": 1237,
  "updatedAt": "2026-12-19T06:16:08.228Z",
  "pending": [],
  "capacity": {
