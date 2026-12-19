@@ -2025,22 +2025,21 @@
     {
      "cabinet": "7樓CAF",
      "shelf": "整櫃",
-     "quantity": 3,
+     "quantity": 2,
      "bottles": [
       105,
-      106,
-      107
+      106
      ]
     }
    ],
    "origin": "Italy",
    "photo": "images/W040-1794708463809.jpg",
    "referencePrice": 1217,
-   "revision": 11,
+   "revision": 12,
    "source": "購",
    "status": "active",
-   "updatedAt": "2026-12-19T04:31:04.574Z",
-   "updatedBy": "Claude",
+   "updatedAt": "2026-12-19T05:58:44.180Z",
+   "updatedBy": "芝琦",
    "vintage": "2019",
    "volume": "750ml",
    "wineName": "Ser Lapo",
@@ -2062,6 +2061,19 @@
      "shelf": "第7層",
      "by": "芝琦",
      "at": "2026-11-24T11:25:22.755Z"
+    },
+    {
+     "date": "2026-12-15",
+     "type": "自飲",
+     "reason": "",
+     "qty": 1,
+     "cabinet": "7樓CAF",
+     "shelf": "整櫃",
+     "bottles": [
+      107
+     ],
+     "by": "芝琦",
+     "at": "2026-12-19T05:58:44.180Z"
     }
    ],
    "assess": {
@@ -15103,8 +15115,8 @@
    }
   }
  },
- "rev": 1214,
- "updatedAt": "2026-12-19T05:54:02.887Z",
+ "rev": 1215,
+ "updatedAt": "2026-12-19T05:58:44.180Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
@@ -15238,7 +15250,8 @@
   "e9a594e6-c716-4b34-9cbd-88148dde461a",
   "55fb4e3e-bf5e-49c3-b171-e18afcf67904",
   "15295eec-a719-4489-bd41-b68b065fb284",
-  "3e263c70-3698-44d4-872d-4fabc8e12e7e"
+  "3e263c70-3698-44d4-872d-4fabc8e12e7e",
+  "7556fcb7-6123-49bb-a40b-54d2336be2c1"
  ],
  "auditHidden": [
   "51d87ec0bde7de23989673806c3ed9a26164ec0b",
