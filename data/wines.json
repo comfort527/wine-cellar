@@ -13281,7 +13281,8 @@
     }
    ],
    "photo": "images/W250-1797609582193.jpg",
-   "thumb": "images/W250-1797609582193-t.jpg"
+   "thumb": "images/W250-1797609582193-t.jpg",
+   "priority": 2
   },
   "W251": {
    "wineName": "Nuits-Saint-Georges 1er Cru Clos des Porrets Saint-Georges",
@@ -15230,7 +15231,7 @@
    "priority": 4
   }
  },
- "rev": 1235,
+ "rev": 1236,
  "updatedAt": "2026-12-19T06:16:08.228Z",
  "pending": [],
  "capacity": {
