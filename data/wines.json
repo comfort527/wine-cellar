@@ -11562,18 +11562,16 @@
     {
      "cabinet": "7樓CAF",
      "shelf": "整櫃",
-     "quantity": 1,
-     "bottles": [
-      386
-     ]
+     "quantity": 0,
+     "bottles": []
     }
    ],
    "status": "active",
    "createdAt": "2026-12-06T16:42:34.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-19T00:02:51.877Z",
-   "updatedBy": "Claude",
-   "revision": 10,
+   "updatedAt": "2026-12-19T05:59:39.652Z",
+   "updatedBy": "芝琦",
+   "revision": 11,
    "photos": [
     {
      "photo": "images/W218-1796607837778.jpg",
@@ -11656,7 +11654,22 @@
      "at": "2026-12-11T04:29:39.502Z"
     }
    ],
-   "grapes": "約 70% Merlot、30% Cabernet Franc"
+   "grapes": "約 70% Merlot、30% Cabernet Franc",
+   "outs": [
+    {
+     "date": "2026-12-15",
+     "type": "自飲",
+     "reason": "",
+     "qty": 1,
+     "cabinet": "7樓CAF",
+     "shelf": "整櫃",
+     "bottles": [
+      386
+     ],
+     "by": "芝琦",
+     "at": "2026-12-19T05:59:39.652Z"
+    }
+   ]
   },
   "W219": {
    "wineName": "Riesling Alsace Grand Cru 'Altenberg de Wolxheim",
@@ -15130,8 +15143,8 @@
    }
   }
  },
- "rev": 1216,
- "updatedAt": "2026-12-19T05:59:22.330Z",
+ "rev": 1217,
+ "updatedAt": "2026-12-19T05:59:39.653Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
@@ -15267,7 +15280,8 @@
   "15295eec-a719-4489-bd41-b68b065fb284",
   "3e263c70-3698-44d4-872d-4fabc8e12e7e",
   "7556fcb7-6123-49bb-a40b-54d2336be2c1",
-  "1f9d335a-a0d1-4097-aded-53f92449b73a"
+  "1f9d335a-a0d1-4097-aded-53f92449b73a",
+  "de2dbe9b-ee35-43ca-92f3-261692493f41"
  ],
  "auditHidden": [
   "51d87ec0bde7de23989673806c3ed9a26164ec0b",
