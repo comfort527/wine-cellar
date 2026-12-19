@@ -10299,16 +10299,9 @@
    "status": "active",
    "createdAt": "2026-12-05T13:44:33.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-19T12:58:20.411Z",
+   "updatedAt": "2026-12-19T13:01:16.278Z",
    "updatedBy": "芝琦",
-   "revision": 14,
-   "assess": {
-    "text": "結論：波爾多成熟老酒。1996年左岸波爾多表現極佳，這款酒目前帶有經典的煙燻、雪松、黑醋栗與石墨氣息依舊清晰，表現沉穩，單寧絲滑，還能再戰10年。",
-    "verdict": "now",
-    "source": "Excel 行館小酒冰箱202612（重整版）",
-    "by": "芝琦",
-    "at": "2026-12-19T12:58:20.411Z"
-   },
+   "revision": 15,
    "photos": [
     {
      "photo": "images/W196-1796484536520.jpg",
@@ -15223,8 +15216,8 @@
    "priority": 4
   }
  },
- "rev": 1246,
- "updatedAt": "2026-12-19T12:58:20.412Z",
+ "rev": 1247,
+ "updatedAt": "2026-12-19T13:01:16.279Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
