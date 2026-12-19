@@ -14395,7 +14395,8 @@
     }
    ],
    "photo": "images/W274-1797659035324.jpg",
-   "thumb": "images/W274-1797659035324-t.jpg"
+   "thumb": "images/W274-1797659035324-t.jpg",
+   "priority": 1
   },
   "W275": {
    "wineName": "Joseph Phelps Estate Grown Sauvignon Blanc",
@@ -15042,7 +15043,7 @@
    }
   }
  },
- "rev": 1204,
+ "rev": 1205,
  "updatedAt": "2026-12-19T05:43:56.894Z",
  "pending": [],
  "capacity": {
