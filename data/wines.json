@@ -14175,10 +14175,10 @@
    "entryDate": "",
    "drinkWindow": "",
    "grapes": "",
-   "grapeNotes": "2026.12估算價",
+   "grapeNotes": "建新。2026.12估算價",
    "origin": "France,Bdx",
    "volume": "750ml",
-   "source": "",
+   "source": "贈",
    "color": "red",
    "referencePrice": 3300,
    "locations": [
@@ -14194,9 +14194,9 @@
    "status": "active",
    "createdAt": "2026-12-18T15:11:05.593Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-18T15:23:41.639Z",
-   "updatedBy": "Claude",
-   "revision": 2,
+   "updatedAt": "2026-12-19T06:24:00.497Z",
+   "updatedBy": "芝琦",
+   "revision": 3,
    "photo": "images/W247-1797605634818.jpg",
    "thumb": "images/W247-1797605634818-t.jpg",
    "photos": [
@@ -15233,8 +15233,8 @@
    "priority": 4
   }
  },
- "rev": 1239,
- "updatedAt": "2026-12-19T06:22:43.228Z",
+ "rev": 1240,
+ "updatedAt": "2026-12-19T06:24:00.497Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
