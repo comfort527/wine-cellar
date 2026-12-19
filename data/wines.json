@@ -14934,7 +14934,8 @@
     }
    ],
    "photo": "images/W284-1797660655237.jpg",
-   "thumb": "images/W284-1797660655237-t.jpg"
+   "thumb": "images/W284-1797660655237-t.jpg",
+   "priority": 4
   },
   "W285": {
    "wineName": "Château Grand Corbin",
@@ -15226,7 +15227,7 @@
    "priority": 4
   }
  },
- "rev": 1256,
+ "rev": 1257,
  "updatedAt": "2026-12-19T13:09:14.855Z",
  "pending": [],
  "capacity": {
