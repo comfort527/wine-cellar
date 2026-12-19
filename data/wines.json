@@ -14347,7 +14347,8 @@
     }
    ],
    "photo": "images/W272-1797658855815.jpg",
-   "thumb": "images/W272-1797658855815-t.jpg"
+   "thumb": "images/W272-1797658855815-t.jpg",
+   "priority": 4
   },
   "W273": {
    "wineName": "Monte Diavoli",
@@ -15234,7 +15235,7 @@
    "priority": 4
   }
  },
- "rev": 1241,
+ "rev": 1242,
  "updatedAt": "2026-12-19T06:24:00.497Z",
  "pending": [],
  "capacity": {
