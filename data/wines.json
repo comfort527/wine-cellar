@@ -260,15 +260,23 @@
       7,
       8
      ]
+    },
+    {
+     "cabinet": "7樓CAF",
+     "shelf": "整櫃",
+     "quantity": 1,
+     "bottles": [
+      9
+     ]
     }
    ],
    "origin": "United States",
    "photo": "images/W005-1794534506350.jpg",
    "referencePrice": 5900,
-   "revision": 5,
+   "revision": 6,
    "source": "購",
    "status": "active",
-   "updatedAt": "2026-12-15T05:11:25.000Z",
+   "updatedAt": "2026-12-19T04:31:04.574Z",
    "updatedBy": "Claude",
    "vintage": "2017",
    "volume": "750ml",
@@ -306,7 +314,7 @@
      "quantity": 1,
      "shelf": "第3層",
      "bottles": [
-      9
+      10
      ]
     }
    ],
@@ -350,7 +358,7 @@
      "quantity": 1,
      "shelf": "第8層",
      "bottles": [
-      10
+      11
      ]
     }
    ],
@@ -394,10 +402,10 @@
      "shelf": "第1層",
      "quantity": 4,
      "bottles": [
-      11,
       12,
       13,
-      14
+      14,
+      15
      ]
     },
     {
@@ -405,7 +413,7 @@
      "shelf": "第3層",
      "quantity": 1,
      "bottles": [
-      15
+      16
      ]
     }
    ],
@@ -454,7 +462,7 @@
      "quantity": 1,
      "shelf": "第3層",
      "bottles": [
-      16
+      17
      ]
     }
    ],
@@ -498,7 +506,7 @@
      "quantity": 1,
      "shelf": "第3層",
      "bottles": [
-      17
+      18
      ]
     }
    ],
@@ -546,7 +554,7 @@
      "quantity": 1,
      "shelf": "第3層",
      "bottles": [
-      18
+      19
      ]
     }
    ],
@@ -590,7 +598,7 @@
      "quantity": 1,
      "shelf": "第8層",
      "bottles": [
-      19
+      20
      ]
     }
    ],
@@ -634,7 +642,7 @@
      "shelf": "第1層",
      "quantity": 1,
      "bottles": [
-      20
+      21
      ]
     }
    ],
@@ -671,7 +679,7 @@
      "shelf": "第3層",
      "quantity": 1,
      "bottles": [
-      21
+      22
      ]
     }
    ],
@@ -716,7 +724,7 @@
      "quantity": 1,
      "shelf": "第3層",
      "bottles": [
-      22
+      23
      ]
     }
    ],
@@ -760,7 +768,7 @@
      "quantity": 1,
      "shelf": "第1層",
      "bottles": [
-      23
+      24
      ]
     },
     {
@@ -768,7 +776,7 @@
      "shelf": "整櫃",
      "quantity": 1,
      "bottles": [
-      24
+      25
      ]
     },
     {
@@ -776,9 +784,9 @@
      "shelf": "第1層",
      "quantity": 3,
      "bottles": [
-      25,
       26,
-      27
+      27,
+      28
      ]
     }
    ],
@@ -858,7 +866,7 @@
      "quantity": 1,
      "shelf": "第8層",
      "bottles": [
-      28
+      29
      ]
     }
    ],
@@ -902,7 +910,7 @@
      "quantity": 1,
      "shelf": "第3層",
      "bottles": [
-      29
+      30
      ]
     }
    ],
@@ -946,7 +954,7 @@
      "quantity": 1,
      "shelf": "第8層",
      "bottles": [
-      30
+      31
      ]
     }
    ],
@@ -991,12 +999,12 @@
      "shelf": "第4層",
      "quantity": 6,
      "bottles": [
-      31,
       32,
       33,
       34,
       35,
-      36
+      36,
+      37
      ]
     }
    ],
@@ -1044,10 +1052,10 @@
      "quantity": 4,
      "shelf": "第7層",
      "bottles": [
-      37,
       38,
       39,
-      40
+      40,
+      41
      ]
     }
    ],
@@ -1091,7 +1099,7 @@
      "shelf": "第3層",
      "quantity": 1,
      "bottles": [
-      41
+      42
      ]
     },
     {
@@ -1099,8 +1107,8 @@
      "shelf": "第2層",
      "quantity": 2,
      "bottles": [
-      42,
-      43
+      43,
+      44
      ]
     }
    ],
@@ -1145,7 +1153,7 @@
      "quantity": 1,
      "shelf": "第3層",
      "bottles": [
-      44
+      45
      ]
     }
    ],
@@ -1189,7 +1197,6 @@
      "shelf": "第2層",
      "quantity": 9,
      "bottles": [
-      45,
       46,
       47,
       48,
@@ -1197,7 +1204,8 @@
       50,
       51,
       52,
-      53
+      53,
+      54
      ]
     },
     {
@@ -1205,11 +1213,11 @@
      "shelf": "第3層",
      "quantity": 5,
      "bottles": [
-      54,
       55,
       56,
       57,
-      58
+      58,
+      59
      ]
     },
     {
@@ -1217,8 +1225,8 @@
      "shelf": "第7層",
      "quantity": 2,
      "bottles": [
-      59,
-      60
+      60,
+      61
      ]
     },
     {
@@ -1226,8 +1234,8 @@
      "shelf": "整櫃",
      "quantity": 2,
      "bottles": [
-      61,
-      62
+      62,
+      63
      ]
     }
    ],
@@ -1308,7 +1316,7 @@
      "quantity": 1,
      "shelf": "第1層",
      "bottles": [
-      63
+      64
      ]
     }
    ],
@@ -1346,7 +1354,7 @@
      "quantity": 1,
      "shelf": "第3層",
      "bottles": [
-      64
+      65
      ]
     }
    ],
@@ -1390,7 +1398,7 @@
      "quantity": 1,
      "shelf": "第8層",
      "bottles": [
-      65
+      66
      ]
     }
    ],
@@ -1435,9 +1443,9 @@
      "shelf": "第4層",
      "quantity": 3,
      "bottles": [
-      68,
       69,
-      70
+      70,
+      71
      ]
     },
     {
@@ -1445,16 +1453,17 @@
      "shelf": "第2層",
      "quantity": 2,
      "bottles": [
-      66,
-      67
+      67,
+      68
      ]
     },
     {
      "cabinet": "7樓CAF",
      "shelf": "整櫃",
-     "quantity": 1,
+     "quantity": 2,
      "bottles": [
-      71
+      72,
+      73
      ]
     },
     {
@@ -1462,19 +1471,19 @@
      "shelf": "第1層",
      "quantity": 2,
      "bottles": [
-      72,
-      73
+      74,
+      75
      ]
     }
    ],
    "origin": "Italy",
    "photo": "images/W029-1794287528467.jpg",
    "referencePrice": 1750,
-   "revision": 13,
+   "revision": 14,
    "source": "購",
    "status": "active",
-   "updatedAt": "2026-12-18T16:01:22.495Z",
-   "updatedBy": "芝琦",
+   "updatedAt": "2026-12-19T04:31:04.574Z",
+   "updatedBy": "Claude",
    "vintage": "NV",
    "volume": "750ml",
    "wineName": "Edizione CINQUE AUTOCTONI(混血王子)",
@@ -1636,7 +1645,7 @@
      "shelf": "第8層",
      "quantity": 1,
      "bottles": [
-      74
+      76
      ]
     }
    ],
@@ -1681,8 +1690,8 @@
      "shelf": "第8層",
      "quantity": 2,
      "bottles": [
-      75,
-      76
+      77,
+      78
      ]
     }
    ],
@@ -1727,7 +1736,7 @@
      "quantity": 1,
      "shelf": "第1層",
      "bottles": [
-      77
+      79
      ]
     }
    ],
@@ -1765,17 +1774,25 @@
      "shelf": "第1層",
      "quantity": 1,
      "bottles": [
-      78
+      80
+     ]
+    },
+    {
+     "cabinet": "7樓CAF",
+     "shelf": "整櫃",
+     "quantity": 1,
+     "bottles": [
+      81
      ]
     }
    ],
    "origin": "United States",
    "photo": "images/W034-1794230442292.jpg",
    "referencePrice": 961,
-   "revision": 5,
+   "revision": 6,
    "source": "贈",
    "status": "active",
-   "updatedAt": "2026-12-15T05:22:54.000Z",
+   "updatedAt": "2026-12-19T04:31:04.574Z",
    "updatedBy": "Claude",
    "vintage": "2018",
    "volume": "750ml",
@@ -1804,7 +1821,7 @@
      "quantity": 1,
      "shelf": "第7層",
      "bottles": [
-      79
+      82
      ]
     },
     {
@@ -1812,7 +1829,7 @@
      "shelf": "第1層",
      "quantity": 1,
      "bottles": [
-      80
+      83
      ]
     }
    ],
@@ -1856,7 +1873,7 @@
      "quantity": 1,
      "shelf": "第8層",
      "bottles": [
-      81
+      84
      ]
     }
    ],
@@ -1900,9 +1917,9 @@
      "shelf": "第4層",
      "quantity": 3,
      "bottles": [
-      82,
-      83,
-      84
+      85,
+      86,
+      87
      ]
     },
     {
@@ -1910,8 +1927,8 @@
      "shelf": "第7層",
      "quantity": 2,
      "bottles": [
-      85,
-      86
+      88,
+      89
      ]
     },
     {
@@ -1919,11 +1936,11 @@
      "shelf": "最下層",
      "quantity": 5,
      "bottles": [
-      87,
-      88,
-      89,
       90,
-      91
+      91,
+      92,
+      93,
+      94
      ]
     }
    ],
@@ -1981,35 +1998,36 @@
      "quantity": 10,
      "shelf": "第7層",
      "bottles": [
-      92,
-      93,
-      94,
       95,
       96,
       97,
       98,
       99,
       100,
-      101
+      101,
+      102,
+      103,
+      104
      ]
     },
     {
      "cabinet": "7樓CAF",
      "shelf": "整櫃",
-     "quantity": 2,
+     "quantity": 3,
      "bottles": [
-      102,
-      103
+      105,
+      106,
+      107
      ]
     }
    ],
    "origin": "Italy",
    "photo": "images/W040-1794708463809.jpg",
    "referencePrice": 1217,
-   "revision": 10,
+   "revision": 11,
    "source": "購",
    "status": "active",
-   "updatedAt": "2026-12-15T05:22:54.000Z",
+   "updatedAt": "2026-12-19T04:31:04.574Z",
    "updatedBy": "Claude",
    "vintage": "2019",
    "volume": "750ml",
@@ -2066,7 +2084,7 @@
      "quantity": 1,
      "shelf": "第7層",
      "bottles": [
-      104
+      108
      ]
     }
    ],
@@ -2110,7 +2128,7 @@
      "quantity": 1,
      "shelf": "第5層",
      "bottles": [
-      105
+      109
      ]
     },
     {
@@ -2118,7 +2136,7 @@
      "quantity": 1,
      "shelf": "第7層",
      "bottles": [
-      106
+      110
      ]
     },
     {
@@ -2126,9 +2144,9 @@
      "shelf": "最下層",
      "quantity": 3,
      "bottles": [
-      107,
-      108,
-      109
+      111,
+      112,
+      113
      ]
     }
    ],
@@ -2176,15 +2194,15 @@
      "shelf": "第5層",
      "quantity": 9,
      "bottles": [
-      110,
-      111,
-      112,
-      113,
       114,
       115,
       116,
       117,
-      118
+      118,
+      119,
+      120,
+      121,
+      122
      ]
     },
     {
@@ -2192,18 +2210,26 @@
      "shelf": "第7層",
      "quantity": 2,
      "bottles": [
-      119,
-      120
+      123,
+      124
+     ]
+    },
+    {
+     "cabinet": "7樓CAF",
+     "shelf": "整櫃",
+     "quantity": 1,
+     "bottles": [
+      125
      ]
     }
    ],
    "origin": "Italy",
    "photo": "images/W043-1794534586648.jpg",
    "referencePrice": 1150,
-   "revision": 5,
+   "revision": 6,
    "source": "購",
    "status": "active",
-   "updatedAt": "2026-12-15T05:22:54.000Z",
+   "updatedAt": "2026-12-19T04:31:04.574Z",
    "updatedBy": "Claude",
    "vintage": "2021",
    "volume": "750ml",
@@ -2238,9 +2264,9 @@
      "quantity": 3,
      "shelf": "第7層",
      "bottles": [
-      121,
-      122,
-      123
+      126,
+      127,
+      128
      ]
     },
     {
@@ -2248,7 +2274,7 @@
      "shelf": "最下層",
      "quantity": 1,
      "bottles": [
-      124
+      129
      ]
     }
    ],
@@ -2296,7 +2322,7 @@
      "quantity": 1,
      "shelf": "第7層",
      "bottles": [
-      125
+      130
      ]
     }
    ],
@@ -2340,7 +2366,7 @@
      "quantity": 1,
      "shelf": "第7層",
      "bottles": [
-      126
+      131
      ]
     }
    ],
@@ -2384,10 +2410,10 @@
      "quantity": 4,
      "shelf": "第2層",
      "bottles": [
-      127,
-      128,
-      129,
-      130
+      132,
+      133,
+      134,
+      135
      ]
     },
     {
@@ -2400,8 +2426,8 @@
      "shelf": "第3層",
      "quantity": 2,
      "bottles": [
-      132,
-      133
+      137,
+      138
      ]
     },
     {
@@ -2409,7 +2435,7 @@
      "shelf": "整櫃",
      "quantity": 1,
      "bottles": [
-      131
+      136
      ]
     }
    ],
@@ -2512,7 +2538,7 @@
      "shelf": "第6層",
      "quantity": 1,
      "bottles": [
-      134
+      139
      ]
     }
    ],
@@ -2558,9 +2584,9 @@
      "shelf": "第4層",
      "quantity": 3,
      "bottles": [
-      135,
-      136,
-      137
+      140,
+      141,
+      142
      ]
     },
     {
@@ -2568,7 +2594,7 @@
      "shelf": "最下層",
      "quantity": 1,
      "bottles": [
-      138
+      143
      ]
     }
    ],
@@ -2618,9 +2644,9 @@
      "quantity": 3,
      "shelf": "第2層",
      "bottles": [
-      139,
-      140,
-      141
+      144,
+      145,
+      146
      ]
     }
    ],
@@ -2665,11 +2691,11 @@
      "shelf": "第6層",
      "quantity": 5,
      "bottles": [
-      142,
-      143,
-      144,
-      145,
-      146
+      147,
+      148,
+      149,
+      150,
+      151
      ]
     }
    ],
@@ -2715,10 +2741,10 @@
      "shelf": "第6層",
      "quantity": 4,
      "bottles": [
-      147,
-      148,
-      149,
-      150
+      152,
+      153,
+      154,
+      155
      ]
     },
     {
@@ -2726,7 +2752,7 @@
      "shelf": "整櫃",
      "quantity": 1,
      "bottles": [
-      151
+      156
      ]
     }
    ],
@@ -2794,7 +2820,7 @@
      "quantity": 1,
      "shelf": "第6層",
      "bottles": [
-      152
+      157
      ]
     }
    ],
@@ -2838,7 +2864,7 @@
      "shelf": "第7層",
      "quantity": 1,
      "bottles": [
-      153
+      158
      ]
     },
     {
@@ -2846,11 +2872,11 @@
      "shelf": "第6層",
      "quantity": 5,
      "bottles": [
-      154,
-      155,
-      156,
-      157,
-      158
+      159,
+      160,
+      161,
+      162,
+      163
      ]
     }
    ],
@@ -2908,9 +2934,9 @@
      "shelf": "第1層",
      "quantity": 3,
      "bottles": [
-      159,
-      160,
-      161
+      164,
+      165,
+      166
      ]
     },
     {
@@ -2918,7 +2944,7 @@
      "shelf": "整櫃",
      "quantity": 1,
      "bottles": [
-      162
+      167
      ]
     }
    ],
@@ -2995,11 +3021,11 @@
      "shelf": "最下層",
      "quantity": 5,
      "bottles": [
-      163,
-      164,
-      165,
-      166,
-      167
+      168,
+      169,
+      170,
+      171,
+      172
      ]
     },
     {
@@ -3071,9 +3097,9 @@
      "shelf": "最下層",
      "quantity": 3,
      "bottles": [
-      169,
-      170,
-      171
+      174,
+      175,
+      176
      ]
     },
     {
@@ -3081,7 +3107,7 @@
      "shelf": "第3層",
      "quantity": 1,
      "bottles": [
-      168
+      173
      ]
     }
    ],
@@ -3130,8 +3156,8 @@
      "shelf": "最下層",
      "quantity": 2,
      "bottles": [
-      172,
-      173
+      177,
+      178
      ]
     },
     {
@@ -3139,9 +3165,9 @@
      "shelf": "第1層",
      "quantity": 3,
      "bottles": [
-      174,
-      175,
-      176
+      179,
+      180,
+      181
      ]
     }
    ],
@@ -3198,7 +3224,7 @@
      "shelf": "最下層",
      "quantity": 1,
      "bottles": [
-      177
+      182
      ]
     }
    ],
@@ -3243,8 +3269,8 @@
      "shelf": "最下層",
      "quantity": 2,
      "bottles": [
-      178,
-      179
+      183,
+      184
      ]
     }
    ],
@@ -3296,7 +3322,7 @@
      "shelf": "第8層",
      "quantity": 1,
      "bottles": [
-      180
+      185
      ]
     }
    ],
@@ -3345,7 +3371,7 @@
      "shelf": "最下層",
      "quantity": 1,
      "bottles": [
-      181
+      186
      ]
     }
    ],
@@ -3398,8 +3424,8 @@
      "shelf": "第1層",
      "quantity": 2,
      "bottles": [
-      182,
-      183
+      187,
+      188
      ]
     }
    ],
@@ -3444,7 +3470,7 @@
      "shelf": "第2層",
      "quantity": 1,
      "bottles": [
-      184
+      189
      ]
     }
    ],
@@ -3489,8 +3515,8 @@
      "shelf": "第1層",
      "quantity": 2,
      "bottles": [
-      185,
-      186
+      190,
+      191
      ]
     }
    ],
@@ -3535,8 +3561,8 @@
      "shelf": "第2層",
      "quantity": 2,
      "bottles": [
-      187,
-      188
+      192,
+      193
      ]
     }
    ],
@@ -3581,11 +3607,11 @@
      "shelf": "第2層",
      "quantity": 5,
      "bottles": [
-      189,
-      190,
-      191,
-      192,
-      193
+      194,
+      195,
+      196,
+      197,
+      198
      ]
     },
     {
@@ -3593,7 +3619,7 @@
      "shelf": "第3層",
      "quantity": 1,
      "bottles": [
-      194
+      199
      ]
     }
    ],
@@ -3638,7 +3664,7 @@
      "shelf": "第2層",
      "quantity": 1,
      "bottles": [
-      195
+      200
      ]
     }
    ],
@@ -3683,8 +3709,8 @@
      "shelf": "第3層",
      "quantity": 2,
      "bottles": [
-      196,
-      197
+      201,
+      202
      ]
     }
    ],
@@ -3729,7 +3755,7 @@
      "shelf": "第3層",
      "quantity": 1,
      "bottles": [
-      198
+      203
      ]
     },
     {
@@ -3737,7 +3763,7 @@
      "shelf": "第1層",
      "quantity": 1,
      "bottles": [
-      199
+      204
      ]
     }
    ],
@@ -3818,7 +3844,7 @@
      "shelf": "第3層",
      "quantity": 1,
      "bottles": [
-      200
+      205
      ]
     }
    ],
@@ -3867,7 +3893,7 @@
      "shelf": "第3層",
      "quantity": 1,
      "bottles": [
-      201
+      206
      ]
     }
    ],
@@ -3912,8 +3938,8 @@
      "shelf": "第3層",
      "quantity": 2,
      "bottles": [
-      202,
-      203
+      207,
+      208
      ]
     }
    ],
@@ -3958,7 +3984,7 @@
      "shelf": "第3層",
      "quantity": 1,
      "bottles": [
-      204
+      209
      ]
     }
    ],
@@ -4003,7 +4029,7 @@
      "shelf": "第3層",
      "quantity": 1,
      "bottles": [
-      205
+      210
      ]
     }
    ],
@@ -4048,7 +4074,7 @@
      "shelf": "第1層",
      "quantity": 1,
      "bottles": [
-      206
+      211
      ]
     }
    ],
@@ -4093,7 +4119,7 @@
      "shelf": "第1層",
      "quantity": 1,
      "bottles": [
-      207
+      212
      ]
     }
    ],
@@ -4138,8 +4164,8 @@
      "shelf": "第4層",
      "quantity": 2,
      "bottles": [
-      208,
-      209
+      213,
+      214
      ]
     }
    ],
@@ -4188,7 +4214,7 @@
      "shelf": "第4層",
      "quantity": 1,
      "bottles": [
-      210
+      215
      ]
     }
    ],
@@ -4233,7 +4259,7 @@
      "shelf": "第4層",
      "quantity": 1,
      "bottles": [
-      211
+      216
      ]
     },
     {
@@ -4241,7 +4267,7 @@
      "shelf": "第7層",
      "quantity": 1,
      "bottles": [
-      212
+      217
      ]
     }
    ],
@@ -4308,7 +4334,7 @@
      "shelf": "第4層",
      "quantity": 1,
      "bottles": [
-      213
+      218
      ]
     }
    ],
@@ -4353,8 +4379,8 @@
      "shelf": "第7層",
      "quantity": 2,
      "bottles": [
-      214,
-      215
+      219,
+      220
      ]
     }
    ],
@@ -4436,7 +4462,7 @@
      "shelf": "第5層",
      "quantity": 1,
      "bottles": [
-      216
+      221
      ]
     }
    ],
@@ -4481,7 +4507,7 @@
      "shelf": "第5層",
      "quantity": 1,
      "bottles": [
-      218
+      223
      ]
     },
     {
@@ -4489,7 +4515,7 @@
      "shelf": "整櫃",
      "quantity": 1,
      "bottles": [
-      217
+      222
      ]
     }
    ],
@@ -4545,7 +4571,7 @@
      "shelf": "第5層",
      "quantity": 1,
      "bottles": [
-      219
+      224
      ]
     }
    ],
@@ -4591,7 +4617,7 @@
      "shelf": "第5層",
      "quantity": 1,
      "bottles": [
-      220
+      225
      ]
     }
    ],
@@ -4637,7 +4663,7 @@
      "shelf": "第5層",
      "quantity": 1,
      "bottles": [
-      222
+      227
      ]
     },
     {
@@ -4645,7 +4671,7 @@
      "shelf": "第4層",
      "quantity": 1,
      "bottles": [
-      221
+      226
      ]
     }
    ],
@@ -4690,7 +4716,7 @@
      "shelf": "第5層",
      "quantity": 1,
      "bottles": [
-      223
+      228
      ]
     }
    ],
@@ -4736,7 +4762,7 @@
      "shelf": "第5層",
      "quantity": 1,
      "bottles": [
-      224
+      229
      ]
     }
    ],
@@ -4781,7 +4807,7 @@
      "shelf": "第5層",
      "quantity": 1,
      "bottles": [
-      225
+      230
      ]
     }
    ],
@@ -4830,7 +4856,7 @@
      "shelf": "第6層",
      "quantity": 1,
      "bottles": [
-      226
+      231
      ]
     }
    ],
@@ -4875,7 +4901,7 @@
      "shelf": "第6層",
      "quantity": 1,
      "bottles": [
-      227
+      232
      ]
     }
    ],
@@ -4920,7 +4946,7 @@
      "shelf": "第6層",
      "quantity": 1,
      "bottles": [
-      228
+      233
      ]
     }
    ],
@@ -4966,7 +4992,7 @@
      "shelf": "第6層",
      "quantity": 1,
      "bottles": [
-      229
+      234
      ]
     }
    ],
@@ -5011,7 +5037,7 @@
      "shelf": "第6層",
      "quantity": 1,
      "bottles": [
-      231
+      236
      ]
     },
     {
@@ -5019,7 +5045,7 @@
      "shelf": "整櫃",
      "quantity": 1,
      "bottles": [
-      230
+      235
      ]
     }
    ],
@@ -5146,7 +5172,7 @@
      "shelf": "第6層",
      "quantity": 1,
      "bottles": [
-      232
+      237
      ]
     }
    ],
@@ -5192,7 +5218,7 @@
      "shelf": "第6層",
      "quantity": 1,
      "bottles": [
-      233
+      238
      ]
     }
    ],
@@ -5237,7 +5263,7 @@
      "shelf": "第7層",
      "quantity": 1,
      "bottles": [
-      234
+      239
      ]
     }
    ],
@@ -5282,7 +5308,7 @@
      "shelf": "第7層",
      "quantity": 1,
      "bottles": [
-      235
+      240
      ]
     }
    ],
@@ -5327,7 +5353,7 @@
      "shelf": "第7層",
      "quantity": 1,
      "bottles": [
-      236
+      241
      ]
     }
    ],
@@ -5372,7 +5398,7 @@
      "shelf": "第7層",
      "quantity": 1,
      "bottles": [
-      237
+      242
      ]
     }
    ],
@@ -5418,8 +5444,8 @@
      "shelf": "第7層",
      "quantity": 2,
      "bottles": [
-      238,
-      239
+      243,
+      244
      ]
     }
    ],
@@ -5464,7 +5490,7 @@
      "shelf": "第7層",
      "quantity": 1,
      "bottles": [
-      240
+      245
      ]
     }
    ],
@@ -5509,8 +5535,8 @@
      "shelf": "第7層",
      "quantity": 2,
      "bottles": [
-      241,
-      242
+      246,
+      247
      ]
     }
    ],
@@ -5556,7 +5582,7 @@
      "shelf": "第7層",
      "quantity": 1,
      "bottles": [
-      243
+      248
      ]
     }
    ],
@@ -5601,7 +5627,7 @@
      "shelf": "第8層",
      "quantity": 1,
      "bottles": [
-      244
+      250
      ]
     },
     {
@@ -5609,8 +5635,16 @@
      "shelf": "第14層",
      "quantity": 2,
      "bottles": [
-      245,
-      246
+      251,
+      252
+     ]
+    },
+    {
+     "cabinet": "7樓CAF",
+     "shelf": "整櫃",
+     "quantity": 1,
+     "bottles": [
+      249
      ]
     }
    ],
@@ -5629,9 +5663,9 @@
    "status": "active",
    "createdAt": "2026-12-03T14:22:41.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-15T05:22:54.000Z",
+   "updatedAt": "2026-12-19T04:31:04.574Z",
    "updatedBy": "Claude",
-   "revision": 6,
+   "revision": 7,
    "assess": {
     "text": "結論：這支 2011 L'Église-Clinet 才 15 歲，剛進入適飲期，現在開已經好喝，但還會再進步，建議再放幾年。\n\n年份背景\n酒標照片上寫的是 CHATEAU L'EGLISE-CLINET 2011、POMEROL、「Mis en Bouteille au Château」（酒莊裝瓶），跟你登錄的資料一致。酒標上另外貼了一張手寫的綠色貼紙。照片沒拍到瓶頸，看不出液面。\n2011 年波爾多是辛苦的一年：春天乾旱，夏天偏涼，還有冰雹、霉病和腐爛，整體評價中等（Decanter 給 3 分，滿分 5 分）。但右岸的 Pomerol 是這一年表現好的產區之一。\n這支酒的混調是 90% 梅洛、10% 卡本內弗朗，在 80% 新橡木桶熟成。梅洛在 9 月 12 到 15 日採收，卡本內弗朗在 9 月 24 日採收。\n\n專業酒評\nNeal Martin（Vinous，2022 年 4 月）：94 分，說它中等酒體、單寧細緻、酸度清爽；他在 2012 年 4 月桶邊試飲時（Wine Advocate）給 94–96 分。\nRobert Parker（Wine Advocate）：95 分。\nThe World of Fine Wine：96 分。\nJJ Buckley 的 2011 波爾多報告：桶邊 97–99 分，列為這個年份最好的紅酒之一。\nJusterini & Brooks：薄荷味的紅莓果、一點喉糖和黑橄欖的香氣，適飲期 2022–2042。\n整體來說，各家分數在 93 到 96 分之間，是 2011 年 Pomerol 最受好評的酒之一。\n[Farr Vintners](https://www.farrvintners.com/wine.php?wine=32277)\n[Justerini & Brooks](https://www.justerinis.com/fine-wines/france/bordeaux/chateau-leglise-clinet/chateau-leglise-clinet-pomerol/2011)\n[Wine.com](https://www.wine.com/product/chateau-leglise-clinet-2011/129066)\n[The Wine Cellar Insider：2011 L'Église-Clinet](https://www.thewinecellarinsider.com/2012/04/2011-leglise-clinet-powerful-lush-rich-pomerol-wine/)\n[JJ Buckley：2011 波爾多報告](https://images.jjbuckley.com/Report/6/2011_BORDEAUX_REPORT.pdf)\n\n適飲階段\n階段\t估計時間\n年輕期（果味濃、橡木味明顯）\t2014–2021\n開始成熟（單寧變柔順，香氣更有層次）\t2022–2027\n高峰期\t2028–2038\n平穩期（第三層香氣為主：松露、皮革、乾果）\t2039–2044\n走下坡\t2045 以後\n這張表是參考酒評家的適飲期推估的：Justerini & Brooks 給 2022–2042；Wine.com 較早的資料給 2015–2028，比較保守。2011 是中等年份，但 Pomerol 表現好，L'Église-Clinet 又是 Pomerol 頂級酒莊，所以我把高峰估在 2028 到 2038 年。你原本填的「現在-2034」也可以，只是我認為最好喝的時候在 2028 年以後。\n\n酒莊定位\nL'Église-Clinet 在波爾多右岸的 Pomerol，葡萄園很小，大約 4.5 公頃，有很老的葡萄樹。1983 年起由 Denis Durantou 經營，把酒莊帶到 Pomerol 頂尖行列，他在 2020 年過世後由子女接手。二軍酒是 La Petite Église。Pomerol 沒有官方分級，但 L'Église-Clinet 常被列為 Pomerol 前幾名的酒莊。風格以梅洛為主，濃郁、細緻、優雅，有很好的酸度和陳年潛力；產量小，價格高。\n\n開瓶建議\n醒酒：現在開的話，倒進醒酒器醒 1.5 到 2 小時。2028 年以後醒 1 小時左右應該就夠。\n溫度：16 到 18°C。台灣室溫偏高，開瓶前可以先冰 20 到 30 分鐘。\n酒杯：大肚的波爾多杯。\n搭配：烤鴨、烤羊排、牛排、紅燒肉、菌菇料理、松露料理、陳年硬質起司。\n份量：750ml 大約 6 杯，適合 4 到 6 人。\n保存：開瓶後如果喝不完，充氮或用真空塞冷藏，1 到 2 天內喝完。\n\n開瓶前先檢查\n液面：15 年的酒，液面應該在瓶頸。如果掉到瓶肩，可能保存不好。\n瓶封與軟木塞：瓶封不應該鼓起來，周圍不應該有酒漬滲出；軟木塞不應該往外凸或往內陷。\n酒色：應該是深紫紅到深石榴紅。如果已經偏磚紅、褐色，可能保存時太熱。\n香氣：如果聞到濕紙板、霉味，可能是軟木塞污染；如果聞到煮熟的果醬味或醬油味，可能曾經受熱。\n保存環境：放在 12 到 15°C、避光、恆溫的地方，躺著放。",
     "verdict": "hold",
@@ -5659,7 +5693,7 @@
      "shelf": "第8層",
      "quantity": 1,
      "bottles": [
-      247
+      253
      ]
     },
     {
@@ -5743,9 +5777,9 @@
      "shelf": "第8層",
      "quantity": 3,
      "bottles": [
-      248,
-      249,
-      250
+      254,
+      255,
+      256
      ]
     },
     {
@@ -5753,8 +5787,8 @@
      "shelf": "第14層",
      "quantity": 2,
      "bottles": [
-      251,
-      252
+      257,
+      258
      ]
     }
    ],
@@ -5803,7 +5837,7 @@
      "shelf": "第8層",
      "quantity": 1,
      "bottles": [
-      253
+      259
      ]
     }
    ],
@@ -5848,7 +5882,7 @@
      "shelf": "第8層",
      "quantity": 1,
      "bottles": [
-      254
+      260
      ]
     }
    ],
@@ -5893,7 +5927,7 @@
      "shelf": "第8層",
      "quantity": 1,
      "bottles": [
-      255
+      261
      ]
     }
    ],
@@ -5938,7 +5972,7 @@
      "shelf": "第8層",
      "quantity": 1,
      "bottles": [
-      256
+      262
      ]
     }
    ],
@@ -5983,7 +6017,7 @@
      "shelf": "第8層",
      "quantity": 1,
      "bottles": [
-      257
+      263
      ]
     }
    ],
@@ -6028,7 +6062,7 @@
      "shelf": "第9層",
      "quantity": 1,
      "bottles": [
-      258
+      264
      ]
     }
    ],
@@ -6073,7 +6107,7 @@
      "shelf": "第9層",
      "quantity": 1,
      "bottles": [
-      259
+      265
      ]
     }
    ],
@@ -6118,7 +6152,7 @@
      "shelf": "第9層",
      "quantity": 1,
      "bottles": [
-      260
+      266
      ]
     }
    ],
@@ -6163,7 +6197,7 @@
      "shelf": "第9層",
      "quantity": 1,
      "bottles": [
-      261
+      267
      ]
     }
    ],
@@ -6216,8 +6250,8 @@
      "shelf": "第9層",
      "quantity": 2,
      "bottles": [
-      262,
-      263
+      268,
+      269
      ]
     }
    ],
@@ -6266,8 +6300,8 @@
      "shelf": "第9層",
      "quantity": 2,
      "bottles": [
-      264,
-      265
+      270,
+      271
      ]
     }
    ],
@@ -6313,7 +6347,7 @@
      "shelf": "第9層",
      "quantity": 1,
      "bottles": [
-      266
+      272
      ]
     },
     {
@@ -6321,7 +6355,7 @@
      "shelf": "第10層",
      "quantity": 1,
      "bottles": [
-      267
+      273
      ]
     },
     {
@@ -6329,8 +6363,8 @@
      "shelf": "第3層",
      "quantity": 2,
      "bottles": [
-      268,
-      269
+      274,
+      275
      ]
     }
    ],
@@ -6391,7 +6425,7 @@
      "shelf": "第9層",
      "quantity": 1,
      "bottles": [
-      270
+      276
      ]
     }
    ],
@@ -6436,8 +6470,8 @@
      "shelf": "第10層",
      "quantity": 2,
      "bottles": [
-      271,
-      272
+      277,
+      278
      ]
     }
    ],
@@ -6482,7 +6516,7 @@
      "shelf": "第10層",
      "quantity": 1,
      "bottles": [
-      273
+      279
      ]
     }
    ],
@@ -6527,7 +6561,7 @@
      "shelf": "第10層",
      "quantity": 1,
      "bottles": [
-      274
+      280
      ]
     }
    ],
@@ -6572,7 +6606,7 @@
      "shelf": "第10層",
      "quantity": 1,
      "bottles": [
-      276
+      282
      ]
     },
     {
@@ -6580,7 +6614,7 @@
      "shelf": "第4層",
      "quantity": 1,
      "bottles": [
-      275
+      281
      ]
     }
    ],
@@ -6637,7 +6671,7 @@
      "shelf": "第10層",
      "quantity": 1,
      "bottles": [
-      277
+      283
      ]
     }
    ],
@@ -6681,7 +6715,7 @@
      "shelf": "第10層",
      "quantity": 1,
      "bottles": [
-      278
+      284
      ]
     }
    ],
@@ -6783,7 +6817,7 @@
      "shelf": "第10層",
      "quantity": 1,
      "bottles": [
-      279
+      285
      ]
     }
    ],
@@ -6828,7 +6862,7 @@
      "shelf": "第10層",
      "quantity": 1,
      "bottles": [
-      280
+      286
      ]
     }
    ],
@@ -6873,7 +6907,7 @@
      "shelf": "第11層",
      "quantity": 1,
      "bottles": [
-      281
+      287
      ]
     }
    ],
@@ -6919,7 +6953,7 @@
      "shelf": "第11層",
      "quantity": 1,
      "bottles": [
-      282
+      288
      ]
     }
    ],
@@ -6964,8 +6998,8 @@
      "shelf": "第11層",
      "quantity": 2,
      "bottles": [
-      283,
-      284
+      289,
+      290
      ]
     },
     {
@@ -6973,7 +7007,7 @@
      "shelf": "第3層",
      "quantity": 1,
      "bottles": [
-      285
+      291
      ]
     },
     {
@@ -6981,7 +7015,7 @@
      "shelf": "第7層",
      "quantity": 1,
      "bottles": [
-      286
+      292
      ]
     }
    ],
@@ -7160,7 +7194,7 @@
      "shelf": "第11層",
      "quantity": 1,
      "bottles": [
-      287
+      293
      ]
     },
     {
@@ -7168,7 +7202,7 @@
      "shelf": "第4層",
      "quantity": 1,
      "bottles": [
-      288
+      294
      ]
     }
    ],
@@ -7234,7 +7268,7 @@
      "shelf": "第11層",
      "quantity": 1,
      "bottles": [
-      289
+      295
      ]
     }
    ],
@@ -7279,7 +7313,7 @@
      "shelf": "第11層",
      "quantity": 1,
      "bottles": [
-      290
+      296
      ]
     }
    ],
@@ -7325,7 +7359,7 @@
      "shelf": "第11層",
      "quantity": 1,
      "bottles": [
-      291
+      297
      ]
     }
    ],
@@ -7370,7 +7404,7 @@
      "shelf": "第11層",
      "quantity": 1,
      "bottles": [
-      292
+      298
      ]
     }
    ],
@@ -7415,7 +7449,7 @@
      "shelf": "第12層",
      "quantity": 1,
      "bottles": [
-      293
+      299
      ]
     }
    ],
@@ -7464,7 +7498,7 @@
      "shelf": "第12層",
      "quantity": 1,
      "bottles": [
-      294
+      300
      ]
     }
    ],
@@ -7514,7 +7548,7 @@
      "shelf": "第12層",
      "quantity": 1,
      "bottles": [
-      295
+      301
      ]
     }
    ],
@@ -7559,7 +7593,7 @@
      "shelf": "第12層",
      "quantity": 1,
      "bottles": [
-      296
+      302
      ]
     }
    ],
@@ -7604,7 +7638,7 @@
      "shelf": "第12層",
      "quantity": 1,
      "bottles": [
-      297
+      303
      ]
     }
    ],
@@ -7649,7 +7683,7 @@
      "shelf": "第12層",
      "quantity": 1,
      "bottles": [
-      298
+      304
      ]
     }
    ],
@@ -7698,7 +7732,7 @@
      "shelf": "第12層",
      "quantity": 1,
      "bottles": [
-      299
+      305
      ]
     }
    ],
@@ -7747,8 +7781,8 @@
      "shelf": "第12層",
      "quantity": 2,
      "bottles": [
-      300,
-      301
+      306,
+      307
      ]
     }
    ],
@@ -7797,7 +7831,7 @@
      "shelf": "第13層",
      "quantity": 1,
      "bottles": [
-      302
+      308
      ]
     }
    ],
@@ -7842,7 +7876,7 @@
      "shelf": "第13層",
      "quantity": 1,
      "bottles": [
-      303
+      309
      ]
     }
    ],
@@ -7887,7 +7921,7 @@
      "shelf": "第13層",
      "quantity": 1,
      "bottles": [
-      304
+      310
      ]
     }
    ],
@@ -7932,8 +7966,8 @@
      "shelf": "第13層",
      "quantity": 2,
      "bottles": [
-      305,
-      306
+      311,
+      312
      ]
     }
    ],
@@ -8020,7 +8054,7 @@
      "shelf": "第13層",
      "quantity": 1,
      "bottles": [
-      307
+      313
      ]
     }
    ],
@@ -8066,7 +8100,7 @@
      "shelf": "第13層",
      "quantity": 1,
      "bottles": [
-      308
+      314
      ]
     }
    ],
@@ -8111,7 +8145,7 @@
      "shelf": "第13層",
      "quantity": 1,
      "bottles": [
-      309
+      315
      ]
     }
    ],
@@ -8156,7 +8190,7 @@
      "shelf": "第13層",
      "quantity": 1,
      "bottles": [
-      310
+      316
      ]
     }
    ],
@@ -8201,7 +8235,7 @@
      "shelf": "第13層",
      "quantity": 1,
      "bottles": [
-      311
+      317
      ]
     }
    ],
@@ -8246,8 +8280,16 @@
      "shelf": "第14層",
      "quantity": 2,
      "bottles": [
-      312,
-      313
+      319,
+      320
+     ]
+    },
+    {
+     "cabinet": "7樓CAF",
+     "shelf": "整櫃",
+     "quantity": 1,
+     "bottles": [
+      318
      ]
     }
    ],
@@ -8262,9 +8304,9 @@
    "status": "active",
    "createdAt": "2026-12-03T14:22:41.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-15T05:22:54.000Z",
+   "updatedAt": "2026-12-19T04:31:04.574Z",
    "updatedBy": "Claude",
-   "revision": 5,
+   "revision": 6,
    "assess": {
     "text": "結論：這支 2000 年教皇克萊蒙堡（Pape Clément）已經 26 歲，正在高峰，現在喝很好，也還可以再放到 2030 年。\n\n年份背景\n酒標照片上寫的是 GRAND CRU CLASSÉ DE GRAVES、CHATEAU PAPE CLÉMENT、PESSAC-LÉOGNAN、APPELLATION PESSAC-LÉOGNAN CONTRÔLÉE、2000、PRODUCT OF FRANCE-BORDEAUX、MIS EN BOUTEILLE AU CHATEAU、CHATEAU PAPE CLÉMENT S.A. - PROPRIÉTAIRE A PESSAC - FRANCE，右下角還有批號 L 00.1，跟你登錄的酒名、年份和產區一致（登錄的酒名把 Pape 寫成小寫 pape，只是打字差別）。酒標整體乾淨，右側邊緣「CLÉMENT」附近有一點破損和翹起；瓶肩上有酒莊紋章的玻璃浮雕。你登錄了 2 瓶，但照片只拍到 1 瓶的正標，沒拍到瓶頸、瓶封和液面，也沒拍到背標。\n2000 年的波爾多開頭並不順：春天潮濕，6、7 月偏涼又多雲，不少酒莊要對抗黴病。轉折點在 8 月以後，天氣變得炎熱乾燥，採收季幾乎全程好天氣，多數酒莊 10 月 10 日前就採完。Decanter 說這是 1990 年以後梅多克和格拉夫（Graves）最好的年份；Pessac-Léognan 整體表現非常好。\n這支酒 2000 年的確切品種比例查不到。各家資料說法不同：有的說大約一半卡本內蘇維翁、一半美洛（Merlot），有英國酒商寫約 56% 卡本內蘇維翁、40% 美洛，其餘是卡本內弗朗。酒莊由 Bernard Magrez 主持，顧問是知名釀酒顧問 Michel Rolland，風格偏成熟、濃郁、帶煙燻感。\n\n專業酒評\n以下分數來自搜尋結果的轉載，沒有打開原文核對。\nRobert Parker（Wine Advocate）：96 分，評語說這是一支「非常出色的酒，再過幾年就會完全成熟」。\nJeb Dunnuck：96 分（零售商列為 JD96）。\nWine & Spirits：92 分（Sokolin 轉載）。\nVinous：91 分（Sokolin 轉載，沒寫是哪位酒評家）。\nJancis Robinson 的評語在付費牆後面，搜尋摘要提到她認為這不是 Pape Clément 近代最成功的年份之一，分數查不到。\nCellarTracker 上一位品飲者 2023 年給 95 分，說它還在適飲期、還能放一段時間（這是業餘品飲紀錄，只能參考）。\n[Wine.com：2000 Pape Clément](https://www.wine.com/product/chateau-pape-clement-2000/62185)\n[Sokolin：2000 Pape Clément](https://www.sokolin.com/2000-pape-clement)\n[Jancis Robinson：2000 Pape Clément 品飲紀錄](https://www.jancisrobinson.com/tastings/177804)\n[CellarTracker：2000 Pape Clément 品飲紀錄](https://www.cellartracker.com/m/notes/10825548)\n[Lea & Sandeman：2000 Pape Clément](https://www.leaandsandeman.co.uk/wine/2000-CHATEAU-PAPE-CLEMENT-Cru-Classe-Pessac-Leognan-6901-00.html)\n[Decanter：2000 梅多克與格拉夫年份指南](https://www.decanter.com/learn/vintage-guides/bordeaux-vintage-guide/2000-vintage-guide-for-medoc-and-graves-115543/)\n\n適飲階段\n階段\t估計時間\n年輕期（果味濃、單寧和橡木味明顯）\t2003–2009\n開始成熟（單寧變柔，香氣打開）\t2010–2015\n高峰期\t2016–2030（現在）\n平穩到慢慢下滑（果味變淡，以陳年香氣為主）\t2031–2036\n走下坡\t2037 以後\n這張表是我自己推估的，沒有查到酒評家寫明的確切適飲期。根據是：Wine.com 的資料寫「2010 年以後最好」；轉載的 Parker 評語說它幾年內會完全成熟，之後還能再喝 15 到 20 年；2023 年的品飲紀錄說它還在適飲期。綜合起來，現在正在高峰，大約到 2030 年前後開始平穩。你的適飲期欄沒有填；建議可以填「現在-2030」。你有 2 瓶，可以先開 1 瓶看看狀態，另一瓶最晚 2030 年前後喝。\n\n酒莊定位\nPape Clément 是波爾多最古老的酒莊之一，名字來自 14 世紀初的波爾多大主教 Bertrand de Goth，他在 1305 年當選教宗，稱號克萊蒙五世（Clément V）。1953 年被列入格拉夫列級酒莊。1980 年代起由 Bernard Magrez 主持，請來 Michel Rolland 擔任顧問，大幅提升品質。現在的風格濃郁、成熟、帶有明顯的橡木和煙燻感，是 Pessac-Léognan 最受歡迎的列級酒莊之一。\n\n開瓶建議\n醒酒：開瓶前直立 1 天讓沉澱沉到瓶底，開瓶後去渣，醒 45 分鐘到 1 小時。先倒一小杯試，再決定要不要多醒。\n溫度：16 到 18°C。台灣室溫偏高，開瓶前可以先放冰箱 20 到 30 分鐘。\n酒杯：大的波爾多杯。\n搭配：烤牛排、烤羊排、紅燒牛肉、煙燻鴨胸、菌菇料理、硬質熟成起司。\n份量：750ml 大約 6 杯，適合 4 到 6 人。\n保存：開了當天喝完最好；如果喝不完，塞回瓶塞放冰箱，隔天要喝掉。\n\n開瓶前先檢查\n液面：26 年的波爾多，液面在瓶肩上緣或瓶頸底部都算正常；落到瓶肩中段以下要小心。2 瓶的液面可以互相比較，先開液面比較低的那瓶。\n瓶封與軟木塞：瓶封不應該有酒漬從瓶口滲出或結成硬塊；軟木塞不應該往外凸或往內陷。\n酒色：應該是深石榴紅，邊緣帶一點磚紅是正常的。如果整杯偏褐色，代表保存出過問題。\n香氣：正常是黑醋栗、黑莓、煙燻、烤肉、菸草、皮革和泥土香。如果聞到濕紙板、霉味，可能是軟木塞污染；如果只剩醬油或醋味，代表已經壞了。\n沉澱：26 年的酒一定會有沉澱，開瓶前直立放好，倒的時候不要搖。\n保存環境：放在 12 到 15°C、避光、恆溫的地方，躺著放。酒標右邊已經有點翹起，搬動時小心不要再磨損。",
     "verdict": "now",
@@ -8292,7 +8334,7 @@
      "shelf": "第14層",
      "quantity": 1,
      "bottles": [
-      315
+      322
      ]
     },
     {
@@ -8300,7 +8342,7 @@
      "shelf": "整櫃",
      "quantity": 1,
      "bottles": [
-      314
+      321
      ]
     }
    ],
@@ -8345,7 +8387,7 @@
      "shelf": "第14層",
      "quantity": 1,
      "bottles": [
-      316
+      323
      ]
     }
    ],
@@ -8390,7 +8432,15 @@
      "shelf": "第14層",
      "quantity": 1,
      "bottles": [
-      317
+      325
+     ]
+    },
+    {
+     "cabinet": "7樓CAF",
+     "shelf": "整櫃",
+     "quantity": 1,
+     "bottles": [
+      324
      ]
     }
    ],
@@ -8405,9 +8455,9 @@
    "status": "active",
    "createdAt": "2026-12-03T14:22:41.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-15T05:22:54.000Z",
+   "updatedAt": "2026-12-19T04:31:04.574Z",
    "updatedBy": "Claude",
-   "revision": 5,
+   "revision": 6,
    "assess": {
     "text": "結論：這支 1998 Haut-Bailly 已經 28 歲，過了高峰、進入平穩期，建議優先喝，最好 2030 年以前開。\n\n年份背景\n酒標照片上寫的是 GRAND CRU CLASSÉ DE GRAVES、CHATEAU HAUT-BAILLY、PESSAC-LÉOGNAN、APPELLATION PESSAC-LÉOGNAN CONTRÔLÉE、1998、S.C.A. DU CHATEAU HAUT-BAILLY - PROPRIÉTAIRE A LÉOGNAN - GIRONDE、MIS EN BOUTEILLE AU CHATEAU、PRODUCE OF FRANCE - BORDEAUX，跟你登錄的酒莊和年份一致。登錄的酒名把產區寫成「PASSAC-LÉOGNAN」，酒標上是 PESSAC-LÉOGNAN，只是打字錯誤。標面有一點泛黃，中間有一道橫向的淡淡皺痕或水痕，右側邊緣有一小塊被切掉的字，看不清楚。照片只拍到正標，沒拍到瓶頸、液面、瓶封和背標。\n1998 年的波爾多是「右岸和 Graves 比較好」的一年。春天濕，8 月又熱又乾，讓葡萄很濃縮；9 月下旬開始下雨，梅洛為主的右岸和 Graves 已經在好天氣下採完，但梅道克的卡本內蘇維濃還沒完全熟就碰到雨。Decanter 的年份指南說 1998 年「梅道克難、Graves 比較好」，有些最好的酒出自 Pessac-Léognan。Haut-Bailly 的總裁 Véronique Sanders 也形容 1998 是「奇怪的一年」。\nWorld of Fine Wine 的資料寫這支酒是卡本內蘇維濃 59%、梅洛 41%。1998 年剛好是 Robert Wilmers 買下酒莊的那一年，所以這是新老闆接手前後的過渡年份。\n\n專業酒評\n以下分數來自搜尋結果的轉載，沒有打開原文核對；部分分數和下面的連結沒有一一對應，連結只當參考。\nWine Spectator：94 分，評語說這支酒過了二十年仍然很年輕（只在一個零售商頁面看到）。\nNeal Martin（Wine Advocate，2016 年 3 月）：91 分。\nRobert Parker（Wine Advocate，2001 年 4 月）：搜尋結果只看到他寫的適飲期 2003–2016，查不到分數。另有一個頁面寫 Parker 88 分，但看不出是不是這支酒的分數，不採用。\nWine Investment：最高分 90，說是在 Berry Bros. & Rudd 的垂直品飲中嚐的，但沒寫是哪位酒評家；評語提到黑醋栗、熟李子、泥土味，單寧融合得很好，香氣純淨，「幾乎像布根地」。\nJane Anson（Decanter）：在 1998 到 2018 的二十年回顧裡有品飲這支酒，提到煙燻蕨類和陳年香氣，但分數看不到。\n整體來說，這支酒大約在 90 到 94 分。\n[Sokolin：1998 Haut-Bailly](https://www.sokolin.com/1998-haut-bailly)\n[Wine Investment：Haut-Bailly 1998](https://www.wineinvestment.com/learn/wine/bordeaux/pessac-leognan/chateau-haut-bailly/haut-bailly/1998/)\n[Decanter：Haut-Bailly 1998–2018 二十年品飲](https://www.decanter.com/premium/tasting-20-years-of-chateau-haut-bailly-1998-2018-441641/)\n[World of Fine Wine：Haut-Bailly 品飲](https://worldoffinewine.com/tasting-notes/chateau-haut-bailly-great-graves-bordeaux)\n[Decanter：1998 Médoc 與 Graves 年份指南](https://www.decanter.com/learn/vintage-guides/bordeaux-vintage-guide/medoc-and-graves/1998-vintage-guide-for-medoc-and-graves-115736)\n[Vinous：1998、1997、1996 波爾多](https://v1.vinous.com/articles/1998-1997-and-1996-bordeaux-may-1999)\n\n適飲階段\n階段\t估計時間\n年輕期（單寧緊、果味為主）\t2001–2006\n開始成熟（單寧變柔順，香氣打開）\t2007–2012\n高峰期\t2013–2023\n平穩期（陳年香氣為主，果味慢慢變淡）\t2024–2030（現在）\n走下坡\t2031 以後\n這張表是我自己推估的。根據是：Parker 當年寫的適飲期是 2003–2016，Wine Spectator 後來的評語說它過了二十年還很年輕，可見這支酒比當初預期耐放；但它已經 28 歲，Graves 的紅酒通常在 20 到 30 歲之間開始走平。你登錄的「現在-2035」稍微樂觀，保存很好的瓶子也許撐得到，但我建議 2030 年以前喝比較保險。\n\n酒莊定位\nChâteau Haut-Bailly 位在 Pessac-Léognan 的 Léognan 村，是 1953 年 Graves 列級酒莊之一。1955 年起由比利時酒商 Sanders 家族經營，1998 年賣給美國銀行家 Robert Wilmers，但仍請 Sanders 家族的曾孫女 Véronique Sanders 管理，後來升任總裁。葡萄園是一整塊約 30 公頃的礫石地，靠近酒堡還有一塊約 4 公頃的極老藤。風格以優雅、細緻、單寧柔滑著稱，很多人認為它是 Haut-Brion 和 La Mission Haut-Brion 之後，Pessac-Léognan 最穩定的紅酒之一。\n\n開瓶建議\n醒酒：開瓶前直立 1 到 2 天讓沉澱沉到瓶底，開瓶後小心去渣，醒 15 到 30 分鐘就好。老酒香氣很脆弱，先倒一小杯試，不要醒太久。\n溫度：16 到 17°C。台灣室溫高，開瓶前可以先放冰箱 20 分鐘。\n酒杯：大肚的波爾多杯或布根地杯都可以，杯子大一點香氣比較容易出來。\n搭配：烤鴿子、烤鴨胸、菌菇燉飯、牛肝菌料理、熟成起司。\n份量：750ml 大約 6 杯，適合 4 到 6 人。\n保存：老酒開了當天喝完最好。\n\n開瓶前先檢查\n液面：28 年的波爾多，液面在瓶肩最上方到瓶肩上段都算正常；如果降到瓶肩中段以下，要有心理準備酒可能已經疲累。\n瓶封與軟木塞：瓶封不應該有酒漬從瓶口滲出或結成硬塊；軟木塞可能已經變軟、容易斷，建議用兩片式的老酒開瓶器（Ah-So）。\n酒色：應該是石榴紅，邊緣帶磚紅或橘色是正常的。如果整杯偏褐色、顏色很淡，代表已經過頭。\n香氣：正常是乾燥的黑醋栗、雪松、菸草、皮革、菌菇、煙燻味。如果只剩醬油或雪莉酒般的氧化味，代表已經衰退；如果聞到濕紙板、霉味，可能是軟木塞污染。\n沉澱：一定會有沉澱，開瓶前直立，倒的時候不要搖，最後一點留在瓶底。\n保存環境：放在 12 到 15°C、避光、恆溫的地方，躺著放。",
     "verdict": "past",
@@ -8435,8 +8485,8 @@
      "shelf": "第15層",
      "quantity": 2,
      "bottles": [
-      318,
-      319
+      326,
+      327
      ]
     }
    ],
@@ -8485,7 +8535,7 @@
      "shelf": "第15層",
      "quantity": 1,
      "bottles": [
-      320
+      328
      ]
     }
    ],
@@ -8530,7 +8580,7 @@
      "shelf": "第15層",
      "quantity": 1,
      "bottles": [
-      321
+      329
      ]
     }
    ],
@@ -8575,7 +8625,7 @@
      "shelf": "第15層",
      "quantity": 1,
      "bottles": [
-      324
+      332
      ]
     },
     {
@@ -8583,8 +8633,8 @@
      "shelf": "第8層",
      "quantity": 2,
      "bottles": [
-      322,
-      323
+      330,
+      331
      ]
     }
    ],
@@ -8704,7 +8754,7 @@
      "shelf": "第15層",
      "quantity": 1,
      "bottles": [
-      325
+      333
      ]
     }
    ],
@@ -8749,7 +8799,7 @@
      "shelf": "第15層",
      "quantity": 1,
      "bottles": [
-      326
+      334
      ]
     }
    ],
@@ -8794,8 +8844,8 @@
      "shelf": "第15層",
      "quantity": 2,
      "bottles": [
-      327,
-      328
+      335,
+      336
      ]
     }
    ],
@@ -8840,7 +8890,7 @@
      "shelf": "第15層",
      "quantity": 1,
      "bottles": [
-      329
+      337
      ]
     }
    ],
@@ -8889,7 +8939,7 @@
      "shelf": "第4層",
      "quantity": 1,
      "bottles": [
-      330
+      338
      ]
     }
    ],
@@ -8935,7 +8985,7 @@
      "shelf": "第2層",
      "quantity": 1,
      "bottles": [
-      331
+      339
      ]
     }
    ],
@@ -8981,7 +9031,7 @@
      "shelf": "第5層",
      "quantity": 1,
      "bottles": [
-      332
+      340
      ]
     }
    ],
@@ -9026,7 +9076,7 @@
      "shelf": "第12層",
      "quantity": 1,
      "bottles": [
-      333
+      341
      ]
     }
    ],
@@ -9071,7 +9121,7 @@
      "shelf": "第4層",
      "quantity": 1,
      "bottles": [
-      334
+      342
      ]
     }
    ],
@@ -9133,7 +9183,7 @@
      "shelf": "第4層",
      "quantity": 1,
      "bottles": [
-      335
+      343
      ]
     }
    ],
@@ -9195,7 +9245,7 @@
      "shelf": "第4層",
      "quantity": 1,
      "bottles": [
-      336
+      344
      ]
     }
    ],
@@ -9257,7 +9307,7 @@
      "shelf": "第4層",
      "quantity": 1,
      "bottles": [
-      337
+      345
      ]
     }
    ],
@@ -9319,7 +9369,7 @@
      "shelf": "第4層",
      "quantity": 1,
      "bottles": [
-      338
+      346
      ]
     }
    ],
@@ -9381,7 +9431,7 @@
      "shelf": "第4層",
      "quantity": 1,
      "bottles": [
-      339
+      347
      ]
     }
    ],
@@ -9443,7 +9493,7 @@
      "shelf": "第4層",
      "quantity": 1,
      "bottles": [
-      340
+      348
      ]
     }
    ],
@@ -9505,7 +9555,7 @@
      "shelf": "第4層",
      "quantity": 1,
      "bottles": [
-      341
+      349
      ]
     }
    ],
@@ -9567,7 +9617,7 @@
      "shelf": "第4層",
      "quantity": 1,
      "bottles": [
-      342
+      350
      ]
     }
    ],
@@ -9629,7 +9679,7 @@
      "shelf": "第4層",
      "quantity": 1,
      "bottles": [
-      343
+      351
      ]
     }
    ],
@@ -9691,7 +9741,7 @@
      "shelf": "第4層",
      "quantity": 1,
      "bottles": [
-      344
+      352
      ]
     }
    ],
@@ -9753,7 +9803,7 @@
      "shelf": "第4層",
      "quantity": 1,
      "bottles": [
-      345
+      353
      ]
     }
    ],
@@ -9815,7 +9865,7 @@
      "shelf": "第4層",
      "quantity": 1,
      "bottles": [
-      346
+      354
      ]
     }
    ],
@@ -9878,7 +9928,7 @@
      "shelf": "第4層",
      "quantity": 1,
      "bottles": [
-      347
+      355
      ]
     }
    ],
@@ -9941,7 +9991,7 @@
      "shelf": "第4層",
      "quantity": 1,
      "bottles": [
-      348
+      356
      ]
     }
    ],
@@ -10003,7 +10053,7 @@
      "shelf": "第7層",
      "quantity": 1,
      "bottles": [
-      349
+      357
      ]
     }
    ],
@@ -10065,7 +10115,7 @@
      "shelf": "第7層",
      "quantity": 1,
      "bottles": [
-      350
+      358
      ]
     }
    ],
@@ -10128,7 +10178,7 @@
      "shelf": "第7層",
      "quantity": 1,
      "bottles": [
-      351
+      359
      ]
     }
    ],
@@ -10278,7 +10328,7 @@
      "shelf": "第7層",
      "quantity": 1,
      "bottles": [
-      352
+      360
      ]
     }
    ],
@@ -10340,10 +10390,10 @@
      "shelf": "第1層",
      "quantity": 4,
      "bottles": [
-      353,
-      354,
-      355,
-      356
+      361,
+      362,
+      363,
+      364
      ]
     }
    ],
@@ -10404,7 +10454,7 @@
      "shelf": "第1層",
      "quantity": 1,
      "bottles": [
-      357
+      365
      ]
     }
    ],
@@ -10449,7 +10499,7 @@
      "shelf": "第1層",
      "quantity": 1,
      "bottles": [
-      358
+      366
      ]
     }
    ],
@@ -10495,7 +10545,7 @@
      "shelf": "第1層",
      "quantity": 1,
      "bottles": [
-      359
+      367
      ]
     }
    ],
@@ -10544,7 +10594,7 @@
      "shelf": "第2層",
      "quantity": 1,
      "bottles": [
-      360
+      368
      ]
     }
    ],
@@ -10593,7 +10643,7 @@
      "shelf": "第2層",
      "quantity": 1,
      "bottles": [
-      361
+      369
      ]
     }
    ],
@@ -10643,8 +10693,8 @@
      "shelf": "整櫃",
      "quantity": 2,
      "bottles": [
-      362,
-      363
+      370,
+      371
      ]
     }
    ],
@@ -10715,7 +10765,7 @@
      "shelf": "第2層",
      "quantity": 1,
      "bottles": [
-      364
+      372
      ]
     }
    ],
@@ -10761,7 +10811,7 @@
      "shelf": "第2層",
      "quantity": 1,
      "bottles": [
-      365
+      373
      ]
     }
    ],
@@ -10809,7 +10859,7 @@
      "shelf": "第2層",
      "quantity": 1,
      "bottles": [
-      366
+      374
      ]
     }
    ],
@@ -10858,7 +10908,7 @@
      "shelf": "第2層",
      "quantity": 1,
      "bottles": [
-      367
+      375
      ]
     }
    ],
@@ -10907,7 +10957,7 @@
      "shelf": "第2層",
      "quantity": 1,
      "bottles": [
-      368
+      376
      ]
     },
     {
@@ -10915,7 +10965,7 @@
      "shelf": "第3層",
      "quantity": 1,
      "bottles": [
-      369
+      377
      ]
     }
    ],
@@ -10964,7 +11014,7 @@
      "shelf": "第2層",
      "quantity": 1,
      "bottles": [
-      370
+      378
      ]
     }
    ],
@@ -11014,7 +11064,7 @@
      "shelf": "第2層",
      "quantity": 1,
      "bottles": [
-      371
+      379
      ]
     }
    ],
@@ -11064,7 +11114,7 @@
      "shelf": "第2層",
      "quantity": 1,
      "bottles": [
-      372
+      380
      ]
     }
    ],
@@ -11112,7 +11162,7 @@
      "shelf": "整櫃",
      "quantity": 1,
      "bottles": [
-      373
+      381
      ]
     }
    ],
@@ -11217,7 +11267,7 @@
      "shelf": "第3層",
      "quantity": 1,
      "bottles": [
-      374
+      382
      ]
     }
    ],
@@ -11262,7 +11312,7 @@
      "shelf": "第3層",
      "quantity": 1,
      "bottles": [
-      375
+      383
      ]
     }
    ],
@@ -11308,7 +11358,7 @@
      "shelf": "第3層",
      "quantity": 1,
      "bottles": [
-      376
+      384
      ]
     }
    ],
@@ -11358,7 +11408,7 @@
      "shelf": "第5層",
      "quantity": 1,
      "bottles": [
-      377
+      385
      ]
     }
    ],
@@ -11444,7 +11494,7 @@
      "shelf": "第3層",
      "quantity": 1,
      "bottles": [
-      379
+      387
      ]
     },
     {
@@ -11452,9 +11502,9 @@
      "shelf": "最下層",
      "quantity": 3,
      "bottles": [
-      380,
-      381,
-      382
+      388,
+      389,
+      390
      ]
     },
     {
@@ -11462,7 +11512,7 @@
      "shelf": "整櫃",
      "quantity": 1,
      "bottles": [
-      378
+      386
      ]
     }
    ],
@@ -11574,7 +11624,7 @@
      "shelf": "第6層",
      "quantity": 1,
      "bottles": [
-      383
+      391
      ]
     }
    ],
@@ -11655,7 +11705,7 @@
      "shelf": "最下層",
      "quantity": 1,
      "bottles": [
-      384
+      392
      ]
     }
    ],
@@ -11732,7 +11782,7 @@
      "shelf": "第5層",
      "quantity": 1,
      "bottles": [
-      385
+      393
      ]
     }
    ],
@@ -11782,7 +11832,7 @@
      "shelf": "第5層",
      "quantity": 1,
      "bottles": [
-      386
+      394
      ]
     }
    ],
@@ -11828,7 +11878,7 @@
      "shelf": "第5層",
      "quantity": 1,
      "bottles": [
-      387
+      395
      ]
     }
    ],
@@ -11874,7 +11924,7 @@
      "shelf": "第5層",
      "quantity": 1,
      "bottles": [
-      388
+      396
      ]
     }
    ],
@@ -11920,7 +11970,7 @@
      "shelf": "第5層",
      "quantity": 1,
      "bottles": [
-      389
+      397
      ]
     }
    ],
@@ -11966,7 +12016,7 @@
      "shelf": "第5層",
      "quantity": 1,
      "bottles": [
-      390
+      398
      ]
     }
    ],
@@ -12012,7 +12062,7 @@
      "shelf": "第5層",
      "quantity": 1,
      "bottles": [
-      391
+      399
      ]
     }
    ],
@@ -12058,8 +12108,8 @@
      "shelf": "第5層",
      "quantity": 2,
      "bottles": [
-      392,
-      393
+      400,
+      401
      ]
     }
    ],
@@ -12104,7 +12154,7 @@
      "shelf": "第5層",
      "quantity": 1,
      "bottles": [
-      394
+      402
      ]
     }
    ],
@@ -12150,7 +12200,7 @@
      "shelf": "第5層",
      "quantity": 1,
      "bottles": [
-      395
+      403
      ]
     }
    ],
@@ -12196,7 +12246,7 @@
      "shelf": "第6層",
      "quantity": 1,
      "bottles": [
-      396
+      404
      ]
     }
    ],
@@ -12242,8 +12292,8 @@
      "shelf": "第6層",
      "quantity": 2,
      "bottles": [
-      397,
-      398
+      405,
+      406
      ]
     }
    ],
@@ -12288,7 +12338,7 @@
      "shelf": "第6層",
      "quantity": 1,
      "bottles": [
-      399
+      407
      ]
     }
    ],
@@ -12334,8 +12384,8 @@
      "shelf": "第6層",
      "quantity": 2,
      "bottles": [
-      400,
-      401
+      408,
+      409
      ]
     }
    ],
@@ -12381,8 +12431,8 @@
      "shelf": "第6層",
      "quantity": 2,
      "bottles": [
-      402,
-      403
+      410,
+      411
      ]
     }
    ],
@@ -12428,8 +12478,8 @@
      "shelf": "第6層",
      "quantity": 2,
      "bottles": [
-      404,
-      405
+      412,
+      413
      ]
     }
    ],
@@ -12473,19 +12523,28 @@
      "shelf": "第7層",
      "quantity": 4,
      "bottles": [
-      406,
-      407,
-      408,
-      409
+      416,
+      417,
+      418,
+      419
+     ]
+    },
+    {
+     "cabinet": "7樓CAF",
+     "shelf": "整櫃",
+     "quantity": 2,
+     "bottles": [
+      414,
+      415
      ]
     }
    ],
    "status": "active",
    "createdAt": "2026-12-06T16:42:34.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-15T05:22:54.000Z",
+   "updatedAt": "2026-12-19T04:31:04.574Z",
    "updatedBy": "Claude",
-   "revision": 9,
+   "revision": 10,
    "assess": {
     "text": "結論：這支 2011 Almaviva 目前正在高峰期，現在喝很好，也還能再放幾年。建議 2026 到 2029 年間陸續喝完，不必急著一次開掉。\n\n照片確認：酒標上是 Baron Philippe de Rothschild 與 Viña Concha y Toro 合作的 Almaviva，年份 2011，產地 Puente Alto（智利），裝瓶者 Viña Almaviva S.A.。瓶封頂端有酒莊的圖騰，和登錄資料一致。\n\n年份背景\n2011 年智利是偏涼的年份，葡萄熟得慢，採收比較晚。這類年份的酒通常比較清爽、優雅，酒精和果味沒那麼濃，酸度和草本香氣比較明顯。這段年份氣候描述是依我的一般認識，這次沒查到可以引用的資料。\n這一年的混調大約是 67% 卡本內蘇維濃（Cabernet Sauvignon）、25% 卡門內爾（Carmenère）、5% 卡本內弗朗（Cabernet Franc）、2% 梅洛（Merlot）、1% 小維多（Petit Verdot），葡萄來自 Maipo 產區的 Puente Alto，在 4 到 5 月間採收。酒商描述這支酒有黑醋栗、櫻桃利口酒、薄荷、乾葉子的香氣，單寧明顯、酸度中等。Almaviva 的固定做法是用法國新橡木桶陳年約一年半，不過 2011 年的實際陳年細節這次沒查到。\n[Hedonism Wines](https://hedonism.co.uk/products/almaviva-2011)\n[Wine.com](https://www.wine.com/product/almaviva-2011/136654)\n\n專業酒評\nVinous：95 分，酒商頁面只列出分數，查不到評語原文\nRobert Parker（Wine Advocate）：93 分，酒商頁面只列出分數，查不到評語原文\nWine Spectator、James Suckling 等其他酒評：這次查不到可以確認的資料，所以不列出\n[Hedonism Wines](https://hedonism.co.uk/products/almaviva-2011)\n\n適飲階段\n階段\t估計時間\n年輕、單寧緊\t2014–2018\n開始好喝\t2018–2020\n高峰期\t2020–2030\n平穩、慢慢下滑\t2030–2034\n明顯走下坡\t2035 以後\n這個時間表是推估的，依據有三點。第一，Almaviva 屬於波爾多風格的頂級酒，好年份一般在裝瓶後 8 到 10 年進入高峰，可以維持 10 到 15 年。第二，2011 是偏涼、偏優雅的年份，酒體比熱年份輕一點，高峰會稍早到，也比較不適合放太久。第三，93 到 95 分代表品質很好，但不是這個酒莊最強、最能久放的年份。現在這支酒已經 15 年，應該正在高峰中段。您原本填的適飲期 2017–2029 很合理，可以把尾端延到 2030 年左右。\n\n酒莊定位\nAlmaviva 是法國波爾多一級酒莊 Mouton Rothschild 的母公司（Baron Philippe de Rothschild）和智利最大酒廠 Concha y Toro 在 1997 年合作成立的，是智利最具代表性的頂級酒之一，常被稱為「智利王」。酒莊只做一款主力酒，以卡本內蘇維濃為主，加入智利特有的卡門內爾，風格是波爾多式的結構搭配智利的成熟果味。好年份可以陳放 15 到 20 年以上，屬於適合長期陳年的酒。\n\n開瓶建議\n醒酒：建議先倒進醒酒瓶醒 30 到 60 分鐘。陳年 15 年的酒可能有沉澱，開瓶前把酒瓶直立一天，倒酒時慢慢倒，瓶底的渣留在瓶裡\n溫度：16 到 18°C。從酒櫃拿出來後在室溫放一下再開\n酒杯：用大肚的波爾多杯\n搭配：燒烤牛排、燉牛肉、羊排、烤鴨、紅燒肉、滷味，或陳年硬質起司\n份數：六瓶可以分幾年喝，例如 2026 到 2029 年每年開一兩瓶，順便看看它的變化\n\n開瓶前先檢查\n液面：瓶子直立時，酒面應該在瓶頸或瓶肩的頂端。如果已經降到瓶肩中段以下，表示可能有氧化，要優先喝\n軟木塞：瓶封不應鼓起，也不應有酒液滲出或黏膩的痕跡。開瓶時如果軟木塞很容易斷掉碎掉，改用雙片式開瓶器（Ah-So）\n酒色：正常應該是深石榴紅，邊緣帶點磚紅。如果整杯偏棕色、聞起來像醬油或雪莉酒，就是已經氧化\n氣味：如果有濕紙板或霉味，可能是軟木塞污染（木塞味）\n酒標狀態：照片裡的酒標有些水漬，大多是酒櫃濕度造成的，不影響酒的品質",
     "verdict": "now",
@@ -12529,7 +12588,7 @@
      "shelf": "第7層",
      "quantity": 1,
      "bottles": [
-      410
+      420
      ]
     }
    ],
@@ -12574,7 +12633,7 @@
      "shelf": "第7層",
      "quantity": 1,
      "bottles": [
-      411
+      421
      ]
     }
    ],
@@ -12620,9 +12679,9 @@
      "shelf": "最下層",
      "quantity": 3,
      "bottles": [
-      412,
-      413,
-      414
+      422,
+      423,
+      424
      ]
     }
    ],
@@ -12667,7 +12726,7 @@
      "shelf": "整櫃",
      "quantity": 1,
      "bottles": [
-      415
+      425
      ]
     }
    ],
@@ -12712,7 +12771,7 @@
      "shelf": "整櫃",
      "quantity": 1,
      "bottles": [
-      416
+      426
      ]
     }
    ],
@@ -12758,9 +12817,9 @@
      "shelf": "最下層",
      "quantity": 3,
      "bottles": [
-      417,
-      418,
-      419
+      427,
+      428,
+      429
      ]
     }
    ],
@@ -12806,7 +12865,7 @@
      "shelf": "最下層",
      "quantity": 1,
      "bottles": [
-      420
+      430
      ]
     }
    ],
@@ -12852,7 +12911,7 @@
      "shelf": "地上箱子",
      "quantity": 1,
      "bottles": [
-      421
+      431
      ]
     }
    ],
@@ -12898,16 +12957,16 @@
      "shelf": "地上箱子",
      "quantity": 10,
      "bottles": [
-      422,
-      423,
-      424,
-      425,
-      426,
-      427,
-      428,
-      429,
-      430,
-      431
+      432,
+      433,
+      434,
+      435,
+      436,
+      437,
+      438,
+      439,
+      440,
+      441
      ]
     },
     {
@@ -12984,7 +13043,7 @@
      "shelf": "整櫃",
      "quantity": 1,
      "bottles": [
-      432
+      442
      ]
     }
    ],
@@ -13033,7 +13092,7 @@
      "shelf": "整櫃",
      "quantity": 1,
      "bottles": [
-      433
+      443
      ]
     }
    ],
@@ -13082,7 +13141,7 @@
      "shelf": "整櫃",
      "quantity": 1,
      "bottles": [
-      434
+      444
      ]
     }
    ],
@@ -13131,7 +13190,7 @@
      "shelf": "整櫃",
      "quantity": 1,
      "bottles": [
-      435
+      445
      ]
     }
    ],
@@ -13176,7 +13235,7 @@
      "shelf": "整櫃",
      "quantity": 1,
      "bottles": [
-      436
+      446
      ]
     }
    ],
@@ -13225,7 +13284,7 @@
      "shelf": "整櫃",
      "quantity": 1,
      "bottles": [
-      437
+      447
      ]
     }
    ],
@@ -13278,7 +13337,7 @@
      "shelf": "整櫃",
      "quantity": 1,
      "bottles": [
-      438
+      448
      ]
     }
    ],
@@ -13331,7 +13390,7 @@
      "shelf": "整櫃",
      "quantity": 1,
      "bottles": [
-      439
+      449
      ]
     }
    ],
@@ -13380,7 +13439,7 @@
      "shelf": "整櫃",
      "quantity": 1,
      "bottles": [
-      440
+      450
      ]
     }
    ],
@@ -13429,9 +13488,9 @@
      "shelf": "整櫃",
      "quantity": 3,
      "bottles": [
-      441,
-      442,
-      443
+      451,
+      452,
+      453
      ]
     }
    ],
@@ -13476,9 +13535,9 @@
      "shelf": "整櫃",
      "quantity": 3,
      "bottles": [
-      444,
-      445,
-      446
+      454,
+      455,
+      456
      ]
     }
    ],
@@ -13523,8 +13582,8 @@
      "shelf": "整櫃",
      "quantity": 2,
      "bottles": [
-      447,
-      448
+      457,
+      458
      ]
     }
    ],
@@ -13569,8 +13628,8 @@
      "shelf": "整櫃",
      "quantity": 2,
      "bottles": [
-      449,
-      450
+      459,
+      460
      ]
     }
    ],
@@ -13615,8 +13674,8 @@
      "shelf": "整櫃",
      "quantity": 2,
      "bottles": [
-      451,
-      452
+      461,
+      462
      ]
     }
    ],
@@ -13661,7 +13720,7 @@
      "shelf": "整櫃",
      "quantity": 1,
      "bottles": [
-      453
+      463
      ]
     }
    ],
@@ -13706,9 +13765,9 @@
      "shelf": "整櫃",
      "quantity": 3,
      "bottles": [
-      454,
-      455,
-      456
+      464,
+      465,
+      466
      ]
     }
    ],
@@ -13753,7 +13812,7 @@
      "shelf": "整櫃",
      "quantity": 1,
      "bottles": [
-      457
+      467
      ]
     }
    ],
@@ -13798,7 +13857,7 @@
      "shelf": "整櫃",
      "quantity": 1,
      "bottles": [
-      458
+      468
      ]
     }
    ],
@@ -13851,7 +13910,7 @@
      "shelf": "整櫃",
      "quantity": 1,
      "bottles": [
-      459
+      469
      ]
     }
    ],
@@ -13896,7 +13955,7 @@
      "shelf": "整櫃",
      "quantity": 1,
      "bottles": [
-      460
+      470
      ]
     }
    ],
@@ -13933,7 +13992,7 @@
      "shelf": "整櫃",
      "quantity": 1,
      "bottles": [
-      461
+      471
      ]
     }
    ],
@@ -13970,7 +14029,7 @@
      "shelf": "整櫃",
      "quantity": 1,
      "bottles": [
-      462
+      472
      ]
     }
    ],
@@ -14007,7 +14066,7 @@
      "shelf": "整櫃",
      "quantity": 1,
      "bottles": [
-      463
+      473
      ]
     }
    ],
@@ -14052,7 +14111,7 @@
      "shelf": "整櫃",
      "quantity": 1,
      "bottles": [
-      464
+      474
      ]
     }
    ],
@@ -14089,7 +14148,7 @@
      "shelf": "整櫃",
      "quantity": 1,
      "bottles": [
-      465
+      475
      ]
     }
    ],
@@ -14126,7 +14185,7 @@
      "shelf": "整櫃",
      "quantity": 1,
      "bottles": [
-      466
+      476
      ]
     }
    ],
@@ -14163,7 +14222,7 @@
      "shelf": "整櫃",
      "quantity": 1,
      "bottles": [
-      467
+      477
      ]
     }
    ],
@@ -14200,7 +14259,7 @@
      "shelf": "整櫃",
      "quantity": 1,
      "bottles": [
-      468
+      478
      ]
     }
    ],
@@ -14237,7 +14296,7 @@
      "shelf": "整櫃",
      "quantity": 1,
      "bottles": [
-      469
+      479
      ]
     }
    ],
@@ -14274,7 +14333,7 @@
      "shelf": "整櫃",
      "quantity": 1,
      "bottles": [
-      470
+      480
      ]
     }
    ],
@@ -14311,7 +14370,7 @@
      "shelf": "整櫃",
      "quantity": 1,
      "bottles": [
-      471
+      481
      ]
     }
    ],
@@ -14348,7 +14407,7 @@
      "shelf": "整櫃",
      "quantity": 1,
      "bottles": [
-      472
+      482
      ]
     }
    ],
@@ -14385,7 +14444,7 @@
      "shelf": "整櫃",
      "quantity": 1,
      "bottles": [
-      473
+      483
      ]
     }
    ],
@@ -14422,7 +14481,7 @@
      "shelf": "整櫃",
      "quantity": 1,
      "bottles": [
-      474
+      484
      ]
     }
    ],
@@ -14459,7 +14518,7 @@
      "shelf": "整櫃",
      "quantity": 1,
      "bottles": [
-      475
+      485
      ]
     }
    ],
@@ -14496,7 +14555,7 @@
      "shelf": "整櫃",
      "quantity": 1,
      "bottles": [
-      476
+      486
      ]
     }
    ],
@@ -14533,7 +14592,7 @@
      "shelf": "整櫃",
      "quantity": 1,
      "bottles": [
-      477
+      487
      ]
     }
    ],
@@ -14570,7 +14629,7 @@
      "shelf": "整櫃",
      "quantity": 1,
      "bottles": [
-      478
+      488
      ]
     }
    ],
@@ -14607,7 +14666,7 @@
      "shelf": "整櫃",
      "quantity": 1,
      "bottles": [
-      479
+      489
      ]
     }
    ],
@@ -14644,7 +14703,7 @@
      "shelf": "整櫃",
      "quantity": 1,
      "bottles": [
-      480
+      490
      ]
     }
    ],
@@ -14689,11 +14748,11 @@
      "shelf": "整櫃",
      "quantity": 5,
      "bottles": [
-      481,
-      482,
-      483,
-      484,
-      485
+      491,
+      492,
+      493,
+      494,
+      495
      ]
     }
    ],
@@ -14738,7 +14797,7 @@
      "shelf": "整櫃",
      "quantity": 1,
      "bottles": [
-      486
+      496
      ]
     }
    ],
@@ -14783,7 +14842,7 @@
      "shelf": "整櫃",
      "quantity": 1,
      "bottles": [
-      487
+      497
      ]
     }
    ],
@@ -14820,8 +14879,8 @@
      "shelf": "整櫃",
      "quantity": 2,
      "bottles": [
-      488,
-      489
+      498,
+      499
      ]
     }
    ],
@@ -14840,8 +14899,8 @@
    }
   }
  },
- "rev": 1179,
- "updatedAt": "2026-12-19T00:02:51.877Z",
+ "rev": 1180,
+ "updatedAt": "2026-12-19T04:31:04.574Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
@@ -14994,5 +15053,5 @@
   "091ffe44579571b496f3bc2a920d1ffceaac1390",
   "350f5dba9c425ec8d0f7c4f2348fa684c0feeb41"
  ],
- "nextBottle": 490
+ "nextBottle": 500
 }
