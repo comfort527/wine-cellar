@@ -14329,16 +14329,24 @@
    "status": "active",
    "createdAt": "2026-12-18T15:11:05.593Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-18T15:23:41.639Z",
-   "updatedBy": "Claude",
-   "revision": 2,
+   "updatedAt": "2026-12-19T05:43:10.330Z",
+   "updatedBy": "芝琦",
+   "revision": 3,
    "assess": {
     "text": "結論：這支 2021 年 Masseria Cuturi 的 Monte Diavoli 今年 5 歲，已經進入好喝的階段，現在開很合適；也還可以再放 4 到 5 年。\n\n年份背景\n這款酒還沒有照片，無法核對酒標。\n酒名寫的是 Monte Diavoli，應該就是 Masseria Cuturi 1881 的單一園 Primitivo di Manduria DOC「Monte Diavoli」，是酒莊的頂級款。\n2021 年普利亞夏天炎熱乾旱，7、8 月高溫讓產量減少，但各方報導大多認為葡萄健康、品質良好，紅酒果味成熟濃郁。這部分只找到酒廠和進口商的說法，沒有找到獨立的年份報告。\n這支是 100% 普里米蒂沃（Primitivo），名稱來自莊園裡一小塊地勢較高、叫「Monte dei Diavoli」的葡萄園。不鏽鋼槽發酵、浸皮約 30 天，再放法國大橡木桶熟成；熟成時間資料不一（18 個月到約 2 年），2021 年產量約 2,200 瓶。\n[Gambero Rosso International：Masseria Cuturi 新聞頁](https://www.gamberorossointernational.com/?p=559566)\n[Gambero Rosso：Primitivo di Manduria Monte Diavoli 2019](https://www.gamberorosso.it/?p=178216)\n\n專業酒評\n以下分數來自零售商與酒評網站的轉載，沒有逐一打開原文核對。\nGambero Rosso International（2025 年評分）：2021 年份 92 分，描述有藍莓、皮革和香料的氣味。\nFalstaff：2020 年份（不是這支 2021）92 分，可當作這款酒水準的參考。\n沒有找到 2021 年份的其他專業酒評或適飲期。\n[Falstaff：Masseria Cuturi 2020 Monte Diavoli](https://www.falstaff.com/en/wines/masseria-cuturi-2020-monte-diavoli-primitivo-di-manduria-doc-1)\n\n適飲階段\n階段\t估計時間\n年輕期（果味濃、橡木味明顯）\t2023–2025\n高峰期（現在）\t2026–2031\n平穩到慢慢下滑（以陳年香氣為主）\t2032–2035\n走下坡\t2036 以後\n沒有找到這款酒的專業適飲期，這張表是根據酒款風格推估的：頂級的 Primitivo di Manduria 果味濃、酒精度高、經過兩年左右橡木桶，一般在裝瓶後 3 到 10 年最好喝。2021 年是炎熱的年份，酒偏成熟濃郁，所以高峰期抓 2026–2031。以上是推估，實際狀況會受保存條件影響。\n\n酒莊定位\nMasseria Cuturi 位在普利亞南部曼杜里亞（Manduria）一帶，是一座歷史悠久的莊園，現在以有機方式種植，主力是當地的普里米蒂沃，還有 Tumà、Chidro 等酒款。Monte Diavoli 是產量很少的頂級款，風格濃郁飽滿，帶黑莓、李子乾、香料和橡木的氣味，屬於近年受酒評肯定的新興酒莊。\n[Jancis Robinson：Masseria Cuturi 1881 酒莊頁](https://www.jancisrobinson.com/producers/masseria-cuturi-1881)\n\n開瓶建議\n醒酒：開瓶後醒 45 分鐘到 1 小時，讓橡木味和酒精感收斂。\n溫度：16 到 17°C。這類酒精度高的酒溫度太高會很沖，開瓶前先放冰箱 30 分鐘。\n酒杯：大的波爾多杯。\n搭配：紅燒肉、三杯雞、烤肋排、茄汁燉牛肉、義大利肉醬麵、熟成硬質起司。\n份量：750ml 大約 6 杯，適合 4 到 6 人。\n\n開瓶前先檢查\n液面：5 年的酒，液面應該在瓶頸；如果明顯偏低，要留意保存狀況。\n瓶封與軟木塞：瓶封下不應該有酒漬滲出或黏膩；軟木塞不應該往外凸。\n酒色：應該是深紫紅到深寶石紅；如果已經偏磚紅，可能曾經過熱。\n沉澱：這個酒齡通常沉澱不多，開瓶前直立放幾個小時即可。\n保存紀錄：系統裡沒有這瓶的購入來源和日期（備註只有「海外售價」），之前的存放狀況不清楚；目前放在 7 樓 CAF 整櫃。",
     "verdict": "now",
     "source": "Claude Opus",
     "by": "Claude",
     "at": "2026-12-18T15:23:41.639Z"
-   }
+   },
+   "photos": [
+    {
+     "photo": "images/W273-1797658988538.jpg",
+     "thumb": "images/W273-1797658988538-t.jpg"
+    }
+   ],
+   "photo": "images/W273-1797658988538.jpg",
+   "thumb": "images/W273-1797658988538-t.jpg"
   },
   "W274": {
    "wineName": "Bin 707 Cabernet Sauvignon",
@@ -15022,8 +15030,8 @@
    }
   }
  },
- "rev": 1201,
- "updatedAt": "2026-12-19T05:40:58.194Z",
+ "rev": 1202,
+ "updatedAt": "2026-12-19T05:43:10.330Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
