@@ -162,7 +162,7 @@ const PHL_MQ = '(orientation:landscape) and (max-height:500px) and (max-width:10
 const PHONE_MQ = '(max-width:760px) and (orientation:portrait), (max-width:760px) and (min-height:501px)'; // 手機直式
 const SPLIT_MQ = '(min-width:761px) and (max-width:1180px) and (min-height:600px) and (orientation:landscape), (min-width:761px) and (max-width:1400px) and (min-height:600px) and (pointer:coarse) and (orientation:landscape)';
 /* 版本檢查：手機或瀏覽器可能留著舊的 style.css，新程式配舊樣式會讓酒櫃畫不出來。不一致就重新載入樣式。 */
-const APP_VER = '20261219c';
+const APP_VER = '20261219d';
 (function ensureCss() {
   const cur = getComputedStyle(document.documentElement).getPropertyValue('--ver').replace(/["'\s]/g, '');
   if (cur === APP_VER) return;
@@ -875,8 +875,10 @@ function boxCardHtml(list, open) {
 // 酒櫃下方的圖例：紅酒、白酒／香檳一定列；甜酒／貴腐、清酒有放在酒櫃裡才列
 function renderLegend(all) {
   const has = emptyCount(); for (const [, sh] of all) for (const s of sh.values()) for (const k of KIND_IDS) has[k] += s[k] || 0;
-  const html = KINDS.filter(([k]) => k === 'red' || k === 'white' || has[k]).map(([k, n]) => `<span><i class="lg-${k}"></i>${n}</span>`).join('');
+  const cur = S.filter?.kind;   // 點一種只看那一種，再點一次恢復（跟總覽「酒款」的酒種篩選同一個）
+  const html = KINDS.filter(([k]) => k === 'red' || k === 'white' || has[k] || cur === k).map(([k, n]) => `<button type="button" data-lgkind="${k}" class="${cur === k ? 'on' : ''}" aria-pressed="${cur === k}" aria-label="${cur === k ? '顯示全部酒種' : '只看' + n}"><i class="lg-${k}"></i>${n}</button>`).join('');
   if (!$('mapLegend')) $('map').insertAdjacentHTML('afterend', '<div class="map-legend" id="mapLegend"></div>');
+  $('mapLegend').classList.toggle('has-on', !!cur);
   if ($('mapLegend').innerHTML !== html) $('mapLegend').innerHTML = html;
 }
 // 總覽分欄：櫃子層數差很多，一排一排對齊會在矮櫃旁邊空一大塊。改成幾欄各自往下排：
@@ -1123,7 +1125,7 @@ function renderDrawer() {
   const ed = canEdit(), use = canUse(), t = total(w), archived = w.status === 'archived';
   const facts = `<div><dt>酒種</dt><dd>${colorName(w)}</dd></div>` + [['wineryRegion', '酒莊／產區'], ['origin', '產地'], ['volume', '容量'], ['source', '來源'], ['referencePrice', '參考價格'], ['entryDate', '入庫日期'], ['drinkWindow', '適飲期']]
     .map(([k, l]) => k === 'drinkWindow' ? drinkWinHtml(w) : `<div><dt>${l}</dt><dd>${k === 'referencePrice' ? fmtPrice(w[k]) : esc(w[k] || '—')}</dd></div>`).join('');
-  const locs = (w.locations || []).map(l => bnRow(l, l.cabinet === BOX ? `<div class="dw-loc bx-loc"><span class="where"><img class="bx-ico" src="icons/basket-icon.png?v=20261219c" alt="">取出待放 <small>${esc([[l.boxAt ? fmtDate(l.boxAt.slice(0, 10)) : '', l.boxBy && nameOf(l.boxBy), '取出'].filter(Boolean).join(' '), l.shelf].join('・'))}</small></span><span class="n">${l.quantity}</span></div>` : `<div class="dw-loc ${S.filter?.cabinet === l.cabinet && (!S.filter.shelf || S.filter.shelf === l.shelf) ? 'here' : ''}"><span class="where">${esc(l.cabinet)} <small>· ${esc(l.shelf)}</small></span><span class="n">${l.quantity}</span></div>`)).join('');
+  const locs = (w.locations || []).map(l => bnRow(l, l.cabinet === BOX ? `<div class="dw-loc bx-loc"><span class="where"><img class="bx-ico" src="icons/basket-icon.png?v=20261219d" alt="">取出待放 <small>${esc([[l.boxAt ? fmtDate(l.boxAt.slice(0, 10)) : '', l.boxBy && nameOf(l.boxBy), '取出'].filter(Boolean).join(' '), l.shelf].join('・'))}</small></span><span class="n">${l.quantity}</span></div>` : `<div class="dw-loc ${S.filter?.cabinet === l.cabinet && (!S.filter.shelf || S.filter.shelf === l.shelf) ? 'here' : ''}"><span class="where">${esc(l.cabinet)} <small>· ${esc(l.shelf)}</small></span><span class="n">${l.quantity}</span></div>`)).join('');
   // 同一款酒重畫時（例如背景同步到新資料）：內容沒變就不重畫；有變也保留照片位置、捲動位置與展開中的適飲評估
   const was = S.drawerShown === S.drawer, prevSl = $('drawerBody').querySelector('.slides'), keep = was && prevSl ? prevSl.scrollLeft : 0;
   const asWasOpen = was && !!$('drawerBody').querySelector('.as-card.open'), tops = was ? [$('drawer').scrollTop, $('drawerBody').scrollTop] : null;
@@ -1303,6 +1305,12 @@ function wire() {
   for (const id of ['f_vintage', 'f_wineName', 'f_wineryRegion', 'f_volumeChoice', 'f_volumeOther']) for (const ev of ['input', 'change']) $(id).addEventListener(ev, () => { renderRebuyNote(); renderDupNote(); });
   for (const ev of ['input', 'change']) $('locInputs').addEventListener(ev, () => { if (!$('dupNote').hidden) renderDupNote(); });
   $('dupNote').addEventListener('click', e => { if (e.target.closest('[data-dup=merge]')) submit('wineForm', 'wineErr', () => mergeDup(S.dupTarget)); });
+  document.addEventListener('click', e => {   // 酒櫃下方圖例：點酒種篩選
+    const b = e.target.closest('#mapLegend [data-lgkind]'); if (!b) return;
+    exitSearch(false);
+    S.filter = S.filter?.kind === b.dataset.lgkind ? null : {kind: b.dataset.lgkind}; S.search = ''; $('search').value = '';
+    render(); toLedger();
+  });
   $('kindList').addEventListener('click', e => {
     const b = e.target.closest('[data-kind]'); if (!b) return;
     exitSearch(false);
