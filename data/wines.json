@@ -8419,7 +8419,8 @@
     "by": "芝琦",
     "at": "2026-12-19T13:07:03.307Z"
    },
-   "grapes": "Cabernet Sauvignon、Merlot、Cabernet Franc"
+   "grapes": "Cabernet Sauvignon、Merlot、Cabernet Franc",
+   "priority": 4
   },
   "W164": {
    "wineName": "Château Haut-Bailly GRAND CRU CLLASSÉ",
@@ -15224,7 +15225,7 @@
    "priority": 4
   }
  },
- "rev": 1253,
+ "rev": 1254,
  "updatedAt": "2026-12-19T13:07:03.308Z",
  "pending": [],
  "capacity": {
