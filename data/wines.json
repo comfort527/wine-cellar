@@ -14982,7 +14982,8 @@
     }
    ],
    "photo": "images/W285-1797660685585.jpg",
-   "thumb": "images/W285-1797660685585-t.jpg"
+   "thumb": "images/W285-1797660685585-t.jpg",
+   "priority": 4
   },
   "W286": {
    "wineName": "La Cuvée Mythique Rouge",
@@ -15199,7 +15200,7 @@
    }
   }
  },
- "rev": 1224,
+ "rev": 1225,
  "updatedAt": "2026-12-19T06:11:27.269Z",
  "pending": [],
  "capacity": {
