@@ -10349,7 +10349,8 @@
     "source": "Gemini（gemini-robotics-er-2-preview）",
     "by": "芝琦",
     "at": "2026-12-19T13:02:34.350Z"
-   }
+   },
+   "priority": 4
   },
   "W197": {
    "wineName": "Nuits-Saint-Georges 1er Cru Clos Saint-Marc",
@@ -15223,7 +15224,7 @@
    "priority": 4
   }
  },
- "rev": 1250,
+ "rev": 1251,
  "updatedAt": "2026-12-19T13:02:34.351Z",
  "pending": [],
  "capacity": {
