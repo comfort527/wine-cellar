@@ -14625,7 +14625,8 @@
     }
    ],
    "photo": "images/W279-1797659527399.jpg",
-   "thumb": "images/W279-1797659527399-t.jpg"
+   "thumb": "images/W279-1797659527399-t.jpg",
+   "priority": 4
   },
   "W280": {
    "wineName": "Château La Gomerie",
@@ -15087,7 +15088,7 @@
    }
   }
  },
- "rev": 1212,
+ "rev": 1213,
  "updatedAt": "2026-12-19T05:52:09.353Z",
  "pending": [],
  "capacity": {
