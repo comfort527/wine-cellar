@@ -13137,7 +13137,8 @@
     }
    ],
    "photo": "images/W247-1797609457856.jpg",
-   "thumb": "images/W247-1797609457856-t.jpg"
+   "thumb": "images/W247-1797609457856-t.jpg",
+   "priority": 3
   },
   "W248": {
    "wineName": "Le Chemin de Croix",
@@ -15229,7 +15230,7 @@
    "priority": 4
   }
  },
- "rev": 1234,
+ "rev": 1235,
  "updatedAt": "2026-12-19T06:16:08.228Z",
  "pending": [],
  "capacity": {
