@@ -14920,16 +14920,24 @@
    "status": "active",
    "createdAt": "2026-12-18T15:11:05.593Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-18T15:23:41.639Z",
-   "updatedBy": "Claude",
-   "revision": 2,
+   "updatedAt": "2026-12-19T06:10:57.368Z",
+   "updatedBy": "芝琦",
+   "revision": 3,
    "assess": {
     "text": "結論：這支 2003 年 King Estate 奧勒岡灰皮諾（Pinot Gris）是趁新鮮喝的白酒，今年 23 歲，已經遠遠超過適飲期，建議盡快開來確認狀況，能喝就馬上喝。\n\n年份背景\n這款酒還沒有照片，無法核對酒標。King Estate 同一年有一般款 Oregon Pinot Gris，也有 Domaine 等較高階款，登錄資料只寫 Oregon Pinot Gris，無法確定是哪一款。\n2003 年是奧勒岡非常熱的一年，威拉米特谷（Willamette Valley）六到九月都創下 1967 年以來的高溫紀錄。熱年的酒果味成熟、酸度偏低，酒評普遍建議早喝，Decanter 的年份指南標題就是「Oregon 2003：盡早喝」。\n這支是灰皮諾單一品種。這類奧勒岡灰皮諾強調新鮮果香（梨子、蘋果、柑橘）和清爽酸度，一般是上市後兩三年內喝的。\n[Decanter：2003 年奧勒岡年份指南](https://www.decanter.com/wine/wine-regions/oregon-region/2003-vintage-guide-for-oregon-pinot-noir-115249)\n[Vinous：Focus on Oregon Pinot Noir（2006）](https://vinous.com/articles/focus-on-oregon-pinot-noir-may-2006)\n[Wine.com：King Estate Pinot Gris 2003](https://www.wine.com/product/king-estate-pinot-gris-2003/80511)\n\n專業酒評\n沒有找到 2003 年這支酒的公開酒評分數，只找到零售商轉載的酒莊自評，說它是美國灰皮諾的標竿，果味與酸度平衡。這屬於酒莊宣傳文字，不是獨立酒評。\n同年份同產區的參考：WillaKenzie 酒莊 2003 年灰皮諾上市時，酒莊自己建議 3 到 5 年內喝完。\n\n適飲階段\n階段\t估計時間\n高峰期\t2004–2007\n平穩到慢慢下滑（果香變淡）\t2008–2012\n走下坡（現在）\t2013 以後\n這張表是根據年份和酒款風格推估的：奧勒岡灰皮諾一般上市後 2 到 4 年最好喝，少數好的可以放到 8 到 10 年；2003 年又是酸度偏低的熱年，更不耐放。現在 23 歲，很可能已經氧化，顏色變深、香氣變成堅果或雪莉酒的味道。以上是推估，如果一直低溫保存，偶爾會有還能喝的瓶子，但機率不高。\n\n酒莊定位\nKing Estate 1991 年由 King 家族在奧勒岡州尤金（Eugene）西南方的 Lorane 創立，是奧勒岡規模最大的酒莊之一，以灰皮諾聞名，被視為把灰皮諾推廣到全美的重要酒莊。2002 年起取得有機認證，2016 年取得生物動力法認證。灰皮諾是酒莊招牌，但定位是品質穩定的日常白酒，不是陳年型的酒。\n[King Estate（維基百科）](https://en.wikipedia.org/wiki/King_Estate_Winery)\n\n開瓶建議\n醒酒：不需要醒酒。開瓶後先倒一點試喝，確認沒有氧化或木塞味再倒給大家。\n溫度：8 到 10°C。開瓶前放冰箱冷藏 2 小時左右。\n酒杯：一般白酒杯。\n搭配：如果還能喝，可以配鹽烤魚、清蒸蝦、鹹酥雞、蔥油餅、白切雞、炒蛤蜊。如果已經偏氧化，帶堅果味，可以搭配堅果、硬質起司，或當料理酒燉雞。\n份量：750ml 大約 6 杯，適合 4 到 6 人。\n\n開瓶前先檢查\n液面：白酒放 23 年，液面明顯下降（落到瓶肩）的話，酒很可能已經氧化。\n瓶封與軟木塞：瓶封下不應該有酒漬滲出或黏膩；軟木塞不應該往外凸。木塞可能已經變乾變脆，建議用兩段式開瓶器，慢慢拔。\n酒色：年輕的灰皮諾是淡金色；現在如果是深金黃還可以試試，變成琥珀色或褐色就是氧化了。\n沉澱：白酒可能有白色細小結晶（酒石酸），是正常現象，不影響品質。\n保存紀錄：這瓶是自己買的，目前放在 7 樓 CAF 酒櫃，之前的存放狀況不清楚。",
     "verdict": "past",
     "source": "Claude Opus",
     "by": "Claude",
     "at": "2026-12-18T15:23:41.639Z"
-   }
+   },
+   "photos": [
+    {
+     "photo": "images/W284-1797660655237.jpg",
+     "thumb": "images/W284-1797660655237-t.jpg"
+    }
+   ],
+   "photo": "images/W284-1797660655237.jpg",
+   "thumb": "images/W284-1797660655237-t.jpg"
   },
   "W285": {
    "wineName": "Château Grand Corbin",
@@ -15183,8 +15191,8 @@
    }
   }
  },
- "rev": 1222,
- "updatedAt": "2026-12-19T06:10:25.038Z",
+ "rev": 1223,
+ "updatedAt": "2026-12-19T06:10:57.369Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
