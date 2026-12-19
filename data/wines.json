@@ -14065,7 +14065,8 @@
     }
    ],
    "photo": "images/W266-1797657422326.jpg",
-   "thumb": "images/W266-1797657422326-t.jpg"
+   "thumb": "images/W266-1797657422326-t.jpg",
+   "priority": 1
   },
   "W267": {
    "wineName": "Palermo Cabernet Sauvignon",
@@ -15235,7 +15236,7 @@
    "priority": 4
   }
  },
- "rev": 1264,
+ "rev": 1265,
  "updatedAt": "2026-12-19T13:48:45.385Z",
  "pending": [],
  "capacity": {
