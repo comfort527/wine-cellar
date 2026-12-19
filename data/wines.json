@@ -1460,10 +1460,9 @@
     {
      "cabinet": "7樓CAF",
      "shelf": "整櫃",
-     "quantity": 2,
+     "quantity": 1,
      "bottles": [
-      72,
-      73
+      72
      ]
     },
     {
@@ -1479,11 +1478,11 @@
    "origin": "Italy",
    "photo": "images/W029-1794287528467.jpg",
    "referencePrice": 1750,
-   "revision": 14,
+   "revision": 15,
    "source": "購",
    "status": "active",
-   "updatedAt": "2026-12-19T04:31:04.574Z",
-   "updatedBy": "Claude",
+   "updatedAt": "2026-12-19T05:10:51.537Z",
+   "updatedBy": "芝琦",
    "vintage": "NV",
    "volume": "750ml",
    "wineName": "Edizione CINQUE AUTOCTONI(混血王子)",
@@ -1531,6 +1530,19 @@
      "shelf": "整櫃",
      "by": "芝琦",
      "at": "2026-12-14T14:04:44.575Z"
+    },
+    {
+     "date": "2026-12-17",
+     "type": "聚餐",
+     "reason": "政務官",
+     "qty": 1,
+     "cabinet": "7樓CAF",
+     "shelf": "整櫃",
+     "bottles": [
+      73
+     ],
+     "by": "芝琦",
+     "at": "2026-12-19T05:10:51.537Z"
     }
    ],
    "ins": [
@@ -14912,8 +14924,8 @@
    }
   }
  },
- "rev": 1181,
- "updatedAt": "2026-12-19T05:08:18.384Z",
+ "rev": 1182,
+ "updatedAt": "2026-12-19T05:10:51.538Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
@@ -15043,7 +15055,8 @@
   "43f945af-7df0-4fa8-8f12-00ff13acf3b7",
   "8474c90d-ec1b-436a-9a7e-98ada2510e61",
   "a618fbca-dea9-4cda-aace-7046794e753c",
-  "b266333e-3463-4be8-a8e2-14a98c49ff80"
+  "b266333e-3463-4be8-a8e2-14a98c49ff80",
+  "e9a594e6-c716-4b34-9cbd-88148dde461a"
  ],
  "auditHidden": [
   "51d87ec0bde7de23989673806c3ed9a26164ec0b",
