@@ -14211,7 +14211,8 @@
     "source": "Claude Opus",
     "by": "Claude",
     "at": "2026-12-18T15:23:41.639Z"
-   }
+   },
+   "priority": 3
   },
   "W270": {
    "wineName": "Clos Saint-Denis Grand Cru",
@@ -15233,7 +15234,7 @@
    "priority": 4
   }
  },
- "rev": 1240,
+ "rev": 1241,
  "updatedAt": "2026-12-19T06:24:00.497Z",
  "pending": [],
  "capacity": {
