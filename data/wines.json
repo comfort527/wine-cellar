@@ -15225,10 +15225,11 @@
     }
    ],
    "photo": "images/W291-1797660950677.jpg",
-   "thumb": "images/W291-1797660950677-t.jpg"
+   "thumb": "images/W291-1797660950677-t.jpg",
+   "priority": 4
   }
  },
- "rev": 1233,
+ "rev": 1234,
  "updatedAt": "2026-12-19T06:16:08.228Z",
  "pending": [],
  "capacity": {
