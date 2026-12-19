@@ -10299,9 +10299,9 @@
    "status": "active",
    "createdAt": "2026-12-05T13:44:33.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-19T06:07:21.880Z",
-   "updatedBy": "芝琦",
-   "revision": 12,
+   "updatedAt": "2026-12-19T07:10:43.002Z",
+   "updatedBy": "廖炎鴻",
+   "revision": 13,
    "assess": {
     "text": "結論：波爾多成熟老酒。1996年左岸波爾多表現極佳，這款酒目前帶有經典的煙燻、雪松、黑醋栗與石墨氣息依舊清晰，表現沉穩，單寧絲滑，還能再戰10年。。",
     "verdict": "now",
@@ -10349,19 +10349,7 @@
      "at": "2026-12-17T15:53:17.376Z"
     }
    ],
-   "grapes": "Cabernet Sauvignon、Merlot、Cabernet Franc",
-   "outs": [
-    {
-     "date": "2026-12-10",
-     "type": "自飲",
-     "reason": "",
-     "qty": 1,
-     "cabinet": "7樓CAF",
-     "shelf": "整櫃",
-     "by": "芝琦",
-     "at": "2026-12-17T15:58:20.073Z"
-    }
-   ]
+   "grapes": "Cabernet Sauvignon、Merlot、Cabernet Franc"
   },
   "W197": {
    "wineName": "Nuits-Saint-Georges 1er Cru Clos Saint-Marc",
@@ -15235,8 +15223,8 @@
    "priority": 4
   }
  },
- "rev": 1242,
- "updatedAt": "2026-12-19T06:24:00.497Z",
+ "rev": 1243,
+ "updatedAt": "2026-12-19T07:10:43.003Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
