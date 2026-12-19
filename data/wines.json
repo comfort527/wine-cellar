@@ -10299,9 +10299,9 @@
    "status": "active",
    "createdAt": "2026-12-05T13:44:33.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-19T13:01:16.278Z",
+   "updatedAt": "2026-12-19T13:01:53.579Z",
    "updatedBy": "芝琦",
-   "revision": 15,
+   "revision": 16,
    "photos": [
     {
      "photo": "images/W196-1796484536520.jpg",
@@ -15216,8 +15216,8 @@
    "priority": 4
   }
  },
- "rev": 1247,
- "updatedAt": "2026-12-19T13:01:16.279Z",
+ "rev": 1248,
+ "updatedAt": "2026-12-19T13:01:53.580Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
