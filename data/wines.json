@@ -2428,14 +2428,14 @@
   "W049": {
    "createdAt": "",
    "createdBy": "comfort527",
-   "drinkWindow": "2025-2040",
+   "drinkWindow": "現在-2030",
    "entryDate": "",
    "grapeNotes": "",
    "locations": [
     {
      "cabinet": "8樓右LB",
-     "quantity": 4,
      "shelf": "第2層",
+     "quantity": 4,
      "bottles": [
       132,
       133,
@@ -2445,8 +2445,8 @@
     },
     {
      "cabinet": "8樓右LB",
-     "quantity": 0,
-     "shelf": "第3層"
+     "shelf": "第3層",
+     "quantity": 0
     },
     {
      "cabinet": "行館大酒冰箱",
@@ -2469,11 +2469,11 @@
    "origin": "South Africa",
    "photo": "images/W049-1794286963760.jpg",
    "referencePrice": 1830,
-   "revision": 10,
+   "revision": 11,
    "source": "購",
    "status": "active",
-   "updatedAt": "2026-12-18T01:12:27.731Z",
-   "updatedBy": "廖炎鴻",
+   "updatedAt": "2026-12-20T14:34:40.304Z",
+   "updatedBy": "芝琦",
    "vintage": "2020",
    "volume": "750ml",
    "wineName": "Rhodium",
@@ -2551,7 +2551,9 @@
      "by": "芝琦",
      "at": "2026-12-15T08:45:11.219Z"
     }
-   ]
+   ],
+   "grapes": "",
+   "color": "red"
   },
   "W051": {
    "createdAt": "",
@@ -15241,8 +15243,8 @@
    "priority": 4
   }
  },
- "rev": 1278,
- "updatedAt": "2026-12-20T13:51:52.261Z",
+ "rev": 1279,
+ "updatedAt": "2026-12-20T14:34:40.305Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
