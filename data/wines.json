@@ -13905,7 +13905,8 @@
     }
    ],
    "photo": "images/W263-1797610807511.jpg",
-   "thumb": "images/W263-1797610807511-t.jpg"
+   "thumb": "images/W263-1797610807511-t.jpg",
+   "priority": 2
   },
   "W264": {
    "wineName": "Nuits-Saint-Georges 1er Cru Les Didiers – Cuvée Jacques Duret",
@@ -15240,7 +15241,7 @@
    "priority": 4
   }
  },
- "rev": 1274,
+ "rev": 1275,
  "updatedAt": "2026-12-20T13:46:12.953Z",
  "pending": [],
  "capacity": {
