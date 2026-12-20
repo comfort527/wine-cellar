@@ -12636,7 +12636,8 @@
    ],
    "photo": "images/W237-1796700378619.jpg",
    "thumb": "images/W237-1796700378619-t.jpg",
-   "grapes": "Cabernet Sauvignon 為主（Carmenère、Cabernet Franc 等）"
+   "grapes": "Cabernet Sauvignon 為主（Carmenère、Cabernet Franc 等）",
+   "priority": 1
   },
   "W238": {
    "wineName": "Rosé Millésimé Brut Champagne(1500ml)",
@@ -15244,7 +15245,7 @@
    "priority": 4
   }
  },
- "rev": 1284,
+ "rev": 1285,
  "updatedAt": "2026-12-20T14:38:11.650Z",
  "pending": [],
  "capacity": {
