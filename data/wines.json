@@ -2469,10 +2469,10 @@
    "origin": "South Africa",
    "photo": "images/W049-1794286963760.jpg",
    "referencePrice": 1830,
-   "revision": 11,
+   "revision": 12,
    "source": "購",
    "status": "active",
-   "updatedAt": "2026-12-20T14:34:40.304Z",
+   "updatedAt": "2026-12-20T14:35:05.325Z",
    "updatedBy": "芝琦",
    "vintage": "2020",
    "volume": "750ml",
@@ -2552,7 +2552,7 @@
      "at": "2026-12-15T08:45:11.219Z"
     }
    ],
-   "grapes": "",
+   "grapes": "本內弗朗（Cabernet Franc）60%、梅洛（Merlot）30%、卡本內蘇維濃（Cabernet Sauvignon）10%。",
    "color": "red"
   },
   "W051": {
@@ -15243,8 +15243,8 @@
    "priority": 4
   }
  },
- "rev": 1279,
- "updatedAt": "2026-12-20T14:34:40.305Z",
+ "rev": 1280,
+ "updatedAt": "2026-12-20T14:35:05.326Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
