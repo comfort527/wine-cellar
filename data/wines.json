@@ -2004,14 +2004,14 @@
   "W040": {
    "createdAt": "",
    "createdBy": "comfort527",
-   "drinkWindow": "",
+   "drinkWindow": "現在-2030",
    "entryDate": "",
    "grapeNotes": "",
    "locations": [
     {
      "cabinet": "8樓右LB",
-     "quantity": 10,
      "shelf": "第7層",
+     "quantity": 10,
      "bottles": [
       95,
       96,
@@ -2038,10 +2038,10 @@
    "origin": "Italy",
    "photo": "images/W040-1794708463809.jpg",
    "referencePrice": 1217,
-   "revision": 12,
+   "revision": 13,
    "source": "購",
    "status": "active",
-   "updatedAt": "2026-12-19T05:58:44.180Z",
+   "updatedAt": "2026-12-20T14:36:01.965Z",
    "updatedBy": "芝琦",
    "vintage": "2019",
    "volume": "750ml",
@@ -2097,7 +2097,8 @@
      "at": "2026-12-04T15:03:53.333Z"
     }
    ],
-   "grapes": "Sangiovese 為主、Merlot"
+   "grapes": "Sangiovese 為主、Merlot",
+   "color": "red"
   },
   "W041": {
    "createdAt": "",
@@ -15243,8 +15244,8 @@
    "priority": 4
   }
  },
- "rev": 1281,
- "updatedAt": "2026-12-20T14:35:24.636Z",
+ "rev": 1282,
+ "updatedAt": "2026-12-20T14:36:01.966Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
