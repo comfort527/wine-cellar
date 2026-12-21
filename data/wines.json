@@ -10337,7 +10337,7 @@
    "wineryRegion": "Château Smith Haut-Lafitte/Pessac-Léognan (Grand Cru Classé)",
    "vintage": "1996",
    "entryDate": "",
-   "drinkWindow": "現在-2035",
+   "drinkWindow": "現在-2025",
    "grapeNotes": "",
    "origin": "France",
    "volume": "750ml",
@@ -10357,9 +10357,9 @@
    "status": "active",
    "createdAt": "2026-12-05T13:44:33.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-19T13:02:34.350Z",
+   "updatedAt": "2026-12-21T07:05:11.474Z",
    "updatedBy": "芝琦",
-   "revision": 18,
+   "revision": 19,
    "photos": [
     {
      "photo": "images/W196-1796484536520.jpg",
@@ -15322,8 +15322,8 @@
    "priority": 4
   }
  },
- "rev": 1298,
- "updatedAt": "2026-12-21T06:50:19.449Z",
+ "rev": 1299,
+ "updatedAt": "2026-12-21T07:05:11.475Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
