@@ -14731,16 +14731,18 @@
     {
      "cabinet": "7樓CAF",
      "shelf": "整櫃",
-     "quantity": 0,
-     "bottles": []
+     "quantity": 1,
+     "bottles": [
+      513
+     ]
     }
    ],
-   "status": "archived",
+   "status": "active",
    "createdAt": "2026-12-18T15:11:05.593Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-21T07:36:09.339Z",
+   "updatedAt": "2026-12-21T07:39:18.647Z",
    "updatedBy": "芝琦",
-   "revision": 6,
+   "revision": 7,
    "assess": {
     "text": "結論：這支 2007 年 Villa Poggio Salvi 布雷諾（Brunello di Montalcino）今年 19 歲，已經過了酒評家當年建議的適飲期，處在平穩到慢慢下滑的尾段，建議盡快找機會開。\n\n年份背景\n這款酒還沒有照片，無法核對酒標。\n2007 年蒙塔奇諾是溫暖的年份：幾乎沒有冬天，整年比平常溫暖，但沒有極端熱浪。產區公會給五顆星（最高評等），酒的風格比 2006 年肉感、果味豐富、甜美，結構沒那麼緊，所以較早熟；少數酒因為太熟，失去山吉歐維榭的清新感。\n布雷諾規定必須 100% 山吉歐維榭（Sangiovese Grosso），上市前要陳放約 5 年，其中橡木桶至少 2 年。\n[Vinous：Brunello di Montalcino 2007 and 2006 Riserva](https://vinous.com/articles/brunello-di-montalcino-2007-and-2006-riserva-jul-2012)\n[Jancis Robinson：Brunello di Montalcino 2007](https://www.jancisrobinson.com/articles/brunello-di-montalcino-2007)\n[James Suckling：2007 Brunello 年份報告](https://www.jamessuckling.com/wine-tasting-reports/2007-brunello-di-montalcinos-are-superlative-quality)\n\n專業酒評\nDecanter：90 分，形容有淡淡花香、成熟黑櫻桃和甜覆盆子，單寧緊實成熟、尾韻長，建議適飲期 2013–2020（看起來是一般版，不是 Riserva）。\n同酒莊的 2007 Riserva 另有評分（WineAlign 89 分；Jancis Robinson 網站的 Walter Speller 也評過，說它顏色和香氣都已經偏成熟），但那是另一款酒，這瓶登錄的是一般版。\n[Decanter：Poggio Salvi di Montalcino Brunello 2007](https://www.decanter.com/wine-reviews/italy/tuscany/poggio-salvi-di-montalcino-brunello-di-montalcino-2007-1575/)\n\n適飲階段\n階段\t估計時間\n高峰期\t2013–2020\n平穩到慢慢下滑（以陳年香氣為主，現在）\t2021–2026\n走下坡\t2027 以後\nDecanter 當年建議的適飲期是 2013–2020，2007 年本身偏早熟，所以高峰期就照這個抓。好的布雷諾放 20 年沒問題，但這款屬於中等價位的一般版，現在 19 歲，應該已在尾段，香氣以乾果、皮革、菸草、乾燥花為主。以上是推估，保存好的瓶子可能比表上撐得久。\n\n酒莊定位\nVilla Poggio Salvi 位在蒙塔奇諾，1979 年由 Pierluigi Tagliabue 買下整頓，約 21 公頃葡萄園全部種山吉歐維榭。Tagliabue 和鄰近的名莊 Biondi-Santi 有很深的淵源（曾合作經營），但兩家是不同酒莊。整體定位是穩健的中價位傳統派布雷諾，不是頂級名莊。\n\n開瓶建議\n醒酒：先開瓶試喝。狀況好的話，倒進醒酒瓶醒 30 到 45 分鐘就好，不要醒太久，老酒香氣散得快；如果已經很淡，直接倒杯喝。\n溫度：16 到 18°C。台灣室溫偏高，開瓶前可以先放冰箱 20 到 30 分鐘。\n酒杯：大的勃根地杯或波爾多杯。\n搭配：紅酒燉牛肋、烤羊排、牛肝菌燉飯、滷牛腱、番茄肉醬麵、帕瑪森或佩克里諾起司。\n份量：750ml 大約 6 杯，適合 4 到 6 人。\n\n開瓶前先檢查\n液面：19 年的酒，液面在瓶頸底部到瓶肩上緣都算正常；落到瓶肩中段以下要留意。\n瓶封與軟木塞：瓶封下不應該有酒漬滲出或黏膩；軟木塞不應該往外凸。木塞可能已經變軟，建議用兩段式開瓶器或 Ah-So 老酒開瓶器慢慢拔。\n酒色：應該是石榴紅、杯緣帶橘或磚紅；整體偏棕褐色，表示可能已經過了。\n沉澱：這個酒齡多半有沉澱。開瓶前一天把酒瓶直立放好，倒酒時慢慢倒，最後一點留在瓶裡。\n保存紀錄：沒有記錄購買來源和日期，之前的存放狀況不清楚；如果一直放在酒櫃，狀況應該還可以。",
     "verdict": "past",
@@ -14764,8 +14766,6 @@
      "at": "2026-12-19T05:54:02.887Z"
     }
    ],
-   "archivedAt": "2026-12-19T05:54:02.887Z",
-   "archivedBy": "芝琦",
    "photos": [
     {
      "photo": "images/W279-1797838566691.jpg",
@@ -15322,8 +15322,8 @@
    "priority": 4
   }
  },
- "rev": 1302,
- "updatedAt": "2026-12-21T07:36:09.340Z",
+ "rev": 1303,
+ "updatedAt": "2026-12-21T07:39:18.648Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
@@ -15486,5 +15486,5 @@
   "091ffe44579571b496f3bc2a920d1ffceaac1390",
   "350f5dba9c425ec8d0f7c4f2348fa684c0feeb41"
  ],
- "nextBottle": 513
+ "nextBottle": 514
 }
