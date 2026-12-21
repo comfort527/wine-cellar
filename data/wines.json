@@ -2913,11 +2913,11 @@
    "origin": "Spain",
    "photo": "images/W058-1794708654882.jpg",
    "referencePrice": "NT$ 1245",
-   "revision": 15,
+   "revision": 16,
    "source": "贈",
    "status": "active",
-   "updatedAt": "2026-12-15T05:10:54.000Z",
-   "updatedBy": "Claude",
+   "updatedAt": "2026-12-21T06:05:51.185Z",
+   "updatedBy": "芝琦",
    "vintage": "2022",
    "volume": "750ml",
    "wineName": "Abracadabra",
@@ -2926,6 +2926,10 @@
     {
      "photo": "images/W058-1794708654882.jpg",
      "thumb": "images/W058-1794708654882-t.jpg"
+    },
+    {
+     "photo": "images/W058-1797833146894.jpg",
+     "thumb": "images/W058-1797833146894-t.jpg"
     }
    ],
    "thumb": "images/W058-1794708654882-t.jpg",
@@ -15277,8 +15281,8 @@
    "priority": 4
   }
  },
- "rev": 1294,
- "updatedAt": "2026-12-21T06:04:52.300Z",
+ "rev": 1295,
+ "updatedAt": "2026-12-21T06:05:51.186Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
