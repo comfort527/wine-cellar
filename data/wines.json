@@ -2892,9 +2892,15 @@
     {
      "cabinet": "8樓右LB",
      "shelf": "第7層",
-     "quantity": 1,
+     "quantity": 7,
      "bottles": [
-      158
+      158,
+      507,
+      508,
+      509,
+      510,
+      511,
+      512
      ]
     },
     {
@@ -2913,10 +2919,10 @@
    "origin": "Spain",
    "photo": "images/W058-1794708654882.jpg",
    "referencePrice": "NT$ 1245",
-   "revision": 17,
+   "revision": 18,
    "source": "贈",
    "status": "active",
-   "updatedAt": "2026-12-21T06:05:56.720Z",
+   "updatedAt": "2026-12-21T06:06:43.792Z",
    "updatedBy": "芝琦",
    "vintage": "2022",
    "volume": "750ml",
@@ -2958,7 +2964,18 @@
      "at": "2026-12-15T04:12:21.516Z"
     }
    ],
-   "grapes": "Garnacha Blanca、Macabeo"
+   "grapes": "Garnacha Blanca、Macabeo",
+   "ins": [
+    {
+     "date": "2026-12-21",
+     "qty": 6,
+     "cabinet": "8樓右LB",
+     "shelf": "第7層",
+     "note": "入庫",
+     "by": "芝琦",
+     "at": "2026-12-21T06:06:43.792Z"
+    }
+   ]
   },
   "W059": {
    "createdAt": "",
@@ -15285,8 +15302,8 @@
    "priority": 4
   }
  },
- "rev": 1296,
- "updatedAt": "2026-12-21T06:05:56.721Z",
+ "rev": 1297,
+ "updatedAt": "2026-12-21T06:06:43.793Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
@@ -15448,5 +15465,5 @@
   "091ffe44579571b496f3bc2a920d1ffceaac1390",
   "350f5dba9c425ec8d0f7c4f2348fa684c0feeb41"
  ],
- "nextBottle": 507
+ "nextBottle": 513
 }
