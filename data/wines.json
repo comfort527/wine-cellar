@@ -10329,8 +10329,8 @@
    "referencePrice": 3600,
    "locations": [
     {
-     "cabinet": "7樓CAF",
-     "shelf": "整櫃",
+     "cabinet": "7樓SUB",
+     "shelf": "第4層",
      "quantity": 1,
      "bottles": [
       362
@@ -10340,9 +10340,9 @@
    "status": "active",
    "createdAt": "2026-12-05T13:44:33.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-21T08:18:45.446Z",
-   "updatedBy": "Claude",
-   "revision": 20,
+   "updatedAt": "2026-12-21T12:56:03.098Z",
+   "updatedBy": "芝琦",
+   "revision": 21,
    "photos": [
     {
      "photo": "images/W196-1796484536520.jpg",
@@ -10381,6 +10381,24 @@
      "note": "",
      "by": "芝琦",
      "at": "2026-12-17T15:53:17.376Z"
+    },
+    {
+     "date": "2026-12-10",
+     "qty": 1,
+     "from": {
+      "cabinet": "7樓CAF",
+      "shelf": "整櫃"
+     },
+     "to": {
+      "cabinet": "7樓SUB",
+      "shelf": "第4層"
+     },
+     "bottles": [
+      362
+     ],
+     "note": "",
+     "by": "芝琦",
+     "at": "2026-12-21T12:56:03.098Z"
     }
    ],
    "grapes": "Cabernet Sauvignon、Merlot、Cabernet Franc",
@@ -15423,8 +15441,8 @@
    }
   }
  },
- "rev": 1335,
- "updatedAt": "2026-12-21T12:51:18.511Z",
+ "rev": 1336,
+ "updatedAt": "2026-12-21T12:56:03.099Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
@@ -15567,7 +15585,8 @@
   "f73dce44-17f9-4015-83ff-75de85f2468d",
   "6eeaaed5-69b8-4a69-a7b9-6415950b83d9",
   "e43fb4c0-e165-4d82-9e2a-dcbcfd00bdbb",
-  "372da04f-9276-4913-b80d-584ca78108fc"
+  "372da04f-9276-4913-b80d-584ca78108fc",
+  "30f4a15f-e863-4efd-b65d-92b45d55a240"
  ],
  "auditHidden": [
   "51d87ec0bde7de23989673806c3ed9a26164ec0b",
