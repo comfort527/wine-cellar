@@ -10215,62 +10215,6 @@
    ],
    "grapes": "Pinot Noir"
   },
-  "W194": {
-   "wineName": "Gevrey-Chambertin",
-   "wineryRegion": "Serafin Père & Fils",
-   "vintage": "2003",
-   "entryDate": "",
-   "drinkWindow": "現在-2027",
-   "grapeNotes": "",
-   "origin": "France",
-   "volume": "750ml",
-   "source": "",
-   "color": "red",
-   "referencePrice": 3180,
-   "locations": [],
-   "status": "archived",
-   "createdAt": "2026-12-05T13:44:33.000Z",
-   "createdBy": "Claude",
-   "updatedAt": "2026-12-21T12:59:31.124Z",
-   "updatedBy": "芝琦",
-   "revision": 6,
-   "assess": {
-    "text": "結論：已適飲。高溫的2003年的村莊級，多數網友回饋表示口感略帶甜膩、缺乏布根地應有的酸度。今年是很好的飲用時機，建議優先於1999年款開瓶。",
-    "verdict": "past",
-    "source": "Excel 行館小酒冰箱202612（重整版）",
-    "by": "Claude",
-    "at": "2026-12-05T13:44:33.000Z"
-   },
-   "photos": [
-    {
-     "photo": "images/W194-1796484600402.jpg",
-     "thumb": "images/W194-1796484600402-t.jpg"
-    }
-   ],
-   "photo": "images/W194-1796484600402.jpg",
-   "thumb": "images/W194-1796484600402-t.jpg",
-   "priority": 3,
-   "moves": [
-    {
-     "date": "2026-12-10",
-     "qty": 1,
-     "from": {
-      "cabinet": "行館小酒冰箱",
-      "shelf": "第5層"
-     },
-     "to": {
-      "cabinet": "行館大酒冰箱",
-      "shelf": "第7層"
-     },
-     "note": "",
-     "by": "芝琦",
-     "at": "2026-12-10T09:46:56.787Z"
-    }
-   ],
-   "grapes": "Pinot Noir",
-   "archivedAt": "2026-12-21T12:59:31.124Z",
-   "archivedBy": "芝琦"
-  },
   "W195": {
    "wineName": "Nuits-Saint-Georges 1er Cru 'Les Cailles'",
    "wineryRegion": "Domaine Robert Chevillon",
@@ -15459,8 +15403,8 @@
    }
   }
  },
- "rev": 1338,
- "updatedAt": "2026-12-21T12:59:31.125Z",
+ "rev": 1339,
+ "updatedAt": "2026-12-21T12:59:52.044Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
