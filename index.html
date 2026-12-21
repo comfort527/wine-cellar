@@ -13,10 +13,10 @@
 <meta name="theme-color" content="#eef0ec" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0f1412" media="(prefers-color-scheme: dark)">
 <title>酒窖</title>
-<link rel="icon" href="icons/favicon.svg?v=20261219e" type="image/svg+xml">
-<link rel="icon" href="icons/favicon-96.png?v=20261219e" sizes="96x96" type="image/png">
-<link rel="apple-touch-icon" href="icons/apple-touch-icon.png?v=20261219e">
-<link rel="manifest" href="manifest.webmanifest?v=20261219e">
+<link rel="icon" href="icons/favicon.svg?v=20261219f" type="image/svg+xml">
+<link rel="icon" href="icons/favicon-96.png?v=20261219f" sizes="96x96" type="image/png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png?v=20261219f">
+<link rel="manifest" href="manifest.webmanifest?v=20261219f">
 <meta name="apple-mobile-web-app-title" content="酒窖">
 <meta name="application-name" content="酒窖">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -24,13 +24,13 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Iansui&family=Noto+Sans+TC:wght@400;500;700&display=swap">
-<link rel="stylesheet" href="style.css?v=20261219e" id="mainCss">
+<link rel="stylesheet" href="style.css?v=20261219f" id="mainCss">
 </head>
 <body class="loading">
 <header class="bar">
  <div class="bar-in">
   <a class="mark" href="#" id="homeLink" aria-label="回到全部酒款">
-   <img class="mark-ic" src="icons/logo.svg?v=20261219e" alt="" width="36" height="40">
+   <img class="mark-ic" src="icons/logo.svg?v=20261219f" alt="" width="36" height="40">
    <span class="mark-t">酒窖</span>
   </a>
   <span class="sync" id="sync"><span class="dot"></span><span id="syncText">讀取中</span></span>
@@ -220,16 +220,13 @@
  <div class="ferr" id="oeErr" hidden></div>
  <div class="dact"><button type="button" data-close>取消</button><button type="submit" class="primary">儲存</button></div>
 </form></dialog>
-<dialog class="small" id="outDelModal" aria-labelledby="odTitle" data-title="刪除飲酒紀錄">
+<dialog class="small" id="outDelModal" aria-labelledby="odTitle" data-title="復原這次出庫">
 <form class="db" id="outDelForm" novalidate>
  <p id="odWine" class="strong"></p>
  <p class="hint" style="margin:0" id="odInfo"></p>
- <fieldset class="odel-opt"><legend>這瓶酒要怎麼處理？</legend>
-  <label><input type="radio" name="od_mode" value="back" checked><span><b>放回原位置</b><small id="odBack"></small></span></label>
-  <label><input type="radio" name="od_mode" value="only"><span><b>只刪紀錄</b><small>酒已經不在了，庫存不變</small></span></label>
- </fieldset>
+ <p class="od-back" id="odBack"></p>
  <div class="ferr" id="odErr" hidden></div>
- <div class="dact"><button type="button" data-close>取消</button><button type="submit" class="danger">刪除</button></div>
+ <div class="dact"><button type="button" data-close>取消</button><button type="submit" class="primary">復原</button></div>
 </form></dialog>
 <dialog class="small" id="auditEditModal" aria-labelledby="aeTitle" data-title="修改異動紀錄">
 <form class="db" id="auditEditForm" novalidate>
@@ -243,7 +240,7 @@
  <p id="moveWine" class="strong"></p>
  <fieldset class="locpick" id="m_from"></fieldset>
  <div class="field bn-pick" id="m_bn" hidden></div>
- <div class="field"><span class="lbl">移到哪裡</span><div class="mv-mode" id="mvMode"><button type="button" data-mm="box" aria-pressed="true"><b><img class="bx-ico" src="icons/basket-icon.png?v=20261219e" alt="">先取出</b><small>還沒決定放哪</small></button><button type="button" data-mm="loc" aria-pressed="false"><b>🗄 放到指定櫃位</b><small>選櫃位和層位</small></button></div></div>
+ <div class="field"><span class="lbl">移到哪裡</span><div class="mv-mode" id="mvMode"><button type="button" data-mm="box" aria-pressed="true"><b><img class="bx-ico" src="icons/basket-icon.png?v=20261219f" alt="">先取出</b><small>還沒決定放哪</small></button><button type="button" data-mm="loc" aria-pressed="false"><b>🗄 放到指定櫃位</b><small>選櫃位和層位</small></button></div></div>
  <div class="move-to" id="mvLoc">
   <div class="field"><label for="m_cab">移到櫃位</label><select id="m_cab"></select></div>
   <div class="field"><label for="m_shelf">層位</label><select id="m_shelf"></select></div>
@@ -437,7 +434,7 @@
    <tr><th>記錄飲酒日誌、評分</th><td class="y">✓</td><td class="y">✓</td><td class="y">✓</td></tr>
    <tr><th>修改飲酒紀錄</th><td class="s">自己的</td><td class="y">✓</td><td class="y">✓</td></tr>
    <tr><th>刪除非酒窖的飲酒紀錄</th><td class="s">自己的</td><td class="y">✓</td><td class="y">✓</td></tr>
-   <tr><th>刪除酒窖的飲酒紀錄（可放回庫存）</th><td class="n">—</td><td class="y">✓</td><td class="y">✓</td></tr>
+   <tr><th>復原酒窖的飲酒紀錄（放回原位置）</th><td class="n">—</td><td class="y">✓</td><td class="y">✓</td></tr>
    <tr><th>看異動紀錄</th><td class="y">✓</td><td class="y">✓</td><td class="y">✓</td></tr>
    <tr><th>編輯、刪除異動紀錄</th><td class="n">—</td><td class="n">—</td><td class="y">✓</td></tr>
    <tr><th>新增、編輯酒款，入庫</th><td class="n">—</td><td class="y">✓</td><td class="y">✓</td></tr>
@@ -475,7 +472,7 @@
 
 <div class="toast" id="toast" role="status" hidden></div>
 
-<script src="config.js?v=20261219e"></script>
-<script src="app.js?v=20261219e"></script>
+<script src="config.js?v=20261219f"></script>
+<script src="app.js?v=20261219f"></script>
 </body>
 </html>

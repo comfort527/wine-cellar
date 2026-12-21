@@ -162,7 +162,7 @@ const PHL_MQ = '(orientation:landscape) and (max-height:500px) and (max-width:10
 const PHONE_MQ = '(max-width:760px) and (orientation:portrait), (max-width:760px) and (min-height:501px)'; // 手機直式
 const SPLIT_MQ = '(min-width:761px) and (max-width:1180px) and (min-height:600px) and (orientation:landscape), (min-width:761px) and (max-width:1400px) and (min-height:600px) and (pointer:coarse) and (orientation:landscape)';
 /* 版本檢查：手機或瀏覽器可能留著舊的 style.css，新程式配舊樣式會讓酒櫃畫不出來。不一致就重新載入樣式。 */
-const APP_VER = '20261219e';
+const APP_VER = '20261219f';
 (function ensureCss() {
   const cur = getComputedStyle(document.documentElement).getPropertyValue('--ver').replace(/["'\s]/g, '');
   if (cur === APP_VER) return;
@@ -1128,7 +1128,7 @@ function renderDrawer() {
   const ed = canEdit(), use = canUse(), t = total(w), archived = w.status === 'archived';
   const facts = `<div><dt>酒種</dt><dd>${colorName(w)}</dd></div>` + [['wineryRegion', '酒莊／產區'], ['origin', '產地'], ['volume', '容量'], ['source', '來源'], ['referencePrice', '參考價格'], ['entryDate', '入庫日期'], ['drinkWindow', '適飲期']]
     .map(([k, l]) => k === 'drinkWindow' ? drinkWinHtml(w) : `<div><dt>${l}</dt><dd>${k === 'referencePrice' ? fmtPrice(w[k]) : esc(w[k] || '—')}</dd></div>`).join('');
-  const locs = (w.locations || []).map(l => bnRow(l, l.cabinet === BOX ? `<div class="dw-loc bx-loc"><span class="where"><img class="bx-ico" src="icons/basket-icon.png?v=20261219e" alt="">取出待放 <small>${esc([[l.boxAt ? fmtDate(l.boxAt.slice(0, 10)) : '', l.boxBy && nameOf(l.boxBy), '取出'].filter(Boolean).join(' '), l.shelf].join('・'))}</small></span><span class="n">${l.quantity}</span></div>` : `<div class="dw-loc ${S.filter?.cabinet === l.cabinet && (!S.filter.shelf || S.filter.shelf === l.shelf) ? 'here' : ''}"><span class="where">${esc(l.cabinet)} <small>· ${esc(l.shelf)}</small></span><span class="n">${l.quantity}</span></div>`)).join('');
+  const locs = (w.locations || []).map(l => bnRow(l, l.cabinet === BOX ? `<div class="dw-loc bx-loc"><span class="where"><img class="bx-ico" src="icons/basket-icon.png?v=20261219f" alt="">取出待放 <small>${esc([[l.boxAt ? fmtDate(l.boxAt.slice(0, 10)) : '', l.boxBy && nameOf(l.boxBy), '取出'].filter(Boolean).join(' '), l.shelf].join('・'))}</small></span><span class="n">${l.quantity}</span></div>` : `<div class="dw-loc ${S.filter?.cabinet === l.cabinet && (!S.filter.shelf || S.filter.shelf === l.shelf) ? 'here' : ''}"><span class="where">${esc(l.cabinet)} <small>· ${esc(l.shelf)}</small></span><span class="n">${l.quantity}</span></div>`)).join('');
   // 同一款酒重畫時（例如背景同步到新資料）：內容沒變就不重畫；有變也保留照片位置、捲動位置與展開中的適飲評估
   const was = S.drawerShown === S.drawer, prevSl = $('drawerBody').querySelector('.slides'), keep = was && prevSl ? prevSl.scrollLeft : 0;
   const asWasOpen = was && !!$('drawerBody').querySelector('.as-card.open'), tops = was ? [$('drawer').scrollTop, $('drawerBody').scrollTop] : null;
@@ -3482,7 +3482,7 @@ function entryHtml(e) {
     : `<span class="badge e">非酒窖${e.source && e.source !== '非酒窖' ? ' · ' + esc(e.source) : ''}</span>${e.qty} 瓶${e.who ? ' · ' + esc(e.who) : ''}`;
   const tools = !canModEntry(e) ? '' : e.kind === 'ext'
     ? `<span class="etools"><button type="button" class="small" data-jedit="${esc(e.id)}">編輯</button><button type="button" class="small danger" data-jdel="${esc(e.id)}">刪除</button></span>`
-    : `<span class="etools"><button type="button" class="small" data-oedit="${esc(e.wineId)}" data-at="${esc(e.at)}">編輯</button>${canDel() ? `<button type="button" class="small danger" data-odel="${esc(e.wineId)}" data-at="${esc(e.at)}">刪除</button>` : ''}</span>`;
+    : `<span class="etools"><button type="button" class="small" data-oedit="${esc(e.wineId)}" data-at="${esc(e.at)}">編輯</button>${canDel() ? `<button type="button" class="small" data-odel="${esc(e.wineId)}" data-at="${esc(e.at)}">復原</button>` : ''}</span>`;
   const open = e.kind === 'cellar' ? `data-hist="${esc(e.wineId)}" role="button" tabindex="0"` : '';
   return `<div class="entry ${e.kind}" ${open}>${ph}<div class="eb"><div class="t">${esc(e.name)}${e.vintage ? ` <span class="v">${esc(e.vintage)}</span>` : ''}</div><div class="m">${meta}</div>${e.note ? `<div class="note">${esc(e.note)}</div>` : ''}<div class="erow">${starsHtml(e)}${tools}</div></div></div>`;
 }
@@ -3867,7 +3867,7 @@ async function saveOutEdit() {
   if ($('auditList').children.length) renderAuditList();
   toast('已修改這筆出庫紀錄。');
 }
-/* 工程人員、管理員：刪除一筆酒窖的飲酒紀錄（出庫）。可選「放回原位置」（當作沒出庫，瓶號放回、庫存加回）或「只刪紀錄」（庫存不變） */
+/* 工程人員、管理員：復原一筆酒窖的飲酒紀錄（出庫）：酒放回出庫前的位置、數量與瓶號，這筆紀錄刪掉，已喝完的酒款回到目前酒款 */
 function openOutDel(wineId, at) {
   if (!canDel()) return;
   const w = byId(wineId), o = (w?.outs || []).find(x => (x.at || '') === at);
@@ -3876,20 +3876,18 @@ function openOutDel(wineId, at) {
   const loc = `${o.cabinet} · ${o.shelf}`, bn = bnOf(o).length ? bnRanges(bnOf(o)).join('、') : '';
   $('odWine').textContent = [w.wineName, w.vintage].filter(Boolean).join(' ');
   $('odInfo').innerHTML = `${esc(fmtDate(o.date || ''))} ${esc(o.type || '')} ${o.qty} 瓶 · ${esc(loc)}${bn ? ' · ' + esc(bn) : ''}${o.by ? `<br>由 ${esc(nameOf(o.by))} 登錄` : ''}`;
-  $('odBack').textContent = `當作沒有出庫：${bn ? bn + ' ' : o.qty + ' 瓶'}回到 ${loc}，庫存 +${o.qty}`;
-  document.querySelector('input[name=od_mode][value=back]').checked = true;
+  $('odBack').innerHTML = `<b>${esc(bn || o.qty + ' 瓶')}</b> 放回 <b>${esc(loc)}</b>，庫存 +${o.qty}<br>這筆飲酒紀錄會一起拿掉`;
   showDialog('outDelModal');
 }
 async function saveOutDel() {
   if (!canDel()) return;
   const {wineId, at} = S.outDel || {}, who = S.session.label;
-  const back = document.querySelector('input[name=od_mode]:checked')?.value === 'back';
   await mutate(d => {
     const cur = wineOf(d, wineId), i = (cur.outs || []).findIndex(x => (x.at || '') === at);
     if (i < 0) fail('找不到這筆紀錄，可能已被刪除，請重新整理。');
     const o = cur.outs.splice(i, 1)[0];
     if (!cur.outs.length) delete cur.outs;
-    if (back) {
+    {
       const qty = Number(o.qty) || 1;
       let l = (cur.locations || []).find(x => x.cabinet === o.cabinet && x.shelf === o.shelf);
       if (!l) { l = {cabinet: o.cabinet, shelf: o.shelf, quantity: 0}; cur.locations = [...(cur.locations || []), l]; }
@@ -3898,15 +3896,18 @@ async function saveOutDel() {
         if (!d.catalog.shelves.includes(o.shelf)) d.catalog.shelves.push(o.shelf);
       }
       l.quantity = (Number(l.quantity) || 0) + qty;
-      if (bnOf(o).length && d.nextBottle) l.bottles = [...bnOf(l), ...bnOf(o)].sort(numSort);
+      // 瓶號若已被別瓶用掉（之後重編過），就不放回，由 fixBottles 補新號
+      const used = new Set(Object.values(d.wines).flatMap(x => (x.locations || []).flatMap(bnOf)));
+      const bk = bnOf(o).filter(n => !used.has(n));
+      if (bk.length && d.nextBottle) l.bottles = [...bnOf(l), ...bk].sort(numSort);
       if (cur.status === 'archived') { cur.status = 'active'; delete cur.archivedAt; delete cur.archivedBy; }
     }
     touch(cur, who);
     return {o, name: cur.wineName};
-  }, r => `刪除飲酒紀錄 ${wineId} ${r.name}：${r.o.date || ''} ${r.o.type || ''} ${r.o.qty} 瓶\n\n${back ? `酒放回 ${r.o.cabinet}/${r.o.shelf}（取消這次出庫）` : '只刪紀錄，庫存不變'}${bnLine(bnOf(r.o))}`);
+  }, r => `復原出庫 ${wineId} ${r.name}：${r.o.date || ''} ${r.o.type || ''} ${r.o.qty} 瓶\n\n酒放回 ${r.o.cabinet}/${r.o.shelf}，這筆飲酒紀錄拿掉${bnLine(bnOf(r.o))}`);
   $('outDelModal').close();
   render(); if ($('journalView').open) renderHistory();
-  toast(back ? '已刪除這筆紀錄，酒已放回原位置。' : '已刪除這筆紀錄。');
+  toast('已復原，酒放回原位置。');
 }
 /* 工程人員：刪除單筆異動紀錄。異動紀錄就是 GitHub 上的修改歷史，無法真的抹掉，
    所以把那筆的編號記在資料檔的 auditHidden，所有裝置都不再列出（GitHub 上仍保留） */
