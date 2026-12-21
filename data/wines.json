@@ -10227,22 +10227,13 @@
    "source": "",
    "color": "red",
    "referencePrice": 3180,
-   "locations": [
-    {
-     "cabinet": "行館大酒冰箱",
-     "shelf": "第7層",
-     "quantity": 1,
-     "bottles": [
-      360
-     ]
-    }
-   ],
-   "status": "active",
+   "locations": [],
+   "status": "archived",
    "createdAt": "2026-12-05T13:44:33.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-21T08:18:45.446Z",
-   "updatedBy": "Claude",
-   "revision": 5,
+   "updatedAt": "2026-12-21T12:59:31.124Z",
+   "updatedBy": "芝琦",
+   "revision": 6,
    "assess": {
     "text": "結論：已適飲。高溫的2003年的村莊級，多數網友回饋表示口感略帶甜膩、缺乏布根地應有的酸度。今年是很好的飲用時機，建議優先於1999年款開瓶。",
     "verdict": "past",
@@ -10276,7 +10267,9 @@
      "at": "2026-12-10T09:46:56.787Z"
     }
    ],
-   "grapes": "Pinot Noir"
+   "grapes": "Pinot Noir",
+   "archivedAt": "2026-12-21T12:59:31.124Z",
+   "archivedBy": "芝琦"
   },
   "W195": {
    "wineName": "Nuits-Saint-Georges 1er Cru 'Les Cailles'",
@@ -15466,8 +15459,8 @@
    }
   }
  },
- "rev": 1337,
- "updatedAt": "2026-12-21T12:58:29.800Z",
+ "rev": 1338,
+ "updatedAt": "2026-12-21T12:59:31.125Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
