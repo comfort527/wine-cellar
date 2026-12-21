@@ -10842,7 +10842,7 @@
    ],
    "photo": "images/W204-1796606563707.jpg",
    "thumb": "images/W204-1796606563707-t.jpg",
-   "priority": 3,
+   "priority": 4,
    "moves": [
     {
      "date": "2026-12-10",
@@ -15319,7 +15319,7 @@
    }
   }
  },
- "rev": 1316,
+ "rev": 1317,
  "updatedAt": "2026-12-21T08:30:25.736Z",
  "pending": [],
  "capacity": {
