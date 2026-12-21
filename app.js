@@ -162,7 +162,7 @@ const PHL_MQ = '(orientation:landscape) and (max-height:500px) and (max-width:10
 const PHONE_MQ = '(max-width:760px) and (orientation:portrait), (max-width:760px) and (min-height:501px)'; // 手機直式
 const SPLIT_MQ = '(min-width:761px) and (max-width:1180px) and (min-height:600px) and (orientation:landscape), (min-width:761px) and (max-width:1400px) and (min-height:600px) and (pointer:coarse) and (orientation:landscape)';
 /* 版本檢查：手機或瀏覽器可能留著舊的 style.css，新程式配舊樣式會讓酒櫃畫不出來。不一致就重新載入樣式。 */
-const APP_VER = '20261219d';
+const APP_VER = '20261219e';
 (function ensureCss() {
   const cur = getComputedStyle(document.documentElement).getPropertyValue('--ver').replace(/["'\s]/g, '');
   if (cur === APP_VER) return;
@@ -1046,12 +1046,13 @@ function pastRowHtml(x) {
    ${x.kind === 'ext' ? `<span class="vin">${esc(x.vintage || 'NV')}</span>` : vinHtml(x.w, true)}
    <span class="nm"><b>${esc(x.name)}</b><span>${esc(x.winery || '')}${x.winery && x.origin ? ' · ' : ''}${esc(x.origin || '')}</span></span>
    <span class="lc"><span>${esc(pastSub(x))}</span></span>
-   <span class="qt"><em class="gtag">${pastTag(x)}</em></span></button>`;
+   <span class="qt"><em class="gtag">${pastTag(x)}</em></span>${rowPh(x.w ? (photosOf(x.w).length ? thumbUrl(x.w) : '') : x.photo || '')}</button>`;
 }
 // 年份；清單模式前面加酒種圓點（紅酒紅點、白酒／香檳綠點、甜酒／貴腐橘點、清酒白點）
-function vinHtml(w, dot) {
-  const v = String(w.vintage || '').trim(), k = dot ? `<i class="kd kd-${kindOf(w)}" role="img" aria-label="${colorName(w)}"></i>` : '';
-  return /^\d{4}$/.test(v) ? `<span class="vin">${k}${v}</span>` : `<span class="vin nv">${k}${esc(v || 'NV')}</span>`;
+// prio：手機清單把飲用優先紅點放在年份旁（.pv；寬版藏起來，改顯示酒名旁的 .pn）
+function vinHtml(w, dot, prio) {
+  const v = String(w.vintage || '').trim(), k = dot ? `<i class="kd kd-${kindOf(w)}" role="img" aria-label="${colorName(w)}"></i>` : '', p = prio ? pdots(prio, 'sm pv') : '';
+  return /^\d{4}$/.test(v) ? `<span class="vin">${k}${v}${p}</span>` : `<span class="vin nv">${k}${esc(v || 'NV')}${p}</span>`;
 }
 /* 篩選某櫃／某層時，卡片與清單顯示「這層／這櫃」的瓶數，總數另外標示 */
 function hereQty(w) {
@@ -1063,11 +1064,13 @@ function rowHtml(w) {
   const t = total(w), h = hereQty(w), part = h !== null && h !== t;
   const locs = (w.locations || []).filter(l => l.quantity > 0).map(l => `<span>${esc(l.cabinet)} · ${esc(l.shelf)}${(w.locations || []).filter(x => x.quantity > 0).length > 1 ? ` ×${l.quantity}` : ''}</span>`).join('');
   return `<button class="row" data-open="${esc(w.wineId)}">
-   ${vinHtml(w, true)}
-   <span class="nm"><b>${esc(w.wineName)}${prioOf(w) ? ' ' + pdots(prioOf(w), 'sm') : ''}</b><span>${esc(w.wineryRegion || '')}${w.wineryRegion && w.origin ? ' · ' : ''}${esc(w.origin || '')}</span></span>
+   ${vinHtml(w, true, prioOf(w))}
+   <span class="nm"><b>${esc(w.wineName)}${prioOf(w) ? ' ' + pdots(prioOf(w), 'sm pn') : ''}</b><span>${esc(w.wineryRegion || '')}${w.wineryRegion && w.origin ? ' · ' : ''}${esc(w.origin || '')}</span></span>
    <span class="lc">${locs || '<span>無庫存</span>'}</span>
-   <span class="qt">${part ? h : t}<small>${part ? `${hereWord()}・全部共 ${t} 瓶` : esc(w.volume || '瓶')}</small></span></button>`;
+   <span class="qt">${part ? h : t}<small>${part ? `${hereWord()}・全部共 ${t} 瓶` : esc(w.volume || '瓶')}</small></span>${rowPh(photosOf(w).length ? thumbUrl(w) : '')}</button>`;
 }
+// 清單模式右邊的小照片（沒有照片就留空白底）
+const rowPh = src => `<span class="rph">${src ? `<img src="${esc(src)}" alt="" loading="lazy" draggable="false">` : ''}</span>`;
 const prioOf = w => Math.max(0, Math.min(4, Number(w.priority) || 0));
 const pdots = (n, cls = '') => `<span class="pdots ${cls}" role="img" aria-label="${n ? `飲用優先 ${n}／4` : '未設飲用優先'}">${[1, 2, 3, 4].map(i => `<i class="${i <= n ? 'on' : ''}">${cls.includes('num') ? i : ''}</i>`).join('')}</span>`;
 function cardHtml(w) {
@@ -1125,7 +1128,7 @@ function renderDrawer() {
   const ed = canEdit(), use = canUse(), t = total(w), archived = w.status === 'archived';
   const facts = `<div><dt>酒種</dt><dd>${colorName(w)}</dd></div>` + [['wineryRegion', '酒莊／產區'], ['origin', '產地'], ['volume', '容量'], ['source', '來源'], ['referencePrice', '參考價格'], ['entryDate', '入庫日期'], ['drinkWindow', '適飲期']]
     .map(([k, l]) => k === 'drinkWindow' ? drinkWinHtml(w) : `<div><dt>${l}</dt><dd>${k === 'referencePrice' ? fmtPrice(w[k]) : esc(w[k] || '—')}</dd></div>`).join('');
-  const locs = (w.locations || []).map(l => bnRow(l, l.cabinet === BOX ? `<div class="dw-loc bx-loc"><span class="where"><img class="bx-ico" src="icons/basket-icon.png?v=20261219d" alt="">取出待放 <small>${esc([[l.boxAt ? fmtDate(l.boxAt.slice(0, 10)) : '', l.boxBy && nameOf(l.boxBy), '取出'].filter(Boolean).join(' '), l.shelf].join('・'))}</small></span><span class="n">${l.quantity}</span></div>` : `<div class="dw-loc ${S.filter?.cabinet === l.cabinet && (!S.filter.shelf || S.filter.shelf === l.shelf) ? 'here' : ''}"><span class="where">${esc(l.cabinet)} <small>· ${esc(l.shelf)}</small></span><span class="n">${l.quantity}</span></div>`)).join('');
+  const locs = (w.locations || []).map(l => bnRow(l, l.cabinet === BOX ? `<div class="dw-loc bx-loc"><span class="where"><img class="bx-ico" src="icons/basket-icon.png?v=20261219e" alt="">取出待放 <small>${esc([[l.boxAt ? fmtDate(l.boxAt.slice(0, 10)) : '', l.boxBy && nameOf(l.boxBy), '取出'].filter(Boolean).join(' '), l.shelf].join('・'))}</small></span><span class="n">${l.quantity}</span></div>` : `<div class="dw-loc ${S.filter?.cabinet === l.cabinet && (!S.filter.shelf || S.filter.shelf === l.shelf) ? 'here' : ''}"><span class="where">${esc(l.cabinet)} <small>· ${esc(l.shelf)}</small></span><span class="n">${l.quantity}</span></div>`)).join('');
   // 同一款酒重畫時（例如背景同步到新資料）：內容沒變就不重畫；有變也保留照片位置、捲動位置與展開中的適飲評估
   const was = S.drawerShown === S.drawer, prevSl = $('drawerBody').querySelector('.slides'), keep = was && prevSl ? prevSl.scrollLeft : 0;
   const asWasOpen = was && !!$('drawerBody').querySelector('.as-card.open'), tops = was ? [$('drawer').scrollTop, $('drawerBody').scrollTop] : null;
