@@ -4972,7 +4972,7 @@
     "by": "Claude",
     "at": "2026-12-04T02:13:48.000Z"
    },
-   "priority": 4
+   "priority": 3
   },
   "W097": {
    "wineName": "KRUG/Champagne (BRUT)",
@@ -15404,7 +15404,7 @@
    }
   }
  },
- "rev": 1345,
+ "rev": 1346,
  "updatedAt": "2026-12-21T13:06:58.830Z",
  "pending": [],
  "capacity": {
