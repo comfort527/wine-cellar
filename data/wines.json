@@ -2207,7 +2207,7 @@
   "W043": {
    "createdAt": "",
    "createdBy": "comfort527",
-   "drinkWindow": "",
+   "drinkWindow": "現在-2030",
    "entryDate": "",
    "grapeNotes": "",
    "locations": [
@@ -2248,11 +2248,11 @@
    "origin": "Italy",
    "photo": "images/W043-1794534586648.jpg",
    "referencePrice": 1150,
-   "revision": 7,
+   "revision": 8,
    "source": "購",
    "status": "active",
-   "updatedAt": "2026-12-21T08:18:45.446Z",
-   "updatedBy": "Claude",
+   "updatedAt": "2026-12-21T08:40:57.887Z",
+   "updatedBy": "芝琦",
    "vintage": "2021",
    "volume": "750ml",
    "wineName": "Fonterutoli Chianti Classico DOCG",
@@ -15320,8 +15320,8 @@
    }
   }
  },
- "rev": 1319,
- "updatedAt": "2026-12-21T08:40:15.880Z",
+ "rev": 1320,
+ "updatedAt": "2026-12-21T08:40:57.888Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
