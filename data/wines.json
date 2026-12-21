@@ -11606,14 +11606,6 @@
    "locations": [
     {
      "cabinet": "行館大酒冰箱",
-     "shelf": "第3層",
-     "quantity": 1,
-     "bottles": [
-      395
-     ]
-    },
-    {
-     "cabinet": "行館大酒冰箱",
      "shelf": "最下層",
      "quantity": 3,
      "bottles": [
@@ -11625,15 +11617,18 @@
     {
      "cabinet": "7樓CAF",
      "shelf": "整櫃",
-     "quantity": 0
+     "quantity": 1,
+     "bottles": [
+      395
+     ]
     }
    ],
    "status": "active",
    "createdAt": "2026-12-06T16:42:34.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-21T08:18:45.446Z",
-   "updatedBy": "Claude",
-   "revision": 12,
+   "updatedAt": "2026-12-21T11:52:17.663Z",
+   "updatedBy": "芝琦",
+   "revision": 13,
    "photos": [
     {
      "photo": "images/W218-1796607837778.jpg",
@@ -11714,6 +11709,24 @@
      "note": "",
      "by": "芝琦",
      "at": "2026-12-11T04:29:39.502Z"
+    },
+    {
+     "date": "2026-12-21",
+     "qty": 1,
+     "from": {
+      "cabinet": "行館大酒冰箱",
+      "shelf": "第3層"
+     },
+     "to": {
+      "cabinet": "7樓CAF",
+      "shelf": "整櫃"
+     },
+     "bottles": [
+      395
+     ],
+     "note": "",
+     "by": "芝琦",
+     "at": "2026-12-21T11:52:17.663Z"
     }
    ],
    "grapes": "約 70% Merlot、30% Cabernet Franc",
@@ -15339,8 +15352,8 @@
    }
   }
  },
- "rev": 1324,
- "updatedAt": "2026-12-21T10:19:26.779Z",
+ "rev": 1325,
+ "updatedAt": "2026-12-21T11:52:17.664Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
@@ -15480,7 +15493,8 @@
   "de2dbe9b-ee35-43ca-92f3-261692493f41",
   "91bb0083-872a-45a0-80c5-6ff538f0e7f3",
   "b646d84f-58af-404f-ba24-3b31c5eb81d8",
-  "f73dce44-17f9-4015-83ff-75de85f2468d"
+  "f73dce44-17f9-4015-83ff-75de85f2468d",
+  "6eeaaed5-69b8-4a69-a7b9-6415950b83d9"
  ],
  "auditHidden": [
   "51d87ec0bde7de23989673806c3ed9a26164ec0b",
