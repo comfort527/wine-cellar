@@ -15306,10 +15306,48 @@
    "photo": "images/W291-1797660950677.jpg",
    "thumb": "images/W291-1797660950677-t.jpg",
    "priority": 4
+  },
+  "W292": {
+   "wineName": "McManis Reserve Estate Grown Cabernet Sauvignon 2024",
+   "wineryRegion": "McManis Family Vineyards/Lodi, California",
+   "vintage": "2024",
+   "entryDate": "2026-12-16",
+   "drinkWindow": "",
+   "grapes": "Cabernet Sauvignon",
+   "grapeNotes": "AIT處長谷立言。2026 California State Fair 加州葡萄酒大賽金牌，90分。美國參賽登錄價格US$19.99。",
+   "origin": "United States",
+   "volume": "750ml",
+   "source": "贈",
+   "color": "red",
+   "referencePrice": "$890",
+   "locations": [
+    {
+     "cabinet": "7樓CAF",
+     "shelf": "整櫃",
+     "quantity": 1,
+     "bottles": [
+      514
+     ]
+    }
+   ],
+   "photo": "images/new-1797840462294.jpg",
+   "thumb": "images/new-1797840462294-t.jpg",
+   "photos": [
+    {
+     "photo": "images/new-1797840462294.jpg",
+     "thumb": "images/new-1797840462294-t.jpg"
+    }
+   ],
+   "status": "active",
+   "createdAt": "2026-12-21T08:07:45.297Z",
+   "createdBy": "芝琦",
+   "updatedAt": "2026-12-21T08:07:45.297Z",
+   "updatedBy": "芝琦",
+   "revision": 1
   }
  },
- "rev": 1309,
- "updatedAt": "2026-12-21T08:03:54.401Z",
+ "rev": 1310,
+ "updatedAt": "2026-12-21T08:07:45.298Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
@@ -15472,5 +15510,5 @@
   "091ffe44579571b496f3bc2a920d1ffceaac1390",
   "350f5dba9c425ec8d0f7c4f2348fa684c0feeb41"
  ],
- "nextBottle": 514
+ "nextBottle": 515
 }
