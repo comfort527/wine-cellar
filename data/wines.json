@@ -2565,7 +2565,7 @@
    "locations": [
     {
      "cabinet": "8樓右LB",
-     "shelf": "第6層",
+     "shelf": "第1層",
      "quantity": 1,
      "bottles": [
       139
@@ -2575,11 +2575,11 @@
    "origin": "Spain",
    "photo": "images/W051-1794288064125.jpg",
    "referencePrice": 7560,
-   "revision": 6,
+   "revision": 7,
    "source": "",
    "status": "active",
-   "updatedAt": "2026-12-15T05:22:54.000Z",
-   "updatedBy": "Claude",
+   "updatedAt": "2026-12-21T06:50:19.445Z",
+   "updatedBy": "芝琦",
    "vintage": "2003",
    "volume": "1500ml",
    "wineName": "Rioja Reserva(1500ml)",
@@ -2600,7 +2600,27 @@
     "at": "2026-11-24T12:31:29.716Z"
    },
    "priority": 1,
-   "grapes": "Tempranillo 為主、Graciano"
+   "grapes": "Tempranillo 為主、Graciano",
+   "moves": [
+    {
+     "date": "2026-12-21",
+     "qty": 1,
+     "from": {
+      "cabinet": "8樓右LB",
+      "shelf": "第6層"
+     },
+     "to": {
+      "cabinet": "8樓右LB",
+      "shelf": "第1層"
+     },
+     "bottles": [
+      139
+     ],
+     "note": "",
+     "by": "芝琦",
+     "at": "2026-12-21T06:50:19.445Z"
+    }
+   ]
   },
   "W052": {
    "createdAt": "",
@@ -15302,8 +15322,8 @@
    "priority": 4
   }
  },
- "rev": 1297,
- "updatedAt": "2026-12-21T06:06:43.793Z",
+ "rev": 1298,
+ "updatedAt": "2026-12-21T06:50:19.449Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
@@ -15441,7 +15461,8 @@
   "7556fcb7-6123-49bb-a40b-54d2336be2c1",
   "1f9d335a-a0d1-4097-aded-53f92449b73a",
   "de2dbe9b-ee35-43ca-92f3-261692493f41",
-  "91bb0083-872a-45a0-80c5-6ff538f0e7f3"
+  "91bb0083-872a-45a0-80c5-6ff538f0e7f3",
+  "b646d84f-58af-404f-ba24-3b31c5eb81d8"
  ],
  "auditHidden": [
   "51d87ec0bde7de23989673806c3ed9a26164ec0b",
