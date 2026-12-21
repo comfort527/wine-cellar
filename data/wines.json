@@ -8558,7 +8558,7 @@
     "at": "2026-12-19T13:48:02.444Z"
    },
    "grapes": "Cabernet Sauvignon、Merlot、Cabernet Franc",
-   "priority": 1
+   "priority": 3
   },
   "W166": {
    "wineName": "Château La Gaffelière",
@@ -15324,7 +15324,7 @@
    }
   }
  },
- "rev": 1322,
+ "rev": 1323,
  "updatedAt": "2026-12-21T08:47:07.932Z",
  "pending": [],
  "capacity": {
