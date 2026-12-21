@@ -15376,10 +15376,48 @@
     "by": "芝琦",
     "at": "2026-12-21T08:08:34.985Z"
    }
+  },
+  "W293": {
+   "wineName": "Nuits-Saint-Georges Les Charbonnières Vieilles Vignes",
+   "wineryRegion": "Domaine Jérôme Chezeaux/Côte de Nuits",
+   "vintage": "2017",
+   "entryDate": "",
+   "drinkWindow": "",
+   "grapes": "Pinot Noir",
+   "grapeNotes": "",
+   "origin": "France",
+   "volume": "750ml",
+   "source": "",
+   "color": "red",
+   "referencePrice": "$2,500-3,200",
+   "locations": [
+    {
+     "cabinet": "7樓CAF",
+     "shelf": "整櫃",
+     "quantity": 1,
+     "bottles": [
+      507
+     ]
+    }
+   ],
+   "photo": "images/new-1797856787054.jpg",
+   "thumb": "images/new-1797856787054-t.jpg",
+   "photos": [
+    {
+     "photo": "images/new-1797856787054.jpg",
+     "thumb": "images/new-1797856787054-t.jpg"
+    }
+   ],
+   "status": "active",
+   "createdAt": "2026-12-21T12:39:50.148Z",
+   "createdBy": "芝琦",
+   "updatedAt": "2026-12-21T12:39:50.148Z",
+   "updatedBy": "芝琦",
+   "revision": 1
   }
  },
- "rev": 1329,
- "updatedAt": "2026-12-21T12:03:21.161Z",
+ "rev": 1330,
+ "updatedAt": "2026-12-21T12:39:50.148Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
@@ -15546,5 +15584,5 @@
   "091ffe44579571b496f3bc2a920d1ffceaac1390",
   "350f5dba9c425ec8d0f7c4f2348fa684c0feeb41"
  ],
- "nextBottle": 507
+ "nextBottle": 508
 }
