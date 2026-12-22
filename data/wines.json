@@ -15862,7 +15862,7 @@
    "wineName": "56 Hundred Sauvignon Blanc",
    "wineryRegion": "Nederburg / South Africa",
    "vintage": "2025",
-   "entryDate": "2026-12-22",
+   "entryDate": "",
    "drinkWindow": "",
    "grapes": "Sauvignon Blanc",
    "grapeNotes": "",
@@ -15892,9 +15892,9 @@
    "status": "active",
    "createdAt": "2026-12-22T14:28:20.413Z",
    "createdBy": "芝琦",
-   "updatedAt": "2026-12-22T14:28:20.413Z",
+   "updatedAt": "2026-12-22T14:29:05.739Z",
    "updatedBy": "芝琦",
-   "revision": 1
+   "revision": 2
   },
   "W301": {
    "wineName": "Yeringberg Chardonnay",
@@ -15935,8 +15935,8 @@
    "revision": 1
   }
  },
- "rev": 1391,
- "updatedAt": "2026-12-22T14:28:48.217Z",
+ "rev": 1392,
+ "updatedAt": "2026-12-22T14:29:05.740Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
