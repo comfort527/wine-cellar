@@ -16046,8 +16046,8 @@
    "revision": 2
   }
  },
- "rev": 1402,
- "updatedAt": "2026-12-22T14:38:14.739Z",
+ "rev": 1403,
+ "updatedAt": "2026-12-22T14:38:39.216Z",
  "pending": [
   {
    "id": "8b1cd0fe-279e-4a00-9ea4-bf1a6328adce",
@@ -16067,6 +16067,25 @@
    ],
    "by": "芝琦",
    "at": "2026-12-22T14:38:13.139Z"
+  },
+  {
+   "id": "a92b36f9-aa2a-4ef2-bb17-60a598068c04",
+   "photos": [
+    {
+     "photo": "images/pending-1797950317211.jpg",
+     "thumb": "images/pending-1797950317211-t.jpg"
+    }
+   ],
+   "qty": 1,
+   "locations": [
+    {
+     "cabinet": "7樓小冰箱",
+     "shelf": "冷藏區",
+     "quantity": 1
+    }
+   ],
+   "by": "芝琦",
+   "at": "2026-12-22T14:38:38.009Z"
   }
  ],
  "capacity": {
@@ -16120,7 +16139,6 @@
   }
  },
  "appliedOps": [
-  "5d09a612-8b52-46b5-ba1c-440006e8dbeb",
   "b11f5b29-6433-4d21-aea8-045b1fd0c66c",
   "3ed5029b-7b89-4d23-983d-bee55f02dd34",
   "f93c4c89-e2e9-4219-b750-c5f3f7029aaf",
@@ -16219,7 +16237,8 @@
   "d64e0626-2875-42c2-9394-65d862d2d5de",
   "eff1c9fd-8b20-49ba-b988-04f8c4475ba0",
   "fdd92714-2adc-4a48-9bc4-03c354d93946",
-  "b88d33c2-e44d-4b04-83ef-bdecdcff9a94"
+  "b88d33c2-e44d-4b04-83ef-bdecdcff9a94",
+  "d09b8330-70c0-49dc-972e-3b50f4440fd5"
  ],
  "auditHidden": [
   "51d87ec0bde7de23989673806c3ed9a26164ec0b",
