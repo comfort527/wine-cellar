@@ -15973,7 +15973,7 @@
    "wineName": "Baron de Ley Semi Dulce",
    "wineryRegion": "Baron de Ley/Rioja",
    "vintage": "NV",
-   "entryDate": "2026-12-22",
+   "entryDate": "",
    "drinkWindow": "",
    "grapes": "",
    "grapeNotes": "",
@@ -16003,13 +16003,13 @@
    "status": "active",
    "createdAt": "2026-12-22T14:35:33.580Z",
    "createdBy": "芝琦",
-   "updatedAt": "2026-12-22T14:35:33.580Z",
+   "updatedAt": "2026-12-22T14:35:50.642Z",
    "updatedBy": "芝琦",
-   "revision": 1
+   "revision": 2
   }
  },
- "rev": 1398,
- "updatedAt": "2026-12-22T14:35:33.580Z",
+ "rev": 1399,
+ "updatedAt": "2026-12-22T14:35:50.643Z",
  "pending": [
   {
    "id": "d3e331b3-1a23-4bdd-8381-f5765f05f340",
