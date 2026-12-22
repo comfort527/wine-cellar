@@ -16006,24 +16006,49 @@
    "updatedAt": "2026-12-22T14:35:50.642Z",
    "updatedBy": "芝琦",
    "revision": 2
-  }
- },
- "rev": 1399,
- "updatedAt": "2026-12-22T14:35:50.643Z",
- "pending": [
-  {
-   "id": "d3e331b3-1a23-4bdd-8381-f5765f05f340",
+  },
+  "W303": {
+   "wineName": "Wolf Blass Private Release Chardonnay",
+   "wineryRegion": "Wolf Blass/Australia",
+   "vintage": "2025",
+   "entryDate": "2026-12-22",
+   "drinkWindow": "",
+   "grapes": "Chardonnay",
+   "grapeNotes": "",
+   "origin": "Australia",
+   "volume": "750ml",
+   "source": "",
+   "color": "white",
+   "referencePrice": null,
+   "locations": [
+    {
+     "cabinet": "7樓小冰箱",
+     "shelf": "冷藏區",
+     "quantity": 1,
+     "bottles": [
+      523
+     ]
+    }
+   ],
+   "photo": "images/pending-1797950025316.jpg",
+   "thumb": "images/pending-1797950025316-t.jpg",
    "photos": [
     {
      "photo": "images/pending-1797950025316.jpg",
      "thumb": "images/pending-1797950025316-t.jpg"
     }
    ],
-   "qty": 1,
-   "by": "芝琦",
-   "at": "2026-12-22T14:33:46.395Z"
+   "status": "active",
+   "createdAt": "2026-12-22T14:36:56.913Z",
+   "createdBy": "芝琦",
+   "updatedAt": "2026-12-22T14:36:56.913Z",
+   "updatedBy": "芝琦",
+   "revision": 1
   }
- ],
+ },
+ "rev": 1400,
+ "updatedAt": "2026-12-22T14:36:56.914Z",
+ "pending": [],
  "capacity": {
   "7樓SUB": {
    "第1層": 10,
@@ -16198,5 +16223,5 @@
   "091ffe44579571b496f3bc2a920d1ffceaac1390",
   "350f5dba9c425ec8d0f7c4f2348fa684c0feeb41"
  ],
- "nextBottle": 523
+ "nextBottle": 524
 }
