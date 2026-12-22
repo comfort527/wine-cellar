@@ -15821,8 +15821,8 @@
    "revision": 1
   }
  },
- "rev": 1383,
- "updatedAt": "2026-12-22T14:25:13.241Z",
+ "rev": 1384,
+ "updatedAt": "2026-12-22T14:25:23.599Z",
  "pending": [
   {
    "id": "ef1ce393-7536-407a-a398-e25c2d9f9de7",
@@ -15838,10 +15838,6 @@
     {
      "photo": "images/pending-1797949509063.jpg",
      "thumb": "images/pending-1797949509063-t.jpg"
-    },
-    {
-     "photo": "images/pending-1797949509969.jpg",
-     "thumb": "images/pending-1797949509969-t.jpg"
     }
    ],
    "qty": 1,
