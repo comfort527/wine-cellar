@@ -15681,17 +15681,7 @@
    "source": "",
    "color": "white",
    "referencePrice": null,
-   "locations": [
-    {
-     "cabinet": "7樓小冰箱",
-     "shelf": "冷藏區",
-     "quantity": 2,
-     "bottles": [
-      511,
-      512
-     ]
-    }
-   ],
+   "locations": [],
    "photo": "images/new-1797946898249.jpg",
    "thumb": "images/new-1797946898249-t.jpg",
    "photos": [
@@ -15700,16 +15690,18 @@
      "thumb": "images/new-1797946898249-t.jpg"
     }
    ],
-   "status": "active",
+   "status": "archived",
    "createdAt": "2026-12-22T13:41:41.337Z",
    "createdBy": "芝琦",
-   "updatedAt": "2026-12-22T13:41:41.337Z",
+   "updatedAt": "2026-12-22T13:43:16.786Z",
    "updatedBy": "芝琦",
-   "revision": 1
+   "revision": 2,
+   "archivedAt": "2026-12-22T13:43:16.786Z",
+   "archivedBy": "芝琦"
   }
  },
- "rev": 1376,
- "updatedAt": "2026-12-22T13:41:41.338Z",
+ "rev": 1377,
+ "updatedAt": "2026-12-22T13:43:16.786Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
