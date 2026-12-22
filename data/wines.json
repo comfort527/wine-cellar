@@ -5928,7 +5928,8 @@
      "by": "芝琦",
      "at": "2026-12-21T13:11:43.897Z"
     }
-   ]
+   ],
+   "priority": 4
   },
   "W112": {
    "wineName": "Pommard Les Pézerolles",
@@ -15679,7 +15680,7 @@
    "priority": 4
   }
  },
- "rev": 1371,
+ "rev": 1372,
  "updatedAt": "2026-12-22T12:22:09.113Z",
  "pending": [],
  "capacity": {
