@@ -10455,18 +10455,16 @@
     {
      "cabinet": "7樓SUB",
      "shelf": "第4層",
-     "quantity": 1,
-     "bottles": [
-      362
-     ]
+     "quantity": 0,
+     "bottles": []
     }
    ],
-   "status": "active",
+   "status": "archived",
    "createdAt": "2026-12-05T13:44:33.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-21T12:56:03.098Z",
+   "updatedAt": "2026-12-22T12:20:05.822Z",
    "updatedBy": "芝琦",
-   "revision": 21,
+   "revision": 22,
    "photos": [
     {
      "photo": "images/W196-1796484536520.jpg",
@@ -10533,7 +10531,24 @@
     "by": "芝琦",
     "at": "2026-12-19T13:02:34.350Z"
    },
-   "priority": 4
+   "priority": 4,
+   "outs": [
+    {
+     "date": "2026-12-22",
+     "type": "自飲",
+     "reason": "",
+     "qty": 1,
+     "cabinet": "7樓SUB",
+     "shelf": "第4層",
+     "bottles": [
+      362
+     ],
+     "by": "芝琦",
+     "at": "2026-12-22T12:20:05.822Z"
+    }
+   ],
+   "archivedAt": "2026-12-22T12:20:05.822Z",
+   "archivedBy": "芝琦"
   },
   "W197": {
    "wineName": "Nuits-Saint-Georges 1er Cru Clos Saint-Marc",
@@ -15623,8 +15638,8 @@
    "priority": 4
   }
  },
- "rev": 1367,
- "updatedAt": "2026-12-22T07:50:42.786Z",
+ "rev": 1368,
+ "updatedAt": "2026-12-22T12:20:05.826Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
@@ -15677,7 +15692,6 @@
   }
  },
  "appliedOps": [
-  "143ee3b0-4e9f-4c15-bda4-251e23e685f4",
   "f0261fe5-6263-4827-bb09-d82d9983ecf4",
   "342407b2-cc10-4a9c-928a-dad8bc9a6575",
   "abf7eff7-3c19-4b74-9056-a7bdcc310d77",
@@ -15776,7 +15790,8 @@
   "b477b4fd-af2f-4aed-a52b-c9fd69050463",
   "2a3ffe0b-871e-4e8f-bc4c-36c4d6089e87",
   "d53f8153-9dd2-4877-b231-c3c1e295d438",
-  "55617911-95d2-4400-8ec9-b0a7fb5882e5"
+  "55617911-95d2-4400-8ec9-b0a7fb5882e5",
+  "fa096d70-fe71-45dc-b5da-d6d264744297"
  ],
  "auditHidden": [
   "51d87ec0bde7de23989673806c3ed9a26164ec0b",
