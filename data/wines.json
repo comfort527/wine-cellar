@@ -15729,7 +15729,7 @@
    "wineName": "Banrock Station Chardonnay",
    "wineryRegion": "Banrock Station / Riverland South Australia",
    "vintage": "2024",
-   "entryDate": "2026-12-22",
+   "entryDate": "",
    "drinkWindow": "",
    "grapes": "Chardonnay",
    "grapeNotes": "",
@@ -15759,9 +15759,9 @@
    "status": "active",
    "createdAt": "2026-12-22T14:13:07.186Z",
    "createdBy": "芝琦",
-   "updatedAt": "2026-12-22T14:13:07.186Z",
+   "updatedAt": "2026-12-22T14:46:24.478Z",
    "updatedBy": "芝琦",
-   "revision": 1
+   "revision": 2
   },
   "W297": {
    "wineName": "Koenig Vineyards Riesling Icewine",
@@ -16122,8 +16122,8 @@
    "revision": 1
   }
  },
- "rev": 1414,
- "updatedAt": "2026-12-22T14:45:26.580Z",
+ "rev": 1415,
+ "updatedAt": "2026-12-22T14:46:24.479Z",
  "pending": [
   {
    "id": "8e9d7a70-b023-4ef0-865b-05d3ba83c210",
