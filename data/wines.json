@@ -784,21 +784,19 @@
     {
      "cabinet": "行館大酒冰箱",
      "shelf": "第1層",
-     "quantity": 3,
+     "quantity": 1,
      "bottles": [
-      26,
-      27,
-      28
+      26
      ]
     }
    ],
    "origin": "France",
    "photo": "images/W016-1794053494809.jpg",
    "referencePrice": 1200,
-   "revision": 11,
+   "revision": 12,
    "source": "購",
    "status": "active",
-   "updatedAt": "2026-12-15T04:11:06.966Z",
+   "updatedAt": "2026-12-22T03:07:09.488Z",
    "updatedBy": "芝琦",
    "vintage": "2019",
    "volume": "750ml",
@@ -825,6 +823,20 @@
      "shelf": "第1層",
      "by": "芝琦",
      "at": "2026-12-15T04:11:06.966Z"
+    },
+    {
+     "date": "2026-12-22",
+     "type": "送禮",
+     "reason": "VP",
+     "qty": 2,
+     "cabinet": "行館大酒冰箱",
+     "shelf": "第1層",
+     "bottles": [
+      27,
+      28
+     ],
+     "by": "芝琦",
+     "at": "2026-12-22T03:07:09.488Z"
     }
    ],
    "ins": [
@@ -15526,8 +15538,8 @@
    "priority": 4
   }
  },
- "rev": 1360,
- "updatedAt": "2026-12-22T03:06:42.600Z",
+ "rev": 1361,
+ "updatedAt": "2026-12-22T03:07:09.488Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
@@ -15678,7 +15690,8 @@
   "2afbf4eb-2947-4928-8bc0-a334e15a3def",
   "bcb7feab-6cb8-4bf9-8377-595dc6a279a8",
   "d4014758-5795-4f96-9f72-ecfeb9acfcf5",
-  "c1a059ca-4e44-437f-9e1a-51559ca28c23"
+  "c1a059ca-4e44-437f-9e1a-51559ca28c23",
+  "a52170c1-badf-424f-bb8f-70b106a8bb17"
  ],
  "auditHidden": [
   "51d87ec0bde7de23989673806c3ed9a26164ec0b",
