@@ -15505,10 +15505,11 @@
     "source": "Gemini（gemini-robotics-er-2-preview）",
     "by": "芝琦",
     "at": "2026-12-22T02:56:10.550Z"
-   }
+   },
+   "priority": 4
   }
  },
- "rev": 1356,
+ "rev": 1357,
  "updatedAt": "2026-12-22T02:56:10.551Z",
  "pending": [],
  "capacity": {
