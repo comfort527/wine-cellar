@@ -15461,10 +15461,48 @@
     "by": "芝琦",
     "at": "2026-12-21T12:41:52.241Z"
    }
+  },
+  "W294": {
+   "wineName": "Gevrey-Chambertin",
+   "wineryRegion": "Serafin Père & Fils",
+   "vintage": "2003",
+   "entryDate": "",
+   "drinkWindow": "",
+   "grapes": "Pinot Noir",
+   "grapeNotes": "",
+   "origin": "France",
+   "volume": "750ml",
+   "source": "",
+   "color": "red",
+   "referencePrice": "NT$ 3,870",
+   "locations": [
+    {
+     "cabinet": "行館大酒冰箱",
+     "shelf": "第7層",
+     "quantity": 1,
+     "bottles": [
+      510
+     ]
+    }
+   ],
+   "photo": "images/new-1797908112750.jpg",
+   "thumb": "images/new-1797908112750-t.jpg",
+   "photos": [
+    {
+     "photo": "images/new-1797908112750.jpg",
+     "thumb": "images/new-1797908112750-t.jpg"
+    }
+   ],
+   "status": "active",
+   "createdAt": "2026-12-22T02:55:17.450Z",
+   "createdBy": "芝琦",
+   "updatedAt": "2026-12-22T02:55:17.450Z",
+   "updatedBy": "芝琦",
+   "revision": 1
   }
  },
- "rev": 1354,
- "updatedAt": "2026-12-22T02:51:04.925Z",
+ "rev": 1355,
+ "updatedAt": "2026-12-22T02:55:17.451Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
@@ -15637,5 +15675,5 @@
   "091ffe44579571b496f3bc2a920d1ffceaac1390",
   "350f5dba9c425ec8d0f7c4f2348fa684c0feeb41"
  ],
- "nextBottle": 510
+ "nextBottle": 511
 }
