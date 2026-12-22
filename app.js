@@ -162,7 +162,7 @@ const PHL_MQ = '(orientation:landscape) and (max-height:500px) and (max-width:10
 const PHONE_MQ = '(max-width:760px) and (orientation:portrait), (max-width:760px) and (min-height:501px)'; // 手機直式
 const SPLIT_MQ = '(min-width:761px) and (max-width:1180px) and (min-height:600px) and (orientation:landscape), (min-width:761px) and (max-width:1400px) and (min-height:600px) and (pointer:coarse) and (orientation:landscape)';
 /* 版本檢查：手機或瀏覽器可能留著舊的 style.css，新程式配舊樣式會讓酒櫃畫不出來。不一致就重新載入樣式。 */
-const APP_VER = '20261219n';
+const APP_VER = '20261219o';
 (function ensureCss() {
   const cur = getComputedStyle(document.documentElement).getPropertyValue('--ver').replace(/["'\s]/g, '');
   if (cur === APP_VER) return;
@@ -501,6 +501,8 @@ function restoreSession() {
 function logout(silent) {
   exitSearch(true);
   S.session = null;
+  if (S.aiBatch || S.batch) S.pendNew = [];   // 批量辨識選到一半的照片與分組不留給下一位
+  S.batch = null; S.batchPick = null; S.aiBatch = false; S.aiNeedKey = false;
   try { localStorage.removeItem('cellarSession'); sessionStorage.removeItem('cellarSession'); } catch {}
   document.querySelectorAll('dialog[open]').forEach(d => d.close());
   if (!silent) toast(S.outbox.length ? `已登出。還有 ${obCount()} 筆離線紀錄，下次登入後會自動上傳。` : '已登出，目前為瀏覽模式。');
@@ -1128,7 +1130,7 @@ function renderDrawer() {
   const ed = canEdit(), use = canUse(), t = total(w), archived = w.status === 'archived';
   const facts = `<div><dt>酒種</dt><dd>${colorName(w)}</dd></div>` + [['wineryRegion', '酒莊／產區'], ['origin', '產地'], ['volume', '容量'], ['source', '來源'], ['referencePrice', '參考價格'], ['entryDate', '入庫日期'], ['drinkWindow', '適飲期']]
     .map(([k, l]) => k === 'drinkWindow' ? drinkWinHtml(w) : `<div><dt>${l}</dt><dd>${k === 'referencePrice' ? fmtPrice(w[k]) : esc(w[k] || '—')}</dd></div>`).join('');
-  const locs = (w.locations || []).map(l => bnRow(l, l.cabinet === BOX ? `<div class="dw-loc bx-loc"><span class="where"><img class="bx-ico" src="icons/basket-icon.png?v=20261219n" alt="">取出待放 <small>${esc([[l.boxAt ? fmtDate(l.boxAt.slice(0, 10)) : '', l.boxBy && nameOf(l.boxBy), '取出'].filter(Boolean).join(' '), l.shelf].join('・'))}</small></span><span class="n">${l.quantity}</span></div>` : `<div class="dw-loc ${S.filter?.cabinet === l.cabinet && (!S.filter.shelf || S.filter.shelf === l.shelf) ? 'here' : ''}"><span class="where">${esc(l.cabinet)} <small>· ${esc(l.shelf)}</small></span><span class="n">${l.quantity}</span></div>`)).join('');
+  const locs = (w.locations || []).map(l => bnRow(l, l.cabinet === BOX ? `<div class="dw-loc bx-loc"><span class="where"><img class="bx-ico" src="icons/basket-icon.png?v=20261219o" alt="">取出待放 <small>${esc([[l.boxAt ? fmtDate(l.boxAt.slice(0, 10)) : '', l.boxBy && nameOf(l.boxBy), '取出'].filter(Boolean).join(' '), l.shelf].join('・'))}</small></span><span class="n">${l.quantity}</span></div>` : `<div class="dw-loc ${S.filter?.cabinet === l.cabinet && (!S.filter.shelf || S.filter.shelf === l.shelf) ? 'here' : ''}"><span class="where">${esc(l.cabinet)} <small>· ${esc(l.shelf)}</small></span><span class="n">${l.quantity}</span></div>`)).join('');
   // 同一款酒重畫時（例如背景同步到新資料）：內容沒變就不重畫；有變也保留照片位置、捲動位置與展開中的適飲評估
   const was = S.drawerShown === S.drawer, prevSl = $('drawerBody').querySelector('.slides'), keep = was && prevSl ? prevSl.scrollLeft : 0;
   const asWasOpen = was && !!$('drawerBody').querySelector('.as-card.open'), tops = was ? [$('drawer').scrollTop, $('drawerBody').scrollTop] : null;
@@ -1467,13 +1469,25 @@ function wire() {
     const k = e.target.closest('[data-krm]'); if (k) { S.pendKeep.splice(Number(k.dataset.krm), 1); renderNewStrip(); }
   });
   for (const id of ['q_camera', 'q_gallery']) $(id).addEventListener('change', async e => {
-    const files = [...e.target.files], room = MAX_PHOTOS - S.pendNew.length; e.target.value = '';
-    showErr('pendErr', files.length > room ? `每瓶最多 ${MAX_PHOTOS} 張，只加入前 ${room} 張。` : '');
+    const files = [...e.target.files], cap = S.aiBatch ? AI_BATCH_MAX : MAX_PHOTOS, room = cap - S.pendNew.length; e.target.value = '';
+    showErr('pendErr', files.length > room ? `${S.aiBatch ? '智慧辨識一次' : '每瓶'}最多 ${cap} 張，只加入前 ${room} 張。` : '');
     await compressEach(files.slice(0, room), 'pendErr', ph => { S.pendNew.push(ph); renderPendStrip(); });
     renderPendStrip();
   });
-  $('q_strip').addEventListener('click', e => { const b = e.target.closest('[data-qrm]'); if (b) { S.pendNew.splice(Number(b.dataset.qrm), 1); renderPendStrip(); } });
+  $('q_strip').addEventListener('click', e => { const b = e.target.closest('[data-qrm]'); if (b && !S.aiBusy) { S.pendNew.splice(Number(b.dataset.qrm), 1); renderPendStrip(); } });
   $('q_save').addEventListener('click', savePending);
+  $('q_ai').addEventListener('click', toggleAiBatch);
+  $('q_aiRun').addEventListener('click', aiBatchRun);
+  $('q_aiGo').addEventListener('click', () => { $('pendModal').close(); openAdmin('ai'); S.aiBack = AI_BACK_PEND; });   // 貼好金鑰後回到待入櫃，照片還在
+  $('q_batchBack').addEventListener('click', () => { if (S.pendSaving || !S.batch) return; S.pendNew = S.batch.flatMap(g => g.phs); S.batch = null; S.batchPick = null; showErr('pendErr', ''); renderPendStrip(); });
+  $('q_batchSave').addEventListener('click', saveBatch);
+  $('q_groups').addEventListener('click', e => {
+    if (S.pendSaving) return;
+    const d = e.target.closest('[data-gdrop]'); if (d) return batchMove(d.dataset.gdrop);
+    const p = e.target.closest('[data-gp]'); if (!p) return;
+    const [g, i] = p.dataset.gp.split(':').map(Number), cur = S.batchPick;
+    S.batchPick = cur && cur.g === g && cur.p === i ? null : {g, p: i}; renderBatch();
+  });
   $('q_locAdd').addEventListener('click', addPendLoc);
   $('q_locs').addEventListener('click', e => {
     const rm = e.target.closest('[data-lrm]'); if (rm) { rm.closest('.pl-row').remove(); return renderPendStrip(); }
@@ -1876,6 +1890,10 @@ function openWineForm(w, pend, rb) {
     if (S.rebuy.kind === 'cellar') { const col = kindOf(src); document.querySelectorAll('input[name=f_color]').forEach(r => r.checked = r.value === col); }
     $('f_vintage').classList.add('rb-check'); document.querySelectorAll('#locInputs select, #locInputs [data-k=quantity]').forEach(el => el.classList.add('rb-check'));
     renderNewStrip();
+  }
+  if (S.fromPend?.ai) {   // 批量辨識存下來的結果：先帶進表單，請使用者逐欄確認
+    const r = aiClean(S.fromPend.ai), f = aiApply(r), guess = f.filter(k => r.uncertain.includes(k)).length;
+    if (f.length) { $('aiMsg').dataset.keep = '1'; $('aiMsg').textContent = `已帶入智慧辨識的結果（${f.length} 項），請逐欄確認${guess ? `（虛線框的 ${guess} 欄是推測）` : ''}，再選存放位置。`; }
   }
   renderRebuyNote(); S.dupTarget = null; renderDupNote();
   $('wineModal').dataset.mode = w ? 'edit' : 'new'; $('wineModal').classList.toggle('from-pend', !!S.fromPend); $('copyWineBtn').hidden = !w;
@@ -2360,6 +2378,8 @@ const queuedNote = () => S.ob.mem ? '。目前沒有網路，已先記在這個�
 const OPS = {
   out: (d, a) => takeOut(d, a.id, {cabinet: a.cabinet, shelf: a.shelf, qty: a.qty, out: a.out, bottles: a.bottles}, a.who, a.hint),
   move: (d, a) => moveIn(d, a),
+  // 批量辨識：一次新增好幾瓶，各帶辨識結果（ai）；同一個 pid 已經在就跳過，重試不會重複
+  pendMany: (d, a) => { d.pending = d.pending || []; for (const it of a.items.slice().reverse()) if (!d.pending.some(x => x.id === it.pid)) d.pending.push({id: it.pid, photos: it.photos, qty: 1, ...(it.ai ? {ai: it.ai} : {}), by: a.who, at: a.at}); return {}; },
   pendNew: (d, a) => { d.pending = d.pending || []; d.pending.push({id: a.pid, photos: a.photos, qty: a.qty, ...(a.locations?.length ? {locations: a.locations} : {}), by: a.who, at: a.at}); return {}; },
 };
 function applyOp(d, type, args, opId) {
@@ -2622,19 +2642,30 @@ async function uploadPhoto(ph, id) {
 /* ---------- 智慧辨識：每位編輯者用自己的 AI 金鑰，只存在這台裝置 ---------- */
 const AI_NAMES = {claude: 'Claude', gemini: 'Gemini', openai: 'OpenAI'};
 const AI_FIELDS = ['wineName', 'wineryRegion', 'vintage', 'origin', 'volume', 'grapes', 'color'];
-const AI_PROMPT = `These photos show ONE wine bottle (front and/or back label). Read the labels and reply with JSON only, using exactly these keys:
-wineName: the wine's name as printed, keeping the original language and accents (include a cuvée or classification such as "Grand Cru Classé" if it is part of the name);
+const AI_FIELD_DOC = `wineName: the wine's name as printed, keeping the original language and accents (include a cuvée or classification such as "Grand Cru Classé" if it is part of the name);
 wineryRegion: the producer / château, then "/" and the appellation or region if printed (for example "Mazzei/Chianti Classico Riserva DOCG");
 vintage: the 4-digit year, "NV" for non-vintage, or "" if not visible;
 origin: the country in English (for example France, Italy, Spain, Germany, United States, Australia, Chile);
 volume: bottle size such as "750ml", "375ml" or "1500ml" if visible, else "";
 grapes: the grape variety or varieties if printed (with percentages if printed); if not printed but you are confident from the appellation, give them and include "grapes" in uncertain;
 color: "red"; "white" (rosé and sparkling count as "white"); "sweet" for dessert and botrytis wines (Sauternes, Tokaji Aszú, Beerenauslese, ice wine, Port and other sweet wines); "sake" for Japanese sake (nihonshu); or "unknown";
-uncertain: an array of the key names you inferred or could not read clearly.
+uncertain: an array of the key names you inferred or could not read clearly.`;
+const AI_PROMPT = `These photos show ONE wine bottle (front and/or back label). Read the labels and reply with JSON only, using exactly these keys:
+${AI_FIELD_DOC}
+Use "" for anything you cannot determine. Never invent a producer, name or year.`;
+// 批量辨識：一次送很多張，先分出哪幾張是同一瓶，再各自讀出資料
+const AI_BATCH_MAX = 16;
+const AI_BATCH_PROMPT = n => `Here are ${n} photos of wine bottles. Each photo comes right after its label "Photo 1" … "Photo ${n}". The photos may show several different wines, and one wine may appear in more than one photo (typically its front label and its back label, or the same bottle from another angle).
+First group the photos by wine, then read the labels of each group. Reply with JSON only: {"wines": [ ... ]}, one entry per wine, each entry using exactly these keys:
+photos: the numbers of the photos that show this wine, in ascending order;
+${AI_FIELD_DOC}
+Grouping rules: every photo number from 1 to ${n} must appear in exactly one entry. Put two photos in the same entry only when they clearly show the same wine (same producer, same name and same vintage). When you are not sure, keep them in separate entries. If the ${n} photos show ${n} different wines, return ${n} entries. Never put more than 4 photos in one entry. A photo with no readable label still gets its own entry with empty strings.
 Use "" for anything you cannot determine. Never invent a producer, name or year.`;
 const AI_SCHEMA = {type: 'object', additionalProperties: false, required: [...AI_FIELDS, 'uncertain'],
   properties: {wineName: {type: 'string'}, wineryRegion: {type: 'string'}, vintage: {type: 'string'}, origin: {type: 'string'}, volume: {type: 'string'}, grapes: {type: 'string'},
     color: {type: 'string', enum: [...KIND_IDS, 'unknown']}, uncertain: {type: 'array', items: {type: 'string', enum: AI_FIELDS}}}};
+const AI_BATCH_SCHEMA = {type: 'object', additionalProperties: false, required: ['wines'], properties: {wines: {type: 'array', items: {type: 'object', additionalProperties: false,
+  required: ['photos', ...AI_SCHEMA.required], properties: {photos: {type: 'array', items: {type: 'integer'}}, ...AI_SCHEMA.properties}}}}};
 const CLAUDE_MODELS = ['claude-opus-5-5', 'claude-sonnet-5-5', 'claude-haiku-5-5'];
 /* 金鑰只在本機保留 30 分鐘（從儲存那一刻算），時間到自動清除，要用再重新輸入。登出不提早清除 */
 const AI_TTL = 30 * 60 * 1000;
@@ -2703,7 +2734,7 @@ async function saveAiSettings() {
     setAI({provider, key: useKey, model, models, ok: true, checkedAt: now(), expiresAt: Date.now() + AI_TTL});
     setAIPref({provider, model});
     $('ai_key').value = ''; renderAiSettings(); toast(`${AI_NAMES[provider]} 金鑰驗證成功，30 分鐘內「新增紅酒」可使用智慧辨識。`);
-    const back = S.aiBack; if (back) { $('adminModal').close(); editPending(back); }
+    const back = S.aiBack; if (back) { $('adminModal').close(); if (back === AI_BACK_PEND) { S.aiBatch = true; S.aiNeedKey = false; $('factPend').click(); } else editPending(back); }
   } finally { $('aiSave').textContent = '驗證並儲存'; }
 }
 function renderAiSettings() {
@@ -2732,11 +2763,12 @@ async function aiImages() {
   for (const ph of S.newPhotos || []) blobs.push(ph.full);
   return Promise.all(blobs.slice(0, MAX_PHOTOS).map(async b => ({type: /^image\//.test(b.type) ? b.type : 'image/jpeg', b64: await blobToB64(b)})));
 }
-async function aiCall(c, imgs) {
+async function aiCall(c, imgs, {prompt = AI_PROMPT, schema = AI_SCHEMA, label = false} = {}) {
+  const mix = (img, txt) => imgs.flatMap((i, k) => label ? [txt(`Photo ${k + 1}`), img(i)] : [img(i)]);
   if (c.provider === 'claude') {
     const client = await claudeClient(c.key);
-    const req = {model: c.model, max_tokens: 16000, output_config: {effort: 'low', format: {type: 'json_schema', schema: AI_SCHEMA}},
-      messages: [{role: 'user', content: [...imgs.map(i => ({type: 'image', source: {type: 'base64', media_type: i.type, data: i.b64}})), {type: 'text', text: AI_PROMPT}]}]};
+    const req = {model: c.model, max_tokens: 16000, output_config: {effort: 'low', format: {type: 'json_schema', schema}},
+      messages: [{role: 'user', content: [...mix(i => ({type: 'image', source: {type: 'base64', media_type: i.type, data: i.b64}}), t => ({type: 'text', text: t})), {type: 'text', text: prompt}]}]};
     // 遇到安全分類器婉拒時，由伺服器自動改用替代模型重試（Haiku 沒有這個機制）
     if (/opus|sonnet/.test(c.model)) Object.assign(req, {betas: ['server-side-fallback-2026-07-01'], fallbacks: 'default'});
     const res = await client.beta.messages.create(req);
@@ -2746,20 +2778,36 @@ async function aiCall(c, imgs) {
   }
   if (c.provider === 'gemini') {
     const j = await aiFetch(`https://generativelanguage.googleapis.com/v1beta/${c.model}:generateContent`, {method: 'POST', headers: {'Content-Type': 'application/json', 'x-goog-api-key': c.key},
-      body: JSON.stringify({contents: [{role: 'user', parts: [...imgs.map(i => ({inline_data: {mime_type: i.type, data: i.b64}})), {text: AI_PROMPT}]}], generationConfig: {responseMimeType: 'application/json'}})});
+      body: JSON.stringify({contents: [{role: 'user', parts: [...mix(i => ({inline_data: {mime_type: i.type, data: i.b64}}), t => ({text: t})), {text: prompt}]}], generationConfig: {responseMimeType: 'application/json'}})});
     return (j.candidates?.[0]?.content?.parts || []).map(p => p.text || '').join('');
   }
   const j = await aiFetch('https://api.openai.com/v1/chat/completions', {method: 'POST', headers: {'Content-Type': 'application/json', Authorization: 'Bearer ' + c.key},
-    body: JSON.stringify({model: c.model, response_format: {type: 'json_object'}, messages: [{role: 'user', content: [{type: 'text', text: AI_PROMPT}, ...imgs.map(i => ({type: 'image_url', image_url: {url: `data:${i.type};base64,${i.b64}`}}))]}]})});
+    body: JSON.stringify({model: c.model, response_format: {type: 'json_object'}, messages: [{role: 'user', content: [{type: 'text', text: prompt}, ...mix(i => ({type: 'image_url', image_url: {url: `data:${i.type};base64,${i.b64}`}}), t => ({type: 'text', text: t}))]}]})});
   return j.choices?.[0]?.message?.content || '';
 }
-function aiParse(text) {
+function aiJson(text) {
   const m = String(text).match(/\{[\s\S]*\}/); if (!m) fail('AI 沒有回傳可用的資料，請再試一次。');
-  let o; try { o = JSON.parse(m[0]); } catch { fail('AI 回傳的格式不正確，請再試一次。'); }
-  const str = v => typeof v === 'string' ? v.trim() : '';
+  try { return JSON.parse(m[0]); } catch { fail('AI 回傳的格式不正確，請再試一次。'); }
+}
+const aiParse = text => aiClean(aiJson(text));
+function aiClean(o) {
+  const str = v => typeof v === 'string' ? v.trim() : ''; o = o || {};
   return {wineName: str(o.wineName), wineryRegion: str(o.wineryRegion), vintage: str(o.vintage), origin: str(o.origin), grapes: str(o.grapes),
     volume: str(o.volume).replace(/\s+/g, '').replace(/ML$/i, 'ml').replace(/^(\d+(?:\.\d+)?)l$/i, (x, n) => Math.round(Number(n) * 1000) + 'ml'),
     color: KIND_IDS.includes(o.color) ? o.color : '', uncertain: Array.isArray(o.uncertain) ? o.uncertain.filter(k => AI_FIELDS.includes(k)) : []};
+}
+// 把辨識結果填進表單的空白欄位（已有內容的不蓋），回傳填了哪些欄
+function aiApply(r) {
+  const filled = [];
+  const put = (k, el) => { if (!r[k] || el.value.trim()) return; el.value = r[k]; el.classList.add('ai-filled'); el.classList.toggle('ai-guess', r.uncertain.includes(k)); filled.push(k); };
+  for (const k of ['wineName', 'wineryRegion', 'vintage', 'grapes']) put(k, $('f_' + k));
+  if (r.origin && !readOrigin()) {   // 辨識出的國家：選單裡有就選它，沒有就選「其他」並填入
+    const hit = [...$('f_originChoice').options].find(o => o.value !== '__other__' && o.value && o.value.toLowerCase() === r.origin.toLowerCase());
+    fillOrigin(hit ? hit.value : r.origin); const el = originEl(); el.classList.add('ai-filled'); el.classList.toggle('ai-guess', r.uncertain.includes('origin')); filled.push('origin');
+  }
+  if (r.volume) { setChoice('f_volumeChoice', 'f_volumeOther', r.volume, '750ml'); const el = $('f_volumeOther').hidden ? $('f_volumeChoice') : $('f_volumeOther'); el.classList.add('ai-filled'); el.classList.toggle('ai-guess', r.uncertain.includes('volume')); filled.push('volume'); }
+  if (r.color) { document.querySelectorAll('input[name=f_color]').forEach(x => x.checked = x.value === r.color); filled.push('color'); }
+  return filled;
 }
 async function aiRecognize() {
   const c = getAI();
@@ -2774,15 +2822,7 @@ async function aiRecognize() {
   try {
     const imgs = await aiImages(); if (!imgs.length) fail('讀不到照片，請重新加入後再試。');
     let text; try { text = await aiCall(c, imgs); } catch (e) { fail(aiError(e)); }
-    const r = aiParse(text), filled = [];
-    const put = (k, el) => { if (!r[k] || el.value.trim()) return; el.value = r[k]; el.classList.add('ai-filled'); el.classList.toggle('ai-guess', r.uncertain.includes(k)); filled.push(k); };
-    for (const k of ['wineName', 'wineryRegion', 'vintage', 'grapes']) put(k, $('f_' + k));
-    if (r.origin && !readOrigin()) {   // 辨識出的國家：選單裡有就選它，沒有就選「其他」並填入
-      const hit = [...$('f_originChoice').options].find(o => o.value !== '__other__' && o.value && o.value.toLowerCase() === r.origin.toLowerCase());
-      fillOrigin(hit ? hit.value : r.origin); const el = originEl(); el.classList.add('ai-filled'); el.classList.toggle('ai-guess', r.uncertain.includes('origin')); filled.push('origin');
-    }
-    if (r.volume) { setChoice('f_volumeChoice', 'f_volumeOther', r.volume, '750ml'); const el = $('f_volumeOther').hidden ? $('f_volumeChoice') : $('f_volumeOther'); el.classList.add('ai-filled'); el.classList.toggle('ai-guess', r.uncertain.includes('volume')); filled.push('volume'); }
-    if (r.color) { document.querySelectorAll('input[name=f_color]').forEach(x => x.checked = x.value === r.color); filled.push('color'); }
+    const r = aiParse(text), filled = aiApply(r);
     const guess = filled.filter(k => r.uncertain.includes(k)).length;
     $('aiMsg').dataset.keep = '1';
     $('aiMsg').textContent = filled.length ? `已填入 ${filled.length} 項，請逐欄確認${guess ? `；虛線框的 ${guess} 欄是推測` : ''}。已有內容的欄位不會被覆蓋。` : '沒有讀到可填入的資料（或欄位都已有內容），請換張更清楚的酒標照片。';
@@ -2793,9 +2833,21 @@ async function aiRecognize() {
 
 /* ---------- 待入櫃：先拍照，資料之後補 ---------- */
 function renderPendStrip() {
-  const n = S.pendNew.length;
-  $('q_strip').innerHTML = S.pendNew.map((ph, i) => thumbHtml(URL.createObjectURL(ph.thumb), i, `data-qrm="${i}"`)).join('');
-  $('q_add').querySelectorAll('label').forEach(l => l.hidden = n >= MAX_PHOTOS);
+  const n = S.pendNew.length, ai = !!S.aiBatch && canEdit(), rv = !!S.batch, cap = ai ? AI_BATCH_MAX : MAX_PHOTOS;
+  // 智慧辨識（批量）：開啟後一次可放很多張；辨識完先看分組，確認後才上傳
+  $('q_ai').hidden = !canEdit() || rv; $('q_ai').classList.toggle('on', ai); $('q_ai').setAttribute('aria-pressed', ai);
+  $('q_ai').textContent = ai ? '✨ 智慧辨識：已開啟' : '✨ 智慧辨識（一次多瓶）';
+  const needKey = !!S.aiNeedKey && !getAI()?.ok;
+  $('q_aiGo').hidden = !needKey; $('q_aiHint').hidden = !(ai || needKey);
+  $('q_aiHint').textContent = needKey ? `要先貼上你的 AI 金鑰才能用智慧辨識（30 分鐘後自動清除）。貼好會自動回到這裡${n ? '，選好的照片會留著' : ''}。`
+    : rv ? '分好了，請看一下。分錯的話：點一張照片，再選要放到哪一瓶。確認後按「存入待入櫃」，之後再逐瓶點進去確認資料、選位置。'
+    : `一次選好幾瓶的照片（最多 ${AI_BATCH_MAX} 張），同一瓶可以拍正面和背面。按「開始辨識」會自動分成一瓶一瓶，並讀出酒名、年份。不用的話再點一下上面的按鈕關閉。`;
+  $('q_strip').hidden = rv;
+  $('q_strip').innerHTML = S.pendNew.map((ph, i) => ai ? `<span class="nthumb"><img src="${phUrl(ph)}" alt="照片 ${i + 1}"><button type="button" data-qrm="${i}" aria-label="移除這張">×</button></span>` : thumbHtml(phUrl(ph), i, `data-qrm="${i}"`)).join('');
+  $('q_add').hidden = rv; $('q_add').querySelectorAll('label').forEach(l => l.hidden = n >= cap || !!S.aiBusy);
+  $('q_aiRun').hidden = !ai || rv || !n; $('q_aiRun').disabled = !!S.aiBusy; $('q_aiRun').textContent = S.aiBusy ? '✨ 辨識中…約需半分鐘' : `✨ 開始辨識（${n} 張）`;
+  renderBatch();
+  if (ai) { $('q_save').hidden = true; $('q_locBox').hidden = true; return; }
   $('q_save').hidden = !n; $('q_save').textContent = S.pendSaving ? '上傳中…' : `存入待入櫃（${n} 張）`;
   const rows = $('q_locs').children.length;
   $('q_locBox').hidden = !n; $('q_qtyRow').hidden = !!rows; $('q_qty').textContent = S.pendQty || 1;
@@ -2812,6 +2864,7 @@ function renderPending() {
     return `<article class="pend" data-pid="${esc(p.id)}">
     <div class="pend-ph">${p.photos.map((ph, i) => `<span class="pth"><a href="${esc(fileUrl(ph.photo))}" target="_blank" rel="noopener"><img src="${esc(fileUrl(ph.thumb || ph.photo))}" alt="第 ${i + 1} 張" loading="lazy"></a>${i === 0 ? '<em>封面</em>' : ''}${one || busy ? '' : `<button type="button" data-pprm="${esc(ph.photo)}" aria-label="移除第 ${i + 1} 張">×</button>`}</span>`).join('')}</div>
     <div class="pend-add">${busy ? '<span class="hint">上傳中…</span>' : room > 0 && ed ? `<label>📷 加拍<input type="file" accept="image/*" capture="environment" data-padd></label><label>從相簿加入<input type="file" accept="image/*" multiple data-padd></label>` : ''}<span class="hint">${p.photos.length}／${MAX_PHOTOS} 張</span></div>
+    ${p.ai?.wineName ? `<p class="pend-name">✨ ${esc(p.ai.wineName)}${p.ai.vintage ? ` <span class="v">${esc(p.ai.vintage)}</span>` : ''}${p.ai.wineryRegion ? `<small>${esc(p.ai.wineryRegion)}</small>` : ''}</p>` : ''}
     ${p.locations?.length ? `<div class="pl-where">${p.locations.map(l => `<span>${esc(l.cabinet)}・${esc(l.shelf)}　${l.quantity} 瓶</span>`).join('')}</div><div class="qstep pend-qty"><span>共 ${pendQty(p)} 瓶</span></div>` : `<div class="qstep pend-qty"><span>數量</span>${ed && !busy ? `<button type="button" data-pqd="-1" ${pendQty(p) <= 1 ? 'disabled' : ''} aria-label="少一瓶">−</button>` : ''}<b>${pendQty(p)}</b>${ed && !busy ? '<button type="button" data-pqd="1" aria-label="多一瓶">＋</button>' : ''}<span>瓶</span></div>`}
     <p class="pend-meta">${esc(p.by || '')}・${fmtTime(p.at)}</p>
     ${ed ? `<div class="pend-act"><button type="button" class="primary" data-pedit="${esc(p.id)}" ${busy ? 'disabled' : ''}>編輯並加入酒櫃</button><button type="button" class="danger" data-pdelq="${esc(p.id)}" ${busy ? 'disabled' : ''}>刪除</button></div>` : ''}
@@ -2877,6 +2930,85 @@ async function removePendPhoto(id, path) {
     toast('已移除這張照片。');
   } catch (e) { showErr('pendErr', msgOf(e)); }
   renderPending();
+}
+/* ---------- 待入櫃的批量智慧辨識：一次放很多張 → AI 分出哪幾張是同一瓶並讀出資料 → 使用者看分組、可調整 → 存成一瓶一筆待入櫃 ---------- */
+const AI_BACK_PEND = '__pend__';
+const phUrl = ph => ph.url || (ph.url = URL.createObjectURL(ph.thumb));
+function toggleAiBatch() {
+  if (!canEdit() || S.aiBusy || S.pendSaving) return;
+  showErr('pendErr', '');
+  if (S.aiBatch) {
+    if (S.pendNew.length > MAX_PHOTOS) return showErr('pendErr', `關閉智慧辨識後每瓶最多 ${MAX_PHOTOS} 張，請先移除多的照片。`);
+    S.aiBatch = false; S.aiNeedKey = false;
+  } else if (getAI()?.ok) { S.aiBatch = true; S.aiNeedKey = false; }
+  else S.aiNeedKey = true;
+  renderPendStrip();
+}
+// AI 的回覆整理成分組：每張照片一定剛好在一組；AI 漏掉的各自一組；重複的只算第一次；超過 4 張的拆開
+function aiBatchParse(text, n) {
+  const o = aiJson(text), seen = new Set(), groups = [];
+  for (const w of Array.isArray(o?.wines) ? o.wines : []) {
+    const idx = [...new Set((Array.isArray(w?.photos) ? w.photos : []).map(Number))].filter(k => Number.isInteger(k) && k >= 1 && k <= n && !seen.has(k)).sort((a, b) => a - b);
+    if (!idx.length) continue;
+    idx.forEach(k => seen.add(k));
+    for (let i = 0; i < idx.length; i += MAX_PHOTOS) groups.push({idx: idx.slice(i, i + MAX_PHOTOS), ai: aiClean(w)});
+  }
+  for (let k = 1; k <= n; k++) if (!seen.has(k)) groups.push({idx: [k], ai: null});
+  return groups.sort((a, b) => a.idx[0] - b.idx[0]);
+}
+async function aiBatchRun() {
+  const c = getAI(), n = S.pendNew.length;
+  if (!n || S.aiBusy || S.batch) return;
+  if (!c?.ok) { S.aiNeedKey = true; return renderPendStrip(); }   // 金鑰過期了：照片留著，貼好再回來
+  S.aiBusy = true; showErr('pendErr', ''); renderPendStrip();
+  try {
+    const phs = S.pendNew.slice(), imgs = await Promise.all(phs.map(async ph => ({type: /^image\//.test(ph.full.type) ? ph.full.type : 'image/jpeg', b64: await blobToB64(ph.full)})));
+    let text; try { text = await aiCall(c, imgs, {prompt: AI_BATCH_PROMPT(n), schema: AI_BATCH_SCHEMA, label: true}); } catch (e) { fail(aiError(e)); }
+    S.batch = aiBatchParse(text, n).map(g => ({phs: g.idx.map(k => phs[k - 1]), ai: g.ai})); S.batchPick = null;
+    S.pendNew = S.pendNew.filter(ph => !phs.includes(ph));
+  } catch (e) { showErr('pendErr', e?.user ? e.message : aiError(e)); if (!e?.user) console.error(e); }
+  finally { S.aiBusy = false; renderPendStrip(); if (S.batch) $('q_aiHint').scrollIntoView({block: 'start', behavior: 'smooth'}); }
+}
+function renderBatch() {
+  const el = $('q_groups'), gs = S.batch, pick = S.batchPick;
+  el.hidden = !gs; $('q_batchAct').hidden = !gs; if (!gs) { el.innerHTML = ''; return; }
+  el.innerHTML = gs.map((g, gi) => {
+    const a = g.ai, drop = pick && pick.g !== gi && g.phs.length < MAX_PHOTOS;
+    return `<div class="bg${drop ? ' drop' : ''}"><div class="bg-ph">${g.phs.map((ph, pi) => { const on = !!pick && pick.g === gi && pick.p === pi; return `<button type="button" class="bg-p${on ? ' sel' : ''}" data-gp="${gi}:${pi}" aria-pressed="${on}" aria-label="第 ${gi + 1} 瓶的第 ${pi + 1} 張，點一下選取"><img src="${phUrl(ph)}" alt=""></button>`; }).join('')}</div>
+      <div class="bg-t"><em>第 ${gi + 1} 瓶</em><b>${a?.wineName ? esc(a.wineName) : a ? '讀不出酒名' : '還沒辨識'}${a?.vintage ? ` <span class="v">${esc(a.vintage)}</span>` : ''}</b><small>${a?.wineryRegion ? esc(a.wineryRegion) : a?.wineName ? '' : '存入後點進去再辨識或自己填'}</small></div>
+      ${drop ? `<button type="button" class="small bg-drop" data-gdrop="${gi}">放到這瓶</button>` : ''}</div>`;
+  }).join('') + (pick && gs[pick.g]?.phs.length > 1 ? '<button type="button" class="bg-new" data-gdrop="new">＋ 這張另外算一瓶</button>' : '');
+  $('q_batchSave').disabled = !!S.pendSaving; $('q_batchBack').disabled = !!S.pendSaving;
+  $('q_batchSave').textContent = S.pendSaving ? '上傳中…' : `存入待入櫃（${gs.length} 瓶）`;
+}
+// 調整分組：把選取的那張放到另一瓶，或另外算一瓶；搬空的那瓶自動拿掉
+function batchMove(to) {
+  const pick = S.batchPick, gs = S.batch; if (!pick || !gs?.[pick.g]) return;
+  if (to !== 'new' && (!gs[Number(to)] || gs[Number(to)].phs.length >= MAX_PHOTOS)) return;
+  const [ph] = gs[pick.g].phs.splice(pick.p, 1);
+  if (to === 'new') gs.splice(pick.g + 1, 0, {phs: [ph], ai: null}); else gs[Number(to)].phs.push(ph);
+  S.batch = gs.filter(g => g.phs.length); S.batchPick = null; renderBatch();
+}
+async function saveBatch() {
+  const gs = S.batch; if (!gs?.length || S.pendSaving) return;
+  const who = S.session.label; S.pendSaving = true; S.batchPick = null; showErr('pendErr', ''); renderPendStrip();
+  try {
+    const items = [];
+    for (const g of gs) {
+      const photos = [];
+      for (const ph of g.phs) {   // 傳過的不重傳（失敗重試用）；檔名用時間編，隔幾毫秒再傳下一張才不會撞名
+        if (!ph.up) { ph.up = await uploadPhotoQ(ph, 'pending'); await new Promise(r => setTimeout(r, 3)); }
+        photos.push(ph.up);
+      }
+      g.pid = g.pid || crypto.randomUUID();
+      const ai = Object.fromEntries(Object.entries(g.ai || {}).filter(([, v]) => Array.isArray(v) ? v.length : v));
+      items.push({pid: g.pid, photos, ...(Object.keys(ai).some(k => k !== 'uncertain') ? {ai} : {})});
+    }
+    const np = items.reduce((a, x) => a + x.photos.length, 0);
+    const res = await runOp('pendMany', {items, qty: items.length, who, at: now()}, `待入櫃：智慧辨識新增 ${items.length} 瓶（${np} 張照片）\n\n${items.map(x => [x.ai?.wineName || '（沒有辨識出酒名）', x.ai?.vintage].filter(Boolean).join(' ')).join('\n')}`);
+    S.batch = null; toast(res.brief ? `已存入待入櫃 ${items.length} 瓶${res.note}` : `已存入待入櫃 ${items.length} 瓶，請逐瓶點「編輯並加入酒櫃」確認。`);
+  } catch (e) { showErr('pendErr', msgOf(e)); }
+  finally { S.pendSaving = false; renderPendStrip(); renderPending(); checkStorage(); }
 }
 async function savePending() {
   if (!S.pendNew.length || S.pendSaving) return;

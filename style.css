@@ -619,7 +619,7 @@ div.card:focus-visible{outline:2px solid var(--wine);outline-offset:2px}
 .pend-add .hint{margin:0}
 
 /* 紅酒紅色框、白酒綠色框 */
-:root{--ver:"20261219n";
+:root{--ver:"20261219o";
   --bg:#eef0ec; --surface:#ffffff; --surface-2:#f6f7f4; --sunk:#e4e8e3;
   --ink:#18201c; --muted:#5f6a64; --faint:#8c968f; --line:#dbe0da;
   --wine:#7a1f33; --wine-2:#5c1626; --on-wine:#ffffff; --wine-soft:#f3e4e7;
@@ -670,6 +670,28 @@ fieldset.colorpick{display:flex;flex-direction:row;flex-wrap:wrap;align-items:ce
 .ai-btn{background:linear-gradient(135deg,#6d4bd8,#b0459c);color:#fff;border:0;font-weight:600;padding:10px 18px;border-radius:999px}
 .ai-btn:disabled{opacity:.45;cursor:default}
 .ai-row .hint{margin:0;flex:1 1 220px}
+/* 待入櫃的批量智慧辨識 */
+.ai-tog{border:1px solid color-mix(in srgb,#6d4bd8 45%,var(--line));color:color-mix(in srgb,#6d4bd8 72%,var(--ink));background:color-mix(in srgb,#6d4bd8 7%,var(--surface));font-weight:600;border-radius:999px;padding:9px 16px;white-space:nowrap}
+.ai-tog.on{background:linear-gradient(135deg,#6d4bd8,#b0459c);color:#fff;border-color:transparent}
+.pend-new .q-aih{margin:0}
+.bg-list{display:grid;gap:8px;width:100%}
+.bg{display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 12px;align-items:center;border:1px solid var(--line);border-radius:12px;padding:8px;background:var(--surface)}
+.bg.drop{border:1px dashed #6d4bd8}
+.bg-ph{display:flex;gap:6px}
+.bg-p{padding:0;min-height:0;border:2px solid transparent;border-radius:9px;background:none;line-height:0;cursor:pointer}
+.bg-p img{width:48px;height:64px;object-fit:cover;border-radius:7px;display:block}
+.bg-p.sel{border-color:#6d4bd8;box-shadow:0 0 0 3px color-mix(in srgb,#6d4bd8 28%,transparent)}
+.bg-t{min-width:0;display:grid;gap:1px}
+.bg-t em{font:normal 500 13px var(--body);color:var(--faint);letter-spacing:.04em}
+.bg-t b{font:600 20px/1.25 var(--display);overflow-wrap:anywhere}
+.bg-t b .v,.pend-name .v{color:var(--brass)}
+.bg-t small{color:var(--muted);font-size:15px;overflow-wrap:anywhere}
+.bg-t small:empty{display:none}
+.bg-drop{grid-column:1/-1;justify-self:start;border-color:#6d4bd8;color:color-mix(in srgb,#6d4bd8 72%,var(--ink))}
+.bg-new{width:100%;border:1px dashed #6d4bd8;border-radius:12px;padding:10px;background:none;color:color-mix(in srgb,#6d4bd8 72%,var(--ink));font-weight:600}
+.bg-act{display:flex;gap:8px;width:100%}.bg-act .primary{flex:1 1 auto}
+.pend-name{margin:0;font:600 20px/1.3 var(--display);overflow-wrap:anywhere}
+.pend-name small{display:block;font:400 15px/1.4 var(--body);color:var(--muted)}
 /* 待入櫃補資料：照片和智慧辨識移到表單最上面，邊看酒標邊填 */
 #wineModal.from-pend .form>.rebuy-note,#wineModal.from-pend .form>.dup-note{order:-2}
 #wineModal.from-pend #newPhotoField{order:-1}
@@ -1292,7 +1314,7 @@ div.card.ext{border:2px solid var(--line)}
 /* 取出待放：打開的紙箱。上面箱蓋是圖片（兩側箱蓋比正面各寬 7.4%），正面是紙板 */
 /* 取出待放：鉻線酒籃（icons/basket.png）。用九宮格切法：上面的提把和酒瓶、兩側鐵框、底框固定，中間的直鐵線跟著列數拉長。前面一整片磨砂面板，列與列之間用細線分隔 */
 .mc.bx{width:100%;max-width:320px;margin-left:auto;margin-right:auto;padding:0;color:#24272b;background:none;box-shadow:none;
-  border-style:solid;border-color:transparent;border-width:55px 48px 37px;border-image-source:url(icons/basket.png?v=20261219n);border-image-slice:111 96 75 fill;border-image-width:55px 48px 37px;border-image-repeat:stretch;filter:drop-shadow(0 8px 8px rgba(0,0,0,.22))}
+  border-style:solid;border-color:transparent;border-width:55px 48px 37px;border-image-source:url(icons/basket.png?v=20261219o);border-image-slice:111 96 75 fill;border-image-width:55px 48px 37px;border-image-repeat:stretch;filter:drop-shadow(0 8px 8px rgba(0,0,0,.22))}
 .bx-front{position:relative;margin:-1px -15px -21px;background:rgba(244,246,248,.86);-webkit-backdrop-filter:blur(3px);backdrop-filter:blur(3px);border:1px solid rgba(255,255,255,.75);border-radius:5px;box-shadow:0 1px 3px rgba(0,0,0,.14);overflow:hidden}
 .mc.bx{position:relative}
 /* 籃口（提把和酒瓶那塊）：點一下只看籃子裡的酒 */
