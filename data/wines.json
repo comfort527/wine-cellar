@@ -15857,30 +15857,49 @@
    "updatedAt": "2026-12-22T14:27:55.429Z",
    "updatedBy": "芝琦",
    "revision": 1
-  }
- },
- "rev": 1389,
- "updatedAt": "2026-12-22T14:27:55.430Z",
- "pending": [
-  {
-   "id": "10e02944-af86-4ae2-929c-df4164e61b09",
+  },
+  "W300": {
+   "wineName": "56 Hundred Sauvignon Blanc",
+   "wineryRegion": "Nederburg / South Africa",
+   "vintage": "2025",
+   "entryDate": "2026-12-22",
+   "drinkWindow": "",
+   "grapes": "Sauvignon Blanc",
+   "grapeNotes": "",
+   "origin": "South Africa",
+   "volume": "750ml",
+   "source": "購",
+   "color": "white",
+   "referencePrice": null,
+   "locations": [
+    {
+     "cabinet": "7樓小冰箱",
+     "shelf": "冷藏區",
+     "quantity": 1,
+     "bottles": [
+      518
+     ]
+    }
+   ],
+   "photo": "images/pending-1797949584747.jpg",
+   "thumb": "images/pending-1797949584747-t.jpg",
    "photos": [
     {
      "photo": "images/pending-1797949584747.jpg",
      "thumb": "images/pending-1797949584747-t.jpg"
     }
    ],
-   "qty": 1,
-   "locations": [
-    {
-     "cabinet": "7樓小冰箱",
-     "shelf": "冷藏區",
-     "quantity": 1
-    }
-   ],
-   "by": "芝琦",
-   "at": "2026-12-22T14:26:25.718Z"
-  },
+   "status": "active",
+   "createdAt": "2026-12-22T14:28:20.413Z",
+   "createdBy": "芝琦",
+   "updatedAt": "2026-12-22T14:28:20.413Z",
+   "updatedBy": "芝琦",
+   "revision": 1
+  }
+ },
+ "rev": 1390,
+ "updatedAt": "2026-12-22T14:28:20.414Z",
+ "pending": [
   {
    "id": "df9dfdc0-d86b-4f36-b26f-62661d253901",
    "photos": [
@@ -16075,5 +16094,5 @@
   "091ffe44579571b496f3bc2a920d1ffceaac1390",
   "350f5dba9c425ec8d0f7c4f2348fa684c0feeb41"
  ],
- "nextBottle": 518
+ "nextBottle": 519
 }
