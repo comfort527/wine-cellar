@@ -16136,9 +16136,94 @@
    "revision": 1
   }
  },
- "rev": 1423,
- "updatedAt": "2026-12-22T15:05:19.290Z",
- "pending": [],
+ "rev": 1424,
+ "updatedAt": "2026-12-22T15:45:54.911Z",
+ "pending": [
+  {
+   "id": "c0d8b8b6-09a4-4a16-9f5f-d384c32cd23b",
+   "photos": [
+    {
+     "photo": "images/pending-1797954351887.jpg",
+     "thumb": "images/pending-1797954351887-t.jpg"
+    }
+   ],
+   "qty": 1,
+   "ai": {
+    "wineName": "Auxey-Duresses",
+    "wineryRegion": "Leflaive & Associés / Auxey-Duresses",
+    "vintage": "2022",
+    "origin": "France",
+    "grapes": "Chardonnay",
+    "color": "white",
+    "uncertain": [
+     "volume",
+     "grapes"
+    ]
+   },
+   "by": "芝琦",
+   "at": "2026-12-22T15:45:53.010Z"
+  },
+  {
+   "id": "c0aaf995-10aa-4778-8536-eee415105443",
+   "photos": [
+    {
+     "photo": "images/pending-1797954347282.jpg",
+     "thumb": "images/pending-1797954347282-t.jpg"
+    },
+    {
+     "photo": "images/pending-1797954349834.jpg",
+     "thumb": "images/pending-1797954349834-t.jpg"
+    }
+   ],
+   "qty": 1,
+   "ai": {
+    "wineName": "Puligny-Montrachet 1er Cru Les Folatières",
+    "wineryRegion": "Olivier Leflaive / Puligny-Montrachet Premier Cru",
+    "vintage": "1992",
+    "origin": "France",
+    "grapes": "Chardonnay",
+    "color": "white",
+    "uncertain": [
+     "volume",
+     "grapes"
+    ]
+   },
+   "by": "芝琦",
+   "at": "2026-12-22T15:45:53.010Z"
+  },
+  {
+   "id": "d78630b2-b71a-4421-86b1-2a7f5295a750",
+   "photos": [
+    {
+     "photo": "images/pending-1797954342995.jpg",
+     "thumb": "images/pending-1797954342995-t.jpg"
+    },
+    {
+     "photo": "images/pending-1797954344718.jpg",
+     "thumb": "images/pending-1797954344718-t.jpg"
+    },
+    {
+     "photo": "images/pending-1797954345906.jpg",
+     "thumb": "images/pending-1797954345906-t.jpg"
+    }
+   ],
+   "qty": 1,
+   "ai": {
+    "wineName": "Meursault Perrières Premier Cru",
+    "wineryRegion": "Bouchard Père & Fils / Meursault Premier Cru",
+    "vintage": "2005",
+    "origin": "France",
+    "grapes": "Chardonnay",
+    "color": "white",
+    "uncertain": [
+     "volume",
+     "grapes"
+    ]
+   },
+   "by": "芝琦",
+   "at": "2026-12-22T15:45:53.010Z"
+  }
+ ],
  "capacity": {
   "7樓SUB": {
    "第1層": 10,
@@ -16190,7 +16275,6 @@
   }
  },
  "appliedOps": [
-  "915d59ff-cbf4-411a-aa8f-4520a8140534",
   "5f58c3b0-ee59-4671-b75b-1b77fb4701ee",
   "94c2802d-8548-4d2a-9311-0ad008504ca7",
   "4bd47695-a7ff-417f-b49a-beb1895ec300",
@@ -16289,7 +16373,8 @@
   "05f9107e-f7ef-4e71-a99e-4c41ce094026",
   "dbd91df7-ea12-487c-a3ee-9ab2a04e1a2e",
   "b2179da8-1717-4eef-8e9d-84fbe1ea4f54",
-  "4db6b953-f009-4d6e-9316-fdf7d2137ad7"
+  "4db6b953-f009-4d6e-9316-fdf7d2137ad7",
+  "71811d29-b179-45b3-99af-83f2fb71dbb1"
  ],
  "auditHidden": [
   "51d87ec0bde7de23989673806c3ed9a26164ec0b",
