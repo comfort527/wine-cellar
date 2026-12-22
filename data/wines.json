@@ -16044,30 +16044,49 @@
    "updatedAt": "2026-12-22T14:37:29.535Z",
    "updatedBy": "芝琦",
    "revision": 2
-  }
- },
- "rev": 1403,
- "updatedAt": "2026-12-22T14:38:39.216Z",
- "pending": [
-  {
-   "id": "8b1cd0fe-279e-4a00-9ea4-bf1a6328adce",
+  },
+  "W304": {
+   "wineName": "Chablis Premier Cru Côte de Jouan",
+   "wineryRegion": "Famille Brocard/Chablis Premier Cru",
+   "vintage": "2020",
+   "entryDate": "2026-12-22",
+   "drinkWindow": "",
+   "grapes": "Chardonnay",
+   "grapeNotes": "",
+   "origin": "France",
+   "volume": "750ml",
+   "source": "",
+   "color": "white",
+   "referencePrice": null,
+   "locations": [
+    {
+     "cabinet": "7樓小冰箱",
+     "shelf": "冷藏區",
+     "quantity": 1,
+     "bottles": [
+      524
+     ]
+    }
+   ],
+   "photo": "images/pending-1797950291461.jpg",
+   "thumb": "images/pending-1797950291461-t.jpg",
    "photos": [
     {
      "photo": "images/pending-1797950291461.jpg",
      "thumb": "images/pending-1797950291461-t.jpg"
     }
    ],
-   "qty": 1,
-   "locations": [
-    {
-     "cabinet": "7樓小冰箱",
-     "shelf": "冷藏區",
-     "quantity": 1
-    }
-   ],
-   "by": "芝琦",
-   "at": "2026-12-22T14:38:13.139Z"
-  },
+   "status": "active",
+   "createdAt": "2026-12-22T14:38:55.152Z",
+   "createdBy": "芝琦",
+   "updatedAt": "2026-12-22T14:38:55.152Z",
+   "updatedBy": "芝琦",
+   "revision": 1
+  }
+ },
+ "rev": 1404,
+ "updatedAt": "2026-12-22T14:38:55.153Z",
+ "pending": [
   {
    "id": "a92b36f9-aa2a-4ef2-bb17-60a598068c04",
    "photos": [
@@ -16262,5 +16281,5 @@
   "091ffe44579571b496f3bc2a920d1ffceaac1390",
   "350f5dba9c425ec8d0f7c4f2348fa684c0feeb41"
  ],
- "nextBottle": 524
+ "nextBottle": 525
 }
