@@ -10238,15 +10238,15 @@
    "status": "active",
    "createdAt": "2026-12-05T13:44:33.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-21T08:18:45.446Z",
-   "updatedBy": "Claude",
-   "revision": 5,
+   "updatedAt": "2026-12-22T02:50:40.021Z",
+   "updatedBy": "芝琦",
+   "revision": 6,
    "assess": {
-    "text": "結論：已適飲。Serafin的風格紮實有力，1999年款優雅細緻，目前帶有草本、老皮革與成熟紅莓香，口感細緻，已達單寧柔潤的成熟期，可於近年內享用。",
-    "verdict": "now",
-    "source": "Excel 行館小酒冰箱202612（重整版）",
-    "by": "Claude",
-    "at": "2026-12-05T13:44:33.000Z"
+    "text": "結論：這支 1999 年份的 Gevrey-Chambertin 村莊級紅酒已經歷了 27 年的歲月，目前已超越了其最佳黃金高峰期，並處於風味與果香逐漸褪去的衰退期尾段，建議優先開瓶飲用。\n\n年份背景\n1999 年對布根地紅酒而言是一個極具代表性的偉大年份，當年夏末氣候理想，使得黑皮諾葡萄達到極佳的成熟度與完美的酸度平衡，產量和品質都相當優異 [1.1]。這款村莊級紅酒採用 100% 黑皮諾（Pinot Noir）釀造，並遵循傳統工藝全去梗發酵，再使用高比例的法國橡木桶進行陳年，使其具備了超越一般村莊級酒款的扎實骨架 [1.9]。 [誠品酒窖](https://www.eslitewine.com)\n\n專業酒評\nBurghound：給予此酒款肯定，當時指出其擁有村莊級難得的飽滿果香與扎實結構 [1.4]。\nCellarTracker：平均 89.7 分，網友評語指出這款酒展現出豐富的森林地表、櫻桃、熟皮革與野味香氣，但也顯示目前部分瓶次的果香正逐漸流失，酸度與三級香氣轉為主導 [1.4]。 [CellarTracker](https://www.cellartracker.com)\n\n適飲階段\n階段\t估計時間\n成長期\t1999–2012\n高峰期\t2012–2022\n衰退期\t2022–2028\n這款酒是 1999 年份的布根地村莊級紅酒。通常一般的村莊級紅酒在 10 至 15 年內即達到巔峰，但 Serafin 酒莊因採用優異的老藤並注重高橡木桶熟成，讓其作品擁有極佳的陳年韌性，黃金高峰期因此延續至 2012 到 2022 年 [1.9]。然而到了 2026 年（裝瓶已 27 年），這款酒已經歷長期的瓶中熟成，果香與新鮮度可能正逐漸消退，不建議再繼續存放，應把握時間飲用。\n\n酒莊定位\nDomaine Christian Sérafin（Serafin Père & Fils）是布根地 Gevrey-Chambertin 村莊內實力堅強的低調酒莊 [1.7]。酒莊風格以濃厚、飽滿、單寧結構強勁著稱，並且非常注重橡木桶與新桶的比例，使酒款在年輕時單寧扎實，卻具有非常出色的長期陳年潛力 [1.3, 1.9]。 [誠品酒窖](https://www.eslitewine.com)\n\n開瓶建議\n醒酒：不建議使用醒酒器劇烈醒酒，以免老酒脆弱的香氣迅速消散。建議開瓶後直接倒入杯中慢慢品飲，細心觀察其香氣變化。\n溫度：建議維持在 16°C 至 18°C 之間。\n搭配：適合搭配烤鴨、紅燒蕈菇料理、野味或燉肉，能與老酒展現出的森林與泥土氣息完美契合 [1.1, 1.7]。\n\n開瓶前先檢查\n液面：由於已裝瓶將近 27 年，需特別注意瓶中液面高度是否過低。若液面落至瓶肩以下，可能代表已有微量滲漏與加速氧化的風險。\n軟木塞：老年份的軟木塞容易乾癟脆弱，開瓶時建議使用 Durand 雙片老酒開瓶器或 Ah-So 開瓶器，以防軟木塞碎裂掉入酒液中。\n酒色：倒出時酒液應呈淡紅寶石偏向磚紅色、邊緣帶有橘黃色澤 [1.4]，這是老年份葡萄酒的正常老熟表現。\n\n資料來源\n[wwxplorer.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG5gZEzTv1DlWkBqf8XUPIV112HnLyu-OX06gGr2Sg7I2bUZWfAUvMsrFyuF5vGTy8R5DPijZaTOeQTRPJzLh8PFruz81j-uirsGexqj1hIdqlp94uqD1OEjXIuHxLqc7DKFm2RUlZIsfA5rsHHuNDC1Fx3O-1b4gcZmMcxbxuXfsSZOE-csbaSU4Te5Gwgop27zio=)",
+    "verdict": "past",
+    "source": "Gemini（gemini-robotics-er-2-preview）",
+    "by": "芝琦",
+    "at": "2026-12-22T02:50:40.021Z"
    },
    "photos": [
     {
@@ -15463,8 +15463,8 @@
    }
   }
  },
- "rev": 1352,
- "updatedAt": "2026-12-22T02:44:14.580Z",
+ "rev": 1353,
+ "updatedAt": "2026-12-22T02:50:40.022Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
