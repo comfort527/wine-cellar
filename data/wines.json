@@ -15968,10 +15968,48 @@
      "at": "2026-12-22T14:33:24.890Z"
     }
    ]
+  },
+  "W302": {
+   "wineName": "Baron de Ley Semi Dulce",
+   "wineryRegion": "Baron de Ley/Rioja",
+   "vintage": "NV",
+   "entryDate": "2026-12-22",
+   "drinkWindow": "",
+   "grapes": "",
+   "grapeNotes": "",
+   "origin": "Spain",
+   "volume": "750ml",
+   "source": "",
+   "color": "sweet",
+   "referencePrice": null,
+   "locations": [
+    {
+     "cabinet": "7樓小冰箱",
+     "shelf": "冷藏區",
+     "quantity": 1,
+     "bottles": [
+      522
+     ]
+    }
+   ],
+   "photo": "images/pending-1797950035838.jpg",
+   "thumb": "images/pending-1797950035838-t.jpg",
+   "photos": [
+    {
+     "photo": "images/pending-1797950035838.jpg",
+     "thumb": "images/pending-1797950035838-t.jpg"
+    }
+   ],
+   "status": "active",
+   "createdAt": "2026-12-22T14:35:33.580Z",
+   "createdBy": "芝琦",
+   "updatedAt": "2026-12-22T14:35:33.580Z",
+   "updatedBy": "芝琦",
+   "revision": 1
   }
  },
- "rev": 1397,
- "updatedAt": "2026-12-22T14:33:57.862Z",
+ "rev": 1398,
+ "updatedAt": "2026-12-22T14:35:33.580Z",
  "pending": [
   {
    "id": "d3e331b3-1a23-4bdd-8381-f5765f05f340",
@@ -15984,18 +16022,6 @@
    "qty": 1,
    "by": "芝琦",
    "at": "2026-12-22T14:33:46.395Z"
-  },
-  {
-   "id": "8226182a-c754-46ae-8e60-1483c92574b5",
-   "photos": [
-    {
-     "photo": "images/pending-1797950035838.jpg",
-     "thumb": "images/pending-1797950035838-t.jpg"
-    }
-   ],
-   "qty": 1,
-   "by": "芝琦",
-   "at": "2026-12-22T14:33:56.677Z"
   }
  ],
  "capacity": {
@@ -16172,5 +16198,5 @@
   "091ffe44579571b496f3bc2a920d1ffceaac1390",
   "350f5dba9c425ec8d0f7c4f2348fa684c0feeb41"
  ],
- "nextBottle": 522
+ "nextBottle": 523
 }
