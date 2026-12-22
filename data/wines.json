@@ -15932,9 +15932,10 @@
     {
      "cabinet": "7樓小冰箱",
      "shelf": "冷藏區",
-     "quantity": 1,
+     "quantity": 2,
      "bottles": [
-      519
+      519,
+      521
      ]
     }
    ],
@@ -15944,39 +15945,34 @@
     {
      "photo": "images/pending-1797949645438.jpg",
      "thumb": "images/pending-1797949645438-t.jpg"
-    }
-   ],
-   "status": "active",
-   "createdAt": "2026-12-22T14:28:48.216Z",
-   "createdBy": "芝琦",
-   "updatedAt": "2026-12-22T14:28:48.216Z",
-   "updatedBy": "芝琦",
-   "revision": 1
-  }
- },
- "rev": 1394,
- "updatedAt": "2026-12-22T14:32:05.219Z",
- "pending": [
-  {
-   "id": "36fe8ec0-b98d-40da-943e-be50471ffb76",
-   "photos": [
+    },
     {
      "photo": "images/pending-1797949922926.jpg",
      "thumb": "images/pending-1797949922926-t.jpg"
     }
    ],
-   "qty": 1,
-   "locations": [
+   "status": "active",
+   "createdAt": "2026-12-22T14:28:48.216Z",
+   "createdBy": "芝琦",
+   "updatedAt": "2026-12-22T14:33:24.890Z",
+   "updatedBy": "芝琦",
+   "revision": 2,
+   "ins": [
     {
+     "date": "2026-12-22",
+     "qty": 1,
      "cabinet": "7樓小冰箱",
      "shelf": "冷藏區",
-     "quantity": 1
+     "note": "由待入櫃加入",
+     "by": "芝琦",
+     "at": "2026-12-22T14:33:24.890Z"
     }
-   ],
-   "by": "芝琦",
-   "at": "2026-12-22T14:32:03.828Z"
+   ]
   }
- ],
+ },
+ "rev": 1395,
+ "updatedAt": "2026-12-22T14:33:24.891Z",
+ "pending": [],
  "capacity": {
   "7樓SUB": {
    "第1層": 10,
@@ -16151,5 +16147,5 @@
   "091ffe44579571b496f3bc2a920d1ffceaac1390",
   "350f5dba9c425ec8d0f7c4f2348fa684c0feeb41"
  ],
- "nextBottle": 521
+ "nextBottle": 522
 }
