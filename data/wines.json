@@ -15667,41 +15667,10 @@
     "at": "2026-12-22T02:56:10.550Z"
    },
    "priority": 4
-  },
-  "W295": {
-   "wineName": "Puligny-Montrachet 1er Cru Les Folatières",
-   "wineryRegion": "Olivier Leflaive/Puligny-Montrachet 1er Cru",
-   "vintage": "1992",
-   "entryDate": "",
-   "drinkWindow": "",
-   "grapes": "Chardonnay",
-   "grapeNotes": "",
-   "origin": "France",
-   "volume": "750ml",
-   "source": "",
-   "color": "white",
-   "referencePrice": null,
-   "locations": [],
-   "photo": "images/new-1797946898249.jpg",
-   "thumb": "images/new-1797946898249-t.jpg",
-   "photos": [
-    {
-     "photo": "images/new-1797946898249.jpg",
-     "thumb": "images/new-1797946898249-t.jpg"
-    }
-   ],
-   "status": "archived",
-   "createdAt": "2026-12-22T13:41:41.337Z",
-   "createdBy": "芝琦",
-   "updatedAt": "2026-12-22T13:43:16.786Z",
-   "updatedBy": "芝琦",
-   "revision": 2,
-   "archivedAt": "2026-12-22T13:43:16.786Z",
-   "archivedBy": "芝琦"
   }
  },
- "rev": 1377,
- "updatedAt": "2026-12-22T13:43:16.786Z",
+ "rev": 1378,
+ "updatedAt": "2026-12-22T13:43:27.180Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
