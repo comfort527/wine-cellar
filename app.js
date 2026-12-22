@@ -162,7 +162,7 @@ const PHL_MQ = '(orientation:landscape) and (max-height:500px) and (max-width:10
 const PHONE_MQ = '(max-width:760px) and (orientation:portrait), (max-width:760px) and (min-height:501px)'; // 手機直式
 const SPLIT_MQ = '(min-width:761px) and (max-width:1180px) and (min-height:600px) and (orientation:landscape), (min-width:761px) and (max-width:1400px) and (min-height:600px) and (pointer:coarse) and (orientation:landscape)';
 /* 版本檢查：手機或瀏覽器可能留著舊的 style.css，新程式配舊樣式會讓酒櫃畫不出來。不一致就重新載入樣式。 */
-const APP_VER = '20261219m';
+const APP_VER = '20261219n';
 (function ensureCss() {
   const cur = getComputedStyle(document.documentElement).getPropertyValue('--ver').replace(/["'\s]/g, '');
   if (cur === APP_VER) return;
@@ -1128,7 +1128,7 @@ function renderDrawer() {
   const ed = canEdit(), use = canUse(), t = total(w), archived = w.status === 'archived';
   const facts = `<div><dt>酒種</dt><dd>${colorName(w)}</dd></div>` + [['wineryRegion', '酒莊／產區'], ['origin', '產地'], ['volume', '容量'], ['source', '來源'], ['referencePrice', '參考價格'], ['entryDate', '入庫日期'], ['drinkWindow', '適飲期']]
     .map(([k, l]) => k === 'drinkWindow' ? drinkWinHtml(w) : `<div><dt>${l}</dt><dd>${k === 'referencePrice' ? fmtPrice(w[k]) : esc(w[k] || '—')}</dd></div>`).join('');
-  const locs = (w.locations || []).map(l => bnRow(l, l.cabinet === BOX ? `<div class="dw-loc bx-loc"><span class="where"><img class="bx-ico" src="icons/basket-icon.png?v=20261219m" alt="">取出待放 <small>${esc([[l.boxAt ? fmtDate(l.boxAt.slice(0, 10)) : '', l.boxBy && nameOf(l.boxBy), '取出'].filter(Boolean).join(' '), l.shelf].join('・'))}</small></span><span class="n">${l.quantity}</span></div>` : `<div class="dw-loc ${S.filter?.cabinet === l.cabinet && (!S.filter.shelf || S.filter.shelf === l.shelf) ? 'here' : ''}"><span class="where">${esc(l.cabinet)} <small>· ${esc(l.shelf)}</small></span><span class="n">${l.quantity}</span></div>`)).join('');
+  const locs = (w.locations || []).map(l => bnRow(l, l.cabinet === BOX ? `<div class="dw-loc bx-loc"><span class="where"><img class="bx-ico" src="icons/basket-icon.png?v=20261219n" alt="">取出待放 <small>${esc([[l.boxAt ? fmtDate(l.boxAt.slice(0, 10)) : '', l.boxBy && nameOf(l.boxBy), '取出'].filter(Boolean).join(' '), l.shelf].join('・'))}</small></span><span class="n">${l.quantity}</span></div>` : `<div class="dw-loc ${S.filter?.cabinet === l.cabinet && (!S.filter.shelf || S.filter.shelf === l.shelf) ? 'here' : ''}"><span class="where">${esc(l.cabinet)} <small>· ${esc(l.shelf)}</small></span><span class="n">${l.quantity}</span></div>`)).join('');
   // 同一款酒重畫時（例如背景同步到新資料）：內容沒變就不重畫；有變也保留照片位置、捲動位置與展開中的適飲評估
   const was = S.drawerShown === S.drawer, prevSl = $('drawerBody').querySelector('.slides'), keep = was && prevSl ? prevSl.scrollLeft : 0;
   const asWasOpen = was && !!$('drawerBody').querySelector('.as-card.open'), tops = was ? [$('drawer').scrollTop, $('drawerBody').scrollTop] : null;
@@ -1491,6 +1491,8 @@ function wire() {
   $('ai_model').addEventListener('change', () => { const c = getAI(); if (c) { c.model = $('ai_model').value; setAI(c); setAIPref({provider: c.provider, model: c.model}); renderAiSettings(); } });
   $('aiRemove').addEventListener('click', () => { if (!confirm('移除這台裝置上的 AI 金鑰？「智慧辨識」按鈕會隱藏。')) return; setAI(null); renderAiSettings(); toast('已移除 AI 金鑰。'); });
   $('aiBtn').addEventListener('click', aiRecognize);
+  $('aiGo').addEventListener('click', () => { const id = S.fromPend?.id; $('wineModal').close(); openAdmin('ai'); S.aiBack = id || null; });   // 貼好金鑰後回到這瓶
+  $('adminModal').addEventListener('close', () => { S.aiBack = null; });
   setTimeout(() => { sweepAI(); scheduleAiExpiry(); });  // 等整個程式載入完再執行
   const keepHint = () => { $('keepHint').hidden = !/留存紀念/.test($('f_grapeNotes').value); };
   $('f_grapeNotes').addEventListener('input', keepHint); $('wineModal').addEventListener('keepcheck', keepHint);
@@ -1849,7 +1851,7 @@ function renderNewStrip() {
 function openWineForm(w, pend, rb) {
   if (!canEdit()) return;
   document.querySelectorAll('#wineForm .ai-filled, #wineForm .ai-guess').forEach(el => el.classList.remove('ai-filled', 'ai-guess'));
-  $('aiMsg').textContent = '';
+  $('aiMsg').textContent = ''; delete $('aiMsg').dataset.keep;
   S.editing = w; S.fromPend = !w && pend || null; S.rebuy = !w && !pend && rb || null;
   S.pendKeep = S.fromPend ? S.fromPend.photos.slice() : S.rebuy ? (S.rebuy.kind === 'cellar' ? photosOf(S.rebuy.w).slice() : S.rebuy.photoRec ? [S.rebuy.photoRec] : []) : [];
   S.newPhotos = []; renderNewStrip(); ensureLists();
@@ -1876,7 +1878,7 @@ function openWineForm(w, pend, rb) {
     renderNewStrip();
   }
   renderRebuyNote(); S.dupTarget = null; renderDupNote();
-  $('wineModal').dataset.mode = w ? 'edit' : 'new'; $('copyWineBtn').hidden = !w;
+  $('wineModal').dataset.mode = w ? 'edit' : 'new'; $('wineModal').classList.toggle('from-pend', !!S.fromPend); $('copyWineBtn').hidden = !w;
   $('wineModal').dispatchEvent(new Event('keepcheck'));
   showDialog('wineModal');
 }
@@ -2701,6 +2703,7 @@ async function saveAiSettings() {
     setAI({provider, key: useKey, model, models, ok: true, checkedAt: now(), expiresAt: Date.now() + AI_TTL});
     setAIPref({provider, model});
     $('ai_key').value = ''; renderAiSettings(); toast(`${AI_NAMES[provider]} 金鑰驗證成功，30 分鐘內「新增紅酒」可使用智慧辨識。`);
+    const back = S.aiBack; if (back) { $('adminModal').close(); editPending(back); }
   } finally { $('aiSave').textContent = '驗證並儲存'; }
 }
 function renderAiSettings() {
@@ -2716,9 +2719,10 @@ function renderAiSettings() {
   $('aiRemove').hidden = !c;
 }
 function renderAiRow() {
-  const c = getAI(), n = (S.pendKeep || []).length + (S.newPhotos || []).length, show = !!c?.ok && !S.editing && canEdit();
-  $('aiRow').hidden = !show; if (!show) return;
+  const c = getAI(), n = (S.pendKeep || []).length + (S.newPhotos || []).length, ok = !!c?.ok, show = (ok || !!S.fromPend) && !S.editing && canEdit();   // 待入櫃補資料：還沒貼金鑰也看得到按鈕，按了會說明去哪裡貼
+  $('aiRow').hidden = !show; $('aiGo').hidden = true; if (!show) return;
   $('aiBtn').disabled = !n || !!S.aiBusy;
+  if (!ok) { if (!$('aiMsg').dataset.keep) $('aiMsg').textContent = '讀酒標照片，自動填入下面的空白欄位'; return; }
   if (!S.aiBusy && !$('aiMsg').dataset.keep) $('aiMsg').textContent = n ? `用 ${AI_NAMES[c.provider]} 讀這 ${n} 張照片，自動填入表單裡的空白欄位` : '先加入酒標照片，再按智慧辨識';
 }
 const blobToB64 = b => new Promise((res, rej) => { const r = new FileReader(); r.onload = () => res(String(r.result).split(',')[1]); r.onerror = rej; r.readAsDataURL(b); });
@@ -2759,6 +2763,11 @@ function aiParse(text) {
 }
 async function aiRecognize() {
   const c = getAI();
+  if (!c?.ok && S.fromPend) {
+    delete $('aiMsg').dataset.keep; renderAiRow(); $('aiGo').hidden = false;
+    $('aiMsg').textContent = `要先貼上你的 AI 金鑰才能辨識（30 分鐘後自動清除）。貼好會自動回到這一頁${$('f_wineName').value.trim() ? '，但現在填的內容不會保留' : ''}。`;
+    return;
+  }
   if (!c?.ok) { renderAiRow(); showErr('wineErr', 'AI 金鑰已超過 30 分鐘、自動清除了。要再用請到「管理 → 智慧辨識」重新貼上。'); return; }
   if (S.aiBusy) return;
   S.aiBusy = true; delete $('aiMsg').dataset.keep; renderAiRow(); $('aiBtn').textContent = '✨ 辨識中…'; $('aiMsg').textContent = '照片傳送中，約需幾秒到十幾秒'; showErr('wineErr', '');

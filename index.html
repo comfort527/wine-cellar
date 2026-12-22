@@ -13,10 +13,10 @@
 <meta name="theme-color" content="#eef0ec" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0f1412" media="(prefers-color-scheme: dark)">
 <title>酒窖</title>
-<link rel="icon" href="icons/favicon.svg?v=20261219m" type="image/svg+xml">
-<link rel="icon" href="icons/favicon-96.png?v=20261219m" sizes="96x96" type="image/png">
-<link rel="apple-touch-icon" href="icons/apple-touch-icon.png?v=20261219m">
-<link rel="manifest" href="manifest.webmanifest?v=20261219m">
+<link rel="icon" href="icons/favicon.svg?v=20261219n" type="image/svg+xml">
+<link rel="icon" href="icons/favicon-96.png?v=20261219n" sizes="96x96" type="image/png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png?v=20261219n">
+<link rel="manifest" href="manifest.webmanifest?v=20261219n">
 <meta name="apple-mobile-web-app-title" content="酒窖">
 <meta name="application-name" content="酒窖">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -24,13 +24,13 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Iansui&family=Noto+Sans+TC:wght@400;500;700&display=swap">
-<link rel="stylesheet" href="style.css?v=20261219m" id="mainCss">
+<link rel="stylesheet" href="style.css?v=20261219n" id="mainCss">
 </head>
 <body class="loading">
 <header class="bar">
  <div class="bar-in">
   <a class="mark" href="#" id="homeLink" aria-label="回到全部酒款">
-   <img class="mark-ic" src="icons/logo.svg?v=20261219m" alt="" width="36" height="40">
+   <img class="mark-ic" src="icons/logo.svg?v=20261219n" alt="" width="36" height="40">
    <span class="mark-t">酒窖</span>
   </a>
   <span class="sync" id="sync"><span class="dot"></span><span id="syncText">讀取中</span></span>
@@ -179,7 +179,7 @@
   <div class="field span"><label for="f_grapes">葡萄品種</label><input id="f_grapes" maxlength="200" placeholder="例如 Pinot Noir；80% Merlot、20% Cabernet Franc"></div>
   <div class="field span"><label for="f_grapeNotes">備註</label><textarea id="f_grapeNotes" maxlength="2000"></textarea><span class="hint keep-hint" id="keepHint" hidden>備註裡有「留存紀念」：照片會蓋上「留存」戳記</span></div>
   <div class="field span"><span class="lbl" id="locLbl">存放位置與瓶數</span><div id="locInputs"></div><div><button type="button" class="small" id="addLoc">＋ 新增位置</button></div><p class="hint">櫃位、層位從清單選擇；要新增名稱請到「管理 → 櫃位／層位」。</p><p class="hint" id="locHint" hidden>要扣除瓶數請用「出庫」，才會留下原因；這裡的瓶數調整會記為「資料修正」。</p></div>
-  <div class="field span" id="newPhotoField"><span class="lbl">酒款照片（最多 4 張）</span><div class="photo-in" data-picker="f"></div><div class="pstrip" id="f_strip"></div><div class="ai-row" id="aiRow" hidden><button type="button" class="ai-btn" id="aiBtn">✨ 智慧辨識</button><span class="hint" id="aiMsg"></span></div><span class="hint">照片會自動壓縮到 200 KB 以內，另存一張小縮圖。第一張是封面。</span></div>
+  <div class="field span" id="newPhotoField"><span class="lbl">酒款照片（最多 4 張）</span><div class="photo-in" data-picker="f"></div><div class="pstrip" id="f_strip"></div><div class="ai-row" id="aiRow" hidden><button type="button" class="ai-btn" id="aiBtn">✨ 智慧辨識</button><span class="hint" id="aiMsg"></span><button type="button" class="small" id="aiGo" hidden>去貼金鑰 ›</button></div><span class="hint">照片會自動壓縮到 200 KB 以內，另存一張小縮圖。第一張是封面。</span></div>
  </div>
  <div class="ferr" id="wineErr" hidden></div>
  <div class="dact"><button type="button" data-close>取消</button><button type="button" id="copyWineBtn" hidden>複製</button><button type="submit" class="primary">儲存資料</button></div>
@@ -240,7 +240,7 @@
  <p id="moveWine" class="strong"></p>
  <fieldset class="locpick" id="m_from"></fieldset>
  <div class="field bn-pick" id="m_bn" hidden></div>
- <div class="field"><span class="lbl">移到哪裡</span><div class="mv-mode" id="mvMode"><button type="button" data-mm="box" aria-pressed="true"><b><img class="bx-ico" src="icons/basket-icon.png?v=20261219m" alt="">先取出</b><small>還沒決定放哪</small></button><button type="button" data-mm="loc" aria-pressed="false"><b>🗄 放到指定櫃位</b><small>選櫃位和層位</small></button></div></div>
+ <div class="field"><span class="lbl">移到哪裡</span><div class="mv-mode" id="mvMode"><button type="button" data-mm="box" aria-pressed="true"><b><img class="bx-ico" src="icons/basket-icon.png?v=20261219n" alt="">先取出</b><small>還沒決定放哪</small></button><button type="button" data-mm="loc" aria-pressed="false"><b>🗄 放到指定櫃位</b><small>選櫃位和層位</small></button></div></div>
  <div class="move-to" id="mvLoc">
   <div class="field"><label for="m_cab">移到櫃位</label><select id="m_cab"></select></div>
   <div class="field"><label for="m_shelf">層位</label><select id="m_shelf"></select></div>
@@ -469,7 +469,7 @@
 
 <div class="toast" id="toast" role="status" hidden></div>
 
-<script src="config.js?v=20261219m"></script>
-<script src="app.js?v=20261219m"></script>
+<script src="config.js?v=20261219n"></script>
+<script src="app.js?v=20261219n"></script>
 </body>
 </html>
