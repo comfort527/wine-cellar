@@ -16122,8 +16122,8 @@
    "revision": 1
   }
  },
- "rev": 1410,
- "updatedAt": "2026-12-22T14:43:17.321Z",
+ "rev": 1411,
+ "updatedAt": "2026-12-22T14:43:30.972Z",
  "pending": [
   {
    "id": "8e9d7a70-b023-4ef0-865b-05d3ba83c210",
@@ -16172,6 +16172,18 @@
    "qty": 1,
    "by": "芝琦",
    "at": "2026-12-22T14:43:15.495Z"
+  },
+  {
+   "id": "f6711cd6-78b9-4907-9b9c-4ed822bd2c85",
+   "photos": [
+    {
+     "photo": "images/pending-1797950607912.jpg",
+     "thumb": "images/pending-1797950607912-t.jpg"
+    }
+   ],
+   "qty": 1,
+   "by": "芝琦",
+   "at": "2026-12-22T14:43:29.553Z"
   }
  ],
  "capacity": {
@@ -16225,7 +16237,6 @@
   }
  },
  "appliedOps": [
-  "531a64d5-4685-4bf2-b856-726d4cc68fb8",
   "915d59ff-cbf4-411a-aa8f-4520a8140534",
   "5f58c3b0-ee59-4671-b75b-1b77fb4701ee",
   "94c2802d-8548-4d2a-9311-0ad008504ca7",
@@ -16324,7 +16335,8 @@
   "eb9dfcd4-e336-4912-9a39-ba5cd79a3e9b",
   "05f9107e-f7ef-4e71-a99e-4c41ce094026",
   "dbd91df7-ea12-487c-a3ee-9ab2a04e1a2e",
-  "b2179da8-1717-4eef-8e9d-84fbe1ea4f54"
+  "b2179da8-1717-4eef-8e9d-84fbe1ea4f54",
+  "4db6b953-f009-4d6e-9316-fdf7d2137ad7"
  ],
  "auditHidden": [
   "51d87ec0bde7de23989673806c3ed9a26164ec0b",
