@@ -16136,22 +16136,9 @@
    "revision": 1
   }
  },
- "rev": 1422,
- "updatedAt": "2026-12-22T15:04:44.546Z",
- "pending": [
-  {
-   "id": "21d6c819-3f58-4c4b-a39b-51347d005009",
-   "photos": [
-    {
-     "photo": "images/pending-1797950536998.jpg",
-     "thumb": "images/pending-1797950536998-t.jpg"
-    }
-   ],
-   "qty": 1,
-   "by": "芝琦",
-   "at": "2026-12-22T14:42:18.785Z"
-  }
- ],
+ "rev": 1423,
+ "updatedAt": "2026-12-22T15:05:19.290Z",
+ "pending": [],
  "capacity": {
   "7樓SUB": {
    "第1層": 10,
