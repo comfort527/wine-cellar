@@ -15954,9 +15954,29 @@
    "revision": 1
   }
  },
- "rev": 1393,
- "updatedAt": "2026-12-22T14:30:40.636Z",
- "pending": [],
+ "rev": 1394,
+ "updatedAt": "2026-12-22T14:32:05.219Z",
+ "pending": [
+  {
+   "id": "36fe8ec0-b98d-40da-943e-be50471ffb76",
+   "photos": [
+    {
+     "photo": "images/pending-1797949922926.jpg",
+     "thumb": "images/pending-1797949922926-t.jpg"
+    }
+   ],
+   "qty": 1,
+   "locations": [
+    {
+     "cabinet": "7樓小冰箱",
+     "shelf": "冷藏區",
+     "quantity": 1
+    }
+   ],
+   "by": "芝琦",
+   "at": "2026-12-22T14:32:03.828Z"
+  }
+ ],
  "capacity": {
   "7樓SUB": {
    "第1層": 10,
@@ -16008,7 +16028,6 @@
   }
  },
  "appliedOps": [
-  "450b10c9-2963-413b-8b06-321241e18b6f",
   "3b593bce-049f-4f39-b07a-3245a0627d98",
   "ea008313-6e3d-42d4-b889-36e750064704",
   "77ec9c96-2818-4c73-a84b-b8e741f2acf8",
@@ -16107,7 +16126,8 @@
   "dbe2797f-0a56-4dcd-8559-9903a1a5cab2",
   "83659620-8dd5-4378-a7f1-b40f17bd8465",
   "4860e19a-be4a-467e-8867-46e4126aa89d",
-  "579fdb06-2cd4-4b0d-b0df-4254151f4ee4"
+  "579fdb06-2cd4-4b0d-b0df-4254151f4ee4",
+  "d64e0626-2875-42c2-9394-65d862d2d5de"
  ],
  "auditHidden": [
   "51d87ec0bde7de23989673806c3ed9a26164ec0b",
