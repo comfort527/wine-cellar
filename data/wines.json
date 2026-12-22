@@ -1225,14 +1225,12 @@
     {
      "cabinet": "8樓右LB",
      "shelf": "第3層",
-     "quantity": 6,
+     "quantity": 4,
      "bottles": [
       55,
       56,
       57,
-      58,
-      59,
-      62
+      58
      ]
     },
     {
@@ -1247,10 +1245,10 @@
    "origin": "France",
    "photo": "images/W024-1794286899564.jpg",
    "referencePrice": 1485,
-   "revision": 17,
+   "revision": 18,
    "source": "購",
    "status": "active",
-   "updatedAt": "2026-12-22T06:58:27.550Z",
+   "updatedAt": "2026-12-22T07:00:00.924Z",
    "updatedBy": "芝琦",
    "vintage": "2022",
    "volume": "750ml",
@@ -1377,6 +1375,20 @@
      ],
      "by": "芝琦",
      "at": "2026-12-22T02:58:16.197Z"
+    },
+    {
+     "date": "2026-12-22",
+     "type": "送禮",
+     "reason": "VP",
+     "qty": 2,
+     "cabinet": "8樓右LB",
+     "shelf": "第3層",
+     "bottles": [
+      59,
+      62
+     ],
+     "by": "芝琦",
+     "at": "2026-12-22T07:00:00.924Z"
     }
    ]
   },
@@ -15586,8 +15598,8 @@
    "priority": 4
   }
  },
- "rev": 1364,
- "updatedAt": "2026-12-22T06:58:27.551Z",
+ "rev": 1365,
+ "updatedAt": "2026-12-22T07:00:00.925Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
@@ -15640,7 +15652,6 @@
   }
  },
  "appliedOps": [
-  "5cdf0df5-0a5d-4701-923f-a04fab9f698a",
   "ec57c674-8c02-4455-923f-015d6721a34b",
   "61a779ac-11f6-4528-87f4-e8a13e4d93ce",
   "143ee3b0-4e9f-4c15-bda4-251e23e685f4",
@@ -15739,7 +15750,8 @@
   "a52170c1-badf-424f-bb8f-70b106a8bb17",
   "9e1c30c5-baee-4a6c-a299-c064b88b0105",
   "188222db-9328-4512-8713-94a8d3be4345",
-  "b477b4fd-af2f-4aed-a52b-c9fd69050463"
+  "b477b4fd-af2f-4aed-a52b-c9fd69050463",
+  "2a3ffe0b-871e-4e8f-bc4c-36c4d6089e87"
  ],
  "auditHidden": [
   "51d87ec0bde7de23989673806c3ed9a26164ec0b",
