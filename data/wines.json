@@ -16009,7 +16009,7 @@
   },
   "W303": {
    "wineName": "Wolf Blass Private Release Chardonnay",
-   "wineryRegion": "Wolf Blass",
+   "wineryRegion": "Wolf Blass/Australia",
    "vintage": "2025",
    "entryDate": "",
    "drinkWindow": "",
@@ -16019,7 +16019,7 @@
    "volume": "750ml",
    "source": "",
    "color": "white",
-   "referencePrice": null,
+   "referencePrice": "$400-500",
    "locations": [
     {
      "cabinet": "7樓小冰箱",
@@ -16041,9 +16041,9 @@
    "status": "active",
    "createdAt": "2026-12-22T14:36:56.913Z",
    "createdBy": "芝琦",
-   "updatedAt": "2026-12-22T14:37:29.535Z",
+   "updatedAt": "2026-12-22T14:39:54.707Z",
    "updatedBy": "芝琦",
-   "revision": 2
+   "revision": 3
   },
   "W304": {
    "wineName": "Chablis Premier Cru Côte de Jouan",
@@ -16084,8 +16084,8 @@
    "revision": 1
   }
  },
- "rev": 1404,
- "updatedAt": "2026-12-22T14:38:55.153Z",
+ "rev": 1405,
+ "updatedAt": "2026-12-22T14:39:54.708Z",
  "pending": [
   {
    "id": "a92b36f9-aa2a-4ef2-bb17-60a598068c04",
