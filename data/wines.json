@@ -1984,12 +1984,8 @@
     {
      "cabinet": "行館大酒冰箱",
      "shelf": "最下層",
-     "quantity": 5,
+     "quantity": 1,
      "bottles": [
-      89,
-      90,
-      91,
-      92,
       93
      ]
     }
@@ -1997,11 +1993,11 @@
    "origin": "Spain",
    "photo": "images/W038-1794287601736.jpg",
    "referencePrice": 930,
-   "revision": 10,
+   "revision": 11,
    "source": "贈",
    "status": "active",
-   "updatedAt": "2026-12-21T08:18:45.446Z",
-   "updatedBy": "Claude",
+   "updatedAt": "2026-12-22T03:07:48.870Z",
+   "updatedBy": "芝琦",
    "vintage": "2013",
    "volume": "750ml",
    "wineName": "Selección Especial/RIOJA",
@@ -2032,6 +2028,22 @@
      "shelf": "最下層",
      "by": "芝琦",
      "at": "2026-12-15T04:15:02.720Z"
+    },
+    {
+     "date": "2026-12-22",
+     "type": "送禮",
+     "reason": "VP",
+     "qty": 4,
+     "cabinet": "行館大酒冰箱",
+     "shelf": "最下層",
+     "bottles": [
+      89,
+      90,
+      91,
+      92
+     ],
+     "by": "芝琦",
+     "at": "2026-12-22T03:07:48.870Z"
     }
    ],
    "grapes": "Tempranillo"
@@ -15538,8 +15550,8 @@
    "priority": 4
   }
  },
- "rev": 1361,
- "updatedAt": "2026-12-22T03:07:09.488Z",
+ "rev": 1362,
+ "updatedAt": "2026-12-22T03:07:48.871Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
@@ -15592,7 +15604,6 @@
   }
  },
  "appliedOps": [
-  "7f98fb79-6bb5-4c8f-9004-d97609f78cff",
   "975d64c2-192b-41b5-8524-baf2185e0468",
   "eeba679f-0317-473a-9a87-fac1ad6b14ac",
   "5cdf0df5-0a5d-4701-923f-a04fab9f698a",
@@ -15691,7 +15702,8 @@
   "bcb7feab-6cb8-4bf9-8377-595dc6a279a8",
   "d4014758-5795-4f96-9f72-ecfeb9acfcf5",
   "c1a059ca-4e44-437f-9e1a-51559ca28c23",
-  "a52170c1-badf-424f-bb8f-70b106a8bb17"
+  "a52170c1-badf-424f-bb8f-70b106a8bb17",
+  "9e1c30c5-baee-4a6c-a299-c064b88b0105"
  ],
  "auditHidden": [
   "51d87ec0bde7de23989673806c3ed9a26164ec0b",
