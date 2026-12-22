@@ -15667,10 +15667,48 @@
     "at": "2026-12-22T02:56:10.550Z"
    },
    "priority": 4
+  },
+  "W295": {
+   "wineName": "Tambo Sauvignon Blanc",
+   "wineryRegion": "Tambo/Valle del Maule",
+   "vintage": "2025",
+   "entryDate": "",
+   "drinkWindow": "",
+   "grapes": "Sauvignon Blanc",
+   "grapeNotes": "",
+   "origin": "Chile",
+   "volume": "750ml",
+   "source": "購",
+   "color": "white",
+   "referencePrice": null,
+   "locations": [
+    {
+     "cabinet": "7樓小冰箱",
+     "shelf": "冷藏區",
+     "quantity": 1,
+     "bottles": [
+      513
+     ]
+    }
+   ],
+   "photo": "images/new-1797947702328.jpg",
+   "thumb": "images/new-1797947702328-t.jpg",
+   "photos": [
+    {
+     "photo": "images/new-1797947702328.jpg",
+     "thumb": "images/new-1797947702328-t.jpg"
+    }
+   ],
+   "status": "active",
+   "createdAt": "2026-12-22T13:55:06.347Z",
+   "createdBy": "芝琦",
+   "updatedAt": "2026-12-22T13:55:06.347Z",
+   "updatedBy": "芝琦",
+   "revision": 1
   }
  },
- "rev": 1378,
- "updatedAt": "2026-12-22T13:43:27.180Z",
+ "rev": 1379,
+ "updatedAt": "2026-12-22T13:55:06.347Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
@@ -15846,5 +15884,5 @@
   "091ffe44579571b496f3bc2a920d1ffceaac1390",
   "350f5dba9c425ec8d0f7c4f2348fa684c0feeb41"
  ],
- "nextBottle": 513
+ "nextBottle": 514
 }
