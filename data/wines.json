@@ -1223,15 +1223,6 @@
      ]
     },
     {
-     "cabinet": "行館大酒冰箱",
-     "shelf": "第7層",
-     "quantity": 2,
-     "bottles": [
-      60,
-      61
-     ]
-    },
-    {
      "cabinet": "7樓常溫區",
      "shelf": "整櫃",
      "quantity": 2,
@@ -1239,16 +1230,27 @@
       62,
       63
      ]
+    },
+    {
+     "cabinet": "取出待放",
+     "shelf": "原 行館大酒冰箱 第7層",
+     "quantity": 2,
+     "bottles": [
+      60,
+      61
+     ],
+     "boxAt": "2026-12-22",
+     "boxBy": "芝琦"
     }
    ],
    "origin": "France",
    "photo": "images/W024-1794286899564.jpg",
    "referencePrice": 1485,
-   "revision": 13,
+   "revision": 14,
    "source": "購",
    "status": "active",
-   "updatedAt": "2026-12-18T15:53:21.212Z",
-   "updatedBy": "阿奇",
+   "updatedAt": "2026-12-22T02:42:32.853Z",
+   "updatedBy": "芝琦",
    "vintage": "2022",
    "volume": "750ml",
    "wineName": "Le Clos",
@@ -1303,6 +1305,25 @@
      "note": "",
      "by": "芝琦",
      "at": "2026-12-10T10:25:22.169Z"
+    },
+    {
+     "date": "2026-12-22",
+     "qty": 2,
+     "from": {
+      "cabinet": "行館大酒冰箱",
+      "shelf": "第7層"
+     },
+     "to": {
+      "cabinet": "取出待放",
+      "shelf": "原 行館大酒冰箱 第7層"
+     },
+     "bottles": [
+      60,
+      61
+     ],
+     "note": "",
+     "by": "芝琦",
+     "at": "2026-12-22T02:42:32.853Z"
     }
    ]
   },
@@ -15441,8 +15462,8 @@
    }
   }
  },
- "rev": 1349,
- "updatedAt": "2026-12-21T13:24:39.896Z",
+ "rev": 1350,
+ "updatedAt": "2026-12-22T02:42:32.854Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
@@ -15589,7 +15610,8 @@
   "30f4a15f-e863-4efd-b65d-92b45d55a240",
   "184b2146-3ae9-47df-aa19-49fa7fb80f6c",
   "b2b88822-a301-4f98-af27-9dbfc6d491fb",
-  "866a7312-d6c8-486b-8478-489c7b6cb04d"
+  "866a7312-d6c8-486b-8478-489c7b6cb04d",
+  "2afbf4eb-2947-4928-8bc0-a334e15a3def"
  ],
  "auditHidden": [
   "51d87ec0bde7de23989673806c3ed9a26164ec0b",
