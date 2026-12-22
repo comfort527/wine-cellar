@@ -15705,10 +15705,48 @@
    "updatedAt": "2026-12-22T13:55:06.347Z",
    "updatedBy": "芝琦",
    "revision": 1
+  },
+  "W296": {
+   "wineName": "Banrock Station Chardonnay",
+   "wineryRegion": "Banrock Station / Riverland South Australia",
+   "vintage": "2024",
+   "entryDate": "2026-12-22",
+   "drinkWindow": "",
+   "grapes": "Chardonnay",
+   "grapeNotes": "",
+   "origin": "Australia",
+   "volume": "750ml",
+   "source": "",
+   "color": "white",
+   "referencePrice": null,
+   "locations": [
+    {
+     "cabinet": "7樓小冰箱",
+     "shelf": "冷藏區",
+     "quantity": 1,
+     "bottles": [
+      514
+     ]
+    }
+   ],
+   "photo": "images/new-1797948780635.jpg",
+   "thumb": "images/new-1797948780635-t.jpg",
+   "photos": [
+    {
+     "photo": "images/new-1797948780635.jpg",
+     "thumb": "images/new-1797948780635-t.jpg"
+    }
+   ],
+   "status": "active",
+   "createdAt": "2026-12-22T14:13:07.186Z",
+   "createdBy": "芝琦",
+   "updatedAt": "2026-12-22T14:13:07.186Z",
+   "updatedBy": "芝琦",
+   "revision": 1
   }
  },
- "rev": 1379,
- "updatedAt": "2026-12-22T13:55:06.347Z",
+ "rev": 1380,
+ "updatedAt": "2026-12-22T14:13:07.189Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
@@ -15884,5 +15922,5 @@
   "091ffe44579571b496f3bc2a920d1ffceaac1390",
   "350f5dba9c425ec8d0f7c4f2348fa684c0feeb41"
  ],
- "nextBottle": 514
+ "nextBottle": 515
 }
