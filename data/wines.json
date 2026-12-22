@@ -15743,10 +15743,48 @@
    "updatedAt": "2026-12-22T14:13:07.186Z",
    "updatedBy": "芝琦",
    "revision": 1
+  },
+  "W297": {
+   "wineName": "Koenig Vineyards Riesling Icewine",
+   "wineryRegion": "Koenig Vineyards/Snake River Valley",
+   "vintage": "2010",
+   "entryDate": "2026-12-22",
+   "drinkWindow": "",
+   "grapes": "Riesling",
+   "grapeNotes": "",
+   "origin": "United States",
+   "volume": "750ml",
+   "source": "",
+   "color": "sweet",
+   "referencePrice": null,
+   "locations": [
+    {
+     "cabinet": "7樓小冰箱",
+     "shelf": "冷藏區",
+     "quantity": 1,
+     "bottles": [
+      515
+     ]
+    }
+   ],
+   "photo": "images/new-1797948879438.jpg",
+   "thumb": "images/new-1797948879438-t.jpg",
+   "photos": [
+    {
+     "photo": "images/new-1797948879438.jpg",
+     "thumb": "images/new-1797948879438-t.jpg"
+    }
+   ],
+   "status": "active",
+   "createdAt": "2026-12-22T14:14:42.469Z",
+   "createdBy": "芝琦",
+   "updatedAt": "2026-12-22T14:14:42.469Z",
+   "updatedBy": "芝琦",
+   "revision": 1
   }
  },
- "rev": 1380,
- "updatedAt": "2026-12-22T14:13:07.189Z",
+ "rev": 1381,
+ "updatedAt": "2026-12-22T14:14:42.470Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
@@ -15922,5 +15960,5 @@
   "091ffe44579571b496f3bc2a920d1ffceaac1390",
   "350f5dba9c425ec8d0f7c4f2348fa684c0feeb41"
  ],
- "nextBottle": 515
+ "nextBottle": 516
 }
