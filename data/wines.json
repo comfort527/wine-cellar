@@ -16009,9 +16009,9 @@
   },
   "W303": {
    "wineName": "Wolf Blass Private Release Chardonnay",
-   "wineryRegion": "Wolf Blass/Australia",
+   "wineryRegion": "Wolf Blass",
    "vintage": "2025",
-   "entryDate": "2026-12-22",
+   "entryDate": "",
    "drinkWindow": "",
    "grapes": "Chardonnay",
    "grapeNotes": "",
@@ -16041,13 +16041,13 @@
    "status": "active",
    "createdAt": "2026-12-22T14:36:56.913Z",
    "createdBy": "芝琦",
-   "updatedAt": "2026-12-22T14:36:56.913Z",
+   "updatedAt": "2026-12-22T14:37:29.535Z",
    "updatedBy": "芝琦",
-   "revision": 1
+   "revision": 2
   }
  },
- "rev": 1400,
- "updatedAt": "2026-12-22T14:36:56.914Z",
+ "rev": 1401,
+ "updatedAt": "2026-12-22T14:37:29.536Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
