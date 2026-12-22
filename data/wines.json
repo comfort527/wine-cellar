@@ -15895,31 +15895,49 @@
    "updatedAt": "2026-12-22T14:28:20.413Z",
    "updatedBy": "芝琦",
    "revision": 1
-  }
- },
- "rev": 1390,
- "updatedAt": "2026-12-22T14:28:20.414Z",
- "pending": [
-  {
-   "id": "df9dfdc0-d86b-4f36-b26f-62661d253901",
+  },
+  "W301": {
+   "wineName": "Yeringberg Chardonnay",
+   "wineryRegion": "Yeringberg/Yarra Valley",
+   "vintage": "2023",
+   "entryDate": "2026-12-22",
+   "drinkWindow": "",
+   "grapes": "Chardonnay",
+   "grapeNotes": "",
+   "origin": "Australia",
+   "volume": "750ml",
+   "source": "",
+   "color": "white",
+   "referencePrice": null,
+   "locations": [
+    {
+     "cabinet": "7樓小冰箱",
+     "shelf": "冷藏區",
+     "quantity": 1,
+     "bottles": [
+      519
+     ]
+    }
+   ],
+   "photo": "images/pending-1797949645438.jpg",
+   "thumb": "images/pending-1797949645438-t.jpg",
    "photos": [
     {
      "photo": "images/pending-1797949645438.jpg",
      "thumb": "images/pending-1797949645438-t.jpg"
     }
    ],
-   "qty": 1,
-   "locations": [
-    {
-     "cabinet": "7樓小冰箱",
-     "shelf": "冷藏區",
-     "quantity": 1
-    }
-   ],
-   "by": "芝琦",
-   "at": "2026-12-22T14:27:26.983Z"
+   "status": "active",
+   "createdAt": "2026-12-22T14:28:48.216Z",
+   "createdBy": "芝琦",
+   "updatedAt": "2026-12-22T14:28:48.216Z",
+   "updatedBy": "芝琦",
+   "revision": 1
   }
- ],
+ },
+ "rev": 1391,
+ "updatedAt": "2026-12-22T14:28:48.217Z",
+ "pending": [],
  "capacity": {
   "7樓SUB": {
    "第1層": 10,
@@ -16094,5 +16112,5 @@
   "091ffe44579571b496f3bc2a920d1ffceaac1390",
   "350f5dba9c425ec8d0f7c4f2348fa684c0feeb41"
  ],
- "nextBottle": 519
+ "nextBottle": 520
 }
