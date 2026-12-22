@@ -2472,11 +2472,8 @@
     {
      "cabinet": "行館大酒冰箱",
      "shelf": "第3層",
-     "quantity": 2,
-     "bottles": [
-      135,
-      136
-     ]
+     "quantity": 0,
+     "bottles": []
     },
     {
      "cabinet": "7樓CAF",
@@ -2490,11 +2487,11 @@
    "origin": "South Africa",
    "photo": "images/W049-1794286963760.jpg",
    "referencePrice": 1830,
-   "revision": 14,
+   "revision": 15,
    "source": "購",
    "status": "active",
-   "updatedAt": "2026-12-21T08:18:45.446Z",
-   "updatedBy": "Claude",
+   "updatedAt": "2026-12-22T03:06:42.600Z",
+   "updatedBy": "芝琦",
    "vintage": "2020",
    "volume": "750ml",
    "wineName": "Rhodium",
@@ -2539,6 +2536,20 @@
      "at": "2026-12-17T11:27:14.378Z",
      "editedAt": "2026-12-18T01:12:27.731Z",
      "editedBy": "廖炎鴻"
+    },
+    {
+     "date": "2026-12-22",
+     "type": "送禮",
+     "reason": "VP",
+     "qty": 2,
+     "cabinet": "行館大酒冰箱",
+     "shelf": "第3層",
+     "bottles": [
+      135,
+      136
+     ],
+     "by": "芝琦",
+     "at": "2026-12-22T03:06:42.600Z"
     }
    ],
    "moves": [
@@ -15515,8 +15526,8 @@
    "priority": 4
   }
  },
- "rev": 1359,
- "updatedAt": "2026-12-22T02:58:16.198Z",
+ "rev": 1360,
+ "updatedAt": "2026-12-22T03:06:42.600Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
@@ -15666,7 +15677,8 @@
   "866a7312-d6c8-486b-8478-489c7b6cb04d",
   "2afbf4eb-2947-4928-8bc0-a334e15a3def",
   "bcb7feab-6cb8-4bf9-8377-595dc6a279a8",
-  "d4014758-5795-4f96-9f72-ecfeb9acfcf5"
+  "d4014758-5795-4f96-9f72-ecfeb9acfcf5",
+  "c1a059ca-4e44-437f-9e1a-51559ca28c23"
  ],
  "auditHidden": [
   "51d87ec0bde7de23989673806c3ed9a26164ec0b",
