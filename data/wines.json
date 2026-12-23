@@ -15836,7 +15836,8 @@
     "source": "Gemini（gemini-robotics-er-2-preview）",
     "by": "芝琦",
     "at": "2026-12-22T14:47:02.397Z"
-   }
+   },
+   "priority": 4
   },
   "W297": {
    "wineName": "Koenig Vineyards Riesling Icewine",
@@ -16210,7 +16211,7 @@
    "revision": 1
   }
  },
- "rev": 1445,
+ "rev": 1446,
  "updatedAt": "2026-12-23T02:39:35.997Z",
  "pending": [],
  "capacity": {
