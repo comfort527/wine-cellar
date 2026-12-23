@@ -2910,19 +2910,17 @@
     {
      "cabinet": "7樓CAF",
      "shelf": "整櫃",
-     "quantity": 1,
-     "bottles": [
-      154
-     ]
+     "quantity": 0,
+     "bottles": []
     }
    ],
    "origin": "Spain",
    "photo": "images/W056-1794535168974.jpg",
    "referencePrice": 1704,
-   "revision": 11,
+   "revision": 12,
    "source": "贈",
    "status": "active",
-   "updatedAt": "2026-12-21T12:03:21.160Z",
+   "updatedAt": "2026-12-23T12:01:25.604Z",
    "updatedBy": "芝琦",
    "vintage": "2016",
    "volume": "750ml",
@@ -2946,6 +2944,19 @@
      "shelf": "第6層",
      "by": "芝琦",
      "at": "2026-11-24T11:26:38.539Z"
+    },
+    {
+     "date": "2026-12-23",
+     "type": "自飲",
+     "reason": "",
+     "qty": 1,
+     "cabinet": "7樓CAF",
+     "shelf": "整櫃",
+     "bottles": [
+      154
+     ],
+     "by": "芝琦",
+     "at": "2026-12-23T12:01:25.604Z"
     }
    ],
    "ins": [
@@ -16321,8 +16332,8 @@
    "priority": 3
   }
  },
- "rev": 1503,
- "updatedAt": "2026-12-23T11:43:22.362Z",
+ "rev": 1504,
+ "updatedAt": "2026-12-23T12:01:25.605Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
@@ -16375,7 +16386,6 @@
   }
  },
  "appliedOps": [
-  "84504086-4805-461b-b8dd-88be88a5e53c",
   "f1429aa9-bf34-49c6-9b20-ba2a4800a25c",
   "e3966cfa-6a8b-44f5-860d-b768014a4b62",
   "6876b42f-9d92-46ba-b832-94f955b48598",
@@ -16474,7 +16484,8 @@
   "f2ad7719-301b-4daf-a3eb-f696ed35379e",
   "0ecfda33-094e-4a71-82c8-e22a122acb7e",
   "9a4a70f4-8ad2-4a0c-8163-06bc18ed0df7",
-  "31540548-a863-4071-829d-53db40349d01"
+  "31540548-a863-4071-829d-53db40349d01",
+  "a868d756-31ac-49fd-a6f8-2a66abd0f97b"
  ],
  "auditHidden": [
   "51d87ec0bde7de23989673806c3ed9a26164ec0b",
