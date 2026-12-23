@@ -16020,7 +16020,8 @@
     "source": "Gemini（gemini-robotics-er-2-preview）",
     "by": "芝琦",
     "at": "2026-12-23T03:45:22.602Z"
-   }
+   },
+   "priority": 4
   },
   "W301": {
    "wineName": "Yeringberg Chardonnay",
@@ -16235,7 +16236,7 @@
    "revision": 1
   }
  },
- "rev": 1461,
+ "rev": 1462,
  "updatedAt": "2026-12-23T03:45:22.603Z",
  "pending": [],
  "capacity": {
