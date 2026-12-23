@@ -16196,34 +16196,9 @@
    "revision": 1
   }
  },
- "rev": 1438,
- "updatedAt": "2026-12-23T01:04:56.556Z",
- "pending": [
-  {
-   "id": "d78630b2-b71a-4421-86b1-2a7f5295a750",
-   "photos": [
-    {
-     "photo": "images/pending-1797954342995.jpg",
-     "thumb": "images/pending-1797954342995-t.jpg"
-    }
-   ],
-   "qty": 1,
-   "ai": {
-    "wineName": "Meursault Perrières Premier Cru",
-    "wineryRegion": "Bouchard Père & Fils / Meursault Premier Cru",
-    "vintage": "2005",
-    "origin": "France",
-    "grapes": "Chardonnay",
-    "color": "white",
-    "uncertain": [
-     "volume",
-     "grapes"
-    ]
-   },
-   "by": "芝琦",
-   "at": "2026-12-22T15:45:53.010Z"
-  }
- ],
+ "rev": 1439,
+ "updatedAt": "2026-12-23T01:05:02.801Z",
+ "pending": [],
  "capacity": {
   "7樓SUB": {
    "第1層": 10,
