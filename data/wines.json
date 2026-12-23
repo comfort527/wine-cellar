@@ -16126,7 +16126,8 @@
     "source": "Gemini（gemini-robotics-er-2-preview）",
     "by": "芝琦",
     "at": "2026-12-23T03:48:45.992Z"
-   }
+   },
+   "priority": 4
   },
   "W303": {
    "wineName": "Wolf Blass Private Release Chardonnay",
@@ -16243,7 +16244,7 @@
    "revision": 1
   }
  },
- "rev": 1466,
+ "rev": 1467,
  "updatedAt": "2026-12-23T03:48:45.993Z",
  "pending": [],
  "capacity": {
