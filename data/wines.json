@@ -16155,33 +16155,9 @@
    "revision": 1
   }
  },
- "rev": 1425,
- "updatedAt": "2026-12-23T00:59:12.251Z",
+ "rev": 1426,
+ "updatedAt": "2026-12-23T00:59:32.554Z",
  "pending": [
-  {
-   "id": "c0d8b8b6-09a4-4a16-9f5f-d384c32cd23b",
-   "photos": [
-    {
-     "photo": "images/pending-1797954351887.jpg",
-     "thumb": "images/pending-1797954351887-t.jpg"
-    }
-   ],
-   "qty": 1,
-   "ai": {
-    "wineName": "Auxey-Duresses",
-    "wineryRegion": "Leflaive & Associés / Auxey-Duresses",
-    "vintage": "2022",
-    "origin": "France",
-    "grapes": "Chardonnay",
-    "color": "white",
-    "uncertain": [
-     "volume",
-     "grapes"
-    ]
-   },
-   "by": "芝琦",
-   "at": "2026-12-22T15:45:53.010Z"
-  },
   {
    "id": "c0aaf995-10aa-4778-8536-eee415105443",
    "photos": [
