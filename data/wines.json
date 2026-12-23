@@ -16011,9 +16011,16 @@
    "status": "active",
    "createdAt": "2026-12-22T14:28:20.413Z",
    "createdBy": "芝琦",
-   "updatedAt": "2026-12-22T14:29:05.739Z",
+   "updatedAt": "2026-12-23T03:45:22.602Z",
    "updatedBy": "芝琦",
-   "revision": 2
+   "revision": 3,
+   "assess": {
+    "text": "結論：這支酒屬於即飲型、強調新鮮果香的白酒，目前正值最佳適飲期的高峰，建議盡快飲用以享受其最迷人的酸度與熱帶水果香氣。\n\n年份背景\n南非的2025年份被普遍公認為是一個品質卓越的年份。該生長季初期有較多雨水，為土壤儲備了充足水分，隨後經歷了溫和、乾燥的夏季，使葡萄得以緩慢且均勻地成熟，並完美保留了亮麗的酸度與香氣。這款酒以100%的蘇維翁白（Sauvignon Blanc）釀造，並於溫控的不鏽鋼罐中進行發酵，不經過橡木桶陳年，以最大限度地保留其清爽、純淨的果香特質 [Jancis Robinson](https://www.jancisrobinson.com)。\n\n專業酒評\n查不到2025年份這支酒的專業品飲紀錄，因此本篇適飲期評估為推估。\n\n適飲階段\n階段\t估計時間\n適飲高峰期\t2025年至2027年\n衰退期\t2028年以後\n\n這款蘇維翁白酒的釀造旨在呈現新鮮活潑的熱帶水果、柑橘和青草香氣 [vingruppen](https://www.vingruppen.se)。由於沒有經過橡木桶陳年，其架構與風味不具備長期陳年的潛力。隨著裝瓶後時間推移，其標誌性的清脆酸度與芳香會逐漸淡化，因此建議在採收後的1至2年內（即2027年底前）儘速飲用完畢。\n\n酒莊定位\nNederburg（尼德堡）是南非歷史最悠久且最著名的酒莊之一，以其出色的性價比與豐富的產品線著稱 [wine-searcher](https://www.wine-searcher.com)。「56 Hundred」系列屬於酒莊的入門級或日常飲用系列，得名自酒莊創辦人於1791年購買酒莊土地時所支付的5600基爾德（Guilders）。此系列的風格以果香主導、清爽活潑且易於親近為主，並不適合長期陳年。\n\n開瓶建議\n醒酒：不需要醒酒，開瓶即可直接飲用。\n溫度：建議冰鎮至 8-10°C 飲用，最能展現其清爽的酸度。\n搭配：適合搭配海鮮沙拉、生蠔、烤魚或各式山羊乳酪。\n\n開瓶前先檢查\n液面：若從酒瓶外觀觀察，酒液液面高度應在瓶頸上方正常位置。\n軟木塞：本酒款採用金屬螺旋蓋，無軟木塞乾燥、漏酒或發霉的問題。\n酒色：清澈亮麗的淡稻草黃色，若出現混濁或明顯黃褐色，代表酒質可能已氧化衰退。\n\n資料來源\n[wine-searcher.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGk54mxg8Ne2cTJ9NFMmgpimLLnuyxG3ktYGCUR12mQ7hjecrYQ-KAJYBBAfmmG5eRNFb5Gk-ayL7hltAyKOfsiVD1gxaQ7ytg4noyDV_22HnI8zSaix8DGCXlQ_37jkEpUSOjBWUTZxGW_ATaOOM__aqeyYxtwBK3ui6ii1_9nzGcjKXULOkK-Ke0WdvAFfb7AYYM-86L3UhtiaaYf4sXx3JnG)\n[supercellar.ae](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHV2BTwUMv8Mfb7ed_sgewovcchaCTy5Bfwl4WwHfz8SI21xdNq01SqFPW9Ic3SL6iLOtiHz6K2CfYsbP07jINtDbSB613I9KG2enx3lpuTNbVMIb3b9-ZmW90QicE2bJ9mBA_WRgAVnyMvY5NrD6eSNiSVkWj1tEk=)",
+    "verdict": "now",
+    "source": "Gemini（gemini-robotics-er-2-preview）",
+    "by": "芝琦",
+    "at": "2026-12-23T03:45:22.602Z"
+   }
   },
   "W301": {
    "wineName": "Yeringberg Chardonnay",
@@ -16228,8 +16235,8 @@
    "revision": 1
   }
  },
- "rev": 1460,
- "updatedAt": "2026-12-23T03:43:55.184Z",
+ "rev": 1461,
+ "updatedAt": "2026-12-23T03:45:22.603Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
