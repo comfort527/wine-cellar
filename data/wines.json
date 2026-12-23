@@ -15974,7 +15974,8 @@
     "source": "Gemini（gemini-robotics-er-2-preview）",
     "by": "芝琦",
     "at": "2026-12-23T03:43:41.092Z"
-   }
+   },
+   "priority": 4
   },
   "W300": {
    "wineName": "56 Hundred Sauvignon Blanc",
@@ -16227,7 +16228,7 @@
    "revision": 1
   }
  },
- "rev": 1459,
+ "rev": 1460,
  "updatedAt": "2026-12-23T03:43:55.184Z",
  "pending": [],
  "capacity": {
