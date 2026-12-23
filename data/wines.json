@@ -16136,7 +16136,7 @@
    "entryDate": "",
    "drinkWindow": "",
    "grapes": "Chardonnay",
-   "grapeNotes": "",
+   "grapeNotes": "這支酒屬於清新易飲、強調鮮明果香的日常餐酒，目前正值最佳的黃金高峰期，建議盡快開瓶飲用以享受其活潑、清爽的風味。",
    "origin": "Australia",
    "volume": "750ml",
    "source": "",
@@ -16163,9 +16163,9 @@
    "status": "active",
    "createdAt": "2026-12-22T14:36:56.913Z",
    "createdBy": "芝琦",
-   "updatedAt": "2026-12-23T03:52:00.203Z",
+   "updatedAt": "2026-12-23T03:52:19.773Z",
    "updatedBy": "芝琦",
-   "revision": 4,
+   "revision": 5,
    "assess": {
     "text": "結論：這支酒屬於清新易飲、強調鮮明果香的日常餐酒，目前正值最佳的黃金高峰期，建議盡快開瓶飲用以享受其活潑、清爽的風味。\n\n年份背景\n澳洲 2025 年份的氣候生長季大致穩定。這款 Private Release Chardonnay 秉持著酒莊創辦人的釀酒理念，旨在打造風格現代、親和力十足且適合在任何用餐場合開瓶的白葡萄酒 [1.3]。釀造上主要以不鏽鋼槽發酵來保留西洋梨、白桃等純粹的水果香氣，並在製程中給予極輕微的橡木桶接觸，為酒體增添微弱的辛香料感與溫和奶油感 [1.1]。\n[Wolf Blass 官網](https://www.wolfblass.com)\n\n專業酒評\n查不到這年份這支酒的專業酒評分數 [1.6]。\n由於此酒款為酒莊定位在每日大眾佐餐的入門餐酒，各家主流酒評通常不對此類主打即飲的酒款進行正式評分。\n[Wine-Searcher](https://www.wine-searcher.com)\n\n適飲階段\n階段\t估計時間\n適飲期起\t2025\n高峰期\t2026–2028\n適飲期終\t2028\n此適飲時間表是根據酒款定位推估。這款酒屬於 Wolf Blass 的 Private Release 入門白葡萄酒，其風格主打清爽果香、柔和酸度與即開即飲特性 [1.7]。此類強調果香而少有厚重橡木桶影響的日常 Chardonnay，通常在出廠後的 1 到 3 年內（約 2025 至 2028 年）擁有最飽滿的鮮活果香。隨著時間推移，新鮮的核果酸度與水果風味會逐漸減弱，因此不建議繼續存放，應在 2028 年底前飲用完畢。\n\n酒莊定位\n禾富酒莊（Wolf Blass）創立於 1966 年，是南澳非常具有代表性、享譽國際且規模龐大的現代化酒莊 [1.3]。其旗下產品分級鮮明 [1.3]，而 Private Release 屬於定位在大眾入門、強調輕鬆無負擔且極其平易近人的每日日常餐酒，不適合長期陳放 [1.3, 1.7]。\n\n開瓶建議\n醒酒：不需要醒酒，開瓶後即可直接飲用。\n溫度：建議冰鎮至攝氏 8 到 10 度，風味最為清爽怡人。\n搭配：適合搭配烤雞、清蒸海鮮、烤魚、沙拉或奶油義大利麵 [1.2, 1.3]。\n\n開瓶前先檢查\n液面：此酒通常採用旋轉蓋，液面高度應處於瓶頸上方的正常水平。\n軟木塞：本酒款為旋轉蓋設計，無軟木塞受損或木塞味污染（TCA）問題。\n酒色：應呈現澄清透明的淺稻草黃或微帶綠意的淡金色，若呈現明顯暗黃色或琥珀色則可能保存不當而有氧化現象。\n\n資料來源\n[wolfblass.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQExu1jp1_sMZ7qCW7OZ4vDp9PHXaSc-FNmyaEG5LXyadO0Cl5aQoRQqduJia5YBuHxpiQ-dzpjHWD93_AND9cJLJl6B4FlcMUYMG8B1fFF-6DRuY9kYM3eO7ARN6d5_UnWcZBV2Qi6oSikyTN-F78BaC9835XCoailfCFIMka5Ss7-sRKoR8WEJ735FL4QGaQ==)\n[wolfblass.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH8Spqv_rrPPrYHax5CrksHT7Nn2U-8EDhVSYWNUpMk9EHG06Bb7HouXfoAwml3PbdnUHF4LL6ngH5_ZuOYqYjGDiQN-5USf7Qe0h-Q5rwO5CpgkLhBKQ-de-l08jZT1Bfb-yA9Zqxue0LqCddUQJzFwuTWiCu4NDIhQQf82PNa5BXGE0C_vXH9BSXJx1LKEQ==)",
     "verdict": "now",
@@ -16251,8 +16251,8 @@
    "revision": 1
   }
  },
- "rev": 1468,
- "updatedAt": "2026-12-23T03:52:00.203Z",
+ "rev": 1469,
+ "updatedAt": "2026-12-23T03:52:19.773Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
