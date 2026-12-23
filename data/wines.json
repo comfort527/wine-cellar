@@ -16050,7 +16050,7 @@
    "volume": "750ml",
    "source": "",
    "color": "white",
-   "referencePrice": null,
+   "referencePrice": "約$1600",
    "locations": [
     {
      "cabinet": "7樓小冰箱",
@@ -16076,9 +16076,9 @@
    "status": "active",
    "createdAt": "2026-12-22T14:28:48.216Z",
    "createdBy": "芝琦",
-   "updatedAt": "2026-12-23T02:38:36.645Z",
+   "updatedAt": "2026-12-23T09:37:51.509Z",
    "updatedBy": "芝琦",
-   "revision": 5,
+   "revision": 6,
    "ins": [
     {
      "date": "2026-12-22",
@@ -16282,8 +16282,8 @@
    "priority": 3
   }
  },
- "rev": 1485,
- "updatedAt": "2026-12-23T09:36:53.608Z",
+ "rev": 1486,
+ "updatedAt": "2026-12-23T09:37:51.509Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
