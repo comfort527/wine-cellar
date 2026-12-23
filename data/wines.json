@@ -15993,10 +15993,10 @@
    "wineName": "Yeringberg Chardonnay",
    "wineryRegion": "Yeringberg/Yarra Valley",
    "vintage": "2023",
-   "entryDate": "2026-12-22",
-   "drinkWindow": "",
+   "entryDate": "",
+   "drinkWindow": "現在-2032",
    "grapes": "Chardonnay",
-   "grapeNotes": "",
+   "grapeNotes": "自2026年起已完全進入其長達 6 至 8 年的黃金適飲期。在2032年之後，其果味與鮮活酸度預計會逐漸衰退。",
    "origin": "Australia",
    "volume": "750ml",
    "source": "",
@@ -16028,9 +16028,9 @@
    "status": "active",
    "createdAt": "2026-12-22T14:28:48.216Z",
    "createdBy": "芝琦",
-   "updatedAt": "2026-12-23T02:36:42.969Z",
+   "updatedAt": "2026-12-23T02:37:31.147Z",
    "updatedBy": "芝琦",
-   "revision": 3,
+   "revision": 4,
    "ins": [
     {
      "date": "2026-12-22",
@@ -16203,8 +16203,8 @@
    "revision": 1
   }
  },
- "rev": 1441,
- "updatedAt": "2026-12-23T02:36:42.970Z",
+ "rev": 1442,
+ "updatedAt": "2026-12-23T02:37:31.147Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
