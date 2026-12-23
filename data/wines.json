@@ -15928,7 +15928,8 @@
     "source": "Gemini（gemini-robotics-er-2-preview）",
     "by": "芝琦",
     "at": "2026-12-23T02:48:36.681Z"
-   }
+   },
+   "priority": 4
   },
   "W299": {
    "wineName": "Joseph Händler Riesling",
@@ -16219,7 +16220,7 @@
    "revision": 1
   }
  },
- "rev": 1452,
+ "rev": 1453,
  "updatedAt": "2026-12-23T02:48:36.682Z",
  "pending": [],
  "capacity": {
