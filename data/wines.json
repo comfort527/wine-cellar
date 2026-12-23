@@ -15889,7 +15889,7 @@
    "wineName": "Masía de los Caballeros Blanco Semidulce",
    "wineryRegion": "Masía de los Caballeros / Spain",
    "vintage": "NV",
-   "entryDate": "2026-12-22",
+   "entryDate": "",
    "drinkWindow": "",
    "grapes": "",
    "grapeNotes": "",
@@ -15919,9 +15919,9 @@
    "status": "active",
    "createdAt": "2026-12-22T14:15:27.654Z",
    "createdBy": "芝琦",
-   "updatedAt": "2026-12-22T14:15:27.654Z",
+   "updatedAt": "2026-12-23T02:47:54.242Z",
    "updatedBy": "芝琦",
-   "revision": 1
+   "revision": 2
   },
   "W299": {
    "wineName": "Joseph Händler Riesling",
@@ -16212,8 +16212,8 @@
    "revision": 1
   }
  },
- "rev": 1450,
- "updatedAt": "2026-12-23T02:39:35.997Z",
+ "rev": 1451,
+ "updatedAt": "2026-12-23T02:47:54.242Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
