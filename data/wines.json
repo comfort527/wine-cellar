@@ -15790,7 +15790,8 @@
     "source": "Gemini（gemini-robotics-er-2-preview）",
     "by": "芝琦",
     "at": "2026-12-23T02:39:35.996Z"
-   }
+   },
+   "priority": 3
   },
   "W296": {
    "wineName": "Banrock Station Chardonnay",
@@ -16209,7 +16210,7 @@
    "revision": 1
   }
  },
- "rev": 1444,
+ "rev": 1445,
  "updatedAt": "2026-12-23T02:39:35.997Z",
  "pending": [],
  "capacity": {
