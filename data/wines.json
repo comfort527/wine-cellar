@@ -10987,20 +10987,20 @@
    },
    "photos": [
     {
-     "photo": "images/W204-1796606563707.jpg",
-     "thumb": "images/W204-1796606563707-t.jpg"
-    },
-    {
      "photo": "images/W204-1797987814443.jpg",
      "thumb": "images/W204-1797987814443-t.jpg"
+    },
+    {
+     "photo": "images/W204-1796606563707.jpg",
+     "thumb": "images/W204-1796606563707-t.jpg"
     },
     {
      "photo": "images/W204-1796606572175.jpg",
      "thumb": "images/W204-1796606572175-t.jpg"
     }
    ],
-   "photo": "images/W204-1796606563707.jpg",
-   "thumb": "images/W204-1796606563707-t.jpg",
+   "photo": "images/W204-1797987814443.jpg",
+   "thumb": "images/W204-1797987814443-t.jpg",
    "priority": 4,
    "moves": [
     {
@@ -16196,7 +16196,7 @@
    "revision": 1
   }
  },
- "rev": 1439,
+ "rev": 1440,
  "updatedAt": "2026-12-23T01:05:02.801Z",
  "pending": [],
  "capacity": {
