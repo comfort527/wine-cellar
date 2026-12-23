@@ -15754,7 +15754,7 @@
    "entryDate": "",
    "drinkWindow": "",
    "grapes": "Sauvignon Blanc",
-   "grapeNotes": "",
+   "grapeNotes": "這支酒目前正處於最佳的高峰適飲期，建議您盡快開瓶飲用，最能享受其活潑、清爽的果香與高酸度，不建議繼續陳年收藏。",
    "origin": "Chile",
    "volume": "750ml",
    "source": "購",
@@ -15781,9 +15781,9 @@
    "status": "active",
    "createdAt": "2026-12-22T13:55:06.347Z",
    "createdBy": "芝琦",
-   "updatedAt": "2026-12-23T03:58:07.828Z",
+   "updatedAt": "2026-12-23T03:58:48.346Z",
    "updatedBy": "芝琦",
-   "revision": 3,
+   "revision": 4,
    "assess": {
     "text": "結論：這支酒目前正處於最佳的高峰適飲期，建議您盡快開瓶飲用，最能享受其活潑、清爽的果香與高酸度，不建議繼續陳年收藏。\n\n年份背景\n2025年智利莫萊谷（Valle del Maule）在葡萄生長季節氣候溫暖乾燥，促使葡萄達到良好成熟。這款酒是由 100% 長相思（Sauvignon Blanc）葡萄釀製而成，並使用不鏽鋼槽進行低溫發酵，完全不經過橡木桶陳年，以最大程度地保留品種原有的新鮮青草、柑橘和熱帶水果香氣，以及爽脆的酸度。\n[InVina Winery](https://invinawines.cl)\n\n專業酒評\n查不到這個年份這支酒的專業酒評分數與評語。以下適飲評估是基於其酒款定位與產區風格進行的推估。\n\n適飲階段\n階段\t估計時間\n上升期\t2025–2026\n高峰適飲期\t2026–2027\n衰退期\t2028 起\n\n這款酒屬於入門級的清爽型白葡萄酒，特色在於新鮮活潑的果香與明亮的酸度。由於其未經過橡木桶熟成，不具備長期陳年的潛力，最佳適飲期通常在裝瓶後的1至2年內。目前時間已接近2026年底，酒款正處於果味與酸度最平衡的高峰期，建議於一年內飲用完畢，以避免果香隨時間衰退淡化。\n\n酒莊定位\nTambo 是由智利莫萊谷家族酒莊 InVina 所釀製的日常入門款餐酒。InVina 自2013年起便獲得智利永續發展認證，專注於釀造乾淨、高性價比且展現莫萊谷自然風土的葡萄酒。這款 Tambo 長相思被定位為即飲型的超值酒款，風格輕盈、簡單易飲，不適合長期陳年。\n[InVina Winery](https://invinawines.cl)\n\n開瓶建議\n醒酒：不需要醒酒，開瓶即可直接飲用。\n溫度：建議冰鎮至 8–10°C 飲用，最能凸顯其清脆香氣與爽口酸度。\n搭配：適合搭配生鮮海鮮、凱薩沙拉、壽司、烤魚或作為夏日開胃酒。\n\n開瓶前先檢查\n液面：應處於瓶頸的正常高度，若有異常降低代表可能發生漏液或密封不良。\n軟木塞：此款為金屬螺旋蓋，請檢查蓋子外觀是否完整無變形、無溢酒痕跡。\n酒色：應呈現清澈、明亮的淡黃色或微帶綠色，若呈現深黃色或有混濁感代表可能已經過度氧化。\n\n資料來源\n[julius-meimberg.de](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH-fmDjWdnznEmaahP5I_t3T6yd0ZkQ7p9x7EB2cGCFAtii3m-lNDUQnrmpOxUJHIcwXF066Ho8AIUbom8Be5KopiDORXw_9qwGfk5rSU-OLWveMzcL9nC4LnMbhO6FKKy0ZOfmxcPXlA==)\n[elid.wine](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF5XcBrfq5ehfOExNI4LOgqMmxZlNxH8pnEpesRzStfwOP46w8ivh6wIXEJgXoTo68889iZsejHrl0b6dsVuoln4Oqq8Z79-TdzB7fNqLSPZ1F_jxc_sMW3WjM_rvsZ)\n[invinawines.cl](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG4PWC3HBeo9hiYeA7uF_tsyxaAa-qm1yEMHGgQJr4CIYIwBne97aT58qSpTk4qCp50O30rsEnlCcLnFFEL0DDsYvRDQO9mOt9VbVpp5_pkaFE=)",
     "verdict": "now",
@@ -16267,8 +16267,8 @@
    "priority": 3
   }
  },
- "rev": 1479,
- "updatedAt": "2026-12-23T03:58:07.829Z",
+ "rev": 1480,
+ "updatedAt": "2026-12-23T03:58:48.347Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
