@@ -16172,7 +16172,8 @@
     "source": "Gemini（gemini-robotics-er-2-preview）",
     "by": "芝琦",
     "at": "2026-12-23T03:52:00.203Z"
-   }
+   },
+   "priority": 4
   },
   "W304": {
    "wineName": "Chablis Premier Cru Côte de Jouan",
@@ -16251,7 +16252,7 @@
    "revision": 1
   }
  },
- "rev": 1469,
+ "rev": 1470,
  "updatedAt": "2026-12-23T03:52:19.773Z",
  "pending": [],
  "capacity": {
