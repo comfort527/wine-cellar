@@ -162,7 +162,7 @@ const PHL_MQ = '(orientation:landscape) and (max-height:500px) and (max-width:10
 const PHONE_MQ = '(max-width:760px) and (orientation:portrait), (max-width:760px) and (min-height:501px)'; // 手機直式
 const SPLIT_MQ = '(min-width:761px) and (max-width:1180px) and (min-height:600px) and (orientation:landscape), (min-width:761px) and (max-width:1400px) and (min-height:600px) and (pointer:coarse) and (orientation:landscape)';
 /* 版本檢查：手機或瀏覽器可能留著舊的 style.css，新程式配舊樣式會讓酒櫃畫不出來。不一致就重新載入樣式。 */
-const APP_VER = '20261219o';
+const APP_VER = '20261219p';
 (function ensureCss() {
   const cur = getComputedStyle(document.documentElement).getPropertyValue('--ver').replace(/["'\s]/g, '');
   if (cur === APP_VER) return;
@@ -176,12 +176,16 @@ async function checkAppVersion() {
   try {
     const html = await (await fetch('index.html?t=' + Date.now(), {cache: 'no-store'})).text();
     const v = (html.match(/app\.js\?v=([\w-]+)/) || [])[1];
-    if (v && v !== APP_VER) S.verReload = true;
+    let last = ''; try { last = sessionStorage.getItem('cellarVerTry') || ''; } catch {}   // 同一個新版 5 分鐘內只重新載入一次，避免剛上線檔案還沒同步時一直重載
+    if (v && v !== APP_VER && !(last.startsWith(v + ':') && Date.now() - Number(last.split(':')[1]) < 300000)) {
+      try { if ('caches' in window) await (await caches.open('cellar-shell-v1')).put(new URL('./', location.href).href, new Response(html, {headers: {'Content-Type': 'text/html; charset=utf-8'}})); } catch {}
+      S.verNew = v; S.verReload = true;
+    }
   } catch { return; }
   verReloadIfIdle();
 }
 function verReloadIfIdle() {
-  if (S.verReload && !document.querySelector('dialog[open]') && !document.hidden) location.reload();
+  if (S.verReload && !document.querySelector('dialog[open]') && !document.hidden) { try { sessionStorage.setItem('cellarVerTry', `${S.verNew || ''}:${Date.now()}`); } catch {} location.reload(); }
 }
 document.addEventListener('visibilitychange', () => { if (!document.hidden) checkAppVersion(); });
 setInterval(checkAppVersion, 5 * 60 * 1000);
@@ -371,26 +375,30 @@ function authProblem(r) {
   if ((r.status === 403 || r.status === 429) && r.headers.get('x-ratelimit-remaining') === '0') fail('GitHub 暫時限制存取次數，請過幾分鐘再試。');
   if (r.status === 403) fail('權杖沒有寫入這個 repo 的權限。請管理員確認權杖的 Contents 權限為 Read and write。');
 }
-/* 讀取 data 分支上的 JSON。回傳 {json, sha, etag}；304 回傳 'same'；檔案不存在回傳 null。 */
+/* 讀取 data 分支上的 JSON。回傳 {json, text, sha, etag}；304 回傳 'same'；檔案不存在回傳 null。
+   酒款資料超過 1 MB，GitHub 不會直接附內容：先問目前版本（sha），和手上那份（S.raw）一樣就不下載，不一樣才抓原始檔（有壓縮） */
 async function readJson(path, {etag = null, auth = true, timeout} = {}) {
   const r = await gh(`${REPO}/contents/${path}?ref=${encodeURIComponent(CFG.dataBranch)}`, {auth, headers: etag ? {'If-None-Match': etag} : {}, ...(timeout ? {timeout} : {})});
   if (r.status === 304) return 'same';
   if (r.status === 404) return null;
   if (!r.ok) { if (!auth || !S.session) { const e = new Error('api'); e.status = r.status; throw e; } authProblem(r); fail('讀取資料失敗（' + r.status + '）。'); }
   const meta = await r.json();
-  let content = meta.content;
-  if (!content || meta.encoding === 'none') {
-    const b = await gh(`${REPO}/git/blobs/${meta.sha}`, {auth});
+  let text;
+  if (meta.content && meta.encoding !== 'none') text = dec.decode(b64d(meta.content));
+  else if (path === CFG.dataPath && S.raw?.sha === meta.sha) text = S.raw.text;
+  else {
+    const b = await gh(`${REPO}/git/blobs/${meta.sha}`, {auth, raw: true});
     if (!b.ok) fail('讀取資料失敗。');
-    content = (await b.json()).content;
+    text = await b.text();
   }
-  return {json: JSON.parse(dec.decode(b64d(content))), sha: meta.sha, etag: r.headers.get('etag')};
+  return {json: JSON.parse(text), text, sha: meta.sha, etag: r.headers.get('etag')};
 }
 async function readRaw(path) {
   const r = await fetch(`${CFG.rawBase}/${CFG.owner}/${CFG.repo}/${CFG.dataBranch}/${path}?t=${Date.now()}`, {cache: 'no-store'});
   if (r.status === 404) return null;
   if (!r.ok) fail('讀取資料失敗。');
-  return {json: await r.json(), sha: null, etag: null};
+  const text = await r.text();
+  return {json: JSON.parse(text), text, sha: null, etag: null};
 }
 /* 寫入檔案到 data 分支，產生一筆 commit。sha 不符時回傳 {conflict:true}。 */
 async function putFile(path, bytes, sha, message, token, timeout) {
@@ -417,9 +425,11 @@ async function loadData(force) {
     S.rawFallback = true; res = await readRaw(CFG.dataPath);
   }
   S.syncedAt = now(); S.offline = false;
-  if (res === 'same') { snapSave(); return false; }
+  if (res === 'same') { snapSave(); swPrefetch(); return false; }
   const json = res ? res.json : emptyData();
-  if (isOlder(json)) { snapSave(); return false; } // GitHub 偶爾回舊版本，忽略
+  if (isOlder(json)) { snapSave(); swPrefetch(); return false; } // GitHub 偶爾回舊版本，忽略
+  if (res?.sha && res.sha === S.raw?.sha && S.base) { S.etag = res.etag; snapSave(); swPrefetch(); return false; }   // 和手上的一樣，不用重畫
+  S.raw = res ? {sha: res.sha, text: res.text} : null;
   S.base = json; S.etag = res?.etag || null; applyPending();
   snapSave(); swPrefetch();
   return true;
@@ -449,8 +459,9 @@ async function mutate(fn, message, {quiet = false, timeout, skipGuard = false} =
       fixBottles(draft);
       draft.rev = (base.rev || 0) + 1; if (!quiet) draft.updatedAt = now();
       const title = typeof message === 'function' ? message(result, draft) : message;
-      const r = await putFile(CFG.dataPath, jsonBytes(draft), cur?.sha, `${title}\n\n操作者：${S.session.label}`, null, timeout);
-      if (r.ok) { S.base = draft; applyPending(); S.etag = null; S.syncedAt = now(); snapSave(); render(); return result; }
+      const bytes = jsonBytes(draft);
+      const r = await putFile(CFG.dataPath, bytes, cur?.sha, `${title}\n\n操作者：${S.session.label}`, null, timeout);
+      if (r.ok) { S.base = draft; S.raw = {sha: r.sha || null, text: dec.decode(bytes)}; applyPending(); S.etag = null; S.syncedAt = now(); snapSave(); render(); return result; }
       await sleep(500 * (i + 1));
     }
     fail('同時有其他人在修改，請再試一次。');
@@ -562,19 +573,24 @@ async function start() {
   if (!CFG.owner || CFG.owner === 'YOUR_GITHUB_ACCOUNT') { notice('尚未設定資料 repo：請在 config.js 填入 GitHub 帳號與 repo 名稱。', true); render(); return; }
   restoreSession();
   wire();
-  await obLoad();
+  await null;   // 讓這個檔案其餘的設定先跑完（下面會用到排在後面的常數）
   swSetup();
-  const snap = await snapLoad();   // 先顯示上次存在這台裝置的資料，網路讀到再換新的
-  if (snap?.data && !S.base) { S.base = snap.data; S.snapRev = snap.data.rev; applyPending(); render(); }
+  // 裝置密碼設定和酒款資料同時讀，不必一個等一個；先顯示上次存在這台裝置的資料，網路讀到有變再換新的
+  const keysP = loadKeys(); keysP.catch(() => {});
+  const [snap] = await Promise.all([snapLoad(), obLoad()]);
+  if (snap && !S.base) { S.base = snap.data; S.raw = snap.raw; S.etag = snap.etag; S.snapRev = snapKey(); applyPending(); render(); readHash(); }
+  const role = S.session?.role, shown = !!S.base;
+  let changed = true;
   try {
-    await loadKeys();
-    syncSlot(true);
-    await loadData(true);
+    const [k, d] = await Promise.allSettled([keysP.then(() => syncSlot(true)), loadData(false)]);
+    if (d.status === 'fulfilled') changed = d.value;
+    if (k.status === 'rejected') throw k.reason;
+    if (d.status === 'rejected') throw d.reason;
     notice(S.rawFallback ? 'GitHub 暫時限制訪客讀取次數，畫面可能慢幾分鐘才更新；登入管理後即時同步。' : '');
   } catch (e) { if (S.base && netErr(e)) { S.offline = true; notice(''); } else notice(msgOf(e), true); }
-  render();
-  readHash();
+  if (changed || !shown || !S.keys || S.session?.role !== role) { render(); readHash(); } else renderSync();   // 資料沒變就不重畫，畫面不會閃
   runLaunchAction();
+  setTimeout(checkAppVersion, 1500);   // 網頁先用存在裝置上的那份打開，這裡補查有沒有新版
   setInterval(poll, 5000);
   setInterval(renderSync, 30000);
   document.addEventListener('visibilitychange', () => { if (!document.hidden) poll(true); });
@@ -592,12 +608,18 @@ async function poll(force) {
 const netErr = e => !!e && (e.offline || e instanceof TypeError || e.name === 'AbortError' || !navigator.onLine);
 const SNAP_CACHE = 'cellar-data', SNAP_KEY = 'snapshot.json';
 async function snapLoad() {
-  try { if (!('caches' in window)) return null; const r = await (await caches.open(SNAP_CACHE)).match(SNAP_KEY); return r ? await r.json() : null; } catch { return null; }
+  try { if (!('caches' in window)) return null; const r = await (await caches.open(SNAP_CACHE)).match(SNAP_KEY); if (!r) return null;
+    const text = await r.text(), j = JSON.parse(text), sha = r.headers.get('X-Sha');
+    if (j.data) return {data: j.data, raw: null, etag: null};   // 舊版存的格式
+    return j.wines ? {data: j, raw: {sha: sha || null, text}, etag: sha ? r.headers.get('X-Etag') || null : null} : null;
+  } catch { return null; }
 }
+const snapKey = () => `${S.base?.rev}:${S.raw?.sha || ''}:${S.etag || ''}`;
 async function snapSave() {
   const d = S.base; if (!('caches' in window) || !d?.rev) return;
   try {
-    if (S.snapRev !== d.rev) { await (await caches.open(SNAP_CACHE)).put(SNAP_KEY, new Response(JSON.stringify({data: d}), {headers: {'Content-Type': 'application/json'}})); S.snapRev = d.rev; }
+    const k = snapKey();   // 存 GitHub 給的原文和版本，下次打開只要問「有沒有變」
+    if (S.snapRev !== k && S.raw?.text) { S.snapRev = k; await (await caches.open(SNAP_CACHE)).put(SNAP_KEY, new Response(S.raw.text, {headers: {'Content-Type': 'application/json', ...(S.raw.sha ? {'X-Sha': S.raw.sha} : {}), ...(S.etag ? {'X-Etag': S.etag} : {})}})); }
     localStorage.setItem('cellarSnapAt', S.syncedAt || now());
   } catch {}
 }
@@ -607,12 +629,17 @@ function swSetup() {
   addEventListener('online', () => poll(true));
   addEventListener('offline', () => { S.offline = true; renderSync(); });
 }
+// 等畫面上看得到的照片都載完（最多等 15 秒），背景預存才開始，不跟眼前的照片搶網速
+async function photosSettled() {
+  const end = Date.now() + 15000;
+  do await sleep(1500); while (Date.now() < end && [...document.querySelectorAll('#list img.ph, #list .rph img')].some(i => { if (i.complete) return false; const b = i.getBoundingClientRect(); return b.bottom > 0 && b.top < innerHeight && b.right > 0 && b.left < innerWidth; }));
+}
 // 有網路時：網頁檔案與全部縮圖存到這台裝置（已存過的會略過）。資料有變才重新通知
 let swSentRev = null;
 function swPrefetch() {
   if (!('serviceWorker' in navigator) || !isSecureContext || !navigator.onLine || !S.base || swSentRev === S.base.rev) return;
   swSentRev = S.base.rev;
-  navigator.serviceWorker.ready.then(reg => {
+  photosSettled().then(() => navigator.serviceWorker.ready).then(reg => {
     const same = u => { try { const x = new URL(u, location.href); return x.origin === location.origin ? x.href : null; } catch { return null; } };
     const icons = ['basket-icon.png', 'basket.png', 'icon-192.png', 'logo.svg'].map(f => `icons/${f}?v=${APP_VER}`);
     const shell = [new URL('./', location.href).href, ...[...document.querySelectorAll('script[src], link[href], img[src]')].map(el => el.getAttribute('src') || el.getAttribute('href')).concat(icons).map(same).filter(Boolean),
@@ -926,11 +953,15 @@ function fillBottles(fromRender) {
   // 手機上視窗蓋住酒櫃時先不播，等視窗關掉、看得到酒櫃時再播（見 wireMotion）
   const covered = fromRender === true && !!S.mapShown && motionOK() && mapCovered();
   const prev = fromRender === true && !covered ? S.mapShown : null, cur = new Map();
-  for (const el of document.querySelectorAll('#map .fr-btl')) {
+  // 先一次量完每一層能放幾瓶，再一次畫；邊量邊畫的話，瀏覽器每一層都要重新排版一次
+  const boxes = [...document.querySelectorAll('#map .fr-btl')].map(el => {
     const cnt = (el.dataset.n || '').split(',').map(Number).map(v => v || 0), n = cnt.reduce((a, v) => a + v, 0), cs = getComputedStyle(el);
     const bs = parseFloat(cs.getPropertyValue('--bs')) || 30, gap = parseFloat(cs.getPropertyValue('--gap')) || 3;
     const width = el.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight);
     const perRow = Math.max(1, Math.floor((width + gap) / (bs + gap))), cap = perRow * 2 - 1;
+    return {el, cnt, n, cap};
+  });
+  for (const {el, cnt, n, cap} of boxes) {
     const show = n > cap ? cap - 1 : n;   // 放不下時，最後一格改放「+n」
     const draw = n > cap ? share(cnt, show) : cnt;   // 每種酒畫幾瓶
     const sh = el.closest('.fr-shelf'), id = sh.dataset.cab + '\n' + sh.dataset.shelf, was = prev?.get(id);
@@ -998,7 +1029,12 @@ function renderList(list, stagger) {
       const order = sortWines(keyed.map(k => k.w)); all.length = 0; all.push(...order.map(w => keyed.find(k => k.w === w)));
     } else all.push(...extra.map(x => ({x})));
   }
-  el.innerHTML = all.map(({w, x}) => x ? (S.view === 'grid' ? pastCardHtml(x) : pastRowHtml(x)) : S.view === 'grid' ? cardHtml(w) : rowHtml(w)).join('');
+  // 剛打開網頁時先畫前 24 款，畫面馬上出來，其餘的緊接著補上；之後都是一次畫完
+  const html = ({w, x}, n) => x ? (S.view === 'grid' ? pastCardHtml(x) : pastRowHtml(x)) : S.view === 'grid' ? cardHtml(w, n) : rowHtml(w);
+  const first = !S.listShown && S.data && all.length > 40 ? 24 : all.length, turn = S.listTurn = (S.listTurn || 0) + 1;
+  if (S.data) S.listShown = true;
+  el.innerHTML = all.slice(0, first).map(html).join('');
+  if (first < all.length) requestAnimationFrame(() => setTimeout(() => { if (S.listTurn === turn) el.insertAdjacentHTML('beforeend', all.slice(first).map((o, i) => html(o, first + i)).join('')); }));
   if (stagger) { el.classList.add('stagger'); [...el.children].slice(0, 12).forEach((c, i) => { c.style.animationDelay = i * 28 + 'ms'; }); }
   el.hidden = !all.length;
   const empty = $('empty');
@@ -1075,11 +1111,11 @@ function rowHtml(w) {
 const rowPh = src => `<span class="rph">${src ? `<img src="${esc(src)}" alt="" loading="lazy" draggable="false">` : ''}</span>`;
 const prioOf = w => Math.max(0, Math.min(4, Number(w.priority) || 0));
 const pdots = (n, cls = '') => `<span class="pdots ${cls}" role="img" aria-label="${n ? `飲用優先 ${n}／4` : '未設飲用優先'}">${[1, 2, 3, 4].map(i => `<i class="${i <= n ? 'on' : ''}">${cls.includes('num') ? i : ''}</i>`).join('')}</span>`;
-function cardHtml(w) {
-  const ps = photosOf(w);
+function cardHtml(w, n = 99) {   // n：排第幾張；最前面幾張的封面優先載入，其他的滑到才載
+  const ps = photosOf(w), ld = n < 8 ? 'fetchpriority="high"' : 'loading="lazy"';
   let media;
-  if (ps.length > 1) media = `<span class="slides">${ps.map((p, i) => `<img class="ph" src="${esc(fileUrl(p.thumb || p.photo))}" alt="${esc(w.wineName)} ${i + 1}" loading="lazy" draggable="false">`).join('')}</span>${sdots(ps.length)}`;
-  else if (ps.length) media = `<img class="ph" src="${esc(thumbUrl(w))}" alt="${esc(w.wineName)}" loading="lazy">`;
+  if (ps.length > 1) media = `<span class="slides">${ps.map((p, i) => `<img class="ph" src="${esc(fileUrl(p.thumb || p.photo))}" alt="${esc(w.wineName)} ${i + 1}" ${i ? 'loading="lazy" fetchpriority="low"' : ld} decoding="async" draggable="false">`).join('')}</span>${sdots(ps.length)}`;
+  else if (ps.length) media = `<img class="ph" src="${esc(thumbUrl(w))}" alt="${esc(w.wineName)}" ${ld} decoding="async">`;
   else media = `<span class="ph">${esc(w.vintage || 'NV')}</span>`;
   return `<div class="card ${kindOf(w)}" role="button" tabindex="0" data-open="${esc(w.wineId)}"><span class="phbox ${ps.length ? 'photo' : ''}">${media}${prioOf(w) ? pdots(prioOf(w)) : ''}${keepStamp(w)}</span><span class="cb"><b>${esc(w.wineName)}</b><span class="prod">${esc(w.wineryRegion || '')}</span>${(() => { const t = total(w), h = hereQty(w); return h !== null && h !== t ? `<span class="here">${hereWord()} <strong class="hn">${h}</strong> 瓶</span><span class="tot">${esc(w.vintage || 'NV')}・共 ${t} 瓶</span>` : `<span>${esc(w.vintage || 'NV')} · ${t} 瓶</span>`; })()}</span></div>`;
 }
@@ -1122,7 +1158,7 @@ const keepStamp = w => isKeep(w) ? KEEP_STAMP : '';
 const notesHtml = v => esc(v).replace(/留存紀念/g, '<mark class="keep-mark">留存紀念</mark>');
 function galleryHtml(w) {
   const ps = photosOf(w); if (!ps.length) return '';
-  const imgs = ps.map((p, i) => `<img src="${esc(fileUrl(p.photo))}" alt="${esc(w.wineName)} 照片 ${i + 1}／${ps.length}" ${i ? 'loading="lazy"' : ''} draggable="false">`).join('');
+  const imgs = ps.map((p, i) => `<img src="${esc(fileUrl(p.photo))}" alt="${esc(w.wineName)} 照片 ${i + 1}／${ps.length}" ${p.thumb ? `style="background-image:url('${esc(fileUrl(p.thumb))}')"` : ''} ${i ? 'loading="lazy"' : 'fetchpriority="high"'} draggable="false">`).join('');
   return `<div class="gal"><div class="slides">${imgs}</div>${keepStamp(w)}${ps.length > 1 ? `<button type="button" class="gnav prev" data-gnav="-1" aria-label="上一張">‹</button><button type="button" class="gnav next" data-gnav="1" aria-label="下一張">›</button>${sdots(ps.length)}` : ''}</div>`;
 }
 function renderDrawer() {
@@ -1130,7 +1166,7 @@ function renderDrawer() {
   const ed = canEdit(), use = canUse(), t = total(w), archived = w.status === 'archived';
   const facts = `<div><dt>酒種</dt><dd>${colorName(w)}</dd></div>` + [['wineryRegion', '酒莊／產區'], ['origin', '產地'], ['volume', '容量'], ['source', '來源'], ['referencePrice', '參考價格'], ['entryDate', '入庫日期'], ['drinkWindow', '適飲期']]
     .map(([k, l]) => k === 'drinkWindow' ? drinkWinHtml(w) : `<div><dt>${l}</dt><dd>${k === 'referencePrice' ? fmtPrice(w[k]) : esc(w[k] || '—')}</dd></div>`).join('');
-  const locs = (w.locations || []).map(l => bnRow(l, l.cabinet === BOX ? `<div class="dw-loc bx-loc"><span class="where"><img class="bx-ico" src="icons/basket-icon.png?v=20261219o" alt="">取出待放 <small>${esc([[l.boxAt ? fmtDate(l.boxAt.slice(0, 10)) : '', l.boxBy && nameOf(l.boxBy), '取出'].filter(Boolean).join(' '), l.shelf].join('・'))}</small></span><span class="n">${l.quantity}</span></div>` : `<div class="dw-loc ${S.filter?.cabinet === l.cabinet && (!S.filter.shelf || S.filter.shelf === l.shelf) ? 'here' : ''}"><span class="where">${esc(l.cabinet)} <small>· ${esc(l.shelf)}</small></span><span class="n">${l.quantity}</span></div>`)).join('');
+  const locs = (w.locations || []).map(l => bnRow(l, l.cabinet === BOX ? `<div class="dw-loc bx-loc"><span class="where"><img class="bx-ico" src="icons/basket-icon.png?v=20261219p" alt="">取出待放 <small>${esc([[l.boxAt ? fmtDate(l.boxAt.slice(0, 10)) : '', l.boxBy && nameOf(l.boxBy), '取出'].filter(Boolean).join(' '), l.shelf].join('・'))}</small></span><span class="n">${l.quantity}</span></div>` : `<div class="dw-loc ${S.filter?.cabinet === l.cabinet && (!S.filter.shelf || S.filter.shelf === l.shelf) ? 'here' : ''}"><span class="where">${esc(l.cabinet)} <small>· ${esc(l.shelf)}</small></span><span class="n">${l.quantity}</span></div>`)).join('');
   // 同一款酒重畫時（例如背景同步到新資料）：內容沒變就不重畫；有變也保留照片位置、捲動位置與展開中的適飲評估
   const was = S.drawerShown === S.drawer, prevSl = $('drawerBody').querySelector('.slides'), keep = was && prevSl ? prevSl.scrollLeft : 0;
   const asWasOpen = was && !!$('drawerBody').querySelector('.as-card.open'), tops = was ? [$('drawer').scrollTop, $('drawerBody').scrollTop] : null;

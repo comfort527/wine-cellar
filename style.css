@@ -454,7 +454,7 @@ div.card:focus-visible{outline:2px solid var(--wine);outline-offset:2px}
 .sdots i{width:7px;height:7px;border-radius:50%;background:rgba(255,255,255,.55)}
 .sdots i.on{background:#fff}
 .gal{position:relative;border-radius:var(--r-sm);overflow:hidden;background:var(--sunk)}
-.gal .slides>img{height:380px;max-height:56vh;object-fit:contain;background:var(--sunk)}
+.gal .slides>img{height:380px;max-height:56vh;object-fit:contain;background:var(--sunk) center/contain no-repeat}   /* 大圖載完前先墊縮圖（背景圖） */
 .gal .sdots{top:auto;bottom:10px}
 .gal .sdots i{width:9px;height:9px}
 .gnav{position:absolute;top:50%;transform:translateY(-50%);width:44px;height:44px;min-height:0;padding:0;border-radius:50%;border:0;background:rgba(255,255,255,.85);color:#222;font-size:28px;line-height:1;box-shadow:0 2px 8px rgba(0,0,0,.2)}
@@ -619,7 +619,7 @@ div.card:focus-visible{outline:2px solid var(--wine);outline-offset:2px}
 .pend-add .hint{margin:0}
 
 /* 紅酒紅色框、白酒綠色框 */
-:root{--ver:"20261219o";
+:root{--ver:"20261219p";
   --bg:#eef0ec; --surface:#ffffff; --surface-2:#f6f7f4; --sunk:#e4e8e3;
   --ink:#18201c; --muted:#5f6a64; --faint:#8c968f; --line:#dbe0da;
   --wine:#7a1f33; --wine-2:#5c1626; --on-wine:#ffffff; --wine-soft:#f3e4e7;
@@ -983,7 +983,7 @@ i[data-icon],.bnav button i,.tnav button i{font-style:normal;display:inline-flex
   .drawer .dw.no-ph{padding-top:66px}
   .drawer .dw.no-ph::before{background:var(--line);box-shadow:none}
   .drawer .dw .gal{order:-1;margin:-18px -18px 0;border-radius:20px 20px 0 0}
-  .drawer .dw .gal .slides>img{height:auto;max-height:none;aspect-ratio:3/4;object-fit:cover}
+  .drawer .dw .gal .slides>img{height:auto;max-height:none;aspect-ratio:3/4;object-fit:cover;background-size:cover}
   .drawer .dw .gal .sdots{bottom:12px}
 }
 /* 手機：所有視窗從底部升起、左右滿版；取消／儲存固定在底部 */
@@ -1049,7 +1049,7 @@ i[data-icon],.bnav button i,.tnav button i{font-style:normal;display:inline-flex
   .drawer .dw:not(.no-ph)>.dw-head{padding-top:16px}
   .drawer .dw>.gal{grid-column:1;grid-row:1/span 40;position:sticky;top:0;align-self:start;height:100dvh;border-radius:0}
   .drawer .dw>.gal .slides,.drawer .dw>.gal .slides>img{height:100dvh;max-height:none}
-  .drawer .dw>.gal .slides>img{object-fit:cover}
+  .drawer .dw>.gal .slides>img{object-fit:cover;background-size:cover}
   .drawer .dw>.gal .sdots{bottom:calc(12px + env(safe-area-inset-bottom,0px))}
   .dw-head h2{font-size:34px}
   /* 其他視窗：中間大卡片，用到最高；取消／儲存固定在底部 */
@@ -1314,7 +1314,7 @@ div.card.ext{border:2px solid var(--line)}
 /* 取出待放：打開的紙箱。上面箱蓋是圖片（兩側箱蓋比正面各寬 7.4%），正面是紙板 */
 /* 取出待放：鉻線酒籃（icons/basket.png）。用九宮格切法：上面的提把和酒瓶、兩側鐵框、底框固定，中間的直鐵線跟著列數拉長。前面一整片磨砂面板，列與列之間用細線分隔 */
 .mc.bx{width:100%;max-width:320px;margin-left:auto;margin-right:auto;padding:0;color:#24272b;background:none;box-shadow:none;
-  border-style:solid;border-color:transparent;border-width:55px 48px 37px;border-image-source:url(icons/basket.png?v=20261219o);border-image-slice:111 96 75 fill;border-image-width:55px 48px 37px;border-image-repeat:stretch;filter:drop-shadow(0 8px 8px rgba(0,0,0,.22))}
+  border-style:solid;border-color:transparent;border-width:55px 48px 37px;border-image-source:url(icons/basket.png?v=20261219p);border-image-slice:111 96 75 fill;border-image-width:55px 48px 37px;border-image-repeat:stretch;filter:drop-shadow(0 8px 8px rgba(0,0,0,.22))}
 .bx-front{position:relative;margin:-1px -15px -21px;background:rgba(244,246,248,.86);-webkit-backdrop-filter:blur(3px);backdrop-filter:blur(3px);border:1px solid rgba(255,255,255,.75);border-radius:5px;box-shadow:0 1px 3px rgba(0,0,0,.14);overflow:hidden}
 .mc.bx{position:relative}
 /* 籃口（提把和酒瓶那塊）：點一下只看籃子裡的酒 */
