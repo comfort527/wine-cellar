@@ -162,7 +162,7 @@ const PHL_MQ = '(orientation:landscape) and (max-height:500px) and (max-width:10
 const PHONE_MQ = '(max-width:760px) and (orientation:portrait), (max-width:760px) and (min-height:501px)'; // 手機直式
 const SPLIT_MQ = '(min-width:761px) and (max-width:1180px) and (min-height:600px) and (orientation:landscape), (min-width:761px) and (max-width:1400px) and (min-height:600px) and (pointer:coarse) and (orientation:landscape)';
 /* 版本檢查：手機或瀏覽器可能留著舊的 style.css，新程式配舊樣式會讓酒櫃畫不出來。不一致就重新載入樣式。 */
-const APP_VER = '20261219r';
+const APP_VER = '20261219s';
 (function ensureCss() {
   const cur = getComputedStyle(document.documentElement).getPropertyValue('--ver').replace(/["'\s]/g, '');
   if (cur === APP_VER) return;
@@ -376,21 +376,23 @@ function authProblem(r) {
   if (r.status === 403) fail('權杖沒有寫入這個 repo 的權限。請管理員確認權杖的 Contents 權限為 Read and write。');
 }
 /* 讀取 data 分支上的 JSON。回傳 {json, text, sha, etag}；304 回傳 'same'；檔案不存在回傳 null。
-   酒款資料超過 1 MB，GitHub 不會直接附內容：先問目前版本（sha），和手上那份（S.raw）一樣就不下載，不一樣才抓原始檔（有壓縮） */
+   酒款資料不直接讀檔，而是問整個 data/ 資料夾：GitHub 只回每個檔目前的版本（sha）、不附內容，很小；
+   版本和手上那份（S.raw）一樣就不下載，不一樣才抓原始檔（有壓縮）。順便記下其他檔的版本（S.dir），適飲評估全文那個檔就不用再問一次。
+   裝置密碼檔很小，照舊直接讀 */
+const DATA_DIR = CFG.dataPath.slice(0, CFG.dataPath.lastIndexOf('/')), ASSESS_PATH = CFG.assessPath || DATA_DIR + '/assess.json';
+const setDir = list => S.dir = Object.fromEntries(list.map(f => [f.path, f.sha]));
+async function readBlob(sha, auth) { const b = await gh(`${REPO}/git/blobs/${sha}`, {auth, raw: true}); if (!b.ok) fail('讀取資料失敗。'); return b.text(); }
 async function readJson(path, {etag = null, auth = true, timeout} = {}) {
-  const r = await gh(`${REPO}/contents/${path}?ref=${encodeURIComponent(CFG.dataBranch)}`, {auth, headers: etag ? {'If-None-Match': etag} : {}, ...(timeout ? {timeout} : {})});
+  const r = await gh(`${REPO}/contents/${path === CFG.keysPath ? path : DATA_DIR}?ref=${encodeURIComponent(CFG.dataBranch)}`, {auth, headers: etag ? {'If-None-Match': etag} : {}, ...(timeout ? {timeout} : {})});
   if (r.status === 304) return 'same';
   if (r.status === 404) return null;
   if (!r.ok) { if (!auth || !S.session) { const e = new Error('api'); e.status = r.status; throw e; } authProblem(r); fail('讀取資料失敗（' + r.status + '）。'); }
-  const meta = await r.json();
+  let meta = await r.json();
+  if (Array.isArray(meta)) { meta = setDir(meta) && meta.find(f => f.path === path); if (!meta) return null; }
   let text;
   if (meta.content && meta.encoding !== 'none') text = dec.decode(b64d(meta.content));
   else if (path === CFG.dataPath && S.raw?.sha === meta.sha) text = S.raw.text;
-  else {
-    const b = await gh(`${REPO}/git/blobs/${meta.sha}`, {auth, raw: true});
-    if (!b.ok) fail('讀取資料失敗。');
-    text = await b.text();
-  }
+  else text = await readBlob(meta.sha, auth);
   return {json: JSON.parse(text), text, sha: meta.sha, etag: r.headers.get('etag')};
 }
 async function readRaw(path) {
@@ -425,14 +427,56 @@ async function loadData(force) {
     S.rawFallback = true; res = await readRaw(CFG.dataPath);
   }
   S.syncedAt = now(); S.offline = false;
-  if (res === 'same') { snapSave(); swPrefetch(); return false; }
+  if (res === 'same') { snapSave(); swPrefetch(); asSync(); return false; }
   const json = res ? res.json : emptyData();
   if (isOlder(json)) { snapSave(); swPrefetch(); return false; } // GitHub 偶爾回舊版本，忽略
-  if (res?.sha && res.sha === S.raw?.sha && S.base) { S.etag = res.etag; snapSave(); swPrefetch(); return false; }   // 和手上的一樣，不用重畫
+  if (res?.sha && res.sha === S.raw?.sha && S.base) { S.etag = res.etag; snapSave(); swPrefetch(); asSync(); return false; }   // 和手上的一樣，不用重畫
   S.raw = res ? {sha: res.sha, text: res.text} : null;
   S.base = json; S.etag = res?.etag || null; applyPending();
-  snapSave(); swPrefetch();
+  snapSave(); swPrefetch(); asSync();
   return true;
+}
+/* ---------- 適飲評估全文：另外放在 data/assess.json（{texts: {酒款編號: {at, text}}}） ----------
+   酒款資料（wines.json）只留結論、來源、時間和高峰年份（w.assess = {verdict, source, by, at, win}），每次存檔就不用連全文一起上傳。
+   全文在背景下載、存一份在這台裝置（沒網路也看得到）；S.as = {sha, texts}。
+   舊格式（全文直接放在 w.assess.text）照樣讀得懂：有就優先用它 */
+const AS_KEY = 'assess.json';
+const asText = w => { const a = w?.assess; if (!a) return null; if (a.text) return a.text; const e = S.as?.texts?.[w.wineId]; return e ? e.text : null; };   // 還沒下載到回傳 null
+const asStale = (id, a) => { if (!a || a.text) return false; const e = S.as?.texts?.[id]; return !e || (!!a.at && e.at !== a.at); };   // 手上沒有這款的全文，或不是最新那一版
+async function asSnapLoad() {
+  try { if (S.as || !('caches' in window)) return; const r = await (await caches.open(SNAP_CACHE)).match(AS_KEY); if (!r) return;
+    const j = await r.json(); if (!S.as && j?.texts) { S.as = {sha: r.headers.get('X-Sha') || null, texts: j.texts}; if (S.drawer) renderDrawer(); }
+  } catch {}
+}
+async function asSnapSave(text, sha) { try { if ('caches' in window) await (await caches.open(SNAP_CACHE)).put(AS_KEY, new Response(text, {headers: {'Content-Type': 'application/json', ...(sha ? {'X-Sha': sha} : {})}})); } catch {} }
+// 下載全文檔（版本和手上一樣就不抓）。回傳有沒有換新
+function loadAssess(fresh) {
+  return S.asBusy || (S.asBusy = (async () => {
+    S.asOk = false;   // 這次有沒有成功問到（成功才能確定「手上沒有的就是真的沒有」）
+    try {
+      await S.asReady;   // 先等存在這台裝置的那份讀出來，版本一樣就不用再下載
+      let sha = null, text = null;
+      if (S.session || !S.rawFallback) {
+        if (fresh || !S.dir) { const r = await gh(`${REPO}/contents/${DATA_DIR}?ref=${encodeURIComponent(CFG.dataBranch)}`, {auth: !!S.session}); if (r.status === 404) S.dir = {}; else { const l = r.ok ? await r.json() : null; if (!Array.isArray(l)) return false; setDir(l); } }
+        sha = S.dir[ASSESS_PATH] || null;
+        if (S.as && sha === S.as.sha) return !(S.asOk = true);
+        if (sha) text = await readBlob(sha, !!S.session);
+      } else { const r = await readRaw(ASSESS_PATH); text = r ? r.text : null; }
+      S.as = {sha, texts: text ? JSON.parse(text).texts || {} : {}};
+      if (text) asSnapSave(text, sha);
+      return S.asOk = true;
+    } catch { return false; }
+    finally { S.asBusy = null; S.asAt = Date.now(); }
+  })());
+}
+// 每次同步後呼叫：全文檔有新版、或有哪一款的全文手上沒有，就在背景抓；抓到後更新開著的詳細頁
+async function asSync(now_) {
+  await S.asReady;
+  if (S.asBusy || !S.base) return;
+  const known = S.dir && (S.session || !S.rawFallback) ? S.dir[ASSESS_PATH] || null : undefined;   // undefined：這次沒問到全文檔的版本
+  const need = known !== undefined && S.as ? known !== S.as.sha : !S.as || Object.entries(S.base.wines || {}).some(([id, w]) => asStale(id, w.assess));
+  if (!need || (!now_ && known === undefined && Date.now() - (S.asAt || 0) < 60000)) return;
+  loadAssess(known === undefined).then(chg => { if (chg && S.drawer && $('drawer').open) renderDrawer(); });
 }
 async function loadKeys() {
   let res;
@@ -578,6 +622,7 @@ async function start() {
   // 裝置密碼設定和酒款資料同時讀，不必一個等一個；先顯示上次存在這台裝置的資料，網路讀到有變再換新的
   const keysP = loadKeys(); keysP.catch(() => {});
   const [snap] = await Promise.all([snapLoad(), obLoad()]);
+  S.asReady = asSnapLoad();   // 適飲評估全文（另一個檔）：背景讀，不擋畫面
   if (snap && !S.base) { S.base = snap.data; S.raw = snap.raw; S.etag = snap.etag; S.snapRev = snapKey(); applyPending(); render(); readHash(); }
   const role = S.session?.role, shown = !!S.base;
   let changed = true;
@@ -1203,7 +1248,7 @@ function renderDrawer() {
   const ed = canEdit(), use = canUse(), t = total(w), archived = w.status === 'archived';
   const facts = `<div><dt>酒種</dt><dd>${colorName(w)}</dd></div>` + [['wineryRegion', '酒莊／產區'], ['origin', '產地'], ['volume', '容量'], ['source', '來源'], ['referencePrice', '參考價格'], ['entryDate', '入庫日期'], ['drinkWindow', '適飲期']]
     .map(([k, l]) => k === 'drinkWindow' ? drinkWinHtml(w) : `<div><dt>${l}</dt><dd>${k === 'referencePrice' ? fmtPrice(w[k]) : esc(w[k] || '—')}</dd></div>`).join('');
-  const locs = (w.locations || []).map(l => bnRow(l, l.cabinet === BOX ? `<div class="dw-loc bx-loc"><span class="where"><img class="bx-ico" src="icons/basket-icon.png?v=20261219r" alt="">取出待放 <small>${esc([[l.boxAt ? fmtDate(l.boxAt.slice(0, 10)) : '', l.boxBy && nameOf(l.boxBy), '取出'].filter(Boolean).join(' '), l.shelf].join('・'))}</small></span><span class="n">${l.quantity}</span></div>` : `<div class="dw-loc ${S.filter?.cabinet === l.cabinet && (!S.filter.shelf || S.filter.shelf === l.shelf) ? 'here' : ''}"><span class="where">${esc(l.cabinet)} <small>· ${esc(l.shelf)}</small></span><span class="n">${l.quantity}</span></div>`)).join('');
+  const locs = (w.locations || []).map(l => bnRow(l, l.cabinet === BOX ? `<div class="dw-loc bx-loc"><span class="where"><img class="bx-ico" src="icons/basket-icon.png?v=20261219s" alt="">取出待放 <small>${esc([[l.boxAt ? fmtDate(l.boxAt.slice(0, 10)) : '', l.boxBy && nameOf(l.boxBy), '取出'].filter(Boolean).join(' '), l.shelf].join('・'))}</small></span><span class="n">${l.quantity}</span></div>` : `<div class="dw-loc ${S.filter?.cabinet === l.cabinet && (!S.filter.shelf || S.filter.shelf === l.shelf) ? 'here' : ''}"><span class="where">${esc(l.cabinet)} <small>· ${esc(l.shelf)}</small></span><span class="n">${l.quantity}</span></div>`)).join('');
   // 同一款酒重畫時（例如背景同步到新資料）：內容沒變就不重畫；有變也保留照片位置、捲動位置與展開中的適飲評估
   const was = S.drawerShown === S.drawer, prevSl = $('drawerBody').querySelector('.slides'), keep = was && prevSl ? prevSl.scrollLeft : 0;
   const asWasOpen = was && !!$('drawerBody').querySelector('.as-card.open'), tops = was ? [$('drawer').scrollTop, $('drawerBody').scrollTop] : null;
@@ -1223,6 +1268,7 @@ function renderDrawer() {
     ${use ? outsHtml(w) : ''}
     <div class="dw-meta">${w.createdAt ? `建立 ${fmtTime(w.createdAt)}（${esc(nameOf(w.createdBy))}）<br>` : ''}最後修改 ${fmtTime(w.updatedAt)}（${esc(nameOf(w.updatedBy))}）${archived ? `<br>出清 ${fmtTime(w.archivedAt)}（${esc(nameOf(w.archivedBy))}）` : ''}</div>
    </div>`;
+  if (w.assess && asText(w) == null && Date.now() - (S.asAt || 0) > 8000) asSync(true);   // 適飲評估全文還沒到：去抓，抓到會再畫一次
   if (was && S.drawerHtml === html) return;
   S.drawerHtml = html; $('drawerBody').innerHTML = html;
   if (asWasOpen) { const c = $('drawerBody').querySelector('.as-card'); if (c) { c.classList.add('open'); c.querySelector('.as-body').hidden = false; c.querySelector('[data-asmore]')?.setAttribute('aria-expanded', 'true'); } }
@@ -2157,23 +2203,26 @@ async function mergeRebuy(target, r, who) {
 
 /* 適飲期分兩格：第一格是人工填的（有就照原樣顯示，不會被蓋掉）；第二格從適飲評估的「適飲階段」表格算：
    高峰期的起始年 → 平穩到慢慢下滑那一列的結束年（沒有那一列就用高峰期的結束年）；起始年不晚於今年寫「現在」，例如「現在-2033年」；結束年早於今年寫「已過高峰」。不存進資料，評估改了就跟著變 */
-function assessWindow(text) {
-  const m = String(text || '').match(/適飲階段\n([\s\S]*?)(?:\n\n|$)/); if (!m) return '';
+function assessYears(text) {   // 回傳 [高峰起始年, 結束年]；算不出來回傳 null
+  const m = String(text || '').match(/適飲階段\n([\s\S]*?)(?:\n\n|$)/); if (!m) return null;
   const rows = m[1].split('\n').filter(l => l.includes('\t')).slice(1).map(l => { const [a, b] = l.split('\t'); return [a.split('（')[0], b || '']; });
   const yr = new Date().getFullYear(), ys = s => (s.replace(/現在/g, yr).match(/(?<!\d)(19|20)\d\d(?!\d)/g) || []).map(Number);
   const peak = rows.find(([a]) => /高峰|成熟期/.test(a) && !/過了|已過|後段|下滑|下坡|下降|衰退/.test(a));
   const end = rows.filter(([a]) => /平穩|慢慢下滑|緩慢下滑|緩慢下坡|慢慢走下坡|緩慢下降|高峰後段/.test(a)).pop() || peak;
   const s = peak && ys(peak[1])[0], e = end && Math.max(...ys(end[1]));
-  if (!s || !e || !isFinite(e)) return '';
-  return e < yr ? '已過高峰' : `${s <= yr ? '現在' : s}-${e}年`;
+  return !s || !e || !isFinite(e) ? null : [s, e];
 }
+const winText = y => { const yr = new Date().getFullYear(); return !Array.isArray(y) || !y[0] || !y[1] ? '' : y[1] < yr ? '已過高峰' : `${y[0] <= yr ? '現在' : y[0]}-${y[1]}年`; };
+const assessWindow = text => winText(assessYears(text));
+// 全文已經在手上就從全文算（和以前一樣）；還沒下載到就用存檔時記在酒款資料裡的年份（w.assess.win）
+const asWin = w => { const t = asText(w); return t != null ? assessWindow(t) : winText(w.assess?.win); };
 function drinkWinHtml(w) {
-  const man = (w.drinkWindow || '').trim(), auto = w.assess ? assessWindow(w.assess.text) : '';
+  const man = (w.drinkWindow || '').trim(), auto = w.assess ? asWin(w) : '';
   const cell = (v, tag, go) => `<span class="dwin-c${go ? ' go' : ''}"${go ? ' data-asgo role="button" title="看適飲評估"' : ''}><b>${esc(v)}</b><small>${tag}</small></span>`;
   return `<div class="wide"><dt>適飲期</dt><dd class="dwin${man.length > 14 ? ' long' : ''}">${man || auto ? (man ? cell(man, '人工填寫') : '') + (auto ? cell(auto, '依適飲評估 📝', true) : '') : '—'}</dd></div>`;
 }
 /* ---------- 適飲評估：工程人員與管理員用 Claude（Opus，讀酒標照片、可上網查資料）產生或貼上一篇評估；其他人只能看 ----------
-   存在 w.assess = {text, verdict: past|now|hold, source, by, at}；「適飲期」短欄位照舊由管理員在編輯表單填 */
+   結論存在 w.assess = {verdict: past|now|hold, source, by, at, win: [高峰起始年, 結束年]}，全文另外放在 data/assess.json（見 asText；舊資料的全文直接放在 w.assess.text，照樣讀得懂）；「適飲期」短欄位照舊由管理員在編輯表單填 */
 // 結論三種，照急迫程度排：past＝優先飲用（超過適飲期或尾段）、now＝盡快飲用（正值高峰，可喝可放）、hold＝再放更好（還可放或必須放）
 const AS_VERDICT = {past: '優先飲用', now: '盡快飲用', hold: '再放更好'};
 const AS_SUB = {past: '超過適飲期或尾段', now: '正值高峰，可喝可放', hold: '還可放或必須放'};   // 結論下面的小字（評估表單的選項、詳細資料的標籤後面）
@@ -2231,13 +2280,14 @@ function assessBody(text) {
 }
 function assessCard(a, {preview = false} = {}) {
   const v = AS_VERDICT[a.verdict] ? a.verdict : '', badge = v ? `<span class="as-vw"><span class="as-v ${v}">${AS_VERDICT[v]}</span><small class="as-vs">${AS_SUB[v]}</small></span>` : '';
-  if (preview) return `<section class="as-card open"><div class="as-h"><b>📝 適飲評估</b>${badge}</div><div class="as-full">${assessBody(a.text)}</div></section>`;
+  const body = a.text == null ? `<p class="hint as-wait">${S.offline ? '評估內容還沒下載到這台裝置，連上網路後會自動出現。' : S.asOk && S.as && !S.asBusy ? '找不到這款的評估內容，請重新評估。' : '評估內容載入中…'}</p>` : assessBody(a.text);   // 全文另外放一個檔，剛打開時可能還在下載
+  if (preview) return `<section class="as-card open"><div class="as-h"><b>📝 適飲評估</b>${badge}</div><div class="as-full">${body}</div></section>`;
   // 預設收合，只顯示「適飲評估」標題列；點一下展開全文
   return `<section class="as-card"><button type="button" class="as-h as-toggle" data-asmore aria-expanded="false"><b>📝 適飲評估</b><span class="as-hr">${badge}<span class="as-chev" aria-hidden="true">›</span></span></button>
-    <div class="as-body" hidden><div class="as-full">${assessBody(a.text)}</div>
+    <div class="as-body" hidden><div class="as-full">${body}</div>
     <div class="as-foot"><span>${a.source ? `來源：${esc(a.source)}・` : ''}${a.at ? fmtDate(String(a.at).slice(0, 10)) : ''}${a.by ? `・${esc(nameOf(a.by))}` : ''}・AI 推估，非專業品飲紀錄</span>${canAssess() ? '<span class="acts"><button type="button" data-asedit>編輯</button><button type="button" data-asdel>刪除</button></span>' : ''}</div></div></section>`;
 }
-const assessHtml = w => w.assess ? assessCard(w.assess) : canAssess() ? '<button type="button" class="as-add" data-asedit>＋ 適飲評估</button>' : '';
+const assessHtml = w => w.assess ? assessCard({...w.assess, text: asText(w)}) : canAssess() ? '<button type="button" class="as-add" data-asedit>＋ 適飲評估</button>' : '';
 // 從內容猜結論與高峰期
 function assessGuess(text) {
   const t = String(text || ''), m = t.match(/VERDICT[:：]\s*(hold|now|past)/i);
@@ -2248,11 +2298,14 @@ function assessGuess(text) {
 }
 // 把 Claude 回傳的機器用標記拿掉，只留給人看的內容
 const assessClean = t => String(t || '').replace(/^\s*(VERDICT|PEAK)[:：].*$/gim, '').replace(/\n{3,}/g, '\n\n').trim();
-function openAssess(id) {
+function openAssess(id, checked) {
   const w = byId(id); if (!w || !canAssess()) return;
-  S.assessId = id; const a = w.assess || {};
+  const a = w.assess || {}, old = asText(w);
+  // 全文還沒到就不開編輯，免得用空白蓋掉原本的內容：先去抓，抓到再打開；確定檔裡真的沒有這款（抓成功了還是沒有）才開空白的
+  if (w.assess && old == null && !checked) { toast('評估內容載入中…'); return void loadAssess(true).then(() => { if (S.asOk || asText(byId(id)) != null) openAssess(id, true); else toast('評估內容讀不到，請檢查網路後再試。'); }); }
+  S.assessId = id;
   $('asWine').textContent = [w.wineName, w.vintage, w.wineryRegion].filter(Boolean).join('・');
-  $('asText').value = a.text ? assessReorder(a.text) : ''; $('asSource').value = a.source || ''; S.asVerdict = a.verdict || ''; $('asGuess').hidden = true;
+  $('asText').value = old ? assessReorder(old) : ''; $('asSource').value = a.source || ''; S.asVerdict = a.verdict || ''; $('asGuess').hidden = true;
   $('asGenMsg').textContent = ''; showErr('asErr', '');
   renderAssessForm(); showDialog('assessModal');
 }
@@ -2367,14 +2420,36 @@ async function saveAssess() {
   const id = S.assessId, text = assessClean($('asText').value), source = $('asSource').value.trim(), verdict = S.asVerdict;
   if (!text) return showErr('asErr', '請先產生或貼上評估內容。');
   if (!AS_VERDICT[verdict]) return showErr('asErr', '請選擇結論：優先飲用、盡快飲用或再放更好。');
+  const at = now(), win = assessYears(text), name = byId(id)?.wineName || '';
   try {
-    await mutate(d => { const cur = wineOf(d, id); cur.assess = {text, verdict, source, by: S.session.label, at: now()}; touch(cur, S.session.label); },
-      `適飲評估 ${id} ${byId(id)?.wineName || ''}：${AS_VERDICT[verdict]}`);
+    // 先存全文（data/assess.json），再存酒款資料裡的結論；中途失敗最多留下一段沒人用的全文，不會有結論卻沒內容
+    await putAssess(t => { t[id] = {at, text}; }, `適飲評估全文 ${id} ${name}`);
+    await mutate(d => { const cur = wineOf(d, id); cur.assess = {verdict, source, by: S.session.label, at, ...(win ? {win} : {})}; touch(cur, S.session.label); },
+      `適飲評估 ${id} ${name}：${AS_VERDICT[verdict]}`);
     $('assessModal').close(); toast('已儲存適飲評估。');   // 人工填的適飲期不動；依評估算出的適飲期是顯示時即時算的
   } catch (e) { showErr('asErr', msgOf(e)); }
 }
+// 改寫全文檔：讀最新的、套用修改、寫回去；剛好有人同時改就重讀再試
+async function putAssess(fn, message) {
+  if (!S.session) fail('請先登入管理。');
+  S.busy++;
+  try {
+    for (let i = 0; i < 4; i++) {
+      await loadAssess(true);
+      if (!S.asOk || !S.as || !S.dir) fail('讀取適飲評估內容失敗，請檢查網路後再試。');
+      const sha = S.dir[ASSESS_PATH] || null; if (sha !== S.as.sha) { await sleep(500 * (i + 1)); continue; }
+      const texts = structuredClone(S.as.texts); fn(texts);
+      const text = JSON.stringify({updatedAt: now(), texts: Object.fromEntries(Object.entries(texts).sort(([a], [b]) => a < b ? -1 : 1))}, null, 1) + '\n';
+      const r = await putFile(ASSESS_PATH, enc.encode(text), sha, `${message}\n\n操作者：${S.session.label}`);
+      if (r.ok) { S.as = {sha: r.sha || null, texts}; S.dir[ASSESS_PATH] = S.as.sha; asSnapSave(text, S.as.sha); return; }
+      await sleep(500 * (i + 1));
+    }
+    fail('同時有其他人在修改，請再試一次。');
+  } finally { S.busy--; }
+}
 async function deleteAssess(id) {
   if (!canAssess()) return;
+  // 只拿掉酒款資料裡的結論；全文檔裡那一段留著不管（沒有結論就不會顯示，下次重新評估時會蓋掉），刪除才不用上傳整個全文檔
   try { await mutate(d => { const cur = wineOf(d, id); delete cur.assess; touch(cur, S.session.label); }, `刪除適飲評估 ${id} ${byId(id)?.wineName || ''}`); toast('已刪除適飲評估。'); }
   catch (e) { toast(msgOf(e)); }
 }
