@@ -120,9 +120,9 @@ button.fact .k::after{content:" ›";color:var(--wine)}
 /* ---------- 帳冊清單 ---------- */
 .rows{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow);overflow:hidden}
 .rows.grid{background:none;border:0;box-shadow:none;display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:12px}
-/* 螢幕外的酒卡先不排版、不繪製，捲到附近才處理（高度先用估計值，畫過一次後記住實際高度）。不支援的瀏覽器照舊全部處理 */
-.rows>*{content-visibility:auto;contain-intrinsic-size:auto var(--est-l,170px)}
-.rows.grid>*{contain-intrinsic-size:auto var(--est-g,300px)}
+/* 照片模式：螢幕外的酒卡先不排版、不繪製，捲到附近才處理（高度用 app.js 量到的實際值估計；同一種寬度下每張一樣高，捲動時位置不會跳）。
+   清單模式每一列高度不一樣，估不準會讓沒有捲動補正的瀏覽器（iPhone）往上捲時畫面跳動，所以不用。不支援的瀏覽器照舊全部處理 */
+.rows.grid>*{content-visibility:auto;contain-intrinsic-size:auto var(--est-g,300px)}
 .row{display:grid;grid-template-columns:104px minmax(0,1fr) minmax(0,240px) 84px 64px;align-items:center;gap:6px 18px;width:100%;padding:12px 18px;border:0;border-bottom:1px solid var(--line);border-radius:0;background:transparent;text-align:left;white-space:normal}
 .row:last-child{border-bottom:0}
 .row:hover{background:var(--surface-2)}

@@ -1050,11 +1050,11 @@ function sortWines(rows) {
     return a.wineId.localeCompare(b.wineId);
   });
 }
-/* 螢幕外的酒卡高度先用估計值（見 style.css 的 content-visibility）：量前幾張的實際高度當估計值，捲動時位置才不會跳。
-   換顯示方式、螢幕寬度變了、字型載入完成後各量一次；清單一開始在螢幕外時，等酒卡捲進來（contentvisibilityautostatechange）再量 */
+/* 照片模式下，螢幕外的酒卡高度先用估計值（見 style.css 的 content-visibility）：量前幾張的實際高度當估計值，捲動時位置才不會跳。
+   螢幕寬度變了、字型載入完成後各量一次；清單一開始在螢幕外時，等酒卡捲進來（contentvisibilityautostatechange）再量。清單模式不用估計值 */
 function listEst(force) {
-  const el = $('list'), grid = S.view === 'grid', ek = (grid ? 'g' : 'l') + innerWidth;
-  if ((S.listEst === ek && !force) || S.listEstWait) return;
+  const el = $('list'), grid = S.view === 'grid', ek = 'g' + innerWidth;
+  if (!grid || (S.listEst === ek && !force) || S.listEstWait) return;
   S.listEstWait = true;
   requestAnimationFrame(() => {
     S.listEstWait = false;
@@ -1062,7 +1062,7 @@ function listEst(force) {
     // 只量真的畫出來的（還在螢幕外、沒處理的酒卡，量到的會是估計值本身）；一張都還沒畫出來就等捲到時再量
     const hs = [...el.children].filter(c => c.firstElementChild?.checkVisibility?.({contentVisibilityAuto: true})).slice(0, 24).map(c => { const cs = getComputedStyle(c), v = k => parseFloat(cs[k]) || 0;   // 估計值指的是內容高度，要扣掉框線和內距
       return c.getBoundingClientRect().height - v('borderTopWidth') - v('borderBottomWidth') - v('paddingTop') - v('paddingBottom'); }).filter(h => h > 0).sort((a, b) => a - b); if (!hs.length) return;
-    S.listEst = ek; el.style.setProperty(grid ? '--est-g' : '--est-l', hs[hs.length >> 1].toFixed(2) + 'px');   // 取中間值：最常見的高度
+    S.listEst = ek; el.style.setProperty('--est-g', hs[hs.length >> 1].toFixed(2) + 'px');   // 取中間值：最常見的高度
   });
 }
 document.fonts?.ready.then(() => listEst(true));
@@ -1101,7 +1101,7 @@ function renderList(list, stagger) {
   if (S.data) S.listShown = true;
   const cache = S.listCache || (S.listCache = new Map());
   if (!S.listEv) { S.listEv = true; el.addEventListener('contentvisibilityautostatechange', e => { if (!e.skipped) listEst(); }); }
-  // 螢幕外的酒卡瀏覽器先不處理（style.css 的 content-visibility），照片會變成捲到才讀；這裡改成快捲到（上下約兩個螢幕）就先讀
+  // 照片模式下螢幕外的酒卡瀏覽器先不處理（style.css 的 content-visibility），照片會變成捲到才讀；這裡改成快捲到（上下約兩個螢幕）就先讀
   if (!S.listIO && 'IntersectionObserver' in window) S.listIO = new IntersectionObserver(es => { for (const e of es) if (e.isIntersecting) { S.listIO.unobserve(e.target); for (const i of e.target.querySelectorAll('img[loading=lazy]')) i.loading = 'eager'; } }, {rootMargin: '1600px 0px'});
   const place = (from, to, at) => {   // 把 all[from..to) 放進清單（at：從哪個既有節點開始對位置）
     const items = all.slice(from, to).map((o, i) => ({key: (grid ? 'g:' : 'l:') + (o.x ? 'x' + o.x.key : o.w.wineId), same: html(o, 99), o, n: from + i}));
@@ -2422,7 +2422,7 @@ async function saveAssess() {
   if (!AS_VERDICT[verdict]) return showErr('asErr', '請選擇結論：優先飲用、盡快飲用或再放更好。');
   const at = now(), win = assessYears(text), name = byId(id)?.wineName || '';
   try {
-    // 先存全文（data/assess.json），再存酒款資料裡的結論；中途失敗最多留下一段沒人用的全文，不會有結論卻沒內容
+    // 先存全文（data/assess.json），再存酒款資料裡的結論：不會出現有結論卻沒內容。第二步失敗時畫面會顯示錯誤，這時全文已經是新的、結論還是舊的，再按一次儲存就一致了
     await putAssess(t => { t[id] = {at, text}; }, `適飲評估全文 ${id} ${name}`);
     await mutate(d => { const cur = wineOf(d, id); cur.assess = {verdict, source, by: S.session.label, at, ...(win ? {win} : {})}; touch(cur, S.session.label); },
       `適飲評估 ${id} ${name}：${AS_VERDICT[verdict]}`);
