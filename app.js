@@ -162,7 +162,7 @@ const PHL_MQ = '(orientation:landscape) and (max-height:500px) and (max-width:10
 const PHONE_MQ = '(max-width:760px) and (orientation:portrait), (max-width:760px) and (min-height:501px)'; // 手機直式
 const SPLIT_MQ = '(min-width:761px) and (max-width:1180px) and (min-height:600px) and (orientation:landscape), (min-width:761px) and (max-width:1400px) and (min-height:600px) and (pointer:coarse) and (orientation:landscape)';
 /* 版本檢查：手機或瀏覽器可能留著舊的 style.css，新程式配舊樣式會讓酒櫃畫不出來。不一致就重新載入樣式。 */
-const APP_VER = '20261219q';
+const APP_VER = '20261219r';
 (function ensureCss() {
   const cur = getComputedStyle(document.documentElement).getPropertyValue('--ver').replace(/["'\s]/g, '');
   if (cur === APP_VER) return;
@@ -765,6 +765,8 @@ function render() {
   if ($('memModal').open) renderMemDetail();
   renderPending();
 }
+// 酒櫃圖內容和上次一樣就不重畫（搜尋打字、背景同步時最常見）
+function mapSet(html) { if (S.mapHtml === html && $('map').firstChild) return false; S.mapHtml = html; $('map').innerHTML = html; return true; }
 // 一個櫃子的各層，依層號排序
 const shelfEntries = sh => [...sh].sort((a, b) => shelfNo(a[0]) - shelfNo(b[0]));
 function renderMap(list) {
@@ -787,7 +789,7 @@ function renderMap(list) {
   if (!overview || !all.some(([c]) => c === S.cabOpen)) S.cabOpen = overview ? null : S.cabOpen;
   if (overview && !S.cabOpen) {
     $('map').classList.add('mini-mode');
-    $('map').innerHTML = boxCardHtml(list) + miniColumns(all);
+    mapSet(boxCardHtml(list) + miniColumns(all));
     boxReveal();
     renderLegend(all);
     return;
@@ -815,8 +817,9 @@ function renderMap(list) {
     return `<div class="fridge ${on && !S.filter.shelf ? 'on' : ''}" data-fcab="${esc(cab)}"><button class="fr-top" data-cab="${esc(cab)}" aria-pressed="${on && !S.filter.shelf}" aria-label="${esc(cab)}：${sum} 瓶，${sh.size} 層${frees.length ? `，空位 ${freeSum}` : ''}"><span class="fr-name">${esc(cab)}</span><span class="fr-led">${sum}</span><span class="fr-sub">${frees.length ? `<span class="cap-top ${freeSum ? '' : 'full'}">${freeSum ? `空位 <b>${freeSum}</b>` : '已滿'}</span>` : `${sh.size} 層`}</span></button><div class="fr-door"><div class="fr-in">${shelves}</div></div><span class="fr-feet"></span></div>`;
   }).map((h, i) => tabs ? `<div class="cab-slide" ${all[i][0] === S.cabTab ? '' : 'aria-hidden="true" inert'}>${h}</div>` : h).join('') + (tabs ? '</div></div>' : '');
   const box = boxCardHtml(list, S.filter?.cabinet === BOX);
-  $('map').innerHTML = S.filter?.cabinet === BOX && box ? box : html || box ? box + html : '<p class="hint">還沒有存放位置。</p>';
-  fillBottles(true);
+  const drew = mapSet(S.filter?.cabinet === BOX && box ? box : html || box ? box + html : '<p class="hint">還沒有存放位置。</p>'), mw = $('map').clientWidth;
+  if (drew || S.mapW !== mw) fillBottles(true);   // 內容和寬度都沒變：瓶子已經畫好，不用再量一次
+  S.mapW = mw;
   boxReveal();
   // 櫃名按鈕一排放不下時可以左右滑：把選到的那個捲到看得見的位置（只捲這一排，不動整頁）
   const ct = $('map').querySelector('.cab-tabs'), cs = ct?.querySelector('[aria-selected=true]');
@@ -1002,6 +1005,22 @@ function sortWines(rows) {
     return a.wineId.localeCompare(b.wineId);
   });
 }
+/* 螢幕外的酒卡高度先用估計值（見 style.css 的 content-visibility）：量前幾張的實際高度當估計值，捲動時位置才不會跳。
+   換顯示方式、螢幕寬度變了、字型載入完成後各量一次；清單一開始在螢幕外時，等酒卡捲進來（contentvisibilityautostatechange）再量 */
+function listEst(force) {
+  const el = $('list'), grid = S.view === 'grid', ek = (grid ? 'g' : 'l') + innerWidth;
+  if ((S.listEst === ek && !force) || S.listEstWait) return;
+  S.listEstWait = true;
+  requestAnimationFrame(() => {
+    S.listEstWait = false;
+    if (el.hidden || el.classList.contains('grid') !== grid) return;
+    // 只量真的畫出來的（還在螢幕外、沒處理的酒卡，量到的會是估計值本身）；一張都還沒畫出來就等捲到時再量
+    const hs = [...el.children].filter(c => c.firstElementChild?.checkVisibility?.({contentVisibilityAuto: true})).slice(0, 24).map(c => { const cs = getComputedStyle(c), v = k => parseFloat(cs[k]) || 0;   // 估計值指的是內容高度，要扣掉框線和內距
+      return c.getBoundingClientRect().height - v('borderTopWidth') - v('borderBottomWidth') - v('paddingTop') - v('paddingBottom'); }).filter(h => h > 0).sort((a, b) => a - b); if (!hs.length) return;
+    S.listEst = ek; el.style.setProperty(grid ? '--est-g' : '--est-l', hs[hs.length >> 1].toFixed(2) + 'px');   // 取中間值：最常見的高度
+  });
+}
+document.fonts?.ready.then(() => listEst(true));
 function renderList(list, stagger) {
   $('filterBar').hidden = !S.filter;
   if (S.filter) $('filterText').textContent = S.filter.kind ? `只顯示${kindName(S.filter.kind)}` : S.filter.origin ? `只顯示產地：${S.filter.origin}${S.filter.region != null ? ' · ' + regionName(S.filter.region) : ''}` : `只顯示 ${S.filter.cabinet}${S.filter.shelf ? ' · ' + S.filter.shelf : ''}`;
@@ -1029,13 +1048,31 @@ function renderList(list, stagger) {
       const order = sortWines(keyed.map(k => k.w)); all.length = 0; all.push(...order.map(w => keyed.find(k => k.w === w)));
     } else all.push(...extra.map(x => ({x})));
   }
-  // 剛打開網頁時先畫前 24 款，畫面馬上出來，其餘的緊接著補上；之後都是一次畫完
-  const html = ({w, x}, n) => x ? (S.view === 'grid' ? pastCardHtml(x) : pastRowHtml(x)) : S.view === 'grid' ? cardHtml(w, n) : rowHtml(w);
+  /* 畫過的酒卡留著重複用：內容沒變的不重做（照片不用重新解碼、畫面不閃），只做有變的、新出現的；
+     順序不同就搬位置，不在這次清單裡的先拿下來留著，之後取消篩選或清掉搜尋字馬上放回去。
+     剛打開網頁時先畫前 24 款，畫面馬上出來，其餘的緊接著補上 */
+  const grid = S.view === 'grid', html = ({w, x}, n) => x ? (grid ? pastCardHtml(x) : pastRowHtml(x)) : grid ? cardHtml(w, n) : rowHtml(w);
   const first = !S.listShown && S.data && all.length > 40 ? 24 : all.length, turn = S.listTurn = (S.listTurn || 0) + 1;
   if (S.data) S.listShown = true;
-  el.innerHTML = all.slice(0, first).map(html).join('');
-  if (first < all.length) requestAnimationFrame(() => setTimeout(() => { if (S.listTurn === turn) el.insertAdjacentHTML('beforeend', all.slice(first).map((o, i) => html(o, first + i)).join('')); }));
-  if (stagger) { el.classList.add('stagger'); [...el.children].slice(0, 12).forEach((c, i) => { c.style.animationDelay = i * 28 + 'ms'; }); }
+  const cache = S.listCache || (S.listCache = new Map());
+  if (!S.listEv) { S.listEv = true; el.addEventListener('contentvisibilityautostatechange', e => { if (!e.skipped) listEst(); }); }
+  // 螢幕外的酒卡瀏覽器先不處理（style.css 的 content-visibility），照片會變成捲到才讀；這裡改成快捲到（上下約兩個螢幕）就先讀
+  if (!S.listIO && 'IntersectionObserver' in window) S.listIO = new IntersectionObserver(es => { for (const e of es) if (e.isIntersecting) { S.listIO.unobserve(e.target); for (const i of e.target.querySelectorAll('img[loading=lazy]')) i.loading = 'eager'; } }, {rootMargin: '1600px 0px'});
+  const place = (from, to, at) => {   // 把 all[from..to) 放進清單（at：從哪個既有節點開始對位置）
+    const items = all.slice(from, to).map((o, i) => ({key: (grid ? 'g:' : 'l:') + (o.x ? 'x' + o.x.key : o.w.wineId), same: html(o, 99), o, n: from + i}));
+    const broken = n => [...n.getElementsByTagName('img')].some(i => i.complete && !i.naturalWidth);   // 照片上次沒讀到（例如剛好斷線）：重做一張，讓它再讀一次
+    const make = items.filter(it => { const c = cache.get(it.key); return !c || c.same !== it.same || broken(c.node); });
+    if (make.length) { const t = document.createElement('template'); t.innerHTML = make.map(it => html(it.o, it.n)).join(''); [...t.content.children].forEach((node, i) => { cache.set(make[i].key, {same: make[i].same, node}); S.listIO?.observe(node); }); }
+    const nodes = items.map(it => cache.get(it.key).node), keep = new Set(nodes);
+    const skip = () => { while (at && !keep.has(at)) { const nx = at.nextSibling; at.remove(); at = nx; } };   // 這次用不到的舊節點先拿掉，後面的才不用一個個搬
+    for (const node of nodes) { skip(); if (node === at) at = at.nextSibling; else el.insertBefore(node, at); }
+    skip();
+  };
+  place(0, first, el.firstChild);
+  if (first < all.length) requestAnimationFrame(() => setTimeout(() => { if (S.listTurn === turn) place(first, all.length, null); }));
+  if (cache.size > 1200) { const live = new Set(el.children); for (const [k, v] of cache) if (!live.has(v.node)) cache.delete(k); }
+  if (stagger) { if (el.firstElementChild) getComputedStyle(el.firstElementChild).animationName; el.classList.add('stagger'); [...el.children].forEach((c, i) => { c.style.animationDelay = i < 12 ? i * 28 + 'ms' : ''; }); }   // 重複用的酒卡要先讓瀏覽器知道動畫停了，淡入才會重播
+  if (all.length) listEst();
   el.hidden = !all.length;
   const empty = $('empty');
   empty.hidden = !!all.length;
@@ -1166,7 +1203,7 @@ function renderDrawer() {
   const ed = canEdit(), use = canUse(), t = total(w), archived = w.status === 'archived';
   const facts = `<div><dt>酒種</dt><dd>${colorName(w)}</dd></div>` + [['wineryRegion', '酒莊／產區'], ['origin', '產地'], ['volume', '容量'], ['source', '來源'], ['referencePrice', '參考價格'], ['entryDate', '入庫日期'], ['drinkWindow', '適飲期']]
     .map(([k, l]) => k === 'drinkWindow' ? drinkWinHtml(w) : `<div><dt>${l}</dt><dd>${k === 'referencePrice' ? fmtPrice(w[k]) : esc(w[k] || '—')}</dd></div>`).join('');
-  const locs = (w.locations || []).map(l => bnRow(l, l.cabinet === BOX ? `<div class="dw-loc bx-loc"><span class="where"><img class="bx-ico" src="icons/basket-icon.png?v=20261219q" alt="">取出待放 <small>${esc([[l.boxAt ? fmtDate(l.boxAt.slice(0, 10)) : '', l.boxBy && nameOf(l.boxBy), '取出'].filter(Boolean).join(' '), l.shelf].join('・'))}</small></span><span class="n">${l.quantity}</span></div>` : `<div class="dw-loc ${S.filter?.cabinet === l.cabinet && (!S.filter.shelf || S.filter.shelf === l.shelf) ? 'here' : ''}"><span class="where">${esc(l.cabinet)} <small>· ${esc(l.shelf)}</small></span><span class="n">${l.quantity}</span></div>`)).join('');
+  const locs = (w.locations || []).map(l => bnRow(l, l.cabinet === BOX ? `<div class="dw-loc bx-loc"><span class="where"><img class="bx-ico" src="icons/basket-icon.png?v=20261219r" alt="">取出待放 <small>${esc([[l.boxAt ? fmtDate(l.boxAt.slice(0, 10)) : '', l.boxBy && nameOf(l.boxBy), '取出'].filter(Boolean).join(' '), l.shelf].join('・'))}</small></span><span class="n">${l.quantity}</span></div>` : `<div class="dw-loc ${S.filter?.cabinet === l.cabinet && (!S.filter.shelf || S.filter.shelf === l.shelf) ? 'here' : ''}"><span class="where">${esc(l.cabinet)} <small>· ${esc(l.shelf)}</small></span><span class="n">${l.quantity}</span></div>`)).join('');
   // 同一款酒重畫時（例如背景同步到新資料）：內容沒變就不重畫；有變也保留照片位置、捲動位置與展開中的適飲評估
   const was = S.drawerShown === S.drawer, prevSl = $('drawerBody').querySelector('.slides'), keep = was && prevSl ? prevSl.scrollLeft : 0;
   const asWasOpen = was && !!$('drawerBody').querySelector('.as-card.open'), tops = was ? [$('drawer').scrollTop, $('drawerBody').scrollTop] : null;
@@ -1306,7 +1343,7 @@ function wireMotion() {
   // 視窗都關掉後，補播剛才被蓋住的酒櫃與瓶數變化
   document.addEventListener('close', () => {
     if ((!S.mapPending && !S.numPending) || mapCovered()) return;
-    if (S.mapPending) { S.mapPending = false; renderMap(active()); }
+    if (S.mapPending) { S.mapPending = false; S.mapHtml = null; renderMap(active()); }   // 重畫一次，瓶子的進出動畫才會播
     if (S.numPending) { S.numPending = false; replay($('sumBottles'), 'bump'); }
   }, true);
 }
