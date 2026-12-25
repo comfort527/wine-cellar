@@ -162,7 +162,7 @@ const PHL_MQ = '(orientation:landscape) and (max-height:500px) and (max-width:10
 const PHONE_MQ = '(max-width:760px) and (orientation:portrait), (max-width:760px) and (min-height:501px)'; // 手機直式
 const SPLIT_MQ = '(min-width:761px) and (max-width:1180px) and (min-height:600px) and (orientation:landscape), (min-width:761px) and (max-width:1400px) and (min-height:600px) and (pointer:coarse) and (orientation:landscape)';
 /* 版本檢查：手機或瀏覽器可能留著舊的 style.css，新程式配舊樣式會讓酒櫃畫不出來。不一致就重新載入樣式。 */
-const APP_VER = '20261219s';
+const APP_VER = '20261219t';
 (function ensureCss() {
   const cur = getComputedStyle(document.documentElement).getPropertyValue('--ver').replace(/["'\s]/g, '');
   if (cur === APP_VER) return;
@@ -1248,7 +1248,7 @@ function renderDrawer() {
   const ed = canEdit(), use = canUse(), t = total(w), archived = w.status === 'archived';
   const facts = `<div><dt>酒種</dt><dd>${colorName(w)}</dd></div>` + [['wineryRegion', '酒莊／產區'], ['origin', '產地'], ['volume', '容量'], ['source', '來源'], ['referencePrice', '參考價格'], ['entryDate', '入庫日期'], ['drinkWindow', '適飲期']]
     .map(([k, l]) => k === 'drinkWindow' ? drinkWinHtml(w) : `<div><dt>${l}</dt><dd>${k === 'referencePrice' ? fmtPrice(w[k]) : esc(w[k] || '—')}</dd></div>`).join('');
-  const locs = (w.locations || []).map(l => bnRow(l, l.cabinet === BOX ? `<div class="dw-loc bx-loc"><span class="where"><img class="bx-ico" src="icons/basket-icon.png?v=20261219s" alt="">取出待放 <small>${esc([[l.boxAt ? fmtDate(l.boxAt.slice(0, 10)) : '', l.boxBy && nameOf(l.boxBy), '取出'].filter(Boolean).join(' '), l.shelf].join('・'))}</small></span><span class="n">${l.quantity}</span></div>` : `<div class="dw-loc ${S.filter?.cabinet === l.cabinet && (!S.filter.shelf || S.filter.shelf === l.shelf) ? 'here' : ''}"><span class="where">${esc(l.cabinet)} <small>· ${esc(l.shelf)}</small></span><span class="n">${l.quantity}</span></div>`)).join('');
+  const locs = (w.locations || []).map(l => bnRow(l, l.cabinet === BOX ? `<div class="dw-loc bx-loc"><span class="where"><img class="bx-ico" src="icons/basket-icon.png?v=20261219t" alt="">取出待放 <small>${esc([[l.boxAt ? fmtDate(l.boxAt.slice(0, 10)) : '', l.boxBy && nameOf(l.boxBy), '取出'].filter(Boolean).join(' '), l.shelf].join('・'))}</small></span><span class="n">${l.quantity}</span></div>` : `<div class="dw-loc ${S.filter?.cabinet === l.cabinet && (!S.filter.shelf || S.filter.shelf === l.shelf) ? 'here' : ''}"><span class="where">${esc(l.cabinet)} <small>· ${esc(l.shelf)}</small></span><span class="n">${l.quantity}</span></div>`)).join('');
   // 同一款酒重畫時（例如背景同步到新資料）：內容沒變就不重畫；有變也保留照片位置、捲動位置與展開中的適飲評估
   const was = S.drawerShown === S.drawer, prevSl = $('drawerBody').querySelector('.slides'), keep = was && prevSl ? prevSl.scrollLeft : 0;
   const asWasOpen = was && !!$('drawerBody').querySelector('.as-card.open'), tops = was ? [$('drawer').scrollTop, $('drawerBody').scrollTop] : null;
@@ -2587,13 +2587,12 @@ async function runOp(type, args, message) {
 // 照片：有網路就直接上傳；沒有就先把檔案存在這台裝置，之後再傳
 async function uploadPhotoQ(ph, id) {
   if (!PB) return uploadPhoto(ph, id);
-  const base = `${CFG.imageDir}/${id}-${Date.now()}`;
-  for (const [path, blob] of [[`${base}.jpg`, ph.full], [`${base}-t.jpg`, ph.thumb]]) {
-    S.localPhotos.set(path, URL.createObjectURL(blob));
-    let ok = false;
-    if (!S.outbox.length) { try { ok = (await r2Send('PUT', path, blob, 20000)).ok; } catch (e) { if (!e.offline) throw e; } }
-    if (!ok) await obPush({kind: 'photo', path, buf: await blob.arrayBuffer(), type: blob.type || 'image/jpeg'});
-  }
+  const base = `${CFG.imageDir}/${id}-${Date.now()}`, parts = [[`${base}.jpg`, ph.full], [`${base}-t.jpg`, ph.thumb]];
+  for (const [path, blob] of parts) S.localPhotos.set(path, URL.createObjectURL(blob));
+  // 大圖、縮圖同時傳；前面還有沒送出的就不傳，直接排在後面
+  const sent = S.outbox.length ? parts.map(() => ({ok: false})) : await Promise.all(parts.map(([path, blob]) => r2Send('PUT', path, blob, 20000).then(r => ({ok: r.ok}), err => ({ok: false, err}))));
+  const bad = sent.find(x => x.err && !x.err.offline); if (bad) throw bad.err;
+  for (const [i, [path, blob]] of parts.entries()) if (!sent[i].ok) await obPush({kind: 'photo', path, buf: await blob.arrayBuffer(), type: blob.type || 'image/jpeg'});
   return {photo: `${base}.jpg`, thumb: `${base}-t.jpg`};
 }
 // 依序送出。網路不通就停下來等下次；動作本身檢查不過（例如別台裝置已把最後一瓶出庫）就放棄這筆並提醒；
@@ -2773,10 +2772,16 @@ async function compress(file) {
 async function uploadPhoto(ph, id) {
   const base = `${CFG.imageDir}/${id}-${Date.now()}`, who = `\n\n操作者：${S.session.label}`;
   let full, thumb;
-  if (PB) {   // 照片放 Cloudflare
-    full = {ok: (await r2Send('PUT', `${base}.jpg`, ph.full)).ok};
-    if (!full.ok) fail('照片上傳失敗，請再試一次。');
-    thumb = {ok: (await r2Send('PUT', `${base}-t.jpg`, ph.thumb).catch(() => ({ok: false}))).ok};
+  if (PB) {   // 照片放 Cloudflare：大圖、縮圖同時傳（縮圖沒傳成功不擋，改用大圖）
+    [full, thumb] = await Promise.all([
+      r2Send('PUT', `${base}.jpg`, ph.full).then(r => ({ok: r.ok}), err => ({ok: false, err})),
+      r2Send('PUT', `${base}-t.jpg`, ph.thumb).then(r => ({ok: r.ok}), () => ({ok: false})),
+    ]);
+    if (!full.ok) {
+      if (thumb.ok) r2Send('DELETE', `${base}-t.jpg`).catch(() => {});   // 大圖沒傳成功：已傳上去的縮圖不留
+      if (full.err) throw full.err;
+      fail('照片上傳失敗，請再試一次。');
+    }
   } else {
     full = await putFile(`${base}.jpg`, new Uint8Array(await ph.full.arrayBuffer()), null, `照片 ${id}（${kb(ph.full.size)}）${who}`);
     if (!full.ok) fail('照片上傳失敗，請再試一次。');
