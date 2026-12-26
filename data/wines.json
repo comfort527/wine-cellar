@@ -15291,18 +15291,16 @@
     {
      "cabinet": "7樓CAF",
      "shelf": "整櫃",
-     "quantity": 1,
-     "bottles": [
-      483
-     ]
+     "quantity": 0,
+     "bottles": []
     }
    ],
-   "status": "active",
+   "status": "archived",
    "createdAt": "2026-12-18T15:11:05.593Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-21T08:18:45.446Z",
-   "updatedBy": "Claude",
-   "revision": 5,
+   "updatedAt": "2026-12-26T11:31:07.868Z",
+   "updatedBy": "廖炎鴻",
+   "revision": 6,
    "assess": {
     "verdict": "past",
     "source": "Claude Opus",
@@ -15321,7 +15319,24 @@
    ],
    "photo": "images/W272-1797658855815.jpg",
    "thumb": "images/W272-1797658855815-t.jpg",
-   "priority": 4
+   "priority": 4,
+   "outs": [
+    {
+     "date": "2026-12-26",
+     "type": "自飲",
+     "reason": "",
+     "qty": 1,
+     "cabinet": "7樓CAF",
+     "shelf": "整櫃",
+     "bottles": [
+      483
+     ],
+     "by": "廖炎鴻",
+     "at": "2026-12-26T11:31:07.868Z"
+    }
+   ],
+   "archivedAt": "2026-12-26T11:31:07.868Z",
+   "archivedBy": "廖炎鴻"
   },
   "W273": {
    "wineName": "Monte Diavoli",
@@ -17015,8 +17030,8 @@
    "priority": 3
   }
  },
- "rev": 1507,
- "updatedAt": "2026-12-26T11:30:53.622Z",
+ "rev": 1508,
+ "updatedAt": "2026-12-26T11:31:07.872Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
@@ -17069,7 +17084,6 @@
   }
  },
  "appliedOps": [
-  "e3966cfa-6a8b-44f5-860d-b768014a4b62",
   "6876b42f-9d92-46ba-b832-94f955b48598",
   "210aa973-5687-4614-88b0-28de8842b243",
   "e71855b2-f039-4a77-b6c1-86f15ad10e41",
@@ -17168,7 +17182,8 @@
   "9a4a70f4-8ad2-4a0c-8163-06bc18ed0df7",
   "31540548-a863-4071-829d-53db40349d01",
   "a868d756-31ac-49fd-a6f8-2a66abd0f97b",
-  "62d877a6-7d12-4b33-bcc4-becfc37fa602"
+  "62d877a6-7d12-4b33-bcc4-becfc37fa602",
+  "a82b3515-1e01-4f3a-bf88-f3b6cd632f7c"
  ],
  "auditHidden": [
   "51d87ec0bde7de23989673806c3ed9a26164ec0b",
