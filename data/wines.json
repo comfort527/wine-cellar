@@ -16099,21 +16099,20 @@
     {
      "cabinet": "7樓常溫區",
      "shelf": "整櫃",
-     "quantity": 4,
+     "quantity": 3,
      "bottles": [
       497,
       498,
-      499,
-      500
+      499
      ]
     }
    ],
    "status": "active",
    "createdAt": "2026-12-18T15:11:05.593Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-26T11:30:53.619Z",
-   "updatedBy": "廖炎鴻",
-   "revision": 6,
+   "updatedAt": "2026-12-26T13:12:27.030Z",
+   "updatedBy": "芝琦",
+   "revision": 7,
    "assess": {
     "verdict": "now",
     "source": "Claude Opus",
@@ -16145,6 +16144,19 @@
      ],
      "by": "廖炎鴻",
      "at": "2026-12-26T11:30:53.619Z"
+    },
+    {
+     "date": "2026-12-26",
+     "type": "自飲",
+     "reason": "",
+     "qty": 1,
+     "cabinet": "7樓常溫區",
+     "shelf": "整櫃",
+     "bottles": [
+      500
+     ],
+     "by": "芝琦",
+     "at": "2026-12-26T13:12:27.030Z"
     }
    ]
   },
@@ -17030,8 +17042,8 @@
    "priority": 3
   }
  },
- "rev": 1508,
- "updatedAt": "2026-12-26T11:31:07.872Z",
+ "rev": 1509,
+ "updatedAt": "2026-12-26T13:12:27.035Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
@@ -17084,7 +17096,6 @@
   }
  },
  "appliedOps": [
-  "6876b42f-9d92-46ba-b832-94f955b48598",
   "210aa973-5687-4614-88b0-28de8842b243",
   "e71855b2-f039-4a77-b6c1-86f15ad10e41",
   "e7f65d9d-d783-4c54-b8c3-d6d6195bd68d",
@@ -17183,7 +17194,8 @@
   "31540548-a863-4071-829d-53db40349d01",
   "a868d756-31ac-49fd-a6f8-2a66abd0f97b",
   "62d877a6-7d12-4b33-bcc4-becfc37fa602",
-  "a82b3515-1e01-4f3a-bf88-f3b6cd632f7c"
+  "a82b3515-1e01-4f3a-bf88-f3b6cd632f7c",
+  "a0a8a2fd-78e9-4c76-a681-28a8109e29dd"
  ],
  "auditHidden": [
   "51d87ec0bde7de23989673806c3ed9a26164ec0b",
