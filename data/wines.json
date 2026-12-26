@@ -16099,20 +16099,21 @@
     {
      "cabinet": "7樓常溫區",
      "shelf": "整櫃",
-     "quantity": 3,
+     "quantity": 4,
      "bottles": [
       497,
       498,
-      499
+      499,
+      500
      ]
     }
    ],
    "status": "active",
    "createdAt": "2026-12-18T15:11:05.593Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-26T13:12:27.030Z",
+   "updatedAt": "2026-12-26T13:14:49.701Z",
    "updatedBy": "芝琦",
-   "revision": 7,
+   "revision": 8,
    "assess": {
     "verdict": "now",
     "source": "Claude Opus",
@@ -16144,19 +16145,6 @@
      ],
      "by": "廖炎鴻",
      "at": "2026-12-26T11:30:53.619Z"
-    },
-    {
-     "date": "2026-12-26",
-     "type": "自飲",
-     "reason": "",
-     "qty": 1,
-     "cabinet": "7樓常溫區",
-     "shelf": "整櫃",
-     "bottles": [
-      500
-     ],
-     "by": "芝琦",
-     "at": "2026-12-26T13:12:27.030Z"
     }
    ]
   },
@@ -17042,8 +17030,8 @@
    "priority": 3
   }
  },
- "rev": 1509,
- "updatedAt": "2026-12-26T13:12:27.035Z",
+ "rev": 1510,
+ "updatedAt": "2026-12-26T13:14:49.703Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
