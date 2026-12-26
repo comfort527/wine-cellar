@@ -16084,9 +16084,8 @@
     {
      "cabinet": "7樓常溫區",
      "shelf": "整櫃",
-     "quantity": 5,
+     "quantity": 4,
      "bottles": [
-      496,
       497,
       498,
       499,
@@ -16097,9 +16096,9 @@
    "status": "active",
    "createdAt": "2026-12-18T15:11:05.593Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-21T08:18:45.446Z",
-   "updatedBy": "Claude",
-   "revision": 5,
+   "updatedAt": "2026-12-26T11:30:53.619Z",
+   "updatedBy": "廖炎鴻",
+   "revision": 6,
    "assess": {
     "verdict": "now",
     "source": "Claude Opus",
@@ -16117,7 +16116,22 @@
     }
    ],
    "photo": "images/W287-1797609125295.jpg",
-   "thumb": "images/W287-1797609125295-t.jpg"
+   "thumb": "images/W287-1797609125295-t.jpg",
+   "outs": [
+    {
+     "date": "2026-12-26",
+     "type": "自飲",
+     "reason": "",
+     "qty": 1,
+     "cabinet": "7樓常溫區",
+     "shelf": "整櫃",
+     "bottles": [
+      496
+     ],
+     "by": "廖炎鴻",
+     "at": "2026-12-26T11:30:53.619Z"
+    }
+   ]
   },
   "W288": {
    "wineName": "Château Le Pin Bordeaux",
@@ -17001,8 +17015,8 @@
    "priority": 3
   }
  },
- "rev": 1506,
- "updatedAt": "2026-12-25T02:25:46.908Z",
+ "rev": 1507,
+ "updatedAt": "2026-12-26T11:30:53.622Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
@@ -17055,7 +17069,6 @@
   }
  },
  "appliedOps": [
-  "f1429aa9-bf34-49c6-9b20-ba2a4800a25c",
   "e3966cfa-6a8b-44f5-860d-b768014a4b62",
   "6876b42f-9d92-46ba-b832-94f955b48598",
   "210aa973-5687-4614-88b0-28de8842b243",
@@ -17154,7 +17167,8 @@
   "0ecfda33-094e-4a71-82c8-e22a122acb7e",
   "9a4a70f4-8ad2-4a0c-8163-06bc18ed0df7",
   "31540548-a863-4071-829d-53db40349d01",
-  "a868d756-31ac-49fd-a6f8-2a66abd0f97b"
+  "a868d756-31ac-49fd-a6f8-2a66abd0f97b",
+  "62d877a6-7d12-4b33-bcc4-becfc37fa602"
  ],
  "auditHidden": [
   "51d87ec0bde7de23989673806c3ed9a26164ec0b",
