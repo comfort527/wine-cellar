@@ -13940,7 +13940,7 @@
     {
      "cabinet": "8樓常溫",
      "shelf": "地上箱子",
-     "quantity": 10,
+     "quantity": 8,
      "bottles": [
       440,
       441,
@@ -13949,15 +13949,17 @@
       444,
       445,
       446,
-      447,
-      448,
-      449
+      447
      ]
     },
     {
      "cabinet": "7樓CAF",
      "shelf": "整櫃",
-     "quantity": 0
+     "quantity": 2,
+     "bottles": [
+      448,
+      449
+     ]
     }
    ],
    "photo": "images/new-1797526463883.jpg",
@@ -13975,9 +13977,9 @@
    "status": "active",
    "createdAt": "2026-12-17T16:54:33.312Z",
    "createdBy": "芝琦",
-   "updatedAt": "2026-12-21T08:18:45.446Z",
-   "updatedBy": "Claude",
-   "revision": 5,
+   "updatedAt": "2026-12-27T12:32:03.016Z",
+   "updatedBy": "芝琦",
+   "revision": 6,
    "ins": [
     {
      "date": "2026-12-18",
@@ -14006,7 +14008,28 @@
     "source": "Gemini（gemini-robotics-er-2-preview）",
     "by": "芝琦",
     "at": "2026-12-18T10:40:19.308Z"
-   }
+   },
+   "moves": [
+    {
+     "date": "2026-12-27",
+     "qty": 2,
+     "from": {
+      "cabinet": "8樓常溫",
+      "shelf": "地上箱子"
+     },
+     "to": {
+      "cabinet": "7樓CAF",
+      "shelf": "整櫃"
+     },
+     "bottles": [
+      448,
+      449
+     ],
+     "note": "",
+     "by": "芝琦",
+     "at": "2026-12-27T12:32:03.016Z"
+    }
+   ]
   },
   "W247": {
    "wineName": "Élise Blanc de Blancs Brut",
@@ -17331,8 +17354,8 @@
    "priority": 4
   }
  },
- "rev": 1547,
- "updatedAt": "2026-12-27T12:30:59.223Z",
+ "rev": 1548,
+ "updatedAt": "2026-12-27T12:32:03.018Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
@@ -17385,7 +17408,6 @@
   }
  },
  "appliedOps": [
-  "083dd092-6e49-4700-b50e-9f53f1926c7b",
   "87700ce7-d8b7-47b7-b46e-970836016ad6",
   "3713d6d3-a63c-4ff2-85c6-5970e594e962",
   "b5722fb0-a468-450d-8da2-f935f1ad60e8",
@@ -17484,7 +17506,8 @@
   "74441233-2adb-4c31-907c-9c49825c607f",
   "b81742de-b719-4731-aeae-1f1883b0001d",
   "2a0ddcd7-6bde-4562-959d-967632798c73",
-  "98b68363-5fb4-480a-a3bb-8ef3620be7f6"
+  "98b68363-5fb4-480a-a3bb-8ef3620be7f6",
+  "582d2841-907e-4d83-82af-2550d96c39ac"
  ],
  "auditHidden": [
   "51d87ec0bde7de23989673806c3ed9a26164ec0b",
