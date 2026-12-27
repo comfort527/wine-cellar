@@ -17183,7 +17183,7 @@
    "entryDate": "2026-12-24",
    "drinkWindow": "",
    "grapes": "",
-   "grapeNotes": "老家帶回。",
+   "grapeNotes": "老家帶回。\n這支2007年份的隆河吉恭達斯紅酒至今已有將近20年的歷史，目前已進入適飲期的尾聲並開始走下坡，強烈建議您優先開瓶飲用，不宜再繼續久放。",
    "origin": "France",
    "volume": "750ml",
    "source": "贈",
@@ -17210,9 +17210,9 @@
    "status": "active",
    "createdAt": "2026-12-27T09:19:26.081Z",
    "createdBy": "芝琦",
-   "updatedAt": "2026-12-27T09:29:00.874Z",
+   "updatedAt": "2026-12-27T09:29:36.409Z",
    "updatedBy": "芝琦",
-   "revision": 4,
+   "revision": 5,
    "assess": {
     "verdict": "past",
     "source": "Gemini（gemini-robotics-er-2-preview）",
@@ -17225,8 +17225,8 @@
    }
   }
  },
- "rev": 1526,
- "updatedAt": "2026-12-27T09:29:00.875Z",
+ "rev": 1527,
+ "updatedAt": "2026-12-27T09:29:36.411Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
