@@ -11660,22 +11660,20 @@
    "referencePrice": 945,
    "locations": [
     {
-     "cabinet": "取出待放",
-     "shelf": "原 行館大酒冰箱 第2層",
+     "cabinet": "7樓CAF",
+     "shelf": "整櫃",
      "quantity": 1,
      "bottles": [
       383
-     ],
-     "boxAt": "2026-12-27",
-     "boxBy": "芝琦"
+     ]
     }
    ],
    "status": "active",
    "createdAt": "2026-12-06T16:42:34.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-27T07:44:02.066Z",
+   "updatedAt": "2026-12-27T12:30:33.144Z",
    "updatedBy": "芝琦",
-   "revision": 8,
+   "revision": 9,
    "assess": {
     "verdict": "past",
     "source": "Gemini（gemini-robotics-er-2-preview）",
@@ -11717,6 +11715,24 @@
      "note": "",
      "by": "芝琦",
      "at": "2026-12-27T07:44:02.066Z"
+    },
+    {
+     "date": "2026-12-27",
+     "qty": 1,
+     "from": {
+      "cabinet": "取出待放",
+      "shelf": "原 行館大酒冰箱 第2層"
+     },
+     "to": {
+      "cabinet": "7樓CAF",
+      "shelf": "整櫃"
+     },
+     "bottles": [
+      383
+     ],
+     "note": "",
+     "by": "芝琦",
+     "at": "2026-12-27T12:30:33.144Z"
     }
    ]
   },
@@ -17295,8 +17311,8 @@
    "priority": 4
   }
  },
- "rev": 1545,
- "updatedAt": "2026-12-27T12:15:35.632Z",
+ "rev": 1546,
+ "updatedAt": "2026-12-27T12:30:33.150Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
@@ -17349,7 +17365,6 @@
   }
  },
  "appliedOps": [
-  "5049aa14-1583-42fb-ab22-dd2cccd9d0a0",
   "d1fc8d8e-af95-46ad-a0d5-17a42d00761a",
   "083dd092-6e49-4700-b50e-9f53f1926c7b",
   "87700ce7-d8b7-47b7-b46e-970836016ad6",
@@ -17448,7 +17463,8 @@
   "7fea8595-4ef2-4be2-9b7a-47ac41d3fb31",
   "35540e53-74c3-4bdb-8faf-0da6e669cb78",
   "74441233-2adb-4c31-907c-9c49825c607f",
-  "b81742de-b719-4731-aeae-1f1883b0001d"
+  "b81742de-b719-4731-aeae-1f1883b0001d",
+  "2a0ddcd7-6bde-4562-959d-967632798c73"
  ],
  "auditHidden": [
   "51d87ec0bde7de23989673806c3ed9a26164ec0b",
