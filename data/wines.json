@@ -14313,9 +14313,9 @@
    "status": "active",
    "createdAt": "2026-12-18T15:11:05.593Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-27T14:54:26.818Z",
+   "updatedAt": "2026-12-27T14:58:06.351Z",
    "updatedBy": "芝琦",
-   "revision": 10,
+   "revision": 11,
    "assess": {
     "verdict": "hold",
     "source": "Claude Opus",
@@ -14334,6 +14334,10 @@
     {
      "photo": "images/W249-1797609776768.jpg",
      "thumb": "images/W249-1797609776768-t.jpg"
+    },
+    {
+     "photo": "images/W249-1798383484794.jpg",
+     "thumb": "images/W249-1798383484794-t.jpg"
     }
    ],
    "photo": "images/W249-1797609551989.jpg",
@@ -17493,8 +17497,8 @@
    "priority": 4
   }
  },
- "rev": 1562,
- "updatedAt": "2026-12-27T14:56:12.801Z",
+ "rev": 1563,
+ "updatedAt": "2026-12-27T14:58:06.353Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
