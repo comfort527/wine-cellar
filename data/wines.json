@@ -16720,10 +16720,8 @@
     {
      "cabinet": "7樓小冰箱",
      "shelf": "冷藏區",
-     "quantity": 1,
-     "bottles": [
-      517
-     ]
+     "quantity": 0,
+     "bottles": []
     }
    ],
    "photo": "images/pending-1797949509063.jpg",
@@ -16734,19 +16732,36 @@
      "thumb": "images/pending-1797949509063-t.jpg"
     }
    ],
-   "status": "active",
+   "status": "archived",
    "createdAt": "2026-12-22T14:27:55.429Z",
    "createdBy": "芝琦",
-   "updatedAt": "2026-12-23T09:46:17.971Z",
-   "updatedBy": "芝琦",
-   "revision": 5,
+   "updatedAt": "2026-12-27T12:12:53.391Z",
+   "updatedBy": "廖炎鴻",
+   "revision": 6,
    "assess": {
     "verdict": "now",
     "source": "Gemini（gemini-robotics-er-2-preview）",
     "by": "芝琦",
     "at": "2026-12-23T03:43:41.092Z"
    },
-   "priority": 4
+   "priority": 4,
+   "outs": [
+    {
+     "date": "2026-12-27",
+     "type": "自飲",
+     "reason": "",
+     "qty": 1,
+     "cabinet": "7樓小冰箱",
+     "shelf": "冷藏區",
+     "bottles": [
+      517
+     ],
+     "by": "廖炎鴻",
+     "at": "2026-12-27T12:12:53.391Z"
+    }
+   ],
+   "archivedAt": "2026-12-27T12:12:53.391Z",
+   "archivedBy": "廖炎鴻"
   },
   "W300": {
    "wineName": "56 Hundred Sauvignon Blanc",
@@ -17249,8 +17264,8 @@
    "priority": 4
   }
  },
- "rev": 1540,
- "updatedAt": "2026-12-27T09:41:50.931Z",
+ "rev": 1541,
+ "updatedAt": "2026-12-27T12:12:53.395Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
@@ -17303,7 +17318,6 @@
   }
  },
  "appliedOps": [
-  "e7f65d9d-d783-4c54-b8c3-d6d6195bd68d",
   "bd2e97ce-6492-4008-b8f7-f9a3e03196b0",
   "5bbc990a-01da-409e-9658-c8f47cc5cd66",
   "5049aa14-1583-42fb-ab22-dd2cccd9d0a0",
@@ -17402,7 +17416,8 @@
   "a82b3515-1e01-4f3a-bf88-f3b6cd632f7c",
   "a0a8a2fd-78e9-4c76-a681-28a8109e29dd",
   "e904001c-7cf9-4ec0-aa00-b014a4884349",
-  "7fea8595-4ef2-4be2-9b7a-47ac41d3fb31"
+  "7fea8595-4ef2-4be2-9b7a-47ac41d3fb31",
+  "35540e53-74c3-4bdb-8faf-0da6e669cb78"
  ],
  "auditHidden": [
   "51d87ec0bde7de23989673806c3ed9a26164ec0b",
