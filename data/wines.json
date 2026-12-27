@@ -13869,8 +13869,8 @@
    "referencePrice": "549",
    "locations": [
     {
-     "cabinet": "8樓常溫",
-     "shelf": "地上箱子",
+     "cabinet": "7樓常溫區",
+     "shelf": "整櫃",
      "quantity": 1,
      "bottles": [
       439
@@ -13888,9 +13888,9 @@
    "status": "active",
    "createdAt": "2026-12-17T16:49:57.004Z",
    "createdBy": "芝琦",
-   "updatedAt": "2026-12-21T08:18:45.446Z",
-   "updatedBy": "Claude",
-   "revision": 4,
+   "updatedAt": "2026-12-27T12:30:59.221Z",
+   "updatedBy": "芝琦",
+   "revision": 5,
    "assess": {
     "verdict": "now",
     "source": "Gemini（gemini-robotics-er-2-preview）",
@@ -13901,7 +13901,27 @@
      2028
     ]
    },
-   "priority": 2
+   "priority": 2,
+   "moves": [
+    {
+     "date": "2026-12-27",
+     "qty": 1,
+     "from": {
+      "cabinet": "8樓常溫",
+      "shelf": "地上箱子"
+     },
+     "to": {
+      "cabinet": "7樓常溫區",
+      "shelf": "整櫃"
+     },
+     "bottles": [
+      439
+     ],
+     "note": "",
+     "by": "芝琦",
+     "at": "2026-12-27T12:30:59.221Z"
+    }
+   ]
   },
   "W246": {
    "wineName": "Villa Pani Barolo",
@@ -17311,8 +17331,8 @@
    "priority": 4
   }
  },
- "rev": 1546,
- "updatedAt": "2026-12-27T12:30:33.150Z",
+ "rev": 1547,
+ "updatedAt": "2026-12-27T12:30:59.223Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
@@ -17365,7 +17385,6 @@
   }
  },
  "appliedOps": [
-  "d1fc8d8e-af95-46ad-a0d5-17a42d00761a",
   "083dd092-6e49-4700-b50e-9f53f1926c7b",
   "87700ce7-d8b7-47b7-b46e-970836016ad6",
   "3713d6d3-a63c-4ff2-85c6-5970e594e962",
@@ -17464,7 +17483,8 @@
   "35540e53-74c3-4bdb-8faf-0da6e669cb78",
   "74441233-2adb-4c31-907c-9c49825c607f",
   "b81742de-b719-4731-aeae-1f1883b0001d",
-  "2a0ddcd7-6bde-4562-959d-967632798c73"
+  "2a0ddcd7-6bde-4562-959d-967632798c73",
+  "98b68363-5fb4-480a-a3bb-8ef3620be7f6"
  ],
  "auditHidden": [
   "51d87ec0bde7de23989673806c3ed9a26164ec0b",
