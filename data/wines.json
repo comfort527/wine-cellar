@@ -14294,7 +14294,7 @@
    "entryDate": "",
    "drinkWindow": "",
    "grapes": "Shiraz",
-   "grapeNotes": "2026.12估算價",
+   "grapeNotes": "傅家千金2026.10澳洲帶回。",
    "origin": "Australia",
    "volume": "750ml",
    "source": "贈",
@@ -14313,9 +14313,9 @@
    "status": "active",
    "createdAt": "2026-12-18T15:11:05.593Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-27T14:44:10.276Z",
+   "updatedAt": "2026-12-27T14:44:53.951Z",
    "updatedBy": "芝琦",
-   "revision": 7,
+   "revision": 8,
    "assess": {
     "verdict": "hold",
     "source": "Claude Opus",
@@ -17490,8 +17490,8 @@
    "priority": 4
   }
  },
- "rev": 1555,
- "updatedAt": "2026-12-27T14:44:10.281Z",
+ "rev": 1556,
+ "updatedAt": "2026-12-27T14:44:53.953Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
