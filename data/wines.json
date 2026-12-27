@@ -17058,7 +17058,7 @@
    "entryDate": "2026-12-24",
    "drinkWindow": "",
    "grapes": "Grenache, Carignan",
-   "grapeNotes": "老家帶回。",
+   "grapeNotes": "老家帶回。\n已遠遠超過最佳適飲期，建議優先開瓶飲用，但在開瓶前需做足酒液可能已老化的心理準備。不醒酒。",
    "origin": "France",
    "volume": "750ml",
    "source": "贈",
@@ -17086,9 +17086,9 @@
    "status": "active",
    "createdAt": "2026-12-27T09:16:55.059Z",
    "createdBy": "芝琦",
-   "updatedAt": "2026-12-27T09:26:06.299Z",
+   "updatedAt": "2026-12-27T09:26:48.983Z",
    "updatedBy": "芝琦",
-   "revision": 3,
+   "revision": 4,
    "assess": {
     "verdict": "past",
     "source": "Gemini（gemini-robotics-er-2-preview）",
@@ -17215,8 +17215,8 @@
    "revision": 2
   }
  },
- "rev": 1523,
- "updatedAt": "2026-12-27T09:26:06.301Z",
+ "rev": 1524,
+ "updatedAt": "2026-12-27T09:26:48.985Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
