@@ -17089,10 +17089,48 @@
    "updatedAt": "2026-12-27T09:16:55.059Z",
    "updatedBy": "芝琦",
    "revision": 1
+  },
+  "W307": {
+   "wineName": "Le Marquis de Calon Ségur",
+   "wineryRegion": "Château Calon Ségur/Saint-Estèphe",
+   "vintage": "2013",
+   "entryDate": "2026-12-24",
+   "drinkWindow": "",
+   "grapes": "",
+   "grapeNotes": "老家帶回。",
+   "origin": "France",
+   "volume": "750ml",
+   "source": "贈",
+   "color": "red",
+   "referencePrice": null,
+   "locations": [
+    {
+     "cabinet": "7樓CAF",
+     "shelf": "整櫃",
+     "quantity": 1,
+     "bottles": [
+      531
+     ]
+    }
+   ],
+   "photo": "images/pending-1798357380143.jpg",
+   "thumb": "images/pending-1798357380143-t.jpg",
+   "photos": [
+    {
+     "photo": "images/pending-1798357380143.jpg",
+     "thumb": "images/pending-1798357380143-t.jpg"
+    }
+   ],
+   "status": "active",
+   "createdAt": "2026-12-27T09:18:45.037Z",
+   "createdBy": "芝琦",
+   "updatedAt": "2026-12-27T09:18:45.037Z",
+   "updatedBy": "芝琦",
+   "revision": 1
   }
  },
- "rev": 1516,
- "updatedAt": "2026-12-27T09:18:06.637Z",
+ "rev": 1517,
+ "updatedAt": "2026-12-27T09:18:45.039Z",
  "pending": [
   {
    "id": "898baadd-135d-437b-bb74-538e8577496b",
@@ -17128,28 +17166,6 @@
    "ai": {
     "wineName": "Sélection Laurence Féraud Gigondas",
     "wineryRegion": "Sélection Laurence Féraud/Gigondas",
-    "vintage": "2013",
-    "origin": "France",
-    "color": "red",
-    "uncertain": [
-     "grapes"
-    ]
-   },
-   "by": "芝琦",
-   "at": "2026-12-27T07:43:01.752Z"
-  },
-  {
-   "id": "25ca0ba8-17dd-432d-ab81-18653a42421a",
-   "photos": [
-    {
-     "photo": "images/pending-1798357380143.jpg",
-     "thumb": "images/pending-1798357380143-t.jpg"
-    }
-   ],
-   "qty": 1,
-   "ai": {
-    "wineName": "Le Marquis de Calon Ségur",
-    "wineryRegion": "Château Calon Ségur/Saint-Estèphe",
     "vintage": "2013",
     "origin": "France",
     "color": "red",
@@ -17335,5 +17351,5 @@
   "091ffe44579571b496f3bc2a920d1ffceaac1390",
   "350f5dba9c425ec8d0f7c4f2348fa684c0feeb41"
  ],
- "nextBottle": 531
+ "nextBottle": 532
 }
