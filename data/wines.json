@@ -17107,7 +17107,7 @@
    "vintage": "2013",
    "entryDate": "2026-12-24",
    "drinkWindow": "",
-   "grapes": "",
+   "grapes": "67% 梅洛（Merlot）、31% 卡本內蘇維濃（Cabernet Sauvignon）和 2% 卡本內弗朗（Cabernet Franc）。",
    "grapeNotes": "老家帶回。\n2013年對波爾多而言是個較為艱難、適合早飲的年份，這支副牌酒目前已過最佳適飲期並進入衰退階段，建議您優先安排開瓶飲用。",
    "origin": "France",
    "volume": "750ml",
@@ -17135,9 +17135,9 @@
    "status": "active",
    "createdAt": "2026-12-27T09:18:45.037Z",
    "createdBy": "芝琦",
-   "updatedAt": "2026-12-27T09:31:01.913Z",
+   "updatedAt": "2026-12-27T09:41:07.103Z",
    "updatedBy": "芝琦",
-   "revision": 4,
+   "revision": 5,
    "assess": {
     "verdict": "past",
     "source": "Gemini（gemini-robotics-er-2-preview）",
@@ -17249,8 +17249,8 @@
    "priority": 4
   }
  },
- "rev": 1537,
- "updatedAt": "2026-12-27T09:40:28.909Z",
+ "rev": 1538,
+ "updatedAt": "2026-12-27T09:41:07.104Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
