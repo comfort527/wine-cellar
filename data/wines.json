@@ -17052,8 +17052,8 @@
    "priority": 3
   }
  },
- "rev": 1512,
- "updatedAt": "2026-12-27T07:44:02.068Z",
+ "rev": 1513,
+ "updatedAt": "2026-12-27T07:44:27.111Z",
  "pending": [
   {
    "id": "898baadd-135d-437b-bb74-538e8577496b",
@@ -17129,7 +17129,7 @@
      "thumb": "images/pending-1798357378897-t.jpg"
     }
    ],
-   "qty": 1,
+   "qty": 2,
    "ai": {
     "wineName": "Louis Larose",
     "wineryRegion": "J. Calvet/Vin de Pays des Côtes Catalanes",
