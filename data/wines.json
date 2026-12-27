@@ -3621,8 +3621,8 @@
    "grapeNotes": "白酒，icheers",
    "locations": [
     {
-     "cabinet": "8樓外冰箱",
-     "shelf": "最下層",
+     "cabinet": "7樓小冰箱",
+     "shelf": "冷藏區",
      "quantity": 2,
      "bottles": [
       187,
@@ -3633,11 +3633,11 @@
    "origin": "Australia",
    "photo": "images/W064-1794712042042.jpg",
    "referencePrice": 760,
-   "revision": 8,
+   "revision": 9,
    "source": "購",
    "status": "active",
-   "updatedAt": "2026-12-21T08:18:45.446Z",
-   "updatedBy": "Claude",
+   "updatedAt": "2026-12-27T12:34:10.399Z",
+   "updatedBy": "芝琦",
    "vintage": "2024",
    "volume": "750ml",
    "wineName": "Sauvignon Blanc",
@@ -3661,7 +3661,28 @@
     ]
    },
    "priority": 3,
-   "grapes": "Sauvignon Blanc"
+   "grapes": "Sauvignon Blanc",
+   "moves": [
+    {
+     "date": "2026-12-27",
+     "qty": 2,
+     "from": {
+      "cabinet": "8樓外冰箱",
+      "shelf": "最下層"
+     },
+     "to": {
+      "cabinet": "7樓小冰箱",
+      "shelf": "冷藏區"
+     },
+     "bottles": [
+      187,
+      188
+     ],
+     "note": "",
+     "by": "芝琦",
+     "at": "2026-12-27T12:34:10.399Z"
+    }
+   ]
   },
   "W065": {
    "wineName": "INSIGNIA-Claire借放",
@@ -17415,8 +17436,8 @@
    "priority": 4
   }
  },
- "rev": 1551,
- "updatedAt": "2026-12-27T12:33:45.186Z",
+ "rev": 1552,
+ "updatedAt": "2026-12-27T12:34:10.400Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
@@ -17469,7 +17490,6 @@
   }
  },
  "appliedOps": [
-  "728b37f5-b24b-47dd-b905-49f774e7d464",
   "896a4cf8-9169-424b-b374-69d6fa028445",
   "b4886f97-7f84-4cbc-aaae-0e162caff18c",
   "a965927b-41ad-4b0b-9d8f-02ae8edbda10",
@@ -17568,7 +17588,8 @@
   "582d2841-907e-4d83-82af-2550d96c39ac",
   "0660b7ec-19f3-4b4a-907f-fc8317c887cc",
   "f7b43c07-1f74-435c-bb11-74f8359373c1",
-  "2128bc73-1c07-443f-8180-5b4f6f686b48"
+  "2128bc73-1c07-443f-8180-5b4f6f686b48",
+  "33145abc-8073-4fdd-b6bf-08c2354d3a89"
  ],
  "auditHidden": [
   "51d87ec0bde7de23989673806c3ed9a26164ec0b",
