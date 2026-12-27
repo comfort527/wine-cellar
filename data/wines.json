@@ -17030,9 +17030,97 @@
    "priority": 3
   }
  },
- "rev": 1510,
- "updatedAt": "2026-12-26T13:14:49.703Z",
- "pending": [],
+ "rev": 1511,
+ "updatedAt": "2026-12-27T07:43:02.393Z",
+ "pending": [
+  {
+   "id": "898baadd-135d-437b-bb74-538e8577496b",
+   "photos": [
+    {
+     "photo": "images/pending-1798357381190.jpg",
+     "thumb": "images/pending-1798357381190-t.jpg"
+    }
+   ],
+   "qty": 1,
+   "ai": {
+    "wineName": "Gigondas",
+    "wineryRegion": "E. Guigal/Gigondas",
+    "vintage": "2007",
+    "origin": "France",
+    "color": "red",
+    "uncertain": [
+     "grapes"
+    ]
+   },
+   "by": "芝琦",
+   "at": "2026-12-27T07:43:01.752Z"
+  },
+  {
+   "id": "2c10c801-4cea-4b39-bcb8-6b611a1df868",
+   "photos": [
+    {
+     "photo": "images/pending-1798357380784.jpg",
+     "thumb": "images/pending-1798357380784-t.jpg"
+    }
+   ],
+   "qty": 1,
+   "ai": {
+    "wineName": "Sélection Laurence Féraud Gigondas",
+    "wineryRegion": "Sélection Laurence Féraud/Gigondas",
+    "vintage": "2013",
+    "origin": "France",
+    "color": "red",
+    "uncertain": [
+     "grapes"
+    ]
+   },
+   "by": "芝琦",
+   "at": "2026-12-27T07:43:01.752Z"
+  },
+  {
+   "id": "25ca0ba8-17dd-432d-ab81-18653a42421a",
+   "photos": [
+    {
+     "photo": "images/pending-1798357380143.jpg",
+     "thumb": "images/pending-1798357380143-t.jpg"
+    }
+   ],
+   "qty": 1,
+   "ai": {
+    "wineName": "Le Marquis de Calon Ségur",
+    "wineryRegion": "Château Calon Ségur/Saint-Estèphe",
+    "vintage": "2013",
+    "origin": "France",
+    "color": "red",
+    "uncertain": [
+     "grapes"
+    ]
+   },
+   "by": "芝琦",
+   "at": "2026-12-27T07:43:01.752Z"
+  },
+  {
+   "id": "c59dfc1c-e585-4642-a7fa-12394d446cdc",
+   "photos": [
+    {
+     "photo": "images/pending-1798357378897.jpg",
+     "thumb": "images/pending-1798357378897-t.jpg"
+    }
+   ],
+   "qty": 1,
+   "ai": {
+    "wineName": "Louis Larose",
+    "wineryRegion": "J. Calvet/Vin de Pays des Côtes Catalanes",
+    "vintage": "2006",
+    "origin": "France",
+    "grapes": "Grenache, Carignan",
+    "volume": "750ml",
+    "color": "red"
+   },
+   "by": "芝琦",
+   "at": "2026-12-27T07:43:01.752Z"
+  }
+ ],
  "capacity": {
   "7樓SUB": {
    "第1層": 10,
@@ -17084,7 +17172,6 @@
   }
  },
  "appliedOps": [
-  "210aa973-5687-4614-88b0-28de8842b243",
   "e71855b2-f039-4a77-b6c1-86f15ad10e41",
   "e7f65d9d-d783-4c54-b8c3-d6d6195bd68d",
   "bd2e97ce-6492-4008-b8f7-f9a3e03196b0",
@@ -17183,7 +17270,8 @@
   "a868d756-31ac-49fd-a6f8-2a66abd0f97b",
   "62d877a6-7d12-4b33-bcc4-becfc37fa602",
   "a82b3515-1e01-4f3a-bf88-f3b6cd632f7c",
-  "a0a8a2fd-78e9-4c76-a681-28a8109e29dd"
+  "a0a8a2fd-78e9-4c76-a681-28a8109e29dd",
+  "e904001c-7cf9-4ec0-aa00-b014a4884349"
  ],
  "auditHidden": [
   "51d87ec0bde7de23989673806c3ed9a26164ec0b",
