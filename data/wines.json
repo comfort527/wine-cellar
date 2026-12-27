@@ -17156,7 +17156,7 @@
    "vintage": "2013",
    "entryDate": "2026-12-24",
    "drinkWindow": "",
-   "grapes": "",
+   "grapes": "傳統的南隆河混調風格，以格那希為主（約80%），混入少許的希哈（Syrah）與慕維得爾（Mourvèdre）",
    "grapeNotes": "老家帶回。\n這支酒已經步入適飲期的平穩尾段，建議優先開瓶飲用，不宜繼續長期存放。",
    "origin": "France",
    "volume": "750ml",
@@ -17184,9 +17184,9 @@
    "status": "active",
    "createdAt": "2026-12-27T09:19:05.209Z",
    "createdBy": "芝琦",
-   "updatedAt": "2026-12-27T09:32:18.206Z",
+   "updatedAt": "2026-12-27T09:41:35.777Z",
    "updatedBy": "芝琦",
-   "revision": 4,
+   "revision": 5,
    "assess": {
     "verdict": "past",
     "source": "Gemini（gemini-robotics-er-2-preview）",
@@ -17249,8 +17249,8 @@
    "priority": 4
   }
  },
- "rev": 1538,
- "updatedAt": "2026-12-27T09:41:07.104Z",
+ "rev": 1539,
+ "updatedAt": "2026-12-27T09:41:35.779Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
