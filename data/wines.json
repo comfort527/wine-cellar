@@ -17141,7 +17141,16 @@
    "source": "贈",
    "color": "red",
    "referencePrice": null,
-   "locations": [],
+   "locations": [
+    {
+     "cabinet": "7樓CAF",
+     "shelf": "整櫃",
+     "quantity": 1,
+     "bottles": [
+      532
+     ]
+    }
+   ],
    "photo": "images/pending-1798357380784.jpg",
    "thumb": "images/pending-1798357380784-t.jpg",
    "photos": [
@@ -17150,12 +17159,12 @@
      "thumb": "images/pending-1798357380784-t.jpg"
     }
    ],
-   "status": "archived",
+   "status": "active",
    "createdAt": "2026-12-27T09:19:05.209Z",
    "createdBy": "芝琦",
-   "updatedAt": "2026-12-27T09:19:05.209Z",
+   "updatedAt": "2026-12-27T09:19:46.785Z",
    "updatedBy": "芝琦",
-   "revision": 1
+   "revision": 2
   },
   "W309": {
    "wineName": "Gigondas",
@@ -17187,8 +17196,8 @@
    "revision": 1
   }
  },
- "rev": 1519,
- "updatedAt": "2026-12-27T09:19:26.082Z",
+ "rev": 1520,
+ "updatedAt": "2026-12-27T09:19:46.787Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
@@ -17364,5 +17373,5 @@
   "091ffe44579571b496f3bc2a920d1ffceaac1390",
   "350f5dba9c425ec8d0f7c4f2348fa684c0feeb41"
  ],
- "nextBottle": 532
+ "nextBottle": 533
 }
