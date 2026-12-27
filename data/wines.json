@@ -17108,7 +17108,7 @@
    "entryDate": "2026-12-24",
    "drinkWindow": "",
    "grapes": "",
-   "grapeNotes": "老家帶回。",
+   "grapeNotes": "老家帶回。\n2013年對波爾多而言是個較為艱難、適合早飲的年份，這支副牌酒目前已過最佳適飲期並進入衰退階段，建議您優先安排開瓶飲用。",
    "origin": "France",
    "volume": "750ml",
    "source": "贈",
@@ -17135,9 +17135,9 @@
    "status": "active",
    "createdAt": "2026-12-27T09:18:45.037Z",
    "createdBy": "芝琦",
-   "updatedAt": "2026-12-27T09:30:43.541Z",
+   "updatedAt": "2026-12-27T09:31:01.913Z",
    "updatedBy": "芝琦",
-   "revision": 3,
+   "revision": 4,
    "assess": {
     "verdict": "past",
     "source": "Gemini（gemini-robotics-er-2-preview）",
@@ -17237,8 +17237,8 @@
    "priority": 4
   }
  },
- "rev": 1531,
- "updatedAt": "2026-12-27T09:30:43.543Z",
+ "rev": 1532,
+ "updatedAt": "2026-12-27T09:31:01.914Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
