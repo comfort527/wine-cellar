@@ -17196,7 +17196,8 @@
      2017,
      2028
     ]
-   }
+   },
+   "priority": 4
   },
   "W309": {
    "wineName": "Gigondas",
@@ -17248,7 +17249,7 @@
    "priority": 4
   }
  },
- "rev": 1535,
+ "rev": 1536,
  "updatedAt": "2026-12-27T09:32:18.207Z",
  "pending": [],
  "capacity": {
