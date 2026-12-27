@@ -17086,9 +17086,19 @@
    "status": "active",
    "createdAt": "2026-12-27T09:16:55.059Z",
    "createdBy": "芝琦",
-   "updatedAt": "2026-12-27T09:20:12.487Z",
+   "updatedAt": "2026-12-27T09:26:06.299Z",
    "updatedBy": "芝琦",
-   "revision": 2
+   "revision": 3,
+   "assess": {
+    "verdict": "past",
+    "source": "Gemini（gemini-robotics-er-2-preview）",
+    "by": "芝琦",
+    "at": "2026-12-27T09:26:02.986Z",
+    "win": [
+     2009,
+     2009
+    ]
+   }
   },
   "W307": {
    "wineName": "Le Marquis de Calon Ségur",
@@ -17205,8 +17215,8 @@
    "revision": 2
   }
  },
- "rev": 1522,
- "updatedAt": "2026-12-27T09:20:12.488Z",
+ "rev": 1523,
+ "updatedAt": "2026-12-27T09:26:06.301Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
