@@ -16861,9 +16861,9 @@
    "status": "archived",
    "createdAt": "2026-12-22T14:28:48.216Z",
    "createdBy": "芝琦",
-   "updatedAt": "2026-12-27T12:13:40.657Z",
+   "updatedAt": "2026-12-27T12:15:35.629Z",
    "updatedBy": "廖炎鴻",
-   "revision": 7,
+   "revision": 8,
    "ins": [
     {
      "date": "2026-12-22",
@@ -16889,7 +16889,7 @@
     {
      "date": "2026-12-27",
      "type": "自飲",
-     "reason": "",
+     "reason": "讚不絕口，配麻油雞很對味，值得回購",
      "qty": 1,
      "cabinet": "7樓小冰箱",
      "shelf": "冷藏區",
@@ -16898,7 +16898,9 @@
      ],
      "by": "廖炎鴻",
      "at": "2026-12-27T12:13:40.657Z",
-     "rating": 5
+     "rating": 5,
+     "editedAt": "2026-12-27T12:15:35.629Z",
+     "editedBy": "廖炎鴻"
     }
    ],
    "archivedAt": "2026-12-27T12:13:40.657Z",
@@ -17293,8 +17295,8 @@
    "priority": 4
   }
  },
- "rev": 1544,
- "updatedAt": "2026-12-27T12:13:40.660Z",
+ "rev": 1545,
+ "updatedAt": "2026-12-27T12:15:35.632Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
