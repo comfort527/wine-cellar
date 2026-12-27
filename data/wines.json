@@ -17027,12 +17027,12 @@
    "entryDate": "",
    "drinkWindow": "現在-2032",
    "grapes": "Chardonnay",
-   "grapeNotes": "自2026年起已完全進入其長達 6 至 8 年的黃金適飲期。在2032年之後，其果味與鮮活酸度預計會逐漸衰退。\n傅chi2026.10澳洲帶回。",
+   "grapeNotes": "自2026年起已完全進入其長達 6 至 8 年的黃金適飲期。在2032年之後，其果味與鮮活酸度預計會逐漸衰退。\n傅chichi2026.10澳洲帶回AUD$89。",
    "origin": "Australia",
    "volume": "750ml",
    "source": "",
    "color": "white",
-   "referencePrice": "約$1600-2000",
+   "referencePrice": "約$1,869",
    "locations": [
     {
      "cabinet": "7樓小冰箱",
@@ -17055,9 +17055,9 @@
    "status": "archived",
    "createdAt": "2026-12-22T14:28:48.216Z",
    "createdBy": "芝琦",
-   "updatedAt": "2026-12-27T14:47:09.551Z",
+   "updatedAt": "2026-12-27T14:56:00.869Z",
    "updatedBy": "芝琦",
-   "revision": 10,
+   "revision": 11,
    "ins": [
     {
      "date": "2026-12-22",
@@ -17489,8 +17489,8 @@
    "priority": 4
   }
  },
- "rev": 1560,
- "updatedAt": "2026-12-27T14:54:26.819Z",
+ "rev": 1561,
+ "updatedAt": "2026-12-27T14:56:00.871Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
