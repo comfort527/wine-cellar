@@ -5077,7 +5077,7 @@
    "vintage": "2014",
    "entryDate": "",
    "drinkWindow": "現在-2027",
-   "grapeNotes": "",
+   "grapeNotes": "台商總會",
    "origin": "France,Beaujo",
    "volume": "750ml",
    "source": "贈",
@@ -5104,9 +5104,9 @@
    "status": "active",
    "createdAt": "2026-12-03T14:22:41.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-21T13:06:08.658Z",
+   "updatedAt": "2026-12-27T09:17:25.064Z",
    "updatedBy": "芝琦",
-   "revision": 11,
+   "revision": 12,
    "priority": 3,
    "assess": {
     "verdict": "past",
@@ -17091,8 +17091,8 @@
    "revision": 1
   }
  },
- "rev": 1514,
- "updatedAt": "2026-12-27T09:16:55.061Z",
+ "rev": 1515,
+ "updatedAt": "2026-12-27T09:17:25.065Z",
  "pending": [
   {
    "id": "898baadd-135d-437b-bb74-538e8577496b",
