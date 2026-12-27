@@ -17098,7 +17098,8 @@
      2009,
      2009
     ]
-   }
+   },
+   "priority": 4
   },
   "W307": {
    "wineName": "Le Marquis de Calon Ségur",
@@ -17226,7 +17227,7 @@
    "priority": 4
   }
  },
- "rev": 1528,
+ "rev": 1529,
  "updatedAt": "2026-12-27T09:29:36.411Z",
  "pending": [],
  "capacity": {
