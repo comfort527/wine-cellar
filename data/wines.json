@@ -17058,7 +17058,7 @@
    "entryDate": "2026-12-24",
    "drinkWindow": "",
    "grapes": "Grenache, Carignan",
-   "grapeNotes": "老家帶回",
+   "grapeNotes": "老家帶回。",
    "origin": "France",
    "volume": "750ml",
    "source": "贈",
@@ -17086,9 +17086,9 @@
    "status": "active",
    "createdAt": "2026-12-27T09:16:55.059Z",
    "createdBy": "芝琦",
-   "updatedAt": "2026-12-27T09:16:55.059Z",
+   "updatedAt": "2026-12-27T09:20:12.487Z",
    "updatedBy": "芝琦",
-   "revision": 1
+   "revision": 2
   },
   "W307": {
    "wineName": "Le Marquis de Calon Ségur",
@@ -17205,8 +17205,8 @@
    "revision": 2
   }
  },
- "rev": 1521,
- "updatedAt": "2026-12-27T09:19:59.994Z",
+ "rev": 1522,
+ "updatedAt": "2026-12-27T09:20:12.488Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
