@@ -14332,12 +14332,12 @@
      "thumb": "images/W249-1797609551989-t.jpg"
     },
     {
-     "photo": "images/W249-1797609776768.jpg",
-     "thumb": "images/W249-1797609776768-t.jpg"
-    },
-    {
      "photo": "images/W249-1798383484794.jpg",
      "thumb": "images/W249-1798383484794-t.jpg"
+    },
+    {
+     "photo": "images/W249-1797609776768.jpg",
+     "thumb": "images/W249-1797609776768-t.jpg"
     }
    ],
    "photo": "images/W249-1797609551989.jpg",
@@ -17497,7 +17497,7 @@
    "priority": 4
   }
  },
- "rev": 1563,
+ "rev": 1564,
  "updatedAt": "2026-12-27T14:58:06.353Z",
  "pending": [],
  "capacity": {
