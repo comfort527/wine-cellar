@@ -11660,20 +11660,22 @@
    "referencePrice": 945,
    "locations": [
     {
-     "cabinet": "行館大酒冰箱",
-     "shelf": "第2層",
+     "cabinet": "取出待放",
+     "shelf": "原 行館大酒冰箱 第2層",
      "quantity": 1,
      "bottles": [
       383
-     ]
+     ],
+     "boxAt": "2026-12-27",
+     "boxBy": "芝琦"
     }
    ],
    "status": "active",
    "createdAt": "2026-12-06T16:42:34.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-21T08:18:45.446Z",
-   "updatedBy": "Claude",
-   "revision": 7,
+   "updatedAt": "2026-12-27T07:44:02.066Z",
+   "updatedBy": "芝琦",
+   "revision": 8,
    "assess": {
     "verdict": "past",
     "source": "Gemini（gemini-robotics-er-2-preview）",
@@ -11696,7 +11698,27 @@
    ],
    "photo": "images/W207-1796606688504.jpg",
    "thumb": "images/W207-1796606688504-t.jpg",
-   "priority": 4
+   "priority": 4,
+   "moves": [
+    {
+     "date": "2026-12-27",
+     "qty": 1,
+     "from": {
+      "cabinet": "行館大酒冰箱",
+      "shelf": "第2層"
+     },
+     "to": {
+      "cabinet": "取出待放",
+      "shelf": "原 行館大酒冰箱 第2層"
+     },
+     "bottles": [
+      383
+     ],
+     "note": "",
+     "by": "芝琦",
+     "at": "2026-12-27T07:44:02.066Z"
+    }
+   ]
   },
   "W208": {
    "wineName": "Diamond Collections Black Label Claret Cabernet Sauvignon",
@@ -17030,8 +17052,8 @@
    "priority": 3
   }
  },
- "rev": 1511,
- "updatedAt": "2026-12-27T07:43:02.393Z",
+ "rev": 1512,
+ "updatedAt": "2026-12-27T07:44:02.068Z",
  "pending": [
   {
    "id": "898baadd-135d-437b-bb74-538e8577496b",
@@ -17172,7 +17194,6 @@
   }
  },
  "appliedOps": [
-  "e71855b2-f039-4a77-b6c1-86f15ad10e41",
   "e7f65d9d-d783-4c54-b8c3-d6d6195bd68d",
   "bd2e97ce-6492-4008-b8f7-f9a3e03196b0",
   "5bbc990a-01da-409e-9658-c8f47cc5cd66",
@@ -17271,7 +17292,8 @@
   "62d877a6-7d12-4b33-bcc4-becfc37fa602",
   "a82b3515-1e01-4f3a-bf88-f3b6cd632f7c",
   "a0a8a2fd-78e9-4c76-a681-28a8109e29dd",
-  "e904001c-7cf9-4ec0-aa00-b014a4884349"
+  "e904001c-7cf9-4ec0-aa00-b014a4884349",
+  "7fea8595-4ef2-4be2-9b7a-47ac41d3fb31"
  ],
  "auditHidden": [
   "51d87ec0bde7de23989673806c3ed9a26164ec0b",
