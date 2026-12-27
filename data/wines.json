@@ -17157,7 +17157,7 @@
    "entryDate": "2026-12-24",
    "drinkWindow": "",
    "grapes": "",
-   "grapeNotes": "老家帶回",
+   "grapeNotes": "老家帶回。\n這支酒已經步入適飲期的平穩尾段，建議優先開瓶飲用，不宜繼續長期存放。",
    "origin": "France",
    "volume": "750ml",
    "source": "贈",
@@ -17184,9 +17184,9 @@
    "status": "active",
    "createdAt": "2026-12-27T09:19:05.209Z",
    "createdBy": "芝琦",
-   "updatedAt": "2026-12-27T09:32:05.203Z",
+   "updatedAt": "2026-12-27T09:32:18.206Z",
    "updatedBy": "芝琦",
-   "revision": 3,
+   "revision": 4,
    "assess": {
     "verdict": "past",
     "source": "Gemini（gemini-robotics-er-2-preview）",
@@ -17248,8 +17248,8 @@
    "priority": 4
   }
  },
- "rev": 1534,
- "updatedAt": "2026-12-27T09:32:05.205Z",
+ "rev": 1535,
+ "updatedAt": "2026-12-27T09:32:18.207Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
