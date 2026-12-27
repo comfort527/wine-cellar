@@ -17050,10 +17050,49 @@
     ]
    },
    "priority": 3
+  },
+  "W306": {
+   "wineName": "Louis Larose",
+   "wineryRegion": "J. Calvet/Vin de Pays des Côtes Catalanes",
+   "vintage": "2006",
+   "entryDate": "2026-12-24",
+   "drinkWindow": "",
+   "grapes": "Grenache, Carignan",
+   "grapeNotes": "老家帶回",
+   "origin": "France",
+   "volume": "750ml",
+   "source": "贈",
+   "color": "red",
+   "referencePrice": null,
+   "locations": [
+    {
+     "cabinet": "7樓CAF",
+     "shelf": "整櫃",
+     "quantity": 2,
+     "bottles": [
+      529,
+      530
+     ]
+    }
+   ],
+   "photo": "images/pending-1798357378897.jpg",
+   "thumb": "images/pending-1798357378897-t.jpg",
+   "photos": [
+    {
+     "photo": "images/pending-1798357378897.jpg",
+     "thumb": "images/pending-1798357378897-t.jpg"
+    }
+   ],
+   "status": "active",
+   "createdAt": "2026-12-27T09:16:55.059Z",
+   "createdBy": "芝琦",
+   "updatedAt": "2026-12-27T09:16:55.059Z",
+   "updatedBy": "芝琦",
+   "revision": 1
   }
  },
- "rev": 1513,
- "updatedAt": "2026-12-27T07:44:27.111Z",
+ "rev": 1514,
+ "updatedAt": "2026-12-27T09:16:55.061Z",
  "pending": [
   {
    "id": "898baadd-135d-437b-bb74-538e8577496b",
@@ -17117,27 +17156,6 @@
     "uncertain": [
      "grapes"
     ]
-   },
-   "by": "芝琦",
-   "at": "2026-12-27T07:43:01.752Z"
-  },
-  {
-   "id": "c59dfc1c-e585-4642-a7fa-12394d446cdc",
-   "photos": [
-    {
-     "photo": "images/pending-1798357378897.jpg",
-     "thumb": "images/pending-1798357378897-t.jpg"
-    }
-   ],
-   "qty": 2,
-   "ai": {
-    "wineName": "Louis Larose",
-    "wineryRegion": "J. Calvet/Vin de Pays des Côtes Catalanes",
-    "vintage": "2006",
-    "origin": "France",
-    "grapes": "Grenache, Carignan",
-    "volume": "750ml",
-    "color": "red"
    },
    "by": "芝琦",
    "at": "2026-12-27T07:43:01.752Z"
@@ -17317,5 +17335,5 @@
   "091ffe44579571b496f3bc2a920d1ffceaac1390",
   "350f5dba9c425ec8d0f7c4f2348fa684c0feeb41"
  ],
- "nextBottle": 529
+ "nextBottle": 531
 }
