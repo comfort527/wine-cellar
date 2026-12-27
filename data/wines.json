@@ -14294,12 +14294,12 @@
    "entryDate": "",
    "drinkWindow": "",
    "grapes": "Shiraz",
-   "grapeNotes": "傅chi2026.10澳洲帶回。",
+   "grapeNotes": "傅chichi2026.10澳洲帶回AUD$107。",
    "origin": "Australia",
    "volume": "750ml",
    "source": "贈",
    "color": "red",
-   "referencePrice": "AUD$214/NT$4494",
+   "referencePrice": "約NT$2,247",
    "locations": [
     {
      "cabinet": "7樓CAF",
@@ -14313,9 +14313,9 @@
    "status": "active",
    "createdAt": "2026-12-18T15:11:05.593Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-27T14:52:38.471Z",
+   "updatedAt": "2026-12-27T14:54:26.818Z",
    "updatedBy": "芝琦",
-   "revision": 9,
+   "revision": 10,
    "assess": {
     "verdict": "hold",
     "source": "Claude Opus",
@@ -17489,8 +17489,8 @@
    "priority": 4
   }
  },
- "rev": 1559,
- "updatedAt": "2026-12-27T14:52:38.473Z",
+ "rev": 1560,
+ "updatedAt": "2026-12-27T14:54:26.819Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
