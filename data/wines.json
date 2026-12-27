@@ -17135,9 +17135,19 @@
    "status": "active",
    "createdAt": "2026-12-27T09:18:45.037Z",
    "createdBy": "芝琦",
-   "updatedAt": "2026-12-27T09:18:45.037Z",
+   "updatedAt": "2026-12-27T09:30:39.499Z",
    "updatedBy": "芝琦",
-   "revision": 1
+   "revision": 2,
+   "assess": {
+    "verdict": "past",
+    "source": "Gemini（gemini-robotics-er-2-preview）",
+    "by": "芝琦",
+    "at": "2026-12-27T09:30:36.135Z",
+    "win": [
+     2018,
+     2022
+    ]
+   }
   },
   "W308": {
    "wineName": "Sélection Laurence Féraud Gigondas",
@@ -17227,8 +17237,8 @@
    "priority": 4
   }
  },
- "rev": 1529,
- "updatedAt": "2026-12-27T09:29:36.411Z",
+ "rev": 1530,
+ "updatedAt": "2026-12-27T09:30:39.501Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
