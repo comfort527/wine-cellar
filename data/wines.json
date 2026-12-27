@@ -3531,10 +3531,9 @@
     {
      "cabinet": "8樓外冰箱",
      "shelf": "最下層",
-     "quantity": 2,
+     "quantity": 1,
      "bottles": [
-      181,
-      182
+      181
      ]
     },
     {
@@ -3546,16 +3545,24 @@
       184,
       185
      ]
+    },
+    {
+     "cabinet": "7樓小冰箱",
+     "shelf": "冷藏區",
+     "quantity": 1,
+     "bottles": [
+      182
+     ]
     }
    ],
    "origin": "Germany",
    "photo": "images/W062-1794712010167.jpg",
    "referencePrice": 2060,
-   "revision": 14,
+   "revision": 15,
    "source": "贈",
    "status": "active",
-   "updatedAt": "2026-12-21T08:18:45.446Z",
-   "updatedBy": "Claude",
+   "updatedAt": "2026-12-27T12:34:43.033Z",
+   "updatedBy": "芝琦",
    "vintage": "2023",
    "volume": "750ml",
    "wineName": "Kiedrich Gräfenberg Riesling Trocken",
@@ -3590,7 +3597,27 @@
      "at": "2026-12-14T14:06:01.062Z"
     }
    ],
-   "grapes": "Riesling"
+   "grapes": "Riesling",
+   "moves": [
+    {
+     "date": "2026-12-27",
+     "qty": 1,
+     "from": {
+      "cabinet": "8樓外冰箱",
+      "shelf": "最下層"
+     },
+     "to": {
+      "cabinet": "7樓小冰箱",
+      "shelf": "冷藏區"
+     },
+     "bottles": [
+      182
+     ],
+     "note": "",
+     "by": "芝琦",
+     "at": "2026-12-27T12:34:43.033Z"
+    }
+   ]
   },
   "W063": {
    "createdAt": "",
@@ -17463,8 +17490,8 @@
    "priority": 4
   }
  },
- "rev": 1553,
- "updatedAt": "2026-12-27T12:34:30.369Z",
+ "rev": 1554,
+ "updatedAt": "2026-12-27T12:34:43.035Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
@@ -17517,7 +17544,6 @@
   }
  },
  "appliedOps": [
-  "b4886f97-7f84-4cbc-aaae-0e162caff18c",
   "a965927b-41ad-4b0b-9d8f-02ae8edbda10",
   "737ed529-9177-4f2d-8e42-7f0ec171a627",
   "4b7c8232-1583-473a-9a0e-07607a2ee07a",
@@ -17616,7 +17642,8 @@
   "f7b43c07-1f74-435c-bb11-74f8359373c1",
   "2128bc73-1c07-443f-8180-5b4f6f686b48",
   "33145abc-8073-4fdd-b6bf-08c2354d3a89",
-  "b4937a2f-39af-4315-9680-a67b8d8b006c"
+  "b4937a2f-39af-4315-9680-a67b8d8b006c",
+  "0446d48f-33bc-4bd6-94b5-b613feed1a8b"
  ],
  "auditHidden": [
   "51d87ec0bde7de23989673806c3ed9a26164ec0b",
