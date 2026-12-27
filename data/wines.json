@@ -14297,9 +14297,9 @@
    "grapeNotes": "2026.12估算價",
    "origin": "Australia",
    "volume": "750ml",
-   "source": "",
+   "source": "贈",
    "color": "red",
-   "referencePrice": "2300-2800",
+   "referencePrice": "$2300-2800",
    "locations": [
     {
      "cabinet": "7樓CAF",
@@ -14313,9 +14313,9 @@
    "status": "active",
    "createdAt": "2026-12-18T15:11:05.593Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-21T08:18:45.446Z",
-   "updatedBy": "Claude",
-   "revision": 6,
+   "updatedAt": "2026-12-27T14:44:10.276Z",
+   "updatedBy": "芝琦",
+   "revision": 7,
    "assess": {
     "verdict": "hold",
     "source": "Claude Opus",
@@ -17490,8 +17490,8 @@
    "priority": 4
   }
  },
- "rev": 1554,
- "updatedAt": "2026-12-27T12:34:43.035Z",
+ "rev": 1555,
+ "updatedAt": "2026-12-27T14:44:10.281Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
