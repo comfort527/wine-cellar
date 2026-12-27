@@ -13733,10 +13733,8 @@
     {
      "cabinet": "7樓小冰箱",
      "shelf": "冷藏區",
-     "quantity": 1,
-     "bottles": [
-      520
-     ]
+     "quantity": 0,
+     "bottles": []
     }
    ],
    "photo": "images/new-1797525603873.jpg",
@@ -13750,9 +13748,9 @@
    "status": "active",
    "createdAt": "2026-12-17T16:40:09.146Z",
    "createdBy": "芝琦",
-   "updatedAt": "2026-12-23T09:40:46.030Z",
-   "updatedBy": "芝琦",
-   "revision": 6,
+   "updatedAt": "2026-12-27T12:13:19.738Z",
+   "updatedBy": "廖炎鴻",
+   "revision": 7,
    "assess": {
     "verdict": "now",
     "source": "Gemini（gemini-robotics-er-2-preview）",
@@ -13773,6 +13771,21 @@
      "note": "入庫",
      "by": "芝琦",
      "at": "2026-12-22T14:30:40.635Z"
+    }
+   ],
+   "outs": [
+    {
+     "date": "2026-12-27",
+     "type": "自飲",
+     "reason": "",
+     "qty": 1,
+     "cabinet": "7樓小冰箱",
+     "shelf": "冷藏區",
+     "bottles": [
+      520
+     ],
+     "by": "廖炎鴻",
+     "at": "2026-12-27T12:13:19.738Z"
     }
    ]
   },
@@ -17264,8 +17277,8 @@
    "priority": 4
   }
  },
- "rev": 1541,
- "updatedAt": "2026-12-27T12:12:53.395Z",
+ "rev": 1542,
+ "updatedAt": "2026-12-27T12:13:19.741Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
@@ -17318,7 +17331,6 @@
   }
  },
  "appliedOps": [
-  "bd2e97ce-6492-4008-b8f7-f9a3e03196b0",
   "5bbc990a-01da-409e-9658-c8f47cc5cd66",
   "5049aa14-1583-42fb-ab22-dd2cccd9d0a0",
   "d1fc8d8e-af95-46ad-a0d5-17a42d00761a",
@@ -17417,7 +17429,8 @@
   "a0a8a2fd-78e9-4c76-a681-28a8109e29dd",
   "e904001c-7cf9-4ec0-aa00-b014a4884349",
   "7fea8595-4ef2-4be2-9b7a-47ac41d3fb31",
-  "35540e53-74c3-4bdb-8faf-0da6e669cb78"
+  "35540e53-74c3-4bdb-8faf-0da6e669cb78",
+  "74441233-2adb-4c31-907c-9c49825c607f"
  ],
  "auditHidden": [
   "51d87ec0bde7de23989673806c3ed9a26164ec0b",
