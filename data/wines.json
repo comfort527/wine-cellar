@@ -17184,9 +17184,19 @@
    "status": "active",
    "createdAt": "2026-12-27T09:19:05.209Z",
    "createdBy": "芝琦",
-   "updatedAt": "2026-12-27T09:19:46.785Z",
+   "updatedAt": "2026-12-27T09:32:05.203Z",
    "updatedBy": "芝琦",
-   "revision": 2
+   "revision": 3,
+   "assess": {
+    "verdict": "past",
+    "source": "Gemini（gemini-robotics-er-2-preview）",
+    "by": "芝琦",
+    "at": "2026-12-27T09:32:02.058Z",
+    "win": [
+     2017,
+     2028
+    ]
+   }
   },
   "W309": {
    "wineName": "Gigondas",
@@ -17238,8 +17248,8 @@
    "priority": 4
   }
  },
- "rev": 1533,
- "updatedAt": "2026-12-27T09:31:01.914Z",
+ "rev": 1534,
+ "updatedAt": "2026-12-27T09:32:05.205Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
