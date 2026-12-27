@@ -17147,7 +17147,8 @@
      2018,
      2022
     ]
-   }
+   },
+   "priority": 4
   },
   "W308": {
    "wineName": "Sélection Laurence Féraud Gigondas",
@@ -17237,7 +17238,7 @@
    "priority": 4
   }
  },
- "rev": 1532,
+ "rev": 1533,
  "updatedAt": "2026-12-27T09:31:01.914Z",
  "pending": [],
  "capacity": {
