@@ -17156,34 +17156,40 @@
    "updatedAt": "2026-12-27T09:19:05.209Z",
    "updatedBy": "芝琦",
    "revision": 1
-  }
- },
- "rev": 1518,
- "updatedAt": "2026-12-27T09:19:05.210Z",
- "pending": [
-  {
-   "id": "898baadd-135d-437b-bb74-538e8577496b",
+  },
+  "W309": {
+   "wineName": "Gigondas",
+   "wineryRegion": "E. Guigal/Gigondas",
+   "vintage": "2007",
+   "entryDate": "2026-12-24",
+   "drinkWindow": "",
+   "grapes": "",
+   "grapeNotes": "老家帶回。",
+   "origin": "France",
+   "volume": "750ml",
+   "source": "贈",
+   "color": "red",
+   "referencePrice": null,
+   "locations": [],
+   "photo": "images/pending-1798357381190.jpg",
+   "thumb": "images/pending-1798357381190-t.jpg",
    "photos": [
     {
      "photo": "images/pending-1798357381190.jpg",
      "thumb": "images/pending-1798357381190-t.jpg"
     }
    ],
-   "qty": 1,
-   "ai": {
-    "wineName": "Gigondas",
-    "wineryRegion": "E. Guigal/Gigondas",
-    "vintage": "2007",
-    "origin": "France",
-    "color": "red",
-    "uncertain": [
-     "grapes"
-    ]
-   },
-   "by": "芝琦",
-   "at": "2026-12-27T07:43:01.752Z"
+   "status": "archived",
+   "createdAt": "2026-12-27T09:19:26.081Z",
+   "createdBy": "芝琦",
+   "updatedAt": "2026-12-27T09:19:26.081Z",
+   "updatedBy": "芝琦",
+   "revision": 1
   }
- ],
+ },
+ "rev": 1519,
+ "updatedAt": "2026-12-27T09:19:26.082Z",
+ "pending": [],
  "capacity": {
   "7樓SUB": {
    "第1層": 10,
