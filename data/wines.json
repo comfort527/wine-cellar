@@ -3703,20 +3703,19 @@
     {
      "cabinet": "7樓小冰箱",
      "shelf": "冷藏區",
-     "quantity": 2,
+     "quantity": 1,
      "bottles": [
-      187,
-      188
+      187
      ]
     }
    ],
    "origin": "Australia",
    "photo": "images/W064-1794712042042.jpg",
    "referencePrice": 760,
-   "revision": 9,
+   "revision": 10,
    "source": "購",
    "status": "active",
-   "updatedAt": "2026-12-27T12:34:10.399Z",
+   "updatedAt": "2026-12-28T10:11:11.040Z",
    "updatedBy": "芝琦",
    "vintage": "2024",
    "volume": "750ml",
@@ -3761,6 +3760,21 @@
      "note": "",
      "by": "芝琦",
      "at": "2026-12-27T12:34:10.399Z"
+    }
+   ],
+   "outs": [
+    {
+     "date": "2026-12-28",
+     "type": "自飲",
+     "reason": "",
+     "qty": 1,
+     "cabinet": "7樓小冰箱",
+     "shelf": "冷藏區",
+     "bottles": [
+      188
+     ],
+     "by": "芝琦",
+     "at": "2026-12-28T10:11:11.040Z"
     }
    ]
   },
@@ -17523,8 +17537,8 @@
    "priority": 4
   }
  },
- "rev": 1566,
- "updatedAt": "2026-12-28T00:33:03.097Z",
+ "rev": 1567,
+ "updatedAt": "2026-12-28T10:11:11.046Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
@@ -17577,7 +17591,6 @@
   }
  },
  "appliedOps": [
-  "4b7c8232-1583-473a-9a0e-07607a2ee07a",
   "59f191b8-eaac-4cee-ae55-675fd83d7713",
   "5cf88f44-ea57-4ba3-99d0-1d857e69d4d5",
   "6eb42379-4299-48cb-9b44-9a36a4b4c16d",
@@ -17676,7 +17689,8 @@
   "b4937a2f-39af-4315-9680-a67b8d8b006c",
   "0446d48f-33bc-4bd6-94b5-b613feed1a8b",
   "89c314aa-5fd0-4956-89da-5cee5c63662c",
-  "251c1853-802e-4a42-8fff-c3ae918ec835"
+  "251c1853-802e-4a42-8fff-c3ae918ec835",
+  "c42d579d-ac32-4781-a0ae-4f520250cace"
  ],
  "auditHidden": [
   "51d87ec0bde7de23989673806c3ed9a26164ec0b",
