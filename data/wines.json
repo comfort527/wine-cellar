@@ -3454,10 +3454,9 @@
     {
      "cabinet": "8樓外冰箱",
      "shelf": "最下層",
-     "quantity": 2,
+     "quantity": 1,
      "bottles": [
-      178,
-      179
+      178
      ]
     },
     {
@@ -3480,10 +3479,10 @@
    "origin": "Germany",
    "photo": "images/W061-1794711992898.jpg",
    "referencePrice": 2060,
-   "revision": 12,
+   "revision": 13,
    "source": "贈",
    "status": "active",
-   "updatedAt": "2026-12-27T12:34:30.367Z",
+   "updatedAt": "2026-12-28T00:33:03.095Z",
    "updatedBy": "芝琦",
    "vintage": "2021",
    "volume": "750ml",
@@ -3530,6 +3529,21 @@
      "note": "",
      "by": "芝琦",
      "at": "2026-12-27T12:34:30.367Z"
+    }
+   ],
+   "outs": [
+    {
+     "date": "2026-12-28",
+     "type": "送禮",
+     "reason": "豆油媽",
+     "qty": 1,
+     "cabinet": "8樓外冰箱",
+     "shelf": "最下層",
+     "bottles": [
+      179
+     ],
+     "by": "芝琦",
+     "at": "2026-12-28T00:33:03.095Z"
     }
    ]
   },
@@ -17509,8 +17523,8 @@
    "priority": 4
   }
  },
- "rev": 1565,
- "updatedAt": "2026-12-28T00:30:58.749Z",
+ "rev": 1566,
+ "updatedAt": "2026-12-28T00:33:03.097Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
@@ -17563,7 +17577,6 @@
   }
  },
  "appliedOps": [
-  "737ed529-9177-4f2d-8e42-7f0ec171a627",
   "4b7c8232-1583-473a-9a0e-07607a2ee07a",
   "59f191b8-eaac-4cee-ae55-675fd83d7713",
   "5cf88f44-ea57-4ba3-99d0-1d857e69d4d5",
@@ -17662,7 +17675,8 @@
   "33145abc-8073-4fdd-b6bf-08c2354d3a89",
   "b4937a2f-39af-4315-9680-a67b8d8b006c",
   "0446d48f-33bc-4bd6-94b5-b613feed1a8b",
-  "89c314aa-5fd0-4956-89da-5cee5c63662c"
+  "89c314aa-5fd0-4956-89da-5cee5c63662c",
+  "251c1853-802e-4a42-8fff-c3ae918ec835"
  ],
  "auditHidden": [
   "51d87ec0bde7de23989673806c3ed9a26164ec0b",
