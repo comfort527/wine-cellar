@@ -3179,15 +3179,14 @@
     {
      "cabinet": "8樓右LB",
      "shelf": "第7層",
-     "quantity": 7,
+     "quantity": 6,
      "bottles": [
       156,
       157,
       158,
       159,
       160,
-      161,
-      162
+      161
      ]
     },
     {
@@ -3206,11 +3205,11 @@
    "origin": "Spain",
    "photo": "images/W058-1794708654882.jpg",
    "referencePrice": "NT$ 1245",
-   "revision": 19,
+   "revision": 20,
    "source": "贈",
    "status": "active",
-   "updatedAt": "2026-12-21T08:18:45.446Z",
-   "updatedBy": "Claude",
+   "updatedAt": "2026-12-28T00:30:58.744Z",
+   "updatedBy": "芝琦",
    "vintage": "2022",
    "volume": "750ml",
    "wineName": "Abracadabra",
@@ -3252,6 +3251,19 @@
      "shelf": "第6層",
      "by": "芝琦",
      "at": "2026-12-15T04:12:21.516Z"
+    },
+    {
+     "date": "2026-12-28",
+     "type": "送禮",
+     "reason": "豆油媽",
+     "qty": 1,
+     "cabinet": "8樓右LB",
+     "shelf": "第7層",
+     "bottles": [
+      162
+     ],
+     "by": "芝琦",
+     "at": "2026-12-28T00:30:58.744Z"
     }
    ],
    "grapes": "Garnacha Blanca、Macabeo",
@@ -17497,8 +17509,8 @@
    "priority": 4
   }
  },
- "rev": 1564,
- "updatedAt": "2026-12-27T14:58:06.353Z",
+ "rev": 1565,
+ "updatedAt": "2026-12-28T00:30:58.749Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
@@ -17551,7 +17563,6 @@
   }
  },
  "appliedOps": [
-  "a965927b-41ad-4b0b-9d8f-02ae8edbda10",
   "737ed529-9177-4f2d-8e42-7f0ec171a627",
   "4b7c8232-1583-473a-9a0e-07607a2ee07a",
   "59f191b8-eaac-4cee-ae55-675fd83d7713",
@@ -17650,7 +17661,8 @@
   "2128bc73-1c07-443f-8180-5b4f6f686b48",
   "33145abc-8073-4fdd-b6bf-08c2354d3a89",
   "b4937a2f-39af-4315-9680-a67b8d8b006c",
-  "0446d48f-33bc-4bd6-94b5-b613feed1a8b"
+  "0446d48f-33bc-4bd6-94b5-b613feed1a8b",
+  "89c314aa-5fd0-4956-89da-5cee5c63662c"
  ],
  "auditHidden": [
   "51d87ec0bde7de23989673806c3ed9a26164ec0b",
