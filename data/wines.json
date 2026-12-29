@@ -17665,7 +17665,7 @@
    "vintage": "2021",
    "entryDate": "2026-12-29",
    "drinkWindow": "現在-2030",
-   "grapes": "卡本內弗朗（Cabernet Franc）60%、梅洛（Merlot）30%、卡本內蘇維濃（Cabernet Sauvignon）10%。",
+   "grapes": "55% 卡本內弗朗（Cabernet Franc）、35% 梅洛（Merlot）與 10% 卡本內蘇維濃（Cabernet Sauvignon）。",
    "grapeNotes": "誠品。優惠價。",
    "origin": "South Africa",
    "volume": "750ml",
@@ -17715,9 +17715,9 @@
    "status": "active",
    "createdAt": "2026-12-29T05:50:32.461Z",
    "createdBy": "芝琦",
-   "updatedAt": "2026-12-29T05:57:52.207Z",
+   "updatedAt": "2026-12-29T05:58:15.106Z",
    "updatedBy": "芝琦",
-   "revision": 5,
+   "revision": 6,
    "ins": [
     {
      "date": "2026-12-29",
@@ -17741,8 +17741,8 @@
    }
   }
  },
- "rev": 1581,
- "updatedAt": "2026-12-29T05:57:52.208Z",
+ "rev": 1582,
+ "updatedAt": "2026-12-29T05:58:15.107Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
