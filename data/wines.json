@@ -2803,8 +2803,7 @@
     {
      "cabinet": "行館大酒冰箱",
      "shelf": "第3層",
-     "quantity": 0,
-     "bottles": []
+     "quantity": 0
     },
     {
      "cabinet": "7樓CAF",
@@ -2818,14 +2817,14 @@
    "origin": "South Africa",
    "photo": "images/W049-1794286963760.jpg",
    "referencePrice": 1830,
-   "revision": 15,
+   "revision": 16,
    "source": "購",
    "status": "active",
-   "updatedAt": "2026-12-22T03:06:42.600Z",
+   "updatedAt": "2026-12-29T05:51:49.038Z",
    "updatedBy": "芝琦",
    "vintage": "2020",
    "volume": "750ml",
-   "wineName": "Rhodium",
+   "wineName": "Oldenburg Vineyards Rhodium Blend Rondekop",
    "wineryRegion": "Oldenburg Vineyards",
    "photos": [
     {
@@ -17713,8 +17712,8 @@
    "revision": 1
   }
  },
- "rev": 1575,
- "updatedAt": "2026-12-29T05:50:32.463Z",
+ "rev": 1576,
+ "updatedAt": "2026-12-29T05:51:49.040Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
