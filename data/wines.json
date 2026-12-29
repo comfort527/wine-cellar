@@ -10127,12 +10127,14 @@
    "referencePrice": 1440,
    "locations": [
     {
-     "cabinet": "7樓SUB",
-     "shelf": "第5層",
+     "cabinet": "取出待放",
+     "shelf": "原 7樓SUB 第5層",
      "quantity": 1,
      "bottles": [
       342
-     ]
+     ],
+     "boxAt": "2026-12-29",
+     "boxBy": "芝琦"
     }
    ],
    "photo": "images/new-1796471729658.jpg",
@@ -10146,9 +10148,9 @@
    "status": "active",
    "createdAt": "2026-12-05T11:55:32.082Z",
    "createdBy": "芝琦",
-   "updatedAt": "2026-12-21T08:18:45.446Z",
-   "updatedBy": "Claude",
-   "revision": 7,
+   "updatedAt": "2026-12-29T07:50:44.796Z",
+   "updatedBy": "芝琦",
+   "revision": 8,
    "priority": 3,
    "assess": {
     "verdict": "past",
@@ -10159,7 +10161,27 @@
      2012,
      2028
     ]
-   }
+   },
+   "moves": [
+    {
+     "date": "2026-12-29",
+     "qty": 1,
+     "from": {
+      "cabinet": "7樓SUB",
+      "shelf": "第5層"
+     },
+     "to": {
+      "cabinet": "取出待放",
+      "shelf": "原 7樓SUB 第5層"
+     },
+     "bottles": [
+      342
+     ],
+     "note": "不知道",
+     "by": "芝琦",
+     "at": "2026-12-29T07:50:44.796Z"
+    }
+   ]
   },
   "W177": {
    "wineName": "Gaja Barbaresco",
@@ -17875,8 +17897,8 @@
    }
   }
  },
- "rev": 1598,
- "updatedAt": "2026-12-29T07:48:36.644Z",
+ "rev": 1599,
+ "updatedAt": "2026-12-29T07:50:44.798Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
@@ -17929,7 +17951,6 @@
   }
  },
  "appliedOps": [
-  "4b8dcd1d-8b67-4c62-baee-49fa9acddfde",
   "f2e986ca-a27d-4d77-8892-baf8c131fc06",
   "821a63fe-b207-4dfc-8bab-ee97231eb929",
   "e16db84f-4471-4088-b15b-aab0cf3649a2",
@@ -18028,7 +18049,8 @@
   "837431c6-f23c-408c-b71d-bdb3f8bdfc41",
   "9540a00d-efab-428d-be0b-562c8f3ac9bb",
   "edcfaff6-0073-4ca2-a315-519aa2ec949b",
-  "865c08a9-5c51-4b8f-9d7a-00b8664be6f7"
+  "865c08a9-5c51-4b8f-9d7a-00b8664be6f7",
+  "6f9d2306-f377-4606-a378-06d2b3bc5887"
  ],
  "auditHidden": [
   "51d87ec0bde7de23989673806c3ed9a26164ec0b",
