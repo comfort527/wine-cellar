@@ -17659,10 +17659,62 @@
     ]
    },
    "priority": 4
+  },
+  "W310": {
+   "wineName": "Rhodium",
+   "wineryRegion": "Oldenburg Vineyards",
+   "vintage": "2021",
+   "entryDate": "2026-12-29",
+   "drinkWindow": "現在-2030",
+   "grapes": "卡本內弗朗（Cabernet Franc）60%、梅洛（Merlot）30%、卡本內蘇維濃（Cabernet Sauvignon）10%。",
+   "grapeNotes": "",
+   "origin": "South Africa",
+   "volume": "750ml",
+   "source": "購",
+   "color": "red",
+   "referencePrice": "NT$ 2,213",
+   "locations": [
+    {
+     "cabinet": "8樓右LB",
+     "shelf": "第2層",
+     "quantity": 11,
+     "bottles": [
+      534,
+      535,
+      536,
+      537,
+      538,
+      539,
+      540,
+      541,
+      542,
+      543,
+      544
+     ]
+    }
+   ],
+   "photo": "images/new-1798523430078.jpg",
+   "thumb": "images/new-1798523430078-t.jpg",
+   "photos": [
+    {
+     "photo": "images/new-1798523430078.jpg",
+     "thumb": "images/new-1798523430078-t.jpg"
+    },
+    {
+     "photo": "images/new-1798523431602.jpg",
+     "thumb": "images/new-1798523431602-t.jpg"
+    }
+   ],
+   "status": "active",
+   "createdAt": "2026-12-29T05:50:32.461Z",
+   "createdBy": "芝琦",
+   "updatedAt": "2026-12-29T05:50:32.461Z",
+   "updatedBy": "芝琦",
+   "revision": 1
   }
  },
- "rev": 1574,
- "updatedAt": "2026-12-29T04:44:42.897Z",
+ "rev": 1575,
+ "updatedAt": "2026-12-29T05:50:32.463Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
@@ -17838,5 +17890,5 @@
   "091ffe44579571b496f3bc2a920d1ffceaac1390",
   "350f5dba9c425ec8d0f7c4f2348fa684c0feeb41"
  ],
- "nextBottle": 534
+ "nextBottle": 545
 }
