@@ -1615,17 +1615,10 @@
     {
      "cabinet": "8樓右LB",
      "shelf": "第2層",
-     "quantity": 2,
+     "quantity": 1,
      "bottles": [
-      67,
-      68
+      67
      ]
-    },
-    {
-     "cabinet": "7樓CAF",
-     "shelf": "整櫃",
-     "quantity": 0,
-     "bottles": []
     },
     {
      "cabinet": "行館大酒冰箱",
@@ -1635,15 +1628,23 @@
       73,
       74
      ]
+    },
+    {
+     "cabinet": "8樓右LB",
+     "shelf": "第1層",
+     "quantity": 1,
+     "bottles": [
+      68
+     ]
     }
    ],
    "origin": "Italy",
    "photo": "images/W029-1794287528467.jpg",
    "referencePrice": 1750,
-   "revision": 17,
+   "revision": 18,
    "source": "購",
    "status": "active",
-   "updatedAt": "2026-12-22T12:22:09.112Z",
+   "updatedAt": "2026-12-29T04:37:56.312Z",
    "updatedBy": "芝琦",
    "vintage": "NV",
    "volume": "750ml",
@@ -1732,7 +1733,27 @@
     }
    ],
    "grapes": "Montepulciano、Primitivo、Sangiovese、Negroamaro、Malvasia Nera",
-   "priority": 2
+   "priority": 2,
+   "moves": [
+    {
+     "date": "2026-12-29",
+     "qty": 1,
+     "from": {
+      "cabinet": "8樓右LB",
+      "shelf": "第2層"
+     },
+     "to": {
+      "cabinet": "8樓右LB",
+      "shelf": "第1層"
+     },
+     "bottles": [
+      68
+     ],
+     "note": "",
+     "by": "芝琦",
+     "at": "2026-12-29T04:37:56.312Z"
+    }
+   ]
   },
   "W030": {
    "createdAt": "",
@@ -17537,8 +17558,8 @@
    "priority": 4
   }
  },
- "rev": 1567,
- "updatedAt": "2026-12-28T10:11:11.046Z",
+ "rev": 1568,
+ "updatedAt": "2026-12-29T04:37:56.318Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
@@ -17591,7 +17612,6 @@
   }
  },
  "appliedOps": [
-  "59f191b8-eaac-4cee-ae55-675fd83d7713",
   "5cf88f44-ea57-4ba3-99d0-1d857e69d4d5",
   "6eb42379-4299-48cb-9b44-9a36a4b4c16d",
   "872ae7d4-ced0-4512-b8f3-3d993e24569b",
@@ -17690,7 +17710,8 @@
   "0446d48f-33bc-4bd6-94b5-b613feed1a8b",
   "89c314aa-5fd0-4956-89da-5cee5c63662c",
   "251c1853-802e-4a42-8fff-c3ae918ec835",
-  "c42d579d-ac32-4781-a0ae-4f520250cace"
+  "c42d579d-ac32-4781-a0ae-4f520250cace",
+  "5527b1cc-9830-4b00-881d-4b26aa6d9016"
  ],
  "auditHidden": [
   "51d87ec0bde7de23989673806c3ed9a26164ec0b",
