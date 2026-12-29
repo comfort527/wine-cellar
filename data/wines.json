@@ -12686,20 +12686,19 @@
     {
      "cabinet": "7樓CAF",
      "shelf": "整櫃",
-     "quantity": 3,
+     "quantity": 2,
      "bottles": [
       395,
-      396,
-      397
+      396
      ]
     }
    ],
    "status": "active",
    "createdAt": "2026-12-06T16:42:34.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-22T07:50:42.786Z",
+   "updatedAt": "2026-12-29T13:46:26.569Z",
    "updatedBy": "芝琦",
-   "revision": 15,
+   "revision": 16,
    "photos": [
     {
      "photo": "images/W218-1796607837778.jpg",
@@ -12842,6 +12841,19 @@
      ],
      "by": "芝琦",
      "at": "2026-12-22T07:50:42.786Z"
+    },
+    {
+     "date": "2026-12-29",
+     "type": "聚餐",
+     "reason": "幕僚便當會",
+     "qty": 1,
+     "cabinet": "7樓CAF",
+     "shelf": "整櫃",
+     "bottles": [
+      397
+     ],
+     "by": "芝琦",
+     "at": "2026-12-29T13:46:26.569Z"
     }
    ]
   },
@@ -17897,8 +17909,8 @@
    }
   }
  },
- "rev": 1603,
- "updatedAt": "2026-12-29T09:32:03.056Z",
+ "rev": 1604,
+ "updatedAt": "2026-12-29T13:46:26.575Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
@@ -17951,7 +17963,6 @@
   }
  },
  "appliedOps": [
-  "f2e986ca-a27d-4d77-8892-baf8c131fc06",
   "821a63fe-b207-4dfc-8bab-ee97231eb929",
   "e16db84f-4471-4088-b15b-aab0cf3649a2",
   "fd973301-29be-47d4-8505-cb98eab8caad",
@@ -18050,7 +18061,8 @@
   "9540a00d-efab-428d-be0b-562c8f3ac9bb",
   "edcfaff6-0073-4ca2-a315-519aa2ec949b",
   "865c08a9-5c51-4b8f-9d7a-00b8664be6f7",
-  "6f9d2306-f377-4606-a378-06d2b3bc5887"
+  "6f9d2306-f377-4606-a378-06d2b3bc5887",
+  "45928488-8f27-440a-bd40-2a42310992d3"
  ],
  "auditHidden": [
   "51d87ec0bde7de23989673806c3ed9a26164ec0b",
