@@ -1613,14 +1613,6 @@
      ]
     },
     {
-     "cabinet": "8樓右LB",
-     "shelf": "第2層",
-     "quantity": 1,
-     "bottles": [
-      67
-     ]
-    },
-    {
      "cabinet": "行館大酒冰箱",
      "shelf": "第1層",
      "quantity": 2,
@@ -1636,15 +1628,25 @@
      "bottles": [
       68
      ]
+    },
+    {
+     "cabinet": "取出待放",
+     "shelf": "原 8樓右LB 第2層",
+     "quantity": 1,
+     "bottles": [
+      67
+     ],
+     "boxAt": "2026-12-29",
+     "boxBy": "芝琦"
     }
    ],
    "origin": "Italy",
    "photo": "images/W029-1794287528467.jpg",
    "referencePrice": 1750,
-   "revision": 18,
+   "revision": 19,
    "source": "購",
    "status": "active",
-   "updatedAt": "2026-12-29T04:37:56.312Z",
+   "updatedAt": "2026-12-29T04:39:17.522Z",
    "updatedBy": "芝琦",
    "vintage": "NV",
    "volume": "750ml",
@@ -1752,6 +1754,24 @@
      "note": "",
      "by": "芝琦",
      "at": "2026-12-29T04:37:56.312Z"
+    },
+    {
+     "date": "2026-12-29",
+     "qty": 1,
+     "from": {
+      "cabinet": "8樓右LB",
+      "shelf": "第2層"
+     },
+     "to": {
+      "cabinet": "取出待放",
+      "shelf": "原 8樓右LB 第2層"
+     },
+     "bottles": [
+      67
+     ],
+     "note": "不明原因暫時失蹤",
+     "by": "芝琦",
+     "at": "2026-12-29T04:39:17.522Z"
     }
    ]
   },
@@ -17558,8 +17578,8 @@
    "priority": 4
   }
  },
- "rev": 1568,
- "updatedAt": "2026-12-29T04:37:56.318Z",
+ "rev": 1569,
+ "updatedAt": "2026-12-29T04:39:17.524Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
@@ -17612,7 +17632,6 @@
   }
  },
  "appliedOps": [
-  "5cf88f44-ea57-4ba3-99d0-1d857e69d4d5",
   "6eb42379-4299-48cb-9b44-9a36a4b4c16d",
   "872ae7d4-ced0-4512-b8f3-3d993e24569b",
   "33915ba2-b473-4b18-83c3-4deaa228a3ca",
@@ -17711,7 +17730,8 @@
   "89c314aa-5fd0-4956-89da-5cee5c63662c",
   "251c1853-802e-4a42-8fff-c3ae918ec835",
   "c42d579d-ac32-4781-a0ae-4f520250cace",
-  "5527b1cc-9830-4b00-881d-4b26aa6d9016"
+  "5527b1cc-9830-4b00-881d-4b26aa6d9016",
+  "99bf6b69-9130-4fb5-9488-bc9f4d42dbc1"
  ],
  "auditHidden": [
   "51d87ec0bde7de23989673806c3ed9a26164ec0b",
