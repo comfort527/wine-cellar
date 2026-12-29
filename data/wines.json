@@ -2808,19 +2808,17 @@
     {
      "cabinet": "7樓CAF",
      "shelf": "整櫃",
-     "quantity": 1,
-     "bottles": [
-      134
-     ]
+     "quantity": 0,
+     "bottles": []
     }
    ],
    "origin": "South Africa",
    "photo": "images/W049-1794286963760.jpg",
    "referencePrice": 1830,
-   "revision": 18,
+   "revision": 19,
    "source": "購",
    "status": "active",
-   "updatedAt": "2026-12-29T06:00:29.869Z",
+   "updatedAt": "2026-12-29T13:47:48.663Z",
    "updatedBy": "芝琦",
    "vintage": "2020",
    "volume": "750ml",
@@ -2883,6 +2881,19 @@
      ],
      "by": "芝琦",
      "at": "2026-12-22T03:06:42.600Z"
+    },
+    {
+     "date": "2026-12-29",
+     "type": "聚餐",
+     "reason": "幕僚便當會",
+     "qty": 1,
+     "cabinet": "7樓CAF",
+     "shelf": "整櫃",
+     "bottles": [
+      134
+     ],
+     "by": "芝琦",
+     "at": "2026-12-29T13:47:48.663Z"
     }
    ],
    "moves": [
@@ -17924,8 +17935,8 @@
    }
   }
  },
- "rev": 1605,
- "updatedAt": "2026-12-29T13:47:09.471Z",
+ "rev": 1606,
+ "updatedAt": "2026-12-29T13:47:48.665Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
@@ -17978,7 +17989,6 @@
   }
  },
  "appliedOps": [
-  "e16db84f-4471-4088-b15b-aab0cf3649a2",
   "fd973301-29be-47d4-8505-cb98eab8caad",
   "9cd545bf-e43a-4b7e-8cde-8d90a022a583",
   "ed6a8296-2fe7-4449-a705-0f0734e97f2e",
@@ -18077,7 +18087,8 @@
   "865c08a9-5c51-4b8f-9d7a-00b8664be6f7",
   "6f9d2306-f377-4606-a378-06d2b3bc5887",
   "45928488-8f27-440a-bd40-2a42310992d3",
-  "1fe8244e-8d51-4539-82d5-fa41a0a98b14"
+  "1fe8244e-8d51-4539-82d5-fa41a0a98b14",
+  "78a3f8e9-b139-49ae-b1f6-2f6a6d3799bc"
  ],
  "auditHidden": [
   "51d87ec0bde7de23989673806c3ed9a26164ec0b",
