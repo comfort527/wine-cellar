@@ -17789,9 +17789,9 @@
    "wineryRegion": "Mazzei",
    "vintage": "2020",
    "entryDate": "2026-12-26",
-   "drinkWindow": "現在-2027",
+   "drinkWindow": "現在-2035",
    "grapes": "",
-   "grapeNotes": "",
+   "grapeNotes": "愛酒窩。",
    "origin": "Italy",
    "volume": "750ml",
    "source": "購",
@@ -17826,9 +17826,9 @@
    "status": "active",
    "createdAt": "2026-12-29T06:23:56.790Z",
    "createdBy": "芝琦",
-   "updatedAt": "2026-12-29T07:08:37.778Z",
+   "updatedAt": "2026-12-29T07:44:43.341Z",
    "updatedBy": "芝琦",
-   "revision": 5,
+   "revision": 6,
    "ins": [
     {
      "date": "2026-12-26",
@@ -17852,8 +17852,8 @@
    }
   }
  },
- "rev": 1592,
- "updatedAt": "2026-12-29T07:08:37.781Z",
+ "rev": 1593,
+ "updatedAt": "2026-12-29T07:44:43.346Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
