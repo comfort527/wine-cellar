@@ -1273,12 +1273,11 @@
     {
      "cabinet": "8樓右LB",
      "shelf": "第3層",
-     "quantity": 4,
+     "quantity": 3,
      "bottles": [
       55,
       56,
-      57,
-      58
+      57
      ]
     },
     {
@@ -1298,15 +1297,25 @@
      ],
      "boxAt": "2026-12-29",
      "boxBy": "芝琦"
+    },
+    {
+     "cabinet": "取出待放",
+     "shelf": "原 8樓右LB 第3層",
+     "quantity": 1,
+     "bottles": [
+      58
+     ],
+     "boxAt": "2026-12-29",
+     "boxBy": "芝琦"
     }
    ],
    "origin": "France",
    "photo": "images/W024-1794286899564.jpg",
    "referencePrice": 1485,
-   "revision": 22,
+   "revision": 23,
    "source": "購",
    "status": "active",
-   "updatedAt": "2026-12-29T04:44:01.541Z",
+   "updatedAt": "2026-12-29T04:44:42.895Z",
    "updatedBy": "芝琦",
    "vintage": "2022",
    "volume": "750ml",
@@ -1438,6 +1447,24 @@
      "note": "不明原因暫時失蹤",
      "by": "芝琦",
      "at": "2026-12-29T04:44:01.541Z"
+    },
+    {
+     "date": "2026-12-29",
+     "qty": 1,
+     "from": {
+      "cabinet": "8樓右LB",
+      "shelf": "第3層"
+     },
+     "to": {
+      "cabinet": "取出待放",
+      "shelf": "原 8樓右LB 第3層"
+     },
+     "bottles": [
+      58
+     ],
+     "note": "不明原因暫時失蹤",
+     "by": "芝琦",
+     "at": "2026-12-29T04:44:42.895Z"
     }
    ],
    "outs": [
@@ -17634,8 +17661,8 @@
    "priority": 4
   }
  },
- "rev": 1573,
- "updatedAt": "2026-12-29T04:44:01.543Z",
+ "rev": 1574,
+ "updatedAt": "2026-12-29T04:44:42.897Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
@@ -17688,7 +17715,6 @@
   }
  },
  "appliedOps": [
-  "5e146a22-1ab2-42f8-a503-ab15a87119f0",
   "2d6bffdc-8e7b-4af0-b3c6-5addbd3afad1",
   "9ffc33f6-b611-4fdd-b84a-358574f2031a",
   "18c8d5cb-a766-414a-a100-bd954762c024",
@@ -17787,7 +17813,8 @@
   "4bfb26d1-8450-483d-8b2a-e46bdbc25bb3",
   "5aa903e9-00af-44dd-9953-8b774971158e",
   "b369c8b4-93a9-44e7-ae5d-f4380767e633",
-  "fff1ab79-a9ce-48c5-ad75-fcdf92e8bc15"
+  "fff1ab79-a9ce-48c5-ad75-fcdf92e8bc15",
+  "837431c6-f23c-408c-b71d-bdb3f8bdfc41"
  ],
  "auditHidden": [
   "51d87ec0bde7de23989673806c3ed9a26164ec0b",
