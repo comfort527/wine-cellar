@@ -17826,9 +17826,9 @@
    "status": "active",
    "createdAt": "2026-12-29T06:23:56.790Z",
    "createdBy": "芝琦",
-   "updatedAt": "2026-12-29T07:07:13.895Z",
+   "updatedAt": "2026-12-29T07:08:37.778Z",
    "updatedBy": "芝琦",
-   "revision": 4,
+   "revision": 5,
    "ins": [
     {
      "date": "2026-12-26",
@@ -17839,11 +17839,21 @@
      "by": "芝琦",
      "at": "2026-12-29T07:07:13.895Z"
     }
-   ]
+   ],
+   "assess": {
+    "verdict": "now",
+    "source": "Gemini（gemini-robotics-er-2-preview）",
+    "by": "芝琦",
+    "at": "2026-12-29T07:08:34.100Z",
+    "win": [
+     2025,
+     2035
+    ]
+   }
   }
  },
- "rev": 1591,
- "updatedAt": "2026-12-29T07:07:13.898Z",
+ "rev": 1592,
+ "updatedAt": "2026-12-29T07:08:37.781Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
