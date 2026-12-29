@@ -8323,12 +8323,14 @@
    "referencePrice": 1300,
    "locations": [
     {
-     "cabinet": "7樓SUB",
-     "shelf": "第11層",
+     "cabinet": "取出待放",
+     "shelf": "原 7樓SUB 第11層",
      "quantity": 1,
      "bottles": [
       301
-     ]
+     ],
+     "boxAt": "2026-12-29",
+     "boxBy": "芝琦"
     }
    ],
    "photo": "images/W144-1796389073345.jpg",
@@ -8342,9 +8344,9 @@
    "status": "active",
    "createdAt": "2026-12-03T14:22:41.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-21T08:18:45.446Z",
-   "updatedBy": "Claude",
-   "revision": 4,
+   "updatedAt": "2026-12-29T07:48:36.642Z",
+   "updatedBy": "芝琦",
+   "revision": 5,
    "priority": 4,
    "assess": {
     "verdict": "past",
@@ -8355,7 +8357,27 @@
      2011,
      2020
     ]
-   }
+   },
+   "moves": [
+    {
+     "date": "2026-12-29",
+     "qty": 1,
+     "from": {
+      "cabinet": "7樓SUB",
+      "shelf": "第11層"
+     },
+     "to": {
+      "cabinet": "取出待放",
+      "shelf": "原 7樓SUB 第11層"
+     },
+     "bottles": [
+      301
+     ],
+     "note": "不知道",
+     "by": "芝琦",
+     "at": "2026-12-29T07:48:36.642Z"
+    }
+   ]
   },
   "W145": {
    "wineName": "Valpolicella Superiore「Monte Lodoletta」2018",
@@ -17853,8 +17875,8 @@
    }
   }
  },
- "rev": 1597,
- "updatedAt": "2026-12-29T07:47:44.263Z",
+ "rev": 1598,
+ "updatedAt": "2026-12-29T07:48:36.644Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
@@ -17907,7 +17929,6 @@
   }
  },
  "appliedOps": [
-  "18c8d5cb-a766-414a-a100-bd954762c024",
   "4b8dcd1d-8b67-4c62-baee-49fa9acddfde",
   "f2e986ca-a27d-4d77-8892-baf8c131fc06",
   "821a63fe-b207-4dfc-8bab-ee97231eb929",
@@ -18006,7 +18027,8 @@
   "fff1ab79-a9ce-48c5-ad75-fcdf92e8bc15",
   "837431c6-f23c-408c-b71d-bdb3f8bdfc41",
   "9540a00d-efab-428d-be0b-562c8f3ac9bb",
-  "edcfaff6-0073-4ca2-a315-519aa2ec949b"
+  "edcfaff6-0073-4ca2-a315-519aa2ec949b",
+  "865c08a9-5c51-4b8f-9d7a-00b8664be6f7"
  ],
  "auditHidden": [
   "51d87ec0bde7de23989673806c3ed9a26164ec0b",
