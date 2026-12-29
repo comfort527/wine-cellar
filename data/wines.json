@@ -17801,7 +17801,7 @@
    "entryDate": "2026-12-29",
    "drinkWindow": "現在-2030",
    "grapes": "55% 卡本內弗朗（Cabernet Franc）、35% 梅洛（Merlot）與 10% 卡本內蘇維濃（Cabernet Sauvignon）。",
-   "grapeNotes": "誠品優惠價。\n建議開瓶醒酒 1 至 2 小時，幫助緊緻的單寧軟化，並釋放出玫瑰花、草本及香料氣息。",
+   "grapeNotes": "誠品優惠價。\n這支酒目前正進入精彩的高峰適飲期，此時飲用能享受到優雅的花果香與極佳的酸度，但也具備深厚的陳年潛力，不論現在開瓶或繼續存放都非常適合。\n建議開瓶醒酒 1 至 2 小時，幫助緊緻的單寧軟化，並釋放出玫瑰花、草本及香料氣息。",
    "origin": "South Africa",
    "volume": "750ml",
    "source": "購",
@@ -17843,9 +17843,9 @@
    "status": "active",
    "createdAt": "2026-12-29T05:50:32.461Z",
    "createdBy": "芝琦",
-   "updatedAt": "2026-12-29T13:53:52.183Z",
+   "updatedAt": "2026-12-29T13:54:25.052Z",
    "updatedBy": "芝琦",
-   "revision": 9,
+   "revision": 10,
    "ins": [
     {
      "date": "2026-12-29",
@@ -17957,8 +17957,8 @@
    }
   }
  },
- "rev": 1608,
- "updatedAt": "2026-12-29T13:53:52.184Z",
+ "rev": 1609,
+ "updatedAt": "2026-12-29T13:54:25.054Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
