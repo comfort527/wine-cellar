@@ -2782,7 +2782,7 @@
    "createdBy": "comfort527",
    "drinkWindow": "現在-2030",
    "entryDate": "",
-   "grapeNotes": "",
+   "grapeNotes": "建議用醒酒器醒 45～60 分鐘。卡本內弗朗為主的酒開瓶後，草本和紅果香會比較出來。",
    "locations": [
     {
      "cabinet": "8樓右LB",
@@ -2817,10 +2817,10 @@
    "origin": "South Africa",
    "photo": "images/W049-1794286963760.jpg",
    "referencePrice": 1830,
-   "revision": 17,
+   "revision": 18,
    "source": "購",
    "status": "active",
-   "updatedAt": "2026-12-29T05:56:11.831Z",
+   "updatedAt": "2026-12-29T06:00:29.869Z",
    "updatedBy": "芝琦",
    "vintage": "2020",
    "volume": "750ml",
@@ -17741,8 +17741,8 @@
    }
   }
  },
- "rev": 1584,
- "updatedAt": "2026-12-29T06:00:00.376Z",
+ "rev": 1585,
+ "updatedAt": "2026-12-29T06:00:29.870Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
