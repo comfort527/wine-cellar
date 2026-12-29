@@ -1272,14 +1272,6 @@
    "locations": [
     {
      "cabinet": "8樓右LB",
-     "shelf": "第2層",
-     "quantity": 1,
-     "bottles": [
-      46
-     ]
-    },
-    {
-     "cabinet": "8樓右LB",
      "shelf": "第3層",
      "quantity": 4,
      "bottles": [
@@ -1296,15 +1288,25 @@
      "bottles": [
       63
      ]
+    },
+    {
+     "cabinet": "取出待放",
+     "shelf": "原 8樓右LB 第2層",
+     "quantity": 1,
+     "bottles": [
+      46
+     ],
+     "boxAt": "2026-12-29",
+     "boxBy": "芝琦"
     }
    ],
    "origin": "France",
    "photo": "images/W024-1794286899564.jpg",
    "referencePrice": 1485,
-   "revision": 21,
+   "revision": 22,
    "source": "購",
    "status": "active",
-   "updatedAt": "2026-12-29T04:42:20.409Z",
+   "updatedAt": "2026-12-29T04:44:01.541Z",
    "updatedBy": "芝琦",
    "vintage": "2022",
    "volume": "750ml",
@@ -1418,6 +1420,24 @@
      "note": "",
      "by": "芝琦",
      "at": "2026-12-22T06:58:27.550Z"
+    },
+    {
+     "date": "2026-12-29",
+     "qty": 1,
+     "from": {
+      "cabinet": "8樓右LB",
+      "shelf": "第2層"
+     },
+     "to": {
+      "cabinet": "取出待放",
+      "shelf": "原 8樓右LB 第2層"
+     },
+     "bottles": [
+      46
+     ],
+     "note": "不明原因暫時失蹤",
+     "by": "芝琦",
+     "at": "2026-12-29T04:44:01.541Z"
     }
    ],
    "outs": [
@@ -17614,8 +17634,8 @@
    "priority": 4
   }
  },
- "rev": 1572,
- "updatedAt": "2026-12-29T04:42:20.411Z",
+ "rev": 1573,
+ "updatedAt": "2026-12-29T04:44:01.543Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
@@ -17668,7 +17688,6 @@
   }
  },
  "appliedOps": [
-  "7cb36047-b9c1-4c8d-935e-b11f43814a9e",
   "5e146a22-1ab2-42f8-a503-ab15a87119f0",
   "2d6bffdc-8e7b-4af0-b3c6-5addbd3afad1",
   "9ffc33f6-b611-4fdd-b84a-358574f2031a",
@@ -17767,7 +17786,8 @@
   "99bf6b69-9130-4fb5-9488-bc9f4d42dbc1",
   "4bfb26d1-8450-483d-8b2a-e46bdbc25bb3",
   "5aa903e9-00af-44dd-9953-8b774971158e",
-  "b369c8b4-93a9-44e7-ae5d-f4380767e633"
+  "b369c8b4-93a9-44e7-ae5d-f4380767e633",
+  "fff1ab79-a9ce-48c5-ad75-fcdf92e8bc15"
  ],
  "auditHidden": [
   "51d87ec0bde7de23989673806c3ed9a26164ec0b",
