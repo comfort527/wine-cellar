@@ -2817,15 +2817,15 @@
    "origin": "South Africa",
    "photo": "images/W049-1794286963760.jpg",
    "referencePrice": 1830,
-   "revision": 16,
+   "revision": 17,
    "source": "購",
    "status": "active",
-   "updatedAt": "2026-12-29T05:51:49.038Z",
+   "updatedAt": "2026-12-29T05:56:11.831Z",
    "updatedBy": "芝琦",
    "vintage": "2020",
    "volume": "750ml",
    "wineName": "Oldenburg Vineyards Rhodium Blend Rondekop",
-   "wineryRegion": "Oldenburg Vineyards",
+   "wineryRegion": "Oldenburg Vineyards/Stellenbosch",
    "photos": [
     {
      "photo": "images/W049-1794286963760.jpg",
@@ -17712,8 +17712,8 @@
    "revision": 2
   }
  },
- "rev": 1577,
- "updatedAt": "2026-12-29T05:53:57.682Z",
+ "rev": 1578,
+ "updatedAt": "2026-12-29T05:56:11.833Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
