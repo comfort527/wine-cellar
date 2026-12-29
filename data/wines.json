@@ -17783,10 +17783,43 @@
      2038
     ]
    }
+  },
+  "W311": {
+   "wineName": "Philip",
+   "wineryRegion": "Mazzei",
+   "vintage": "2020",
+   "entryDate": "2026-12-26",
+   "drinkWindow": "現在-2027",
+   "grapes": "",
+   "grapeNotes": "",
+   "origin": "Italy",
+   "volume": "750ml",
+   "source": "購",
+   "color": "red",
+   "referencePrice": "NT$ 1,700",
+   "locations": [
+    {
+     "cabinet": "7樓SUB",
+     "shelf": "第12層",
+     "quantity": 1,
+     "bottles": [
+      546
+     ]
+    }
+   ],
+   "photo": "",
+   "thumb": "",
+   "photos": [],
+   "status": "active",
+   "createdAt": "2026-12-29T06:23:56.790Z",
+   "createdBy": "芝琦",
+   "updatedAt": "2026-12-29T06:23:56.790Z",
+   "updatedBy": "芝琦",
+   "revision": 1
   }
  },
- "rev": 1587,
- "updatedAt": "2026-12-29T06:22:58.115Z",
+ "rev": 1588,
+ "updatedAt": "2026-12-29T06:23:56.792Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
@@ -17962,5 +17995,5 @@
   "091ffe44579571b496f3bc2a920d1ffceaac1390",
   "350f5dba9c425ec8d0f7c4f2348fa684c0feeb41"
  ],
- "nextBottle": 546
+ "nextBottle": 547
 }
