@@ -8777,12 +8777,14 @@
    "referencePrice": 1290,
    "locations": [
     {
-     "cabinet": "7樓SUB",
-     "shelf": "第13層",
+     "cabinet": "取出待放",
+     "shelf": "原 7樓SUB 第13層",
      "quantity": 1,
      "bottles": [
       311
-     ]
+     ],
+     "boxAt": "2026-12-29",
+     "boxBy": "芝琦"
     }
    ],
    "photo": "images/W153-1796389775238.jpg",
@@ -8796,16 +8798,36 @@
    "status": "active",
    "createdAt": "2026-12-03T14:22:41.000Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-21T08:18:45.446Z",
-   "updatedBy": "Claude",
-   "revision": 5,
+   "updatedAt": "2026-12-29T06:21:51.951Z",
+   "updatedBy": "芝琦",
+   "revision": 6,
    "priority": 4,
    "assess": {
     "verdict": "past",
     "source": "Claude Opus",
     "by": "Claude",
     "at": "2026-12-04T15:48:26.000Z"
-   }
+   },
+   "moves": [
+    {
+     "date": "2026-12-29",
+     "qty": 1,
+     "from": {
+      "cabinet": "7樓SUB",
+      "shelf": "第13層"
+     },
+     "to": {
+      "cabinet": "取出待放",
+      "shelf": "原 7樓SUB 第13層"
+     },
+     "bottles": [
+      311
+     ],
+     "note": "不知道去哪裡",
+     "by": "芝琦",
+     "at": "2026-12-29T06:21:51.951Z"
+    }
+   ]
   },
   "W154": {
    "wineName": "Jean Marc Maugey",
@@ -17741,8 +17763,8 @@
    }
   }
  },
- "rev": 1585,
- "updatedAt": "2026-12-29T06:00:29.870Z",
+ "rev": 1586,
+ "updatedAt": "2026-12-29T06:21:51.953Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
@@ -17795,7 +17817,6 @@
   }
  },
  "appliedOps": [
-  "2d6bffdc-8e7b-4af0-b3c6-5addbd3afad1",
   "9ffc33f6-b611-4fdd-b84a-358574f2031a",
   "18c8d5cb-a766-414a-a100-bd954762c024",
   "4b8dcd1d-8b67-4c62-baee-49fa9acddfde",
@@ -17894,7 +17915,8 @@
   "5aa903e9-00af-44dd-9953-8b774971158e",
   "b369c8b4-93a9-44e7-ae5d-f4380767e633",
   "fff1ab79-a9ce-48c5-ad75-fcdf92e8bc15",
-  "837431c6-f23c-408c-b71d-bdb3f8bdfc41"
+  "837431c6-f23c-408c-b71d-bdb3f8bdfc41",
+  "9540a00d-efab-428d-be0b-562c8f3ac9bb"
  ],
  "auditHidden": [
   "51d87ec0bde7de23989673806c3ed9a26164ec0b",
