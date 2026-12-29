@@ -17661,12 +17661,12 @@
   },
   "W310": {
    "wineName": "Oldenburg Vineyards Rhodium Blend Rondekop",
-   "wineryRegion": "Oldenburg Vineyards",
+   "wineryRegion": "Oldenburg Vineyards/Stellenbosch",
    "vintage": "2021",
    "entryDate": "2026-12-29",
    "drinkWindow": "現在-2030",
    "grapes": "卡本內弗朗（Cabernet Franc）60%、梅洛（Merlot）30%、卡本內蘇維濃（Cabernet Sauvignon）10%。",
-   "grapeNotes": "",
+   "grapeNotes": "誠品。優惠價。",
    "origin": "South Africa",
    "volume": "750ml",
    "source": "購",
@@ -17707,13 +17707,13 @@
    "status": "active",
    "createdAt": "2026-12-29T05:50:32.461Z",
    "createdBy": "芝琦",
-   "updatedAt": "2026-12-29T05:53:57.680Z",
+   "updatedAt": "2026-12-29T05:56:51.550Z",
    "updatedBy": "芝琦",
-   "revision": 2
+   "revision": 3
   }
  },
- "rev": 1578,
- "updatedAt": "2026-12-29T05:56:11.833Z",
+ "rev": 1579,
+ "updatedAt": "2026-12-29T05:56:51.555Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
