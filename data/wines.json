@@ -17660,7 +17660,7 @@
    "priority": 4
   },
   "W310": {
-   "wineName": "Rhodium",
+   "wineName": "Oldenburg Vineyards Rhodium Blend Rondekop",
    "wineryRegion": "Oldenburg Vineyards",
    "vintage": "2021",
    "entryDate": "2026-12-29",
@@ -17707,13 +17707,13 @@
    "status": "active",
    "createdAt": "2026-12-29T05:50:32.461Z",
    "createdBy": "芝琦",
-   "updatedAt": "2026-12-29T05:50:32.461Z",
+   "updatedAt": "2026-12-29T05:53:57.680Z",
    "updatedBy": "芝琦",
-   "revision": 1
+   "revision": 2
   }
  },
- "rev": 1576,
- "updatedAt": "2026-12-29T05:51:49.040Z",
+ "rev": 1577,
+ "updatedAt": "2026-12-29T05:53:57.682Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
