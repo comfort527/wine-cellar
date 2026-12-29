@@ -17805,6 +17805,14 @@
      "bottles": [
       546
      ]
+    },
+    {
+     "cabinet": "7樓SUB",
+     "shelf": "第12層",
+     "quantity": 1,
+     "bottles": [
+      547
+     ]
     }
    ],
    "photo": "images/W311-1798525599724.jpg",
@@ -17818,13 +17826,24 @@
    "status": "active",
    "createdAt": "2026-12-29T06:23:56.790Z",
    "createdBy": "芝琦",
-   "updatedAt": "2026-12-29T06:26:41.559Z",
+   "updatedAt": "2026-12-29T07:07:13.895Z",
    "updatedBy": "芝琦",
-   "revision": 3
+   "revision": 4,
+   "ins": [
+    {
+     "date": "2026-12-26",
+     "qty": 1,
+     "cabinet": "7樓SUB",
+     "shelf": "第12層",
+     "note": "入庫",
+     "by": "芝琦",
+     "at": "2026-12-29T07:07:13.895Z"
+    }
+   ]
   }
  },
- "rev": 1590,
- "updatedAt": "2026-12-29T06:26:41.561Z",
+ "rev": 1591,
+ "updatedAt": "2026-12-29T07:07:13.898Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
@@ -18000,5 +18019,5 @@
   "091ffe44579571b496f3bc2a920d1ffceaac1390",
   "350f5dba9c425ec8d0f7c4f2348fa684c0feeb41"
  ],
- "nextBottle": 547
+ "nextBottle": 548
 }
