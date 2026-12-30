@@ -16304,7 +16304,7 @@
    "entryDate": "",
    "drinkWindow": "",
    "grapes": "Syrah",
-   "grapeNotes": "由澳洲奔富 Penfolds 前首席釀酒師 John Duval 參與創作的酒款",
+   "grapeNotes": "由澳洲奔富 Penfolds 前首席釀酒師 John Duval 參與創作的酒款。\n目前在高峰期尾段，儘快飲用享受美好。",
    "origin": "United States",
    "volume": "750ml",
    "source": "",
@@ -16323,9 +16323,9 @@
    "status": "active",
    "createdAt": "2026-12-18T15:11:05.593Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-21T08:18:45.446Z",
-   "updatedBy": "Claude",
-   "revision": 6,
+   "updatedAt": "2026-12-30T07:54:41.558Z",
+   "updatedBy": "芝琦",
+   "revision": 7,
    "assess": {
     "verdict": "past",
     "source": "Claude Opus",
@@ -17957,8 +17957,8 @@
    }
   }
  },
- "rev": 1610,
- "updatedAt": "2026-12-30T07:53:26.702Z",
+ "rev": 1611,
+ "updatedAt": "2026-12-30T07:54:41.559Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
