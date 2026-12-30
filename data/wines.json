@@ -96,7 +96,7 @@
   "W002": {
    "createdAt": "",
    "createdBy": "z1990729",
-   "drinkWindow": "",
+   "drinkWindow": "現在-2030",
    "entryDate": "",
    "grapeNotes": "甜酒/貴腐酒",
    "locations": [
@@ -112,10 +112,10 @@
    "origin": "Hungary",
    "photo": "images/W002-1794230932584.jpg",
    "referencePrice": 720,
-   "revision": 6,
+   "revision": 7,
    "source": "",
    "status": "active",
-   "updatedAt": "2026-12-17T13:31:40.266Z",
+   "updatedAt": "2026-12-30T07:57:40.234Z",
    "updatedBy": "芝琦",
    "vintage": "2006",
    "volume": "500ml",
@@ -17957,8 +17957,8 @@
    }
   }
  },
- "rev": 1614,
- "updatedAt": "2026-12-30T07:55:36.298Z",
+ "rev": 1615,
+ "updatedAt": "2026-12-30T07:57:40.236Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
