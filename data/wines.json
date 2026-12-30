@@ -15668,7 +15668,7 @@
    "entryDate": "",
    "drinkWindow": "",
    "grapes": "",
-   "grapeNotes": "建新。2026.12估算價",
+   "grapeNotes": "建新。2026.12估算價。\n這支 2001 年 Clinet 今年 25 歲，酒評家給的高峰期大多到 2020 年左右，現已過高峰在平穩期尾段，建議優先安排喝掉，不要再久放。",
    "origin": "France,Bdx",
    "volume": "750ml",
    "source": "贈",
@@ -15687,9 +15687,9 @@
    "status": "active",
    "createdAt": "2026-12-18T15:11:05.593Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-21T08:18:45.446Z",
-   "updatedBy": "Claude",
-   "revision": 5,
+   "updatedAt": "2026-12-30T07:53:26.696Z",
+   "updatedBy": "芝琦",
+   "revision": 6,
    "photo": "images/W247-1797605634818.jpg",
    "thumb": "images/W247-1797605634818-t.jpg",
    "photos": [
@@ -17957,8 +17957,8 @@
    }
   }
  },
- "rev": 1609,
- "updatedAt": "2026-12-29T13:54:25.054Z",
+ "rev": 1610,
+ "updatedAt": "2026-12-30T07:53:26.702Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
