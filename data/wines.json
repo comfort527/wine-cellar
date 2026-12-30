@@ -16302,7 +16302,7 @@
    "wineryRegion": "Long Shadows Vintners/Columbia Valley",
    "vintage": "2009",
    "entryDate": "",
-   "drinkWindow": "",
+   "drinkWindow": "現在-2026",
    "grapes": "Syrah",
    "grapeNotes": "由澳洲奔富 Penfolds 前首席釀酒師 John Duval 參與創作的酒款。\n目前在高峰期尾段，儘快飲用享受美好。",
    "origin": "United States",
@@ -16323,9 +16323,9 @@
    "status": "active",
    "createdAt": "2026-12-18T15:11:05.593Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-30T07:55:12.799Z",
+   "updatedAt": "2026-12-30T07:55:36.296Z",
    "updatedBy": "芝琦",
-   "revision": 8,
+   "revision": 9,
    "assess": {
     "verdict": "past",
     "source": "Claude Opus",
@@ -17957,8 +17957,8 @@
    }
   }
  },
- "rev": 1612,
- "updatedAt": "2026-12-30T07:55:12.801Z",
+ "rev": 1613,
+ "updatedAt": "2026-12-30T07:55:36.298Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
