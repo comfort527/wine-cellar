@@ -16344,7 +16344,7 @@
    ],
    "photo": "images/W281-1797660121635.jpg",
    "thumb": "images/W281-1797660121635-t.jpg",
-   "priority": 1
+   "priority": 3
   },
   "W282": {
    "wineName": "Les Armoiries de Belcier Côtes de Castillon",
@@ -17957,7 +17957,7 @@
    }
   }
  },
- "rev": 1613,
+ "rev": 1614,
  "updatedAt": "2026-12-30T07:55:36.298Z",
  "pending": [],
  "capacity": {
