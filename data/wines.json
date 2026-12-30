@@ -16323,14 +16323,14 @@
    "status": "active",
    "createdAt": "2026-12-18T15:11:05.593Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-30T07:54:41.558Z",
+   "updatedAt": "2026-12-30T07:55:12.799Z",
    "updatedBy": "芝琦",
-   "revision": 7,
+   "revision": 8,
    "assess": {
     "verdict": "past",
     "source": "Claude Opus",
     "by": "芝琦",
-    "at": "2026-12-19T13:09:14.855Z",
+    "at": "2026-12-30T07:55:08.783Z",
     "win": [
      2016,
      2030
@@ -17957,8 +17957,8 @@
    }
   }
  },
- "rev": 1611,
- "updatedAt": "2026-12-30T07:54:41.559Z",
+ "rev": 1612,
+ "updatedAt": "2026-12-30T07:55:12.801Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
