@@ -162,7 +162,7 @@ const PHL_MQ = '(orientation:landscape) and (max-height:500px) and (max-width:10
 const PHONE_MQ = '(max-width:760px) and (orientation:portrait), (max-width:760px) and (min-height:501px)'; // 手機直式
 const SPLIT_MQ = '(min-width:761px) and (max-width:1180px) and (min-height:600px) and (orientation:landscape), (min-width:761px) and (max-width:1400px) and (min-height:600px) and (pointer:coarse) and (orientation:landscape)';
 /* 版本檢查：手機或瀏覽器可能留著舊的 style.css，新程式配舊樣式會讓酒櫃畫不出來。不一致就重新載入樣式。 */
-const APP_VER = '20261219t';
+const APP_VER = '20261219u';
 (function ensureCss() {
   const cur = getComputedStyle(document.documentElement).getPropertyValue('--ver').replace(/["'\s]/g, '');
   if (cur === APP_VER) return;
@@ -825,13 +825,24 @@ function renderMap(list) {
     sh.set(l.shelf, cur);
   }
   const all = [...cabs].filter(([, sh]) => sh.size);
-  // 酒櫃顯示方式：「總覽」先列出全部櫃子的小卡片，點進去才看完整酒櫃；「酒櫃」直接畫完整酒櫃。
-  // 每台裝置自己記住選擇；沒選過時，電腦版櫃子 3 個以上用總覽，其他用完整酒櫃。櫃子 2 個以上才顯示切換鈕
-  const mv = S.mapView || (all.length >= 3 && matchMedia(DESK_MQ).matches ? 'mini' : 'full');
+  // 酒櫃顯示方式：「精簡」每個櫃子一張小卡排成一列、籃子縮成一行，酒款緊接在下面；「總覽」列出全部櫃子各層的小卡片；
+  // 這兩種都是點進去才看完整酒櫃。「酒櫃」直接畫完整酒櫃。
+  // 每台裝置自己記住選擇；沒選過時，手機（直放、橫放）用精簡，電腦版櫃子 3 個以上用總覽，其他用完整酒櫃。櫃子 2 個以上才顯示切換鈕
+  const mv = ['lite', 'mini', 'full'].includes(S.mapView) ? S.mapView : matchMedia(PHONE_MQ + ', ' + PHL_MQ).matches ? 'lite' : all.length >= 3 && matchMedia(DESK_MQ).matches ? 'mini' : 'full';
   $('mapView').hidden = all.length < 2;
   document.querySelectorAll('#mapView [data-mv]').forEach(b => { const on = b.dataset.mv === mv; b.classList.toggle('on', on); b.setAttribute('aria-pressed', on); });
-  const overview = all.length >= 2 && mv === 'mini';
+  const overview = all.length >= 2 && mv !== 'full', lite = overview && mv === 'lite';
   if (!overview || !all.some(([c]) => c === S.cabOpen)) S.cabOpen = overview ? null : S.cabOpen;
+  // 精簡：籃子是一行字（幾瓶、最久放了幾天），點了才在原地打開籃子
+  const boxOpen = S.filter?.cabinet === BOX, boxHtml = lite ? boxLineHtml(list, boxOpen) + (boxOpen ? boxCardHtml(list, true) : '') : null;
+  $('map').classList.toggle('lite-mode', lite && !S.cabOpen);
+  if (lite && !S.cabOpen) {
+    $('map').classList.remove('mini-mode');
+    mapSet(boxHtml + `<div class="lt-row">${all.map(([cab, sh]) => liteCabHtml(cab, sh)).join('')}</div>`);
+    boxReveal();
+    renderLegend(all);
+    return;
+  }
   if (overview && !S.cabOpen) {
     $('map').classList.add('mini-mode');
     mapSet(boxCardHtml(list) + miniColumns(all));
@@ -861,8 +872,8 @@ function renderMap(list) {
     const frees = [...sh].map(([nm, x]) => freeAt(cab, nm, countSum(x))).filter(f => f !== null), freeSum = frees.reduce((a, f) => a + f, 0);
     return `<div class="fridge ${on && !S.filter.shelf ? 'on' : ''}" data-fcab="${esc(cab)}"><button class="fr-top" data-cab="${esc(cab)}" aria-pressed="${on && !S.filter.shelf}" aria-label="${esc(cab)}：${sum} 瓶，${sh.size} 層${frees.length ? `，空位 ${freeSum}` : ''}"><span class="fr-name">${esc(cab)}</span><span class="fr-led">${sum}</span><span class="fr-sub">${frees.length ? `<span class="cap-top ${freeSum ? '' : 'full'}">${freeSum ? `空位 <b>${freeSum}</b>` : '已滿'}</span>` : `${sh.size} 層`}</span></button><div class="fr-door"><div class="fr-in">${shelves}</div></div><span class="fr-feet"></span></div>`;
   }).map((h, i) => tabs ? `<div class="cab-slide" ${all[i][0] === S.cabTab ? '' : 'aria-hidden="true" inert'}>${h}</div>` : h).join('') + (tabs ? '</div></div>' : '');
-  const box = boxCardHtml(list, S.filter?.cabinet === BOX);
-  const drew = mapSet(S.filter?.cabinet === BOX && box ? box : html || box ? box + html : '<p class="hint">還沒有存放位置。</p>'), mw = $('map').clientWidth;
+  const box = boxHtml ?? boxCardHtml(list, boxOpen);
+  const drew = mapSet(boxOpen && box ? box : html || box ? box + html : '<p class="hint">還沒有存放位置。</p>'), mw = $('map').clientWidth;
   if (drew || S.mapW !== mw) fillBottles(true);   // 內容和寬度都沒變：瓶子已經畫好，不用再量一次
   S.mapW = mw;
   boxReveal();
@@ -948,6 +959,22 @@ function boxCardHtml(list, open) {
   // 每列：誰、幾天前取出（超過 BOX_LATE 天變紅字）；原本在哪個櫃位層位寫在酒的詳細資料和滑鼠提示
   const rows = items.map(({w, l}, i) => { const d = boxDays(l); return `<button type="button" class="bx-row" style="--i:${i}" data-boxopen="${esc(w.wineId)}" title="${esc(l.shelf || '')}"><span class="bx-nm"><b>${esc(w.wineName)}</b> <small>${esc(w.vintage || 'NV')}</small></span><span class="bx-q">×${l.quantity}</span><small class="bx-meta ${d >= BOX_LATE ? 'late' : ''}">${[l.boxBy && nameOf(l.boxBy), (d ? d + ' 天前' : '今天') + '取出'].filter(Boolean).map(esc).join('・')}</small></button>`; }).join('');
   return `<div class="mc bx ${late ? 'late' : ''} ${open ? 'open' : ''}"><button type="button" class="mc-h bx-hit" data-cab="${BOX}" data-shelf="" aria-pressed="${!!open}" aria-label="取出待放：${n} 瓶，點一下只看籃子裡的酒"></button><div class="bx-front"><div class="bx-list${items.length > 2 ? ' scroll more' : ''}">${rows}</div></div></div>`;
+}
+// 精簡模式的籃子：縮成一行（總瓶數、最久的放了幾天；超過 BOX_LATE 天變紅字），點一下打開／收起籃子（同時只看籃子裡的酒）
+function boxLineHtml(list, open) {
+  let n = 0, d = 0; for (const w of list) for (const l of w.locations || []) if (l.cabinet === BOX && l.quantity > 0) { n += l.quantity; d = Math.max(d, boxDays(l)); }
+  if (!n) return '';
+  const age = d ? `最久的已放 ${d} 天` : '今天取出';
+  return `<button type="button" class="lt-box ${d >= BOX_LATE ? 'late' : ''}" data-cab="${BOX}" data-shelf="" aria-pressed="${!!open}" aria-label="取出待放：${n} 瓶，${age}。點一下${open ? '收起' : '看'}籃子裡的酒"><img class="bx-ico" src="icons/basket-icon.png?v=20261219u" alt=""><b>取出待放 ${n} 瓶</b><span>${age}</span><i aria-hidden="true">›</i></button>`;
+}
+// 精簡模式的櫃子小卡：櫃名、瓶數、空位（算法跟總覽、酒櫃同一套）；有設定容量的層合起來畫一條（酒種顏色＝已放，深灰＝空位）
+function liteCabHtml(cab, sh) {
+  const rows = [...sh].map(([name, s]) => ({...s, n: countSum(s), free: freeAt(cab, name, countSum(s))}));
+  const sum = rows.reduce((a, r) => a + r.n, 0), frees = rows.filter(r => r.free !== null), freeSum = frees.reduce((a, r) => a + r.free, 0);
+  const scale = Math.max(1, frees.reduce((a, r) => a + r.n + r.free, 0));
+  const bar = frees.length ? KINDS.map(([k, , c]) => { const v = frees.reduce((a, r) => a + (r[k] || 0), 0); return v ? `<i class="${c || 'r'}" style="width:${v / scale * 100}%"></i>` : ''; }).join('') : '';
+  const sub = frees.length ? freeSum ? `空位 ${freeSum}` : '已滿' : `${rows.length} 層`;
+  return `<button type="button" class="lt-c ${S.filter?.cabinet === cab ? 'on' : ''}" data-cabopen="${esc(cab)}" aria-label="打開 ${esc(cab)}：${sum} 瓶，${frees.length ? (freeSum ? `空位 ${freeSum}` : '已滿') : `${rows.length} 層`}"><span class="lt-n">${esc(cab)}</span><b>${sum}</b><span class="mbar${frees.length ? '' : ' none'}">${bar}</span><small class="${frees.length ? freeSum ? 'ok' : 'full' : ''}">${sub}</small></button>`;
 }
 // 酒櫃下方的圖例：紅酒、白酒／香檳一定列；甜酒／貴腐、清酒有放在酒櫃裡才列
 function renderLegend(all) {
@@ -1248,7 +1275,7 @@ function renderDrawer() {
   const ed = canEdit(), use = canUse(), t = total(w), archived = w.status === 'archived';
   const facts = `<div><dt>酒種</dt><dd>${colorName(w)}</dd></div>` + [['wineryRegion', '酒莊／產區'], ['origin', '產地'], ['volume', '容量'], ['source', '來源'], ['referencePrice', '參考價格'], ['entryDate', '入庫日期'], ['drinkWindow', '適飲期']]
     .map(([k, l]) => k === 'drinkWindow' ? drinkWinHtml(w) : `<div><dt>${l}</dt><dd>${k === 'referencePrice' ? fmtPrice(w[k]) : esc(w[k] || '—')}</dd></div>`).join('');
-  const locs = (w.locations || []).map(l => bnRow(l, l.cabinet === BOX ? `<div class="dw-loc bx-loc"><span class="where"><img class="bx-ico" src="icons/basket-icon.png?v=20261219t" alt="">取出待放 <small>${esc([[l.boxAt ? fmtDate(l.boxAt.slice(0, 10)) : '', l.boxBy && nameOf(l.boxBy), '取出'].filter(Boolean).join(' '), l.shelf].join('・'))}</small></span><span class="n">${l.quantity}</span></div>` : `<div class="dw-loc ${S.filter?.cabinet === l.cabinet && (!S.filter.shelf || S.filter.shelf === l.shelf) ? 'here' : ''}"><span class="where">${esc(l.cabinet)} <small>· ${esc(l.shelf)}</small></span><span class="n">${l.quantity}</span></div>`)).join('');
+  const locs = (w.locations || []).map(l => bnRow(l, l.cabinet === BOX ? `<div class="dw-loc bx-loc"><span class="where"><img class="bx-ico" src="icons/basket-icon.png?v=20261219u" alt="">取出待放 <small>${esc([[l.boxAt ? fmtDate(l.boxAt.slice(0, 10)) : '', l.boxBy && nameOf(l.boxBy), '取出'].filter(Boolean).join(' '), l.shelf].join('・'))}</small></span><span class="n">${l.quantity}</span></div>` : `<div class="dw-loc ${S.filter?.cabinet === l.cabinet && (!S.filter.shelf || S.filter.shelf === l.shelf) ? 'here' : ''}"><span class="where">${esc(l.cabinet)} <small>· ${esc(l.shelf)}</small></span><span class="n">${l.quantity}</span></div>`)).join('');
   // 同一款酒重畫時（例如背景同步到新資料）：內容沒變就不重畫；有變也保留照片位置、捲動位置與展開中的適飲評估
   const was = S.drawerShown === S.drawer, prevSl = $('drawerBody').querySelector('.slides'), keep = was && prevSl ? prevSl.scrollLeft : 0;
   const asWasOpen = was && !!$('drawerBody').querySelector('.as-card.open'), tops = was ? [$('drawer').scrollTop, $('drawerBody').scrollTop] : null;
@@ -1522,7 +1549,9 @@ function wire() {
     const b = e.target.closest('[data-cab]'); if (!b) return;
     const next = {cabinet: b.dataset.cab, shelf: b.dataset.shelf || ''};
     S.filter = S.filter && S.filter.cabinet === next.cabinet && S.filter.shelf === next.shelf ? null : next;
+    if (b.classList.contains('lt-box')) S.cabOpen = null;   // 精簡模式那一行籃子：回到小卡那一頁，籃子在原地打開，不捲走
     render();
+    if (b.classList.contains('lt-box')) return;
     // 手機與 iPad 直放：酒款在下方，捲過去；iPad 橫放雙欄時右邊直接更新，不捲動
     if (S.filter && matchMedia(TABLET_MQ).matches ? !matchMedia(SPLIT_MQ).matches : S.filter && matchMedia(PHONE_MQ).matches) document.querySelector('.ledger').scrollIntoView({behavior: 'smooth'});
   });
