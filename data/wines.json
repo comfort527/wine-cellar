@@ -3446,9 +3446,10 @@
     {
      "cabinet": "8樓右LB",
      "shelf": "第1層",
-     "quantity": 1,
+     "quantity": 2,
      "bottles": [
-      168
+      168,
+      169
      ]
     },
     {
@@ -3461,10 +3462,10 @@
    "origin": "France",
    "photo": "images/W059-1794233497836.jpg",
    "referencePrice": 7350,
-   "revision": 27,
+   "revision": 28,
    "source": "購",
    "status": "active",
-   "updatedAt": "2027-01-01T15:11:58.950Z",
+   "updatedAt": "2027-01-01T15:13:53.948Z",
    "updatedBy": "芝琦",
    "vintage": "2001",
    "volume": "375ml",
@@ -3522,19 +3523,6 @@
      ],
      "by": "芝琦",
      "at": "2027-01-01T15:09:41.120Z"
-    },
-    {
-     "date": "2026-12-31",
-     "type": "自飲",
-     "reason": "8樓跨年",
-     "qty": 1,
-     "cabinet": "8樓右LB",
-     "shelf": "第1層",
-     "bottles": [
-      169
-     ],
-     "by": "芝琦",
-     "at": "2027-01-01T15:11:58.950Z"
     }
    ],
    "assess": {
@@ -18037,8 +18025,8 @@
    }
   }
  },
- "rev": 1622,
- "updatedAt": "2027-01-01T15:13:08.994Z",
+ "rev": 1623,
+ "updatedAt": "2027-01-01T15:13:53.949Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
