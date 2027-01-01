@@ -3432,10 +3432,9 @@
     {
      "cabinet": "8樓右LB",
      "shelf": "第1層",
-     "quantity": 2,
+     "quantity": 1,
      "bottles": [
-      168,
-      169
+      168
      ]
     },
     {
@@ -3448,10 +3447,10 @@
    "origin": "France",
    "photo": "images/W059-1794233497836.jpg",
    "referencePrice": 7350,
-   "revision": 26,
+   "revision": 27,
    "source": "購",
    "status": "active",
-   "updatedAt": "2027-01-01T15:09:41.120Z",
+   "updatedAt": "2027-01-01T15:11:58.950Z",
    "updatedBy": "芝琦",
    "vintage": "2001",
    "volume": "375ml",
@@ -3509,6 +3508,19 @@
      ],
      "by": "芝琦",
      "at": "2027-01-01T15:09:41.120Z"
+    },
+    {
+     "date": "2026-12-31",
+     "type": "自飲",
+     "reason": "8樓跨年",
+     "qty": 1,
+     "cabinet": "8樓右LB",
+     "shelf": "第1層",
+     "bottles": [
+      169
+     ],
+     "by": "芝琦",
+     "at": "2027-01-01T15:11:58.950Z"
     }
    ],
    "assess": {
@@ -17997,8 +18009,8 @@
    }
   }
  },
- "rev": 1619,
- "updatedAt": "2027-01-01T15:11:27.209Z",
+ "rev": 1620,
+ "updatedAt": "2027-01-01T15:11:58.952Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
@@ -18051,7 +18063,6 @@
   }
  },
  "appliedOps": [
-  "66e25cf3-63cd-419e-a5e2-2925f7ebc13e",
   "1ce5564a-ab56-487f-994f-b04ff864cb52",
   "91e61995-de26-4c11-bf56-ba5980931488",
   "2d36774c-cccf-4bca-be07-8f757c64de41",
@@ -18150,7 +18161,8 @@
   "2fcc46d3-b710-4ceb-87d3-198b80b08214",
   "855708ba-eab9-46e6-8611-cdde5ab592fe",
   "dc784cec-fd44-4c19-8a95-df5df7c7bd83",
-  "dc9cf59d-c5b1-455d-9c2d-1e21d425be65"
+  "dc9cf59d-c5b1-455d-9c2d-1e21d425be65",
+  "9aa70969-a89c-4741-9d33-166c62900791"
  ],
  "auditHidden": [
   "51d87ec0bde7de23989673806c3ed9a26164ec0b",
