@@ -16957,10 +16957,8 @@
     {
      "cabinet": "7樓CAF",
      "shelf": "整櫃",
-     "quantity": 1,
-     "bottles": [
-      507
-     ]
+     "quantity": 0,
+     "bottles": []
     }
    ],
    "photo": "images/new-1797856787054.jpg",
@@ -16971,18 +16969,35 @@
      "thumb": "images/new-1797856787054-t.jpg"
     }
    ],
-   "status": "active",
+   "status": "archived",
    "createdAt": "2026-12-21T12:39:50.148Z",
    "createdBy": "芝琦",
-   "updatedAt": "2026-12-21T12:42:25.472Z",
+   "updatedAt": "2027-01-01T15:10:25.988Z",
    "updatedBy": "芝琦",
-   "revision": 3,
+   "revision": 4,
    "assess": {
     "verdict": "now",
     "source": "Gemini（gemini-robotics-er-2-preview）",
     "by": "芝琦",
     "at": "2026-12-21T12:41:52.241Z"
-   }
+   },
+   "outs": [
+    {
+     "date": "2026-12-31",
+     "type": "自飲",
+     "reason": "8樓跨年",
+     "qty": 1,
+     "cabinet": "7樓CAF",
+     "shelf": "整櫃",
+     "bottles": [
+      507
+     ],
+     "by": "芝琦",
+     "at": "2027-01-01T15:10:25.988Z"
+    }
+   ],
+   "archivedAt": "2027-01-01T15:10:25.988Z",
+   "archivedBy": "芝琦"
   },
   "W294": {
    "wineName": "Gevrey-Chambertin",
@@ -17980,8 +17995,8 @@
    }
   }
  },
- "rev": 1617,
- "updatedAt": "2027-01-01T15:09:41.122Z",
+ "rev": 1618,
+ "updatedAt": "2027-01-01T15:10:25.990Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
@@ -18034,7 +18049,6 @@
   }
  },
  "appliedOps": [
-  "423b8c37-0752-4e9d-9cc9-586b98352b9e",
   "66e25cf3-63cd-419e-a5e2-2925f7ebc13e",
   "1ce5564a-ab56-487f-994f-b04ff864cb52",
   "91e61995-de26-4c11-bf56-ba5980931488",
@@ -18133,7 +18147,8 @@
   "db3a61c1-5601-4605-b725-5c3922078c93",
   "2fcc46d3-b710-4ceb-87d3-198b80b08214",
   "855708ba-eab9-46e6-8611-cdde5ab592fe",
-  "dc784cec-fd44-4c19-8a95-df5df7c7bd83"
+  "dc784cec-fd44-4c19-8a95-df5df7c7bd83",
+  "dc9cf59d-c5b1-455d-9c2d-1e21d425be65"
  ],
  "auditHidden": [
   "51d87ec0bde7de23989673806c3ed9a26164ec0b",
