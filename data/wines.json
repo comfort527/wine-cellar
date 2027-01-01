@@ -16972,9 +16972,9 @@
    "status": "archived",
    "createdAt": "2026-12-21T12:39:50.148Z",
    "createdBy": "芝琦",
-   "updatedAt": "2027-01-01T15:10:25.988Z",
+   "updatedAt": "2027-01-01T15:11:27.207Z",
    "updatedBy": "芝琦",
-   "revision": 4,
+   "revision": 5,
    "assess": {
     "verdict": "now",
     "source": "Gemini（gemini-robotics-er-2-preview）",
@@ -16985,7 +16985,7 @@
     {
      "date": "2026-12-31",
      "type": "自飲",
-     "reason": "8樓跨年",
+     "reason": "家人跨年",
      "qty": 1,
      "cabinet": "7樓CAF",
      "shelf": "整櫃",
@@ -16993,7 +16993,9 @@
       507
      ],
      "by": "芝琦",
-     "at": "2027-01-01T15:10:25.988Z"
+     "at": "2027-01-01T15:10:25.988Z",
+     "editedAt": "2027-01-01T15:11:27.207Z",
+     "editedBy": "芝琦"
     }
    ],
    "archivedAt": "2027-01-01T15:10:25.988Z",
@@ -17995,8 +17997,8 @@
    }
   }
  },
- "rev": 1618,
- "updatedAt": "2027-01-01T15:10:25.990Z",
+ "rev": 1619,
+ "updatedAt": "2027-01-01T15:11:27.209Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
