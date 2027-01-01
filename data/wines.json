@@ -51,21 +51,19 @@
    "locations": [
     {
      "cabinet": "8樓右LB",
-     "quantity": 1,
+     "quantity": 0,
      "shelf": "第1層",
-     "bottles": [
-      1
-     ]
+     "bottles": []
     }
    ],
    "origin": "Italy",
    "photo": "images/W001-1794230299139.jpg",
    "referencePrice": 1500,
-   "revision": 5,
+   "revision": 6,
    "source": "贈",
-   "status": "active",
-   "updatedAt": "2026-12-15T05:22:54.000Z",
-   "updatedBy": "Claude",
+   "status": "archived",
+   "updatedAt": "2027-01-01T15:14:40.128Z",
+   "updatedBy": "芝琦",
    "vintage": "2023",
    "volume": "1500ml",
    "wineName": "Rosso di Montepulciano DOC",
@@ -91,7 +89,24 @@
      2031
     ]
    },
-   "grapes": "Sangiovese（Prugnolo Gentile）為主"
+   "grapes": "Sangiovese（Prugnolo Gentile）為主",
+   "outs": [
+    {
+     "date": "2026-12-31",
+     "type": "自飲",
+     "reason": "8樓跨年",
+     "qty": 1,
+     "cabinet": "8樓右LB",
+     "shelf": "第1層",
+     "bottles": [
+      1
+     ],
+     "by": "芝琦",
+     "at": "2027-01-01T15:14:40.128Z"
+    }
+   ],
+   "archivedAt": "2027-01-01T15:14:40.128Z",
+   "archivedBy": "芝琦"
   },
   "W002": {
    "createdAt": "",
@@ -18027,8 +18042,8 @@
    }
   }
  },
- "rev": 1624,
- "updatedAt": "2027-01-01T15:14:15.962Z",
+ "rev": 1625,
+ "updatedAt": "2027-01-01T15:14:40.130Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
@@ -18081,7 +18096,6 @@
   }
  },
  "appliedOps": [
-  "2d36774c-cccf-4bca-be07-8f757c64de41",
   "43f945af-7df0-4fa8-8f12-00ff13acf3b7",
   "8474c90d-ec1b-436a-9a7e-98ada2510e61",
   "a618fbca-dea9-4cda-aace-7046794e753c",
@@ -18180,7 +18194,8 @@
   "dc9cf59d-c5b1-455d-9c2d-1e21d425be65",
   "9aa70969-a89c-4741-9d33-166c62900791",
   "4553841d-fa51-46d2-918a-cba568e2bf61",
-  "a2015955-b5b0-4b66-9799-1bb22a3781f8"
+  "a2015955-b5b0-4b66-9799-1bb22a3781f8",
+  "0b5ed718-60a4-43ae-b370-d98a86be3de7"
  ],
  "auditHidden": [
   "51d87ec0bde7de23989673806c3ed9a26164ec0b",
