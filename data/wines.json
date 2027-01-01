@@ -3462,10 +3462,10 @@
    "origin": "France",
    "photo": "images/W059-1794233497836.jpg",
    "referencePrice": 7350,
-   "revision": 28,
+   "revision": 29,
    "source": "購",
    "status": "active",
-   "updatedAt": "2027-01-01T15:13:53.948Z",
+   "updatedAt": "2027-01-01T15:14:15.960Z",
    "updatedBy": "芝琦",
    "vintage": "2001",
    "volume": "375ml",
@@ -3514,7 +3514,7 @@
     {
      "date": "2026-12-31",
      "type": "自飲",
-     "reason": "8樓跨年",
+     "reason": "家人跨年",
      "qty": 1,
      "cabinet": "7樓CAF",
      "shelf": "整櫃",
@@ -3522,7 +3522,9 @@
       171
      ],
      "by": "芝琦",
-     "at": "2027-01-01T15:09:41.120Z"
+     "at": "2027-01-01T15:09:41.120Z",
+     "editedAt": "2027-01-01T15:14:15.960Z",
+     "editedBy": "芝琦"
     }
    ],
    "assess": {
@@ -18025,8 +18027,8 @@
    }
   }
  },
- "rev": 1623,
- "updatedAt": "2027-01-01T15:13:53.949Z",
+ "rev": 1624,
+ "updatedAt": "2027-01-01T15:14:15.962Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
