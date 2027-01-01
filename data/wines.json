@@ -15561,7 +15561,7 @@
    "entryDate": "",
    "drinkWindow": "現在-2029",
    "grapes": "Cabernet Sauvignon",
-   "grapeNotes": "",
+   "grapeNotes": "開瓶後倒進醒酒瓶醒 45 分鐘到 1 小時，讓香氣打開；如果有沉澱，順便把沉澱留在瓶裡。",
    "origin": "United States",
    "volume": "750ml",
    "source": "",
@@ -15580,9 +15580,9 @@
    "status": "active",
    "createdAt": "2026-12-18T15:11:05.593Z",
    "createdBy": "Claude",
-   "updatedAt": "2026-12-21T08:18:45.446Z",
-   "updatedBy": "Claude",
-   "revision": 13,
+   "updatedAt": "2027-01-01T15:17:54.616Z",
+   "updatedBy": "芝琦",
+   "revision": 14,
    "assess": {
     "verdict": "now",
     "source": "Claude Opus",
@@ -18042,8 +18042,8 @@
    }
   }
  },
- "rev": 1625,
- "updatedAt": "2027-01-01T15:14:40.130Z",
+ "rev": 1626,
+ "updatedAt": "2027-01-01T15:17:54.616Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
