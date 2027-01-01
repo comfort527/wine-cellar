@@ -260,13 +260,12 @@
    "locations": [
     {
      "cabinet": "8樓右LB",
-     "quantity": 4,
+     "quantity": 3,
      "shelf": "第5層",
      "bottles": [
       5,
       6,
-      7,
-      8
+      7
      ]
     },
     {
@@ -281,11 +280,11 @@
    "origin": "United States",
    "photo": "images/W005-1794534506350.jpg",
    "referencePrice": 5900,
-   "revision": 6,
+   "revision": 7,
    "source": "購",
    "status": "active",
-   "updatedAt": "2026-12-19T04:31:04.574Z",
-   "updatedBy": "Claude",
+   "updatedAt": "2027-01-01T15:13:08.992Z",
+   "updatedBy": "芝琦",
    "vintage": "2017",
    "volume": "750ml",
    "wineName": "Caymus Vineyards Special Selection",
@@ -312,7 +311,22 @@
     ]
    },
    "grapes": "Cabernet Sauvignon",
-   "priority": 1
+   "priority": 1,
+   "outs": [
+    {
+     "date": "2026-12-31",
+     "type": "自飲",
+     "reason": "8樓跨年",
+     "qty": 1,
+     "cabinet": "8樓右LB",
+     "shelf": "第5層",
+     "bottles": [
+      8
+     ],
+     "by": "芝琦",
+     "at": "2027-01-01T15:13:08.992Z"
+    }
+   ]
   },
   "W006": {
    "createdAt": "",
@@ -18023,8 +18037,8 @@
    }
   }
  },
- "rev": 1621,
- "updatedAt": "2027-01-01T15:12:34.076Z",
+ "rev": 1622,
+ "updatedAt": "2027-01-01T15:13:08.994Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
@@ -18077,7 +18091,6 @@
   }
  },
  "appliedOps": [
-  "91e61995-de26-4c11-bf56-ba5980931488",
   "2d36774c-cccf-4bca-be07-8f757c64de41",
   "43f945af-7df0-4fa8-8f12-00ff13acf3b7",
   "8474c90d-ec1b-436a-9a7e-98ada2510e61",
@@ -18176,7 +18189,8 @@
   "dc784cec-fd44-4c19-8a95-df5df7c7bd83",
   "dc9cf59d-c5b1-455d-9c2d-1e21d425be65",
   "9aa70969-a89c-4741-9d33-166c62900791",
-  "4553841d-fa51-46d2-918a-cba568e2bf61"
+  "4553841d-fa51-46d2-918a-cba568e2bf61",
+  "a2015955-b5b0-4b66-9799-1bb22a3781f8"
  ],
  "auditHidden": [
   "51d87ec0bde7de23989673806c3ed9a26164ec0b",
