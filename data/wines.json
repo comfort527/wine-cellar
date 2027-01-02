@@ -15571,18 +15571,19 @@
     {
      "cabinet": "7樓CAF",
      "shelf": "整櫃",
-     "quantity": 1,
+     "quantity": 2,
      "bottles": [
-      477
+      477,
+      549
      ]
     }
    ],
    "status": "active",
    "createdAt": "2026-12-18T15:11:05.593Z",
    "createdBy": "Claude",
-   "updatedAt": "2027-01-01T15:17:54.616Z",
+   "updatedAt": "2027-01-02T00:01:58.515Z",
    "updatedBy": "芝琦",
-   "revision": 14,
+   "revision": 15,
    "assess": {
     "verdict": "now",
     "source": "Claude Opus",
@@ -18042,8 +18043,8 @@
    }
   }
  },
- "rev": 1626,
- "updatedAt": "2027-01-01T15:17:54.616Z",
+ "rev": 1627,
+ "updatedAt": "2027-01-02T00:01:58.521Z",
  "pending": [],
  "capacity": {
   "7樓SUB": {
@@ -18219,5 +18220,5 @@
   "091ffe44579571b496f3bc2a920d1ffceaac1390",
   "350f5dba9c425ec8d0f7c4f2348fa684c0feeb41"
  ],
- "nextBottle": 549
+ "nextBottle": 550
 }
